@@ -4,4 +4,4 @@ This is the new home for the openoctave code, as part of the OpenOctave Project,
 
 you can find out more about the OpenOctave Project at:
 
-www.openoctave.org
+[[www.openoctave.org]]
