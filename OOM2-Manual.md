@@ -1,0 +1,319 @@
+
+
+This manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
+
+
+
+OOM2 Midi and Audio Sequencer
+
+
+
+OOM2 is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commerical applications, like Cubase* and Logic*, OOM2 was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
+
+
+This manual is intended as a guide for users to get them started and running using OOM2.
+
+
+**Introduction**
+
+Using a DAW, like OOM2, to record and compose music isn't a new idea. Since computers first used a monitor, the concept of producing music of some sort or other has had a prominent place in the exploration of possibilities using a computer to perform tasks.
+And in this context, and that of a DAW, the computer continues that role, as a tool of use. The same was true of the software, with a significant evolution of music based applications from DOS, and command line applications, to the complex graphically based interfaces we've come to assume is normal today. As hardware gets faster and more powerful, so software is written to exploit these attributes, and hardware and software regularly swap places in the priority with hardware more powerful, then software attempting to exceed hardware capability.
+
+In the OOM2 build philosophy lies a common truth. The user experience is paramount. OOM2 may not be replete with irridescent, heavily saturated colours, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM2 is 2D, functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM2 on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unneccessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
+
+So you won't find endless menus, sub-menus, sub-sub-menus in OOM2, or a small army of popup windows to deal with. OOM2 does what it says on the tin.
+
+In that spirit, let's continue.....
+
+
+
+* Not to be construed as an endorsement of these applications.
+
+
+
+
+
+**Installation**
+
+Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM2. (We are working towards our first release of OOM2, and hope to have an Ebuild in the Gentoo pro-audio overlay as soon as possible)
+
+For those who want to build from source, ensure you have the following installed. (Please note  if some distros provide specifically built packages for OOM2, those distros may split required libs  and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.
+
+These Installation notes are taken from the README available with the source code.
+
+
+OOMidi  ---  Open Octave Midi and Audio Editor
+
+
+Welcome to OOMidi, the open source MIDI/Audio sequencer.
+
+OOMidi is distributed under the GNU General Public License (GPL).
+Please check out the file COPYING in this directory for more
+details.
+
+
+                                                    NOTICE                                                          
+
+Some parts of OOMidi code are EXPERIMENTAL, and may well result 
+in a CRASH, and who knows what other ill effects.               
+RUN THIS SOFTWARE AT YOUR OWN RISK.                             
+
+
+  =============================
+      Requirements
+  =============================
+      
+
+      - CMake >= 2.4 
+        http:/www.cmake.org/HTML/Download.html
+
+      - QT: Qt >= 4.2.0 
+        ftp://ftp.trolltech.com/qt/source
+        OOMidi does _not_ compile with older versions
+
+      - gcc >= 4.x.x
+
+      - libsndfile >= 1.0.1
+        http://www.mega-nerd.com/libsndfile/
+
+      - libsamplerate
+
+      - JACK >= 0.103
+          http://jackit.sourceforge.net/download/
+
+      Optional:
+
+      - fluidsynth >= 1.0.3 (formerly known as iiwusynth) from
+        http://savannah.nongnu.org/download/fluid
+
+      - OSC (Open Sound Control) 
+      - DSSI (Disposable Soft Synth Interface) with support for DSSI vst plugins.
+        (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
+
+      - LASH Audio Session Handler
+      
+      - ConTeXt (for building documentation, by default the build
+               script tries to build documentation, can be
+               disabled by setting ENABLE_DOCUMENTATION to OFF)
+
+  =============================
+      Compiling:
+  =============================
+
+      - Download source from https://github.com/ccherrett/oom
+
+      - Command line to unpack source:
+            tar xvofz oom-x.y.z.tar.gz 
+         where x.y.z is the version number.
+        Or just use a graphical de-compressor to unpack it somewhere.  
+
+      - To compile OOMidi, run the following commands from the 
+         top level directory where the source code was unpacked
+         (the directory where THIS README FILE is): 
+        
+          # Create build directory. Choose any name like 'build'.
+              mkdir build                                      
+          # Enter build directory.
+              cd build                                         
+          
+          # Create make system in the build directory.
+          # Optional <Prefix> is the location to install OOMidi, default /usr/local.
+          # Build type can be blank (to reset a previous cached type to 'empty'), 
+          #  debug, release, RelWithDebInfo and MinSizeRel.
+          # If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous 
+          #  cached value, or else 'empty' (plain unoptimized).
+          # ('Release' type is recommended, otherwise it builds a plain unoptimized program.)
+              cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=<prefix>] ../
+          
+          # Compile oom
+              make                                             
+            
+      - Install OOMidi:
+              Run "make install"  (as root user)
+
+  =============================
+      running OOMidi
+  =============================
+
+      OOMidi is a realtime program which requires special rights to
+      work poperly.
+      Recommended setup:
+
+      - check if you are running a sufficiently new linux kernel > 2.6.x
+
+      - create an "audio" group if it does not already exists
+        and put yourself into this group
+
+      - make sure you can acces the realtime clock (RTC)
+            chmod 660 /dev/rtc
+            chgrp audio /dev/rtc
+
+Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications.
+
+      - make sure OOMidi can set the rtc clock:
+            echo 8192 > /proc/sys/dev/rtc/max-user-freq
+            inspect with:
+            cat /proc/sys/dev/rtc/max-user-freq
+
+      - for OOMidi to gain RT priviledges load the "realtime-lsm"
+        modul; the modul should be configured to give all "audio"
+        group members realtime priviledges
+
+Note: The Realtime-lsm module is depreciated in later kernel verions. See your distro specific RT requirements for more up to date information on creating the “audio” group, and other related information.
+
+      - some distros do not load the alsa sequencer module by default.
+        if necessary, load the alsa sequencer module with:
+            /sbin/modprobe snd-seq
+
+      - start qjackctl
+            - start JACK with qjackctl
+
+      - start OOMidi
+               /usr/local/bin/oom2
+
+      (JACK and all its clients (qjackctl & OOMidi) must run with the
+      same user id)
+
+
+  =============================
+      known bugs
+  =============================
+
+      - many
+
+====================================================================
+Let us know whether OOMidi works for you !!!
+Have a look at the webpage http://www.openoctave.org for details.
+====================================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Starting OOM2
+
+OOM2 can be started by typing 
+
+oom2
+
+at the command line.
+
+You can also start OOM2 with options and an existing project file, or midi file.
+
+Example: 
+
+oom2 -P ~/audio-projects/myfile.med
+
+The following is a list of options oom2 will take:
+            
+	-a start in midi-only mode 
+            -d debug mode: no threads 
+            -D debug mode: enable some debug messages 
+-m debug mode: trace midi Input 
+-M debug mode: trace midi Output 
+-s debug mode: trace sync 
+-P n set real ime priority to n (default: 50) 
+-p don't load LADSPA plugins 
+-v print version 
+
+For most users, the majority of these options will be unneccessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
+
+
+
+
+
+
+
+
+
+
+
+
+
+OOM2 recognises the following file types:
+
+OOM2 Configuration File ("~" refers to your home directory aka "/home/tux") 
+  ~/.config/OOMidi/OOMidi.cfg
+Hidden Project File; stores list of last projects 
+  ~/.config/OOMidi/projects
+Instrument folder of instrument sets
+    ~/.config/OOMidi/Instruments/
+
+OOM2 song file; internal OOM2 format 
+  .med
+midi file; can be imported 
+  .mid
+karaoke: midi file with additional information; some types can be imported 
+  .kar
+Stored midi parts, these are an alternative way of storing structures in muse. 
+  .mpt
+Stored plugin presets 
+  .pre
+ 
+Note that midifile can mean a standard MIDI file, or *.med, *med.bz2, and *med.gz files.
+
+
+
+Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM2 as indicated above.
+
+
+
+
+
+
+
+
+
+
+
+
+OOM2 windows.
+
+OOM2, like many midi and audio sequencers, is based on a central Arranger window where the user's work is laid out horizontally across the screen left to right. This is a familiar structure for linear sequencer, and OOM2 is similar in its design.
+
+The following is a list of the windows available to the user, with a brief description of each.
+
+
+Arranger.
+
+The arranger window is the main canvas on which the user will create their song or project. The layout has been simplified where possible, giving the user as much space as possible for their masterpiece. Contrary to the often busy looking main windows of other applciations, OOM2 keeps the look and feel simple, and keeps the controls for tracks within the arranger window in the resource manager to the left of the screen.
+
+(Pic of the arranger window)
+
+
+
+
