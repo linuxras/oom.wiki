@@ -344,3 +344,10 @@ The arranger window is the main canvas on which the user will create their song 
 **Midiport/softsynth Editor**
 
 **Transport Bar**
+
+
+
+
+
+
+*Work in progress....*
