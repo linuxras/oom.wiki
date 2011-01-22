@@ -331,3 +331,16 @@ The arranger window is the main canvas on which the user will create their song 
 
 
 
+**Pianoroll Editor**
+
+**Drum Editor**
+
+**Event List Editor**
+
+**Graphic Mastertrack Editor**
+
+**List Mastertrack Editor**
+
+**Midiport/softsynth Editor**
+
+**Transport Bar**
