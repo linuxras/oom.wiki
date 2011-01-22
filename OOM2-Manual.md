@@ -6,7 +6,7 @@ OOM2 Midi and Audio Sequencer
 
 
 
-OOM2 is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commerical applications, like Cubase* and Logic*, OOM2 was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
+OOM2 is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commerical applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM2 was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
 
 
 This manual is intended as a guide for users to get them started and running using OOM2.
@@ -24,8 +24,7 @@ So you won't find endless menus, sub-menus, sub-sub-menus in OOM2, or a small ar
 In that spirit, let's continue.....
 
 
-
-* Not to be construed as an endorsement of these applications.
+Not to be construed as an endorsement of these applications.
 
 
 
