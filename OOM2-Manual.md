@@ -24,8 +24,6 @@ So you won't find endless menus, sub-menus, sub-sub-menus in OOM2, or a small ar
 In that spirit, let's continue.....
 
 
-Not to be construed as an endorsement of these applications.
-
 
 
 
@@ -335,30 +333,44 @@ The arranger window is the main canvas on which the user will create their song 
 
 If the arranger window is the overview of your project, the Pianoroll Editor (PR) is your working environment for the 3 DAW rules, Input/Edit/Remove. The OOM2 PR is extensively detailed to give you the most efficient workflow possible, with the trackinfo panel showing your part/track information, the patch sequencer, our in-house designed bank and patch manager and automated sequencer, and a working canvas that puts inputting, editing, and removing notes, and midi data at your fingertips.
 
+(Pic of the Pianoroll Editor)
+
 **Drum Editor**
 
 The Drum Editor is a close relative of the PR, with some changes directly related to inputting and editing Drum notes and Midi Data.
+
+(Pic of the Drum Editor)
 
 **Event List Editor**
 
 The Event List Editor is the text editor's workstation, where midi events and data are listed in a time sequential format, with clear distinctions between type, and the tools to manipulate the data, in a further window, with a complete set of parameter tools for all types of midi data, and events. 
 
+(Pic of Event List Editor)
+
 **Graphic Mastertrack Editor**
 
 The graphical Mastertrack Editor is your window into the tempo and time signature(s) of your project. The GME interface is presented in a controller lane format, and gives the user the opportunity to create variations in Tempo for the project.
+
+(Pic of GME)
 
 **List Mastertrack Editor**
 
 The List Mastertrack Editor is a list format representation of the tempo variations, and time signature(s) for your project. While some users may wish to use the GME, others may feel more comfortable editing midi tempo and TS data in a list format, and the LME is designed for that workflow choice.
 
+(Pic of LME)
+
 **Midiport/softsynth Editor**
 
 The Midiport/softsynth Editor is your window for all your ports in and out, selection of instruments sets per port, and user defined addition of soft synth instances.
+
+(Pic of MSE)
 
 **Transport Bar**
 
 
 The Transport Bar is a compact, and easy to follow window, for your transport controls.
+
+(Pic of TB)
 
 
 
