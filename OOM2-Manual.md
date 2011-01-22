@@ -380,7 +380,7 @@ The mixer is a detailed view of all the tracks and buss tracks in your project. 
 
 
 
-
+____________________________________________________________________________________________________________________
 
 **Tracks**
 
