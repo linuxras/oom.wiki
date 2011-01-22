@@ -353,7 +353,12 @@ The List Mastertrack Editor is a list format representation of the tempo variati
 
 **Midiport/softsynth Editor**
 
+The Midiport/softsynth Editor is your window for all your ports in and out, selection of instruments sets per port, and user defined addition of soft synth instances.
+
 **Transport Bar**
+
+
+The Transport Bar is a compact, and easy to follow window, for your transport controls.
 
 
 
