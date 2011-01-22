@@ -273,19 +273,24 @@ Instrument folder of instrument sets
     ~/.config/OOMidi/Instruments/
 
 OOM2 song file; internal OOM2 format 
- **.med**
+ 
+**.med**
 
 midi file; can be imported 
- **.mid**
+ 
+**.mid**
 
 karaoke: midi file with additional information; some types can be imported 
- **.kar**
+ 
+**.kar**
 
 Stored midi parts, these are an alternative way of storing structures in muse. 
- **.mpt**
+ 
+**.mpt**
 
 Stored plugin presets 
- **.pre**
+ 
+**.pre**
  
 
 Note that midifile can mean a standard MIDI file, or *.med, *med.bz2, and *med.gz files.
@@ -294,6 +299,7 @@ Note that midifile can mean a standard MIDI file, or *.med, *med.bz2, and *med.g
 
 
 Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM2 as indicated above.
+
 
 
 
