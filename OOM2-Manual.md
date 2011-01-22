@@ -305,7 +305,7 @@ Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 
 
 
 
-
+_____________________________________________________________________________________________________________________
 
 
 
@@ -380,7 +380,7 @@ The mixer is a detailed view of all the tracks and buss tracks in your project. 
 
 
 
-
+____________________________________________________________________________________________________________________
 
 **Tracks**
 
