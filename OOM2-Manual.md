@@ -382,5 +382,37 @@ The mixer is a detailed view of all the tracks and buss tracks in your project. 
 
 
 
+**Tracks**
+
+OOM2's structure is based on track types, and the user adds or deletes whichever type of track they want. This sounds simple, and it is, as each track is colour coded, and it will take the user little time to recognise at a glance, what type of track they're looking at.
+
+The track types are as follows:
+
+**Midi**
+
+(Pics of midi track in the arranger, and the associated mixer strip)
+
+**Wave**
+
+(Pics of wave track in the arranger, and the associated mixer strip)
+
+**Audio Input**
+
+(Pic of audio input strip mixer)
+
+**Audio Output**
+
+(Pic of audio output strip in the mixer)
+
+**Aux**
+
+(Pic of aux strip in the mixer)
+
+**Synth**
+
+(Pic of synth strip in the mixer)
+
+
+
 
 *Work in progress....*
