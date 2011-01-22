@@ -1,5 +1,4 @@
 
-
 This manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
 
 
@@ -308,7 +307,7 @@ OOM2, like many midi and audio sequencers, is based on a central Arranger window
 The following is a list of the windows available to the user, with a brief description of each.
 
 
-Arranger.
+**Arranger.**
 
 The arranger window is the main canvas on which the user will create their song or project. The layout has been simplified where possible, giving the user as much space as possible for their masterpiece. Contrary to the often busy looking main windows of other applciations, OOM2 keeps the look and feel simple, and keeps the controls for tracks within the arranger window in the resource manager to the left of the screen.
 
