@@ -262,6 +262,7 @@ For most users, the majority of these options will be unneccessary, but may prov
 
 
 
+
 OOM2 recognises the following file types:
 
 OOM2 Configuration File ("~" refers to your home directory aka "/home/tux") 
@@ -272,17 +273,23 @@ Instrument folder of instrument sets
     ~/.config/OOMidi/Instruments/
 
 OOM2 song file; internal OOM2 format 
-  .med
+ **.med**
+
 midi file; can be imported 
-  .mid
+ **.mid**
+
 karaoke: midi file with additional information; some types can be imported 
-  .kar
+ **.kar**
+
 Stored midi parts, these are an alternative way of storing structures in muse. 
-  .mpt
+ **.mpt**
+
 Stored plugin presets 
-  .pre
+ **.pre**
  
+
 Note that midifile can mean a standard MIDI file, or *.med, *med.bz2, and *med.gz files.
+
 
 
 
@@ -299,11 +306,12 @@ Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 
 
 
 
-OOM2 windows.
+**OOM2 windows.**
 
 OOM2, like many midi and audio sequencers, is based on a central Arranger window where the user's work is laid out horizontally across the screen left to right. This is a familiar structure for linear sequencer, and OOM2 is similar in its design.
 
 The following is a list of the windows available to the user, with a brief description of each.
+
 
 
 
