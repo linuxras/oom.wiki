@@ -1,4 +1,3 @@
-
 This manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
 
 
@@ -305,6 +304,9 @@ OOM2 windows.
 OOM2, like many midi and audio sequencers, is based on a central Arranger window where the user's work is laid out horizontally across the screen left to right. This is a familiar structure for linear sequencer, and OOM2 is similar in its design.
 
 The following is a list of the windows available to the user, with a brief description of each.
+
+
+
 
 
 **Arranger.**
