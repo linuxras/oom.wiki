@@ -7,3 +7,9 @@ oom2 is a linux-based classic midi/audio sequencer with a look and feel users wi
 We're continuing to improve oom2, including a better, more intelligent, qwerty based workflow, in addition to the usual mouse use, and refining the tools further to reduce the number of unnecessary actions the user needs to carry out. 
 
 Stay tuned!
+
+23.01.2011
+
+Our code marathon goes on, and OOM2 is shaping up very nicely indeed as we fix old problems on base code, and develop and build new features. We're getting close to beta release, and a few more days should do it.
+
+Onwards and Upwards.
