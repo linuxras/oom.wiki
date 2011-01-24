@@ -232,17 +232,17 @@ oom2 -P ~/audio-projects/myfile.med
 
 The following is a list of options oom2 will take:
             
-	-a start in midi-only mode 
-            -d debug mode: no threads 
-            -D debug mode: enable some debug messages 
+-a start in midi-only mode 
+-d debug mode: no threads 
+-D debug mode: enable some debug messages 
 -m debug mode: trace midi Input 
 -M debug mode: trace midi Output 
 -s debug mode: trace sync 
--P n set real ime priority to n (default: 50) 
+-P set real time priority to n (default: 50) 
 -p don't load LADSPA plugins 
 -v print version 
 
-For most users, the majority of these options will be unneccessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
+For most users, the majority of these options will be unnecessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
 
 
 
@@ -319,7 +319,7 @@ The following is a list of the windows available to the user, with a brief descr
 
 **Arranger.**
 
-The arranger window is the main canvas on which the user will create their song or project. The layout has been simplified where possible, giving the user as much space as possible for their masterpiece. Contrary to the often busy looking main windows of other applciations, OOM2 keeps the look and feel simple, and keeps the controls for tracks, and tabs for other admin tasks, within the arranger window in the resource manager to the left of the screen.
+The arranger window is the main canvas on which the user will create their song or project. The layout has been simplified where possible, giving the user as much space as possible for their masterpiece. Contrary to the often busy looking main windows of other applications, OOM2 keeps the look and feel simple, and keeps the controls for tracks, and tabs for other admin tasks, within the arranger window in the resource manager to the left of the screen.
 
 (Pic of the arranger window)
 
