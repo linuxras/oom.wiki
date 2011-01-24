@@ -373,8 +373,8 @@ The Transport Bar is a compact, and easy to follow window, for your transport co
 
 The mixer is a detailed view of all the tracks and buss tracks in your project. The mixer can be more clearly defined by the user to show what he or she wishes, with an View menu in which the user can check on or off by track/buss type.
 
-(Pic of Mixer)
 
+![Mixer Window](https://github.com/ccherrett/oom/wiki/images/mixer.png)
 
 
 ____________________________________________________________________________________________________________________
