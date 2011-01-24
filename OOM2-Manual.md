@@ -39,7 +39,6 @@ These Installation notes are taken from the README available with the source cod
 
 OOMidi  ---  Open Octave Midi and Audio Editor
 
-
 Welcome to OOMidi, the open source MIDI/Audio sequencer.
 
 OOMidi is distributed under the GNU General Public License (GPL).
@@ -54,9 +53,7 @@ in a CRASH, and who knows what other ill effects.
 RUN THIS SOFTWARE AT YOUR OWN RISK.                             
 
 
-  =============================
-      Requirements
-  =============================
+      **Requirements**
       
 
       - CMake >= 2.4 
@@ -91,9 +88,9 @@ RUN THIS SOFTWARE AT YOUR OWN RISK.
                script tries to build documentation, can be
                disabled by setting ENABLE_DOCUMENTATION to OFF)
 
-  =============================
-      Compiling:
-  =============================
+
+      **Compiling:**
+
 
       - Download source from https://github.com/ccherrett/oom
 
@@ -126,9 +123,10 @@ RUN THIS SOFTWARE AT YOUR OWN RISK.
       - Install OOMidi:
               Run "make install"  (as root user)
 
-  =============================
-      running OOMidi
-  =============================
+
+
+      **running OOMidi**
+
 
       OOMidi is a realtime program which requires special rights to
       work poperly.
@@ -169,16 +167,16 @@ Note: The Realtime-lsm module is depreciated in later kernel verions. See your d
       (JACK and all its clients (qjackctl & OOMidi) must run with the
       same user id)
 
-=============================
-      known bugs
+     
+
+ known bugs
 
 
-      - many
+- quite a few!
 
 
 Let us know whether OOMidi works for you !!!
 Have a look at the webpage http://www.openoctave.org for details.
-====================================================================
 
 
 
