@@ -417,11 +417,11 @@ ________________________________________________________________________________
 
 (pic of the arranger window showing all elements)
 
-The arranger window is the user's overall picture of his project. Here, he can set global project settings, record music, data, automation, in a canvas that contains all the tracks he has in his project. The OOM2 arranger is linear, and tracks are read and played from left to right. OOM2 differs a little from other sequencers, with the resource centre on the left, which is tabbed, and contains all information about a specified track, our unique designed and built OOM2 Patch Sequencer, with which the user can automate much of the work invovled in handling large sample library banks and patches, and the global feature TrackViews, which has also been designed and built by our own team at the OpenOctaveProject.
+The arranger window is the user's overall picture of his project. Here, he can set global project settings, record music, data, automation, in a canvas that contains all the tracks he has in his project. The OOM2 arranger is linear, and tracks are read and played from left to right. OOM2 differs a little from other sequencers, with the resource centre on the left, which is tabbed, and contains all information about a specified track, our unique designed and built OOM2 Patch Sequencer, with which the user can automate much of the work involved in handling large sample library banks and patches, and the global feature TrackViews, which has also been designed and built by our own team at the OpenOctaveProject.
 
 
 
-At first glance, the OOM2 arranger window may seem a little...spartan in appearance compoared to other DAWs. Contrary to what seems to be a case of one DAW following another, OOM2 starts with minimal defaults, and toolbars are not loaded by default. You can change this by right clicking on a vancat space in the window, and select which toolbars you want to see. Our OOM2 Resource Centre will, in time, contain many more functions, browsers, and menu items in unique tabs, and this includes some toolbar items that the user is unlikely to use more than once or maybe twice in a session, if at all. Why have we done this? to give the user the maximum space in the main Arranger canvas as possible. 
+At first glance, the OOM2 arranger window may seem a little...spartan in appearance compared to other DAWs. Contrary to what seems to be a case of one DAW following another, OOM2 starts with minimal defaults, and non-essential toolbars are not loaded by default. You can change this by right clicking on a vacant space in the window, and select which toolbars you want to see. Our OOM2 Resource Centre will, in time, contain many more functions, browsers, and menu items in unique tabs, and this will include in the future some toolbar items that the user is unlikely to use more than once or maybe twice in a session, if at all. Why have we done this? To give the user the maximum space in the main Arranger canvas as possible, and only load those commands and functions directly associated with working in the project.
 
 **Menu Bar**
 
@@ -447,6 +447,18 @@ The Main Canvas is your creative pallette, where you add tracks, and perform the
 (pic of the ruler bar with some markers in place)
 
 Above the main canvas is the ruler window. This is your timeline, and an "always on" visual reference of where you are in your project. The ruler contains not only time measured in bars and beats, but a marker strip where you can make note of reference points in your music. The ruler also has 2 indicators, left and right, which function as recording points. These are Punch In Punch Out indicators, so you can set a range using left and right, move your playback cursor (PB for short) to a point before the leftmost marker, and press record. Recording will only take place between the indicators, and will cease once the PB has passed the rightmost indicator.
+
+**Bottom of the Window**
+
+(Pic of all the controls on the bottom strip of the window)
+
+At the bottom of the Arranger window we've put those controls and icons that we consider the user will want to have in view all the time, but not oocupying valuable screen space elsewhere. From the left is the spinbox containing the current pointer position in the timeline. Then we have the grid dropdown button in which the user can set the grid size for the main window, and regulate the increments at which the PB cursor can move across the main canvas, left and right. Further across towards the right is firstly the tools icons, which the user can click to activate a particular tool he wishes to use, and the all important transport icons, and midi panic button. All the transport functions are hotkeyed, so the user can quickly manage transport, and there is an additional dedicated Transport bar, if the user wants a more detailed transport management choice.
+
+_________________________________________________________________________________________________________________________
+
+**Using the Arranger Window features**
+
+
 
 
 
