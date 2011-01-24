@@ -216,7 +216,7 @@ Have a look at the webpage http://www.openoctave.org for details.
 
 
 
-Starting OOM2
+**Starting OOM2**
 
 OOM2 can be started by typing 
 
