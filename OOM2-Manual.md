@@ -1,8 +1,8 @@
 This manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
 
 
+# OOM2 Midi and Audio Sequencer #
 
-OOM2 Midi and Audio Sequencer
 
 
 
