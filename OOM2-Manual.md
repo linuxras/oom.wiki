@@ -330,7 +330,7 @@ The arranger window is the main canvas on which the user will create their song 
 
 If the arranger window is the overview of your project, the Pianoroll Editor (PR) is your working environment for the 3 DAW rules, Input/Edit/Remove. The OOM2 PR is extensively detailed to give you the most efficient workflow possible, with the trackinfo panel showing your part/track information, the patch sequencer, our in-house designed bank and patch manager and automated sequencer, and a working canvas that puts inputting, editing, and removing notes, and midi data at your fingertips.
 
-(Pic of the Pianoroll Editor)
+![Pianoroll Window](https://github.com/ccherrett/oom/wiki/images/prview.png)
 
 **Drum Editor**
 
