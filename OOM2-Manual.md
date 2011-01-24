@@ -322,11 +322,11 @@ The following is a list of the windows available to the user, with a brief descr
 The arranger window is the main canvas on which the user will create their song or project. The layout has been simplified where possible, giving the user as much space as possible for their masterpiece. Contrary to the often busy looking main windows of other applications, OOM2 keeps the look and feel simple, and keeps the controls for tracks, and tabs for other admin tasks, within the arranger window in the resource manager to the left of the screen.
 
 
-![Arranger Window](https://github.com/ccherrett/oom/wiki/images/arranger1.png)
+![Arranger Window](https://github.com/ccherrett/oom/wiki/images/arranger2.png)
 
 And another view with Midi and Audio together.
 
-![Arranger Window](https://github.com/ccherrett/oom/wiki/images/arranger2.png)
+![Arranger Window](https://github.com/ccherrett/oom/wiki/images/arranger1.png)
 
 **Pianoroll Editor**
 
