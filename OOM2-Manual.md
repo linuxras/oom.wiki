@@ -324,7 +324,9 @@ The arranger window is the main canvas on which the user will create their song 
 
 ![Arranger Window](https://github.com/ccherrett/oom/wiki/images/arranger1.png)
 
+And another view with Midi and Audio together.
 
+![Arranger Window](https://github.com/ccherrett/oom/wiki/images/arranger2.png)
 
 **Pianoroll Editor**
 
