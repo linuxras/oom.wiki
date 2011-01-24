@@ -169,14 +169,13 @@ Note: The Realtime-lsm module is depreciated in later kernel verions. See your d
       (JACK and all its clients (qjackctl & OOMidi) must run with the
       same user id)
 
-
-  =============================
+=============================
       known bugs
-  =============================
+
 
       - many
 
-====================================================================
+
 Let us know whether OOMidi works for you !!!
 Have a look at the webpage http://www.openoctave.org for details.
 ====================================================================
