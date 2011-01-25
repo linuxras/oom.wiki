@@ -16,7 +16,7 @@ This is the name of the track you're working in.
 
 This is the patch button. You press this to open the group and patch selection for this track's loaded instrument set, and choose the patch you want to add to the patch list.
 
-![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqpatchlist.png)
+![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqpatchlist1.png)
 
 This is the heart of the Patch Sequencer, where you have listed all the patches you want to load for your current project.
 
