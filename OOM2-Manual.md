@@ -268,7 +268,7 @@ Instrument folder of instrument sets
 
 OOM2 song file; internal OOM2 format 
  
-**.med**
+**.oom**
 
 midi file; can be imported 
  
@@ -287,7 +287,7 @@ Stored plugin presets
 **.pre**
  
 
-Note that midifile can mean a standard MIDI file, or *.med, *med.bz2, and *med.gz files.
+Note that midifile can mean a standard MIDI file, or *.oom, *.oom.bz2, and *.oom.gz files.
 
 
 
