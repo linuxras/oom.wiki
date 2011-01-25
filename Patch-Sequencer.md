@@ -5,3 +5,13 @@ The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It perfo
 So how does it work?
 
 ![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/Pseq1.png)
+
+This picture is the Patch Sequencer (also known as the PS) with a set of patches loaded, but none selected. 
+The user can use the Sequencer in this state as if he were inputting single patch changes. The highlighted patch is the active patch and will be inserted in the ruler bar of the PianoRoll Editor when the user performs the action "insert program change" with the qwerty key "\". This is done at the playback cursor, so it's important to position it on the timeline where you want to insert the change, before you press the key. Don't worry if you make a mistake however, as "CTRL +\" removes the programe change inserted, again at the position of the PB.
+
+
+
+
+![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/Pseq1.png)
+
+
