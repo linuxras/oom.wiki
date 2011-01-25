@@ -63,6 +63,24 @@ If you're editing a long phrase of notes where the patch changes you're insertin
 Highlight the first checked patch in your sequence, then position the PB, and press "\". The first patch will be entered at the PB, and the highlight in the PC jumps to the next patch in your sequence. In our example, there are 2 staccato patches checked, so the sequencer will alternate between the 2 for as long as the patches are checked and you keep pressing "\".
 This is particularly useful for extended phrases, where the string section is alternating bows up and down for quite some time.
 
-If the user gets to a note where he wants to insert a single change then go back to the sequence, he can highlight an unchecked note, insert it at the PB, then move the highlight back his sequence, choosing the patch he wants to insert first.
+Remember:
 
 **The sequence always works from the highlighted note.**
+
+
+
+If the user gets to a note where he wants to insert a single change then go back to the sequence, he can highlight an unchecked note, insert it at the PB, then move the highlight back his sequence, choosing the patch he wants to insert first. A good example of this is sample libaries with non-release (NR) and release (R) samples. For a series of notes the user inserts NR program changes, using the sequencer, Up,Down,Up,Down, and so on. When he reached the note he wants to use a R sample for, he highlights the non-checked patch, then inserts it into the timeline at the PB. He can then go back to his sequence, or uncheck the patches in that sequence, and quickly build up a new sequence.
+
+The Patch Sequencer is a powerful tool for the user, that with practise, will considerably reduce midi editing time, and let the user get on with more individual editing tasks.
+
+We hope you enjoy using it.
+
+
+
+
+
+
+
+
+
+
