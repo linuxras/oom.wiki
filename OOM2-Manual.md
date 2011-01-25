@@ -220,7 +220,7 @@ Have a look at the webpage http://www.openoctave.org for details.
 
 OOM2 can be started by typing 
 
-oom2
+oomidi
 
 at the command line.
 
@@ -228,7 +228,7 @@ You can also start OOM2 with options and an existing project file, or midi file.
 
 Example: 
 
-oom2 -P ~/audio-projects/myfile.med
+oomidi -P ~/audio-projects/myfile.med
 
 The following is a list of options oom2 will take:
             
