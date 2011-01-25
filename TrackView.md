@@ -69,9 +69,12 @@ Now we see the TV in action. In the example project above, there are no views se
 
 **Working View**
 
-The Working View is a special kind of view, and particularly useful for those users with a lot of tracks in their project. In the modest example project above, there are 52 midi tracks. Not all will fit in the window, and not all of the tracks will be used, as this is a quick template for getting an idea written quickly. The project is half completed, and the user wants to do some editing before continuing further. In the example we can clearly see that not all tracks have parts in them. When the Working View item is checked, any track without parts disappears from view, and leaves only those tracks containing parts.
+The Working View is a special kind of view, and particularly useful for those users with a lot of tracks in their project. In the modest example project above, there are 52 midi tracks. Not all will fit in the window, and not all of the tracks will be used, as this is a quick template for getting an idea written quickly. The project is half completed, and the user wants to do some editing before continuing further. In the previous example picture, we can clearly see that not all tracks have parts in them. When the Working View item is checked, any track without parts disappears from view, and leaves only those tracks containing parts. Now the example working view picture shows only those tracks, and the user has all the tracks he's recorded so far in 1 window, making the task of editing, and tweaking considerably easier. All the tracks containing parts in this project are under the user's fingertips, reducing the scrolling involved considerably, and in the example, no scrolling at all. In our tests at the OpenOctaveProject, the TVM the biggest time saver of all.
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview7.png)
+
+
+
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview8.png)
 
