@@ -60,11 +60,16 @@ When you press the green button at the bottom of the TV window, a popup window o
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview5.png)
 
-Now we see the TV in action. In this example project,
+Now we see the TV in action. In the example project above, there are no views selected, so all tracks appear in your project. This is the default behaviour.
 
 
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview6.png)
+
+
+**Working View**
+
+The Working View is a special kind of view, and particularly useful for those users with a lot of tracks in their project. In the modest example project above, there are 52 midi tracks. Not all will fit in the window, and not all of the tracks will be used, as this is a quick template for getting an idea written quickly. The project is half completed, and the user wants to do some editing before continuing further. In the example we can clearly see that not all tracks have parts in them. When the Working View item is checked, any track without parts disappears from view, and leaves only those tracks containing parts.
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview7.png)
 
