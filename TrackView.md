@@ -8,17 +8,55 @@ TrackViews are simple and easy to use, requiring only a click to turn them on an
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview1.png)
 
-The TVM lives in the resource centre dock on the left of the window, and the tab is marked *View*
+The TVM lives in the resource centre dock on the left of the window, and the tab is marked **Views**. Simply click on the tab to open the TVM window.  The TVM is made up of the following components:
 
 
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview2.png)
 
+The Views list is a non-configurable list of views for your project. 
+
+Working view, which we will come to shortly,
+
+Inputs view, which shows all your input busses,
+
+Outputs view, which shows all your output busses,
+
+Buss view, which shows all your project busses, and
+
+Aux view, which shows all your Aux busses.
+
+You can mix or match any of these to appear in your track list, but you cannot edit or change these views.
+
+
+
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview3.png)
+
+
+Custom Track Views.
+
+
+
+It's here where the user can build a simple or complex sets of views to suit his project, or as a part of a template.
+In the picture above, there are TVs for sections of the orchestra, as well as TVs for each instrument(s).
+
+
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview4.png)
 
+
+
+These are your edit buttons. The arrows move a selected TV up or down in the list. The green crossed button opens the TV popup window. The trash button removes a selected TV from the custom TV list.
+
+
+
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackviewmanager.png)
+
+
+
+When you press the green button at the bottom of the TV window, a popup window opens. This window is where you create and edit views, populating them with the tracks in your project, as you want.
+
+
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview5.png)
 
