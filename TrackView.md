@@ -8,3 +8,28 @@ TrackViews are simple and easy to use, requiring only a click to turn them on an
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview1.png)
 
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview2.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackviewmanager.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview3.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview4.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview5.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview6.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview7.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview8.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview9.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview10.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview11.png)
+
+
+
