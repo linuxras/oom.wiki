@@ -12,16 +12,22 @@ The Patch Sequencer components:
 
 
 
+
 ![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqtrackname.png)
 
 This is the name of the track you're working in.
 
 
 
+                        
 ![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqpatchbutton.png)
 
 This is the patch button. You press this to open the group and patch selection for this track's loaded instrument set, and choose the patch you want to add to the patch list.
 
+
+
+             
+           
 ![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqpatchlist1.png)
 
 
@@ -59,4 +65,4 @@ This is particularly useful for extended phrases, where the string section is al
 
 If the user gets to a note where he wants to insert a single change then go back to the sequence, he can highlight an unchecked note, insert it at the PB, then move the highlight back his sequence, choosing the patch he wants to insert first.
 
-*The sequence always works from the highlighted note.*
+**The sequence always works from the highlighted note.**
