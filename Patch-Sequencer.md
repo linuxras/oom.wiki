@@ -4,9 +4,9 @@ The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It perfo
 
 So how does it work?
 
-![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/Pseq1.png)       
-
-
+![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/Pseq1.png)          
+     
+     
 
 The Patch Sequencer components:
 
