@@ -55,7 +55,7 @@ In this state, any highlighted patch can be inserted at the PB, with the \, and 
 
 In the picture above the user has checked 2 patches, with the intent of inserting a "sequence" of program changes in his project, in the order the patches are checked. And that's important enough to repeat. 
 
-**The patch sequence works in the order the patches are checked.** 
+**The patch sequencer works in the order the patches are checked.** 
 
 
 
@@ -65,7 +65,7 @@ This is particularly useful for extended phrases, where the string section is al
 
 Remember:
 
-**The sequence always works from the highlighted note.**
+**The sequencer always works from the highlighted note.**
 
 
 
