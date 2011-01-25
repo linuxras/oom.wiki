@@ -8,14 +8,17 @@ TrackViews are simple and easy to use, requiring only a click to turn them on an
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview1.png)
 
+The TVM lives in the resource centre dock on the left of the window, and the tab is marked *View*
+
+
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview2.png)
-
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackviewmanager.png)
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview3.png)
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview4.png)
+
+![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackviewmanager.png)
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview5.png)
 
