@@ -38,7 +38,7 @@ Custom Track Views.
 
 
 It's here where the user can build a simple or complex sets of views to suit his project, or as a part of a template.
-In the picture above, there are TVs for sections of the orchestra, as well as TVs for each instrument(s).
+In the example picture above, there are TVs for sections of the orchestra, as well as TVs for each instrument(s).
 
 
 
@@ -54,11 +54,13 @@ These are your edit buttons. The arrows move a selected TV up or down in the lis
 
 
 
-When you press the green button at the bottom of the TV window, a popup window opens. This window is where you create and edit views, populating them with the tracks in your project, as you want.
+When you press the green button at the bottom of the TV window, a popup window opens. This window is where you create and edit views, populating them with the tracks in your project, as you want. To create a new view, press the **new** button and create a name for your view. Then click on a track in the left window, and press add track. continue adding or removing tracks as you want, and when you're ready to create that view, click apply. Your new view will now appear in the Custom TV list, but the popup window will stay open, should you wish to create more views. You can close the window at any time with the ok button, or if you changed your mind about creating a TV, click cancel. If you wish to edit an existing view, then choose it in the dropdown list at the top of the popup window, and add or remove tracks to your requirements. Press apply, and your TV is edited.
 
 
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview5.png)
+
+
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview6.png)
 
