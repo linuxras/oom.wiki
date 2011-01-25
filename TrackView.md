@@ -55,7 +55,7 @@ These are your edit buttons. The arrows move a selected TV up or down in the lis
 
 
 When you press the green button at the bottom of the TV window, a popup window opens. This window is where you create and edit views, populating them with the tracks in your project, as you want. To create a new view, press the **new** button and create a name for your view. Then click on a track in the left window, and press add track. continue adding or removing tracks as you want, and when you're ready to create that view, click apply. Your new view will now appear in the Custom TV list, but the popup window will stay open, should you wish to create more views. You can close the window at any time with the ok button, or if you changed your mind about creating a TV, click cancel. If you wish to edit an existing view, then choose it in the dropdown list at the top of the popup window, and add or remove tracks to your requirements. Press apply, and your TV is edited. The copy button enables you copy an existing view, and it will be given a number, so if "Extras" is your current view, then the copied view will appear as "Extras 1". The delete button destroys a view, and it will disappear from the Custom TV list.
-
+The arrows buttons below the righthand window enable you to change the order of tracks in your view.
 
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview5.png)
