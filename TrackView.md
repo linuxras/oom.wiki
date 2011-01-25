@@ -83,11 +83,15 @@ And here is the Master Output, and additional output, as well as an Aux buss. As
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview9.png)
 
-
+In this example, orchestral section views have been created, and 2 of them appear next to each other. In this example the user wants to align tweak the Tympani and Contrabass phrases, in conjunction with the rest of the Strings.
 
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview10.png)
 
+And the same views with the woodwinds added. The TVs follow the order in the Custom TV list, so the Woodwinds appear between the Strings and the Percussion.
+
 ![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview11.png)
+
+In this final example, the user has created instrument views further refining the combinations possible by checking multiple views. With 1st and 2nd violins, and Flutes and Oboes, the user can work closely on matching phrases, timing, etc, without neccessarily following a strict timeline, and still match doubled parts closely, without having to constantly scroll up and down to match parts.
 
 
 
