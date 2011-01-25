@@ -162,7 +162,7 @@ Note: The Realtime-lsm module is depreciated in later kernel verions. See your d
             - start JACK with qjackctl
 
       - start OOMidi
-               /usr/local/bin/oom2
+               /usr/local/bin/oomidi
 
       (JACK and all its clients (qjackctl & OOMidi) must run with the
       same user id)
