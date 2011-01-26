@@ -74,7 +74,7 @@ the six buttons at the bottom of the Midi Mixer strip are as follows:
 
 A Wave track contains functions common with recording audio. In the track picture above:
 
-**A** (toggle button) is track automation. Wave track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function.
+**A** (toggle button) is track automation. Wave track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popu that gives you the automation options for the track. You can choose any combination to make them visible over the track.
 
 
 **P** (toggle button) This is the midi ports button and is disable in Wave tracks.
@@ -129,6 +129,13 @@ A little more explanation:
 **Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
 
 **Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
+
+
+
+
+**Effects Automation**
+
+In addition to the default automation parameters in a Wave track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Wave track header, those values will appear as well.
 
 
 
