@@ -6,3 +6,21 @@ The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. A
 
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR2.png)
+
+The PianoRoll window contains 5 essential parts.
+
+![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR3.png)
+
+
+![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR4.png)
+
+
+![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR5.png)
+
+
+![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR6.png)
+
+
+![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR7.png)
+
+
