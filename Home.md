@@ -13,8 +13,6 @@ We're still building our manual, but we have some quick start pages you can acce
 
 [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)
 
-[OOM2 Windows](https://github.com/ccherrett/oom/wiki/OOM2-Windows)
-
 [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
 
 [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
