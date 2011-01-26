@@ -46,7 +46,7 @@ Please check out the file COPYING in this directory for more
 details.
 
 
-                                                    NOTICE                                                          
+                                                        NOTICE                                                          
 
 Some parts of OOMidi code are EXPERIMENTAL, and may well result 
 in a CRASH, and who knows what other ill effects.               
