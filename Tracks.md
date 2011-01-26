@@ -107,7 +107,7 @@ The two buttons under the EffectsRack are:
 
 **Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Wave Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Wave track, with the Wave track main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
 
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak values too, to indicate the loudest value in your signal.
+**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
 
 **Pan** (rotary fader, and value box) This is the pan control for the Wave mixer strip.
 
@@ -149,9 +149,11 @@ In addition to the default automation parameters in a Wave track, Volume and Pan
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/track-input.png)
 
-An Input Buss/track is one half of your connections to the world outside OOM2. It's function is simple, to present external ports to Wave tracks and Busses. In the Input Track header above are:
+An Input Buss/track is one half of your connections to the world outside OOM2. It's function is simple, to present external ports to OOM2 internal Wave tracks and Busses, and if required, OOM2 Outputs. 
 
-**A** (toggle button) is track automation. Input track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
+In the Input Track header above are:
+
+**A** (toggle button) track automation. Input track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
 
 
 **P** (toggle button) This is the midi ports button and is disabled in Input tracks.
@@ -180,7 +182,7 @@ The two buttons under the EffectsRack are:
 
 **Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Input Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Input mixer strip, with the Input buss main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
 
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak values too, to indicate the loudest value in your signal.
+**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
 
 **Pan** (rotary fader, and value box) This is the pan control for the Input mixer strip.
 
@@ -222,7 +224,7 @@ In addition to the default automation parameters in an Input track, Volume and P
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/track-output.png)
 
 
-An audio Output track/Buss is the other half of your connection with the world outside OOM2. It presents outputs externally, and in our use case at the OpenOctaveProject, does so using JACK client outputs. In the Ouput track picture above:
+An audio Output track/Buss is the other half of your connection with the world outside OOM2. It presents outputs externally, and in our use case at the OpenOctaveProject, does so using JACK client outputs. In the Output track picture above:
 
 **A** (toggle button) is track automation. Output track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Output Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
 
@@ -249,10 +251,10 @@ The two buttons under the EffectsRack are:
 
 **mono/stereo** (left button) This button changes your wave track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
 
-**P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do*
+**P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do.*
 
 
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak values too, to indicate the loudest value in your signal.
+**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
 
 **Pan** (rotary fader, and value box) This is the pan control for the Output mixer strip.
 
