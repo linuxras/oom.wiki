@@ -7,13 +7,8 @@ Midi and Audio, or Wave tracks have common functions, of Record (Red), Mute (Yel
 Tracks are colour coded for easy identification, so the user will quickly identify what type of track they're looking at. The colour is the same for the track's associated mixer strip, so retaining a continuity of visual recognition.
 
 
-
-
-
-
 **Tracks**
 
-OOM2's structure is based on track types, and the user adds or deletes whichever type of track they want. This sounds simple, and it is, as each track is colour coded, and it will take the user little time to recognise at a glance, what type of track they're looking at.
 
 The track types are as follows:
 
