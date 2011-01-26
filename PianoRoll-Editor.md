@@ -15,7 +15,18 @@ The PianoRoll window contains 5 essential sections.
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR3.png)
 
 
-In The Toolbar and Menu region, there are the adminstrative tools normally associated with functions like Copy, Paste, etc..., display value boxes for timeline bar count and note name, which is directly linked to the position of the mouse pointer, and drop down boxes for snap and quantize values. 
+In The Toolbar and Menu region, there are the tools normally associated with functions like adding notes, removing them, splitting notes, glueing them, line draw tool, the solo button, display value boxes for timeline bar count and note name, which is directly linked to the position of the mouse pointer, and drop down boxes for snap and quantize values. 
+As a more definite description, going from right to left:
+
+**step input** This toggle button (CTRL + F8) turn step inputting on and off.
+
+**Speaker** The speaker button turns on and off the ability to hear the currently active note.
+
+**Edit tools**  Pointer, Pencil, Eraser, and Linedraw. The pointer is your default to navigate and select with. The pencil can be used to draw notes in the main canvas and draw events in the controller lanes. Hold the SHIFT key with the pencil, and draw any curve or shape you want. The Eraser tool removes events you click on. The line tool, used in the controller lanes, is used as a click once, click again tool to create smooth sets of events. After selecting the line tool, you click where you want the line to start, and then move the mouse to where you want the line to end, and click again.
+
+**Solo Button** As the name says, this is the solo button for the track you're working in. (shortcut is S, the same as the solo function in the main Arranger window)
+
+
 
 
 **The track parameters section**
