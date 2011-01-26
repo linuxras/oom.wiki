@@ -49,4 +49,4 @@ The controller lanes are your window to expression. In the controller lanes, wit
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR7.png)
 
-
+The transport section contains all the essentials for managing transport state, the midi panic button, and values for the part, or active note you're working with.
