@@ -176,7 +176,7 @@ The Input track associated mixer strip has the following functions, reading from
 
 The two buttons under the EffectsRack are:
 
-**mono/stereo** (left button) This button changes your wave track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
+**mono/stereo** (left button) This button changes your Input track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
 
 **P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do*
 
@@ -249,7 +249,7 @@ The three pressable indicators are, in order:
 
 The two buttons under the EffectsRack are:
 
-**mono/stereo** (left button) This button changes your wave track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
+**mono/stereo** (left button) This button changes your Output track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
 
 **P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do.*
 
@@ -295,6 +295,16 @@ In addition to the default automation parameters in an Output track, Volume and 
 **Aux**
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/track-aux.png)
+
+The Aux track is a unique type of track that serves a single purpose, to accept signals from other tracks, and route them to an output. The Aux buss creates a single fader and value for all other Audio tracks and Busses, except Outputs, and each track that sends a signal to an Aux can be controlled with the fader, regulating how much signal the Aux gets. As the user adds another Aux, so another Aux value fader and value box appear in other Audio tracks and Busses. The user can as many as he wants. (Common sense dictates 4 Aux sends would be sufficent for most projects, but there is no arbitrary limit built in.)
+
+In the track view above:
+
+
+
+
+
+
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-aux.png)
 
