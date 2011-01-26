@@ -148,9 +148,9 @@ An Input Buss/track is one half of your connections to the world outside OOM2. I
 **A** (toggle button) is track automation. Input track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
 
 
-**P** (toggle button) This is the midi ports button and is disabled in Wave tracks.
+**P** (toggle button) This is the midi ports button and is disabled in Input tracks.
 
-The three pressable indicators are, in order:
+The 2 pressable indicators in an Input track are, in order:
 
 **Mute**   (Yellow)
 **Solo**   (Green)
