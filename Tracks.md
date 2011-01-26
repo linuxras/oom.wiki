@@ -12,11 +12,11 @@ Tracks are colour coded for easy identification, so the user will quickly identi
 
 The track types are as follows:
 
-**Midi**
+**Midi Track Header**
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/track-midi.png)
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-midi.png)
+
 
 A midi track contains common functions associated with using midi. In the track picture above:
 
@@ -33,6 +33,12 @@ Solo   (Green)
 Track name. This is where you name your track. OOM2 is designed to allow you to make the names as long as you want. Simply slide the main canvas across, if you need more space.
 
 A midi track will not transmit midi data if it not record-armed.
+
+**Midi track mixer strip**
+
+
+![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-midi.png)
+
 
 The Midi track associated mixer strip above has the following functions:
 
