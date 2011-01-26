@@ -1,3 +1,7 @@
+[Home](https://github.com/ccherrett/oom/wiki)
+
+
+
 **OOM2 Tracks**
 
 The OOM2 design structure is by track type. The user can select a track type to perform a particular task,and this is not limited to just Midi or Wave, as "Buss" type tracks can be created right in the arranger window. All tracks in OOM2 are common, in they can be all be viewed not just in the Arranger Window but in the mixers as well, as mixer tracks, or Strips.
