@@ -177,15 +177,15 @@ The two buttons under the EffectsRack are:
 
 **Pan** (rotary fader, and value box) This is the pan control for the Input mixer strip.
 
-the six buttons at the bottom of the Wave track Mixer strip are as follows:
+the six buttons at the bottom of the Input track Mixer strip are as follows:
 
 **Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
 
-**Mute** on/off (middle left icon) Coupled with the mute button in the Wave track header, and can be toggled on and off.
+**Mute** on/off (middle left icon) Coupled with the mute button in the Input track header, and can be toggled on and off.
 
-**Solo** on/off (middle right icon) Coupled with the solo button in the Wave track header, and can be toggled on and off.
+**Solo** on/off (middle right icon) Coupled with the solo button in the Input track header, and can be toggled on and off.
 
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
+**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an external port as an input port for the track.
 
 **Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
 
@@ -194,7 +194,7 @@ A little more explanation:
 
 **Off.** Disables automation. No automation data written in the track will be read when playback is running.
 
-**Write.** When this state is active, and the Wave track is record-armed, the user can start playback, and move the fader in the Wave strip up and down, writing automation values. Stop playback and the write state is dormant.
+**Write.** When this state is active, and the Input track is record-armed, the user can start playback, and move the fader in the Input mixer strip up and down, writing automation values. Stop playback and the write state is dormant.
 
 **Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
 
@@ -205,7 +205,7 @@ A little more explanation:
 
 **Effects Automation**
 
-In addition to the default automation parameters in a Wave track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Input track header, those values will appear as well.
+In addition to the default automation parameters in an Input track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Input track header, those values will appear as well.
 
 
 
