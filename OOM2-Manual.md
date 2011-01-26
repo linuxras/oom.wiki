@@ -92,7 +92,7 @@ RUN THIS SOFTWARE AT YOUR OWN RISK.
       **Compiling:**
 
 
-      - Download source from https://github.com/ccherrett/oom
+      - Download source from git://github.com/ccherrett/oom.git
 
       - Command line to unpack source:
             tar xvofz oom-x.y.z.tar.gz 
