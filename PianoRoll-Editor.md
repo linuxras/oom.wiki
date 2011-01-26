@@ -1,3 +1,6 @@
+[Home](https://github.com/ccherrett/oom/wiki)
+
+
 **OOM2 PianoRoll Editor**
 
 If the Arranger Window is the panoramic view of your project, then the PianoRoll editor is the workshop. It's in the PianoRoll Editor where experienced midi users do much of their work, shaping and molding a midi performance with the primary tool of their trade.
