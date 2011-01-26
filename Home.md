@@ -8,8 +8,7 @@ We're continuing to improve OOM2, including a better, more intelligent, qwerty b
 
 Stay tuned!
 
-23.01.2011
 
-Our code marathon goes on, and OOM2 is shaping up very nicely indeed as we fix old problems on base code, and develop and build new features. We're getting close to beta release, and a few more days should do it.
+We're still building our manual, but we have some quick start pages you can access now:
 
-Onwards and Upwards.
+https://github.com/ccherrett/oom/wiki/GettingStarted
