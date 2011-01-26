@@ -14,25 +14,50 @@ The track types are as follows:
 
 **Midi**
 
-(Pics of midi track in the arranger, and the associated mixer strip)
+![Tracks](https://github.com/ccherrett/oom/wiki/images/track-midi.png)
+
+![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-midi.png)
+
+
 
 **Wave**
 
-(Pics of wave track in the arranger, and the associated mixer strip)
+![Tracks](https://github.com/ccherrett/oom/wiki/images/track-wave.png)
+
+![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-wave.png)
+
 
 **Audio Input**
 
-(Pic of audio input strip mixer)
+![Tracks](https://github.com/ccherrett/oom/wiki/images/track-input.png)
+
+![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-input.png)
+
 
 **Audio Output**
 
-(Pic of audio output strip in the mixer)
+![Tracks](https://github.com/ccherrett/oom/wiki/images/track-output.png)
+
+![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-output.png)
+
 
 **Aux**
 
-(Pic of aux strip in the mixer)
+![Tracks](https://github.com/ccherrett/oom/wiki/images/track-aux.png)
+
+![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-aux.png)
+
 
 **Synth**
 
-(Pic of synth strip in the mixer)
+![Tracks](https://github.com/ccherrett/oom/wiki/images/track-synth.png)
 
+![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-synth.png)
+
+
+
+
+
+
+
+  
