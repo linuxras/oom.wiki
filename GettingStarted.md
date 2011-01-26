@@ -369,7 +369,7 @@ The Midiport/softsynth Editor is your window for all your ports in and out, sele
 
 The Transport Bar is a compact, and easy to follow window, for your transport controls.
 
-(Pic of TB)
+![Transport Bar](https://github.com/ccherrett/oom/wiki/images/transportbar.png)
 
 **Mixer**
 
