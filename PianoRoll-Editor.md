@@ -9,17 +9,23 @@ The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. A
 
 The PianoRoll window contains 5 essential parts.
 
+**The Toolbar and Menu region**
+
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR3.png)
 
+**The track parameters region**
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR4.png)
 
+**The PR canvas**
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR5.png)
 
+**The controller lanes**
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR6.png)
 
+**The Transport region**
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR7.png)
 
