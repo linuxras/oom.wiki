@@ -18,7 +18,47 @@ The track types are as follows:
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-midi.png)
 
+A midi track contains common functions associated with using midi. In the track picture above:
 
+A (button) is disabled in a midi track, as it relates to Audio automation.
+
+P (toggle button) is the ports button.
+
+The three pressable indicators are, in order:
+
+Record (Red)
+Mute   (Yellow)
+Solo   (Green)
+
+Track name. This is where you name your track. OOM2 is designed to allow you to make the names as long as you want. Simply slide the main canvas across, if you need more space.
+
+A midi track will not transmit midi data if it not record-armed.
+
+The Midi track associated mixer strip above has the following functions:
+
+Var (Variable. Assignable to any midi CC value)
+
+Rev (Reverb. For manipulating the Reverb of any midi instrument set that responds to this command)
+
+Cho (Chorus. For manipulating the Chorus of any midi instrument set that responds to this command)
+
+Slider and VU. Midi VU events are calculated on the events that occur at points in the timeline. This is not a value driven VU display in the same sense as an Audio signal, but shows you the occurence of midi events. Useful for monitoring your midi playback, and input.
+
+Pan. This is midi pan, and while send a CC pan message to any device you're sending midi to.
+
+the six buttons at the bottom of the Midi Mixer strip are as follows:
+
+Power on/off (top left icon) This turns the mixer and track on and off. In the off state, the data signal is disabled.
+
+Record on/off (top right icon) Coupled with the record button in the midi track header, and can be toggled on and off.
+
+Mute on/off (middle left icon) Coupled with the mute button in the midi track header, and can be toggled on and off.
+
+Solo on/off (middle right icon) Coupled with the solo button in the midi track header, and can be toggled on and off.
+
+Input ports (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
+
+Output ports (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
 
 **Wave**
 
@@ -26,6 +66,9 @@ The track types are as follows:
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-wave.png)
 
+A Wave track contains functions common with recording audio. In the track picture above:
+
+A (toggle button) is track automation. Wave track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function.
 
 **Audio Input**
 
