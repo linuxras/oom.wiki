@@ -11,4 +11,15 @@ Stay tuned!
 
 We're still building our manual, but we have some quick start pages you can access now:
 
-https://github.com/ccherrett/oom/wiki/GettingStarted
+[Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)
+
+[OOM2 Windows](https://github.com/ccherrett/oom/wiki/OOM2-Windows)
+
+[PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
+
+[TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
+
+[Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
+
+[Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+
