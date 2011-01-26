@@ -70,11 +70,19 @@ Output ports (bottom right icon) Pressing this button opens the output ports lis
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/track-wave.png)
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-wave.png)
+
 
 A Wave track contains functions common with recording audio. In the track picture above:
 
 A (toggle button) is track automation. Wave track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function.
+
+![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-wave.png)
+
+The Wave track associated mixer strip has the following functions:
+
+EffectsRack. This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
+
+**NOTE** You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.
 
 **Audio Input**
 
