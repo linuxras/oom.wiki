@@ -27,7 +27,9 @@ A midi track contains common functions associated with using midi. In the track 
 The three pressable indicators are, in order:
 
 **Record** (Red)
+
 **Mute**   (Yellow)
+
 **Solo**   (Green)
 
 Track name. This is where you name your track. OOM2 is designed to allow you to make the names as long as you want. Simply slide the main canvas across, if you need more space.
@@ -82,8 +84,12 @@ A Wave track contains functions common with recording audio. In the track pictur
 The three pressable indicators are, in order:
 
 **Record** (Red)
+
 **Mute**   (Yellow)
+
 **Solo**   (Green)
+
+**Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-wave.png)
 
@@ -156,7 +162,7 @@ The 2 pressable indicators in an Input track are, in order:
 
 **Solo**   (Green)
 
-
+**Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-input.png)
 
@@ -215,7 +221,73 @@ In addition to the default automation parameters in an Input track, Volume and P
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/track-output.png)
 
+
+An audio Output track/Buss is the other half of your connection with the world outside OOM2. It presents outputs externally, and in our use case at the OpenOctaveProject, does so using JACK client outputs. In the Ouput track picture above:
+
+**A** (toggle button) is track automation. Output track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Output Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
+
+
+**P** (toggle button) This is the midi ports button and is disabled in Output tracks.
+
+The three pressable indicators are, in order:
+
+**Record** (Red)
+
+**Mute**   (Yellow)
+
+**Solo**   (Green)
+
+**Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
+
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-output.png)
+
+**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
+
+**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
+
+The two buttons under the EffectsRack are:
+
+**mono/stereo** (left button) This button changes your wave track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
+
+**P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do*
+
+
+**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak values too, to indicate the loudest value in your signal.
+
+**Pan** (rotary fader, and value box) This is the pan control for the Output mixer strip.
+
+the six buttons at the bottom of the Output track mixer strip are as follows:
+
+**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
+
+**Record** on/off (top right icon) Coupled with the record button in the Output track header, and can be toggled on and off.
+
+**Mute** on/off (middle left icon) Coupled with the mute button in the Output track header, and can be toggled on and off.
+
+**Solo** on/off (middle right icon) Coupled with the solo button in the Output track header, and can be toggled on and off.
+
+**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
+
+**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
+
+Underneath the 6 buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
+A little more explanation:
+
+**Off.** Disables automation. No automation data written in the track will be read when playback is running.
+
+**Write.** When this state is active, and the Output track is record-armed, the user can start playback, and move the fader in the Wave strip up and down, writing automation values. Stop playback and the write state is dormant.
+
+**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
+
+**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
+
+
+
+
+**Effects Automation**
+
+In addition to the default automation parameters in an Output track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Output track header, those values will appear as well.
+
 
 
 **Aux**
