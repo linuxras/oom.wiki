@@ -153,6 +153,7 @@ An Input Buss/track is one half of your connections to the world outside OOM2. I
 The 2 pressable indicators in an Input track are, in order:
 
 **Mute**   (Yellow)
+
 **Solo**   (Green)
 
 
@@ -232,16 +233,6 @@ In addition to the default automation parameters in an Input track, Volume and P
 
 
 
-Midi, Audio, and Output all have Record, Mute, and Solo.
-
-Input, Aux, and Synth have Mute, and Solo.
-
-In the resource centre, there are 3 tabs, the middle one being the **Mixer** tab.
-As each track is selected, the matching mixer strip appears in this tab, and the user can adjust parameters accordingly.
-
-Each track has a right click menu in which the user can select from the options available, which are relevant to the track type chosen.
-
-Each track also has 2 buttons, A (Automation), and P.
 
 
 
