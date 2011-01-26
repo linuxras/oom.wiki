@@ -7,25 +7,45 @@ The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. A
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR2.png)
 
-The PianoRoll window contains 5 essential parts.
+The PianoRoll window contains 5 essential sections.
 
-**The Toolbar and Menu region**
+**The Toolbar and Menu section**
+
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR3.png)
 
-**The track parameters region**
+
+In The Toolbar and Menu region, there are the adminstrative tools normally associated with functions like Copy, Paste, etc..., display value boxes for timeline bar count and note name, which is directly linked to the position of the mouse pointer, and drop down boxes for snap and quantize values. 
+
+
+**The track parameters section**
+
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR4.png)
 
+
+It's here in the Track Parameters region that we notice a similarity with the main arranger window resource centre tab "Patch Sequencer". This section, and that tab, are linked, and any changes made in the PR Patch Sequence will reflect in the Resource Centre tab. In the above picture, you can see there are a set of tabs already loaded with some checked, ready to use the Patch Sequencer. (You can find our more about the Patch Sequencer and how it works, in the Patch Sequencer page of this manual)
+
+
 **The PR canvas**
+
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR5.png)
 
+
+The PR canvas is your canvas, ready for your creative input. It's here that notes are entered,edited, and removed, program changes are entered (in the ruler bar)and removed, and is a direct picture of where you are in the timeline.
+
+
 **The controller lanes**
+
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR6.png)
 
-**The Transport region**
+
+The controller lanes are your window to expression. In the controller lanes, with the pencil tool (shortcut is D) you can draw curves, lines, edit events of all types and any function that is CC editable. By default, the PR opens with Volume and Velocity lanes open, but with the **CTRL** button at the bottom of the controller lane section, you can popup a menu to add more lanes. Each lane has an S and a X in its header. S opens the menu to change the CC type, and X closes the lane.
+
+
+**The Transport section**
 
 ![PianoRoll Window](https://github.com/ccherrett/oom/wiki/images/PR7.png)
 
