@@ -67,14 +67,18 @@ The Midi track associated mixer strip above has the following functions, reading
 <br  />
 <br  />
 <br  />
+<br  />
+<br  />
 **Slider and VU.** Midi VU events are calculated on the events that occur at points in the timeline. This is not a value driven VU display in the same sense as an Audio signal, but shows you the occurence of midi events. Useful for monitoring your midi playback, and input.
-
+<br  />
+<br  />
+<br  />
+<br  />
+<br  />
 **Pan.** This is midi pan, and while send a CC pan message to any device you're sending midi to.
 <br  />
-<br  />
-<br  />
-<br  />
-<br  />
+
+
 the six buttons at the bottom of the Midi Mixer strip are as follows:
 
 **Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the data signal is disabled.
@@ -102,13 +106,7 @@ the six buttons at the bottom of the Midi Mixer strip are as follows:
 <br  />
 <br  />
 <br  />
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
+
 **Wave**
 
 [[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
