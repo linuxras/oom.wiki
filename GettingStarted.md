@@ -1,4 +1,4 @@
-[Home](https://github.com/ccherrett/oom/wiki)   [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
+[Home](https://github.com/ccherrett/oom/wiki)   [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks) [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
 
 This quickstart manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
