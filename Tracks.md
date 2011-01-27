@@ -280,7 +280,8 @@ The three pressable indicators are, in order:
 **Output track mixer strip**
 <br  />
 [[https://github.com/ccherrett/oom/wiki/images/mixer-output.png|float]]
-<br  />
+
+
 
 The Output track associated mixer strip has the following functions, reading from the top down:
 
