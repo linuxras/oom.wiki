@@ -93,7 +93,8 @@ Aux view, which shows all your Aux busses.
 You can mix or match any of these to appear in your track list, but you cannot edit or change these views.
 
 
-
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/trackview3.png|float]]
 
 
