@@ -82,6 +82,11 @@ the six buttons at the bottom of the Midi Mixer strip are as follows:
 <br  />
 <br  />
 <br  />
+<br  />
+<br  />
+<br  />
+<br  />
+<br  />
 
 **Wave**
 
