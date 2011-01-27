@@ -72,9 +72,18 @@ the six buttons at the bottom of the Midi Mixer strip are as follows:
 
 **Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
 
+
+
+
+
+
+
+
+
+
 **Wave**
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/track-wave.png)
+[[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
 
 
 
@@ -95,7 +104,7 @@ The three pressable indicators are, in order:
 
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-wave.png)
+[[https://github.com/ccherrett/oom/wiki/images/mixer-wave.png|float]]
 
 The Wave track associated mixer strip has the following functions, reading from the top down:
 
