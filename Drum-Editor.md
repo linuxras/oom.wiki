@@ -92,6 +92,14 @@ In the toolbar and menu section we see standard menus and the following tools:
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 In the main drum canvas....
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/drumview3.png]]
