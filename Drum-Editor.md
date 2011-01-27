@@ -77,5 +77,56 @@ In the toolbar and menu section we see standard menus and the following tools:
 
 
 [[https://github.com/ccherrett/oom/wiki/images/drumview2.png]]
-
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+In the main drum canvas....
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/drumview3.png]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
