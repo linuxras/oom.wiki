@@ -1,5 +1,5 @@
 [Home](https://github.com/ccherrett/oom/wiki)
-
+[Pianoroll Editor] (https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
 
 
 This quickstart manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
