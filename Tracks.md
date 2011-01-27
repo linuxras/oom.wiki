@@ -337,7 +337,7 @@ In addition to the default automation parameters in an Output track, Volume and 
 <br  />
 **Aux**
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/track-aux.png)
+[[https://github.com/ccherrett/oom/wiki/images/track-aux.png|float]]
 The Aux track is a unique type of track that serves a single purpose, to accept signals from other tracks, and route them to an output. The Aux buss creates a single fader and value on all other Audio tracks and Busses, except Outputs, and each track that sends a signal to an Aux can be controlled with the Aux fader on its track, regulating how much signal the Aux gets. As the user adds another Aux, so another Aux value fader and value box appear. The user can add as many as he wants. (Common sense dictates 4 Aux sends would be sufficent for most projects, but there is no arbitrary limit built in.)
 
 In the track view above:
