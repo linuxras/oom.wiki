@@ -157,6 +157,14 @@ In the example picture above, there are TVs for sections of the orchestra, as we
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
 
 [[https://github.com/ccherrett/oom/wiki/images/trackview4.png|float]]
