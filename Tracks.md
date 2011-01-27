@@ -75,6 +75,14 @@ the six buttons at the bottom of the Midi Mixer strip are as follows:
 <br  />
 <br  />
 <br  />
+<br  />
+<br  />
+<br  />
+<br  />
+<br  />
+<br  />
+<br  />
+
 **Wave**
 
 [[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
