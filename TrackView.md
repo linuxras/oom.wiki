@@ -161,10 +161,6 @@ In the example picture above, there are TVs for sections of the orchestra, as we
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
 
 
 [[https://github.com/ccherrett/oom/wiki/images/trackview4.png|float]]
@@ -173,9 +169,11 @@ In the example picture above, there are TVs for sections of the orchestra, as we
 
 These are your edit buttons. The arrows move a selected TV up or down in the list. The green crossed button opens the TV popup window. The trash button removes a selected TV from the custom TV list.
 
+<br />
+<br />
+<br />
 
-
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackviewmanager.png)
+[[https://github.com/ccherrett/oom/wiki/images/trackviewmanager.png|float]]
 
 
 
