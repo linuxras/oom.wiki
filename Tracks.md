@@ -199,7 +199,9 @@ The 2 pressable indicators in an Input track are, in order:
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 <br  />
 **Input track mixer strip**
-![[https://github.com/ccherrett/oom/wiki/images/mixer-input.png|float]]
+
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-input.png|float]]
 <br  />
 The Input track associated mixer strip has the following functions, reading from the top down:
 
