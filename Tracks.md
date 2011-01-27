@@ -253,6 +253,7 @@ In addition to the default automation parameters in an Input track, Volume and P
 
 
 
+<br  />
 
 **Audio Output**
 
@@ -275,8 +276,10 @@ The three pressable indicators are, in order:
 **Solo**   (Green)
 
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
-
-![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-output.png)
+<br  />
+**Output track mixer strip**
+[[https://github.com/ccherrett/oom/wiki/images/mixer-output.png|float]]
+<br  />
 
 The Output track associated mixer strip has the following functions, reading from the top down:
 
@@ -328,7 +331,7 @@ A little more explanation:
 In addition to the default automation parameters in an Output track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Output track header, those values will appear as well.
 
 
-
+<br  />
 **Aux**
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/track-aux.png)
@@ -351,12 +354,12 @@ The three pressable indicators are, in order:
 
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 
+<br  />
+**Aux track mixer strip
 
 
-
-
-![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-aux.png)
-
+[[https://github.com/ccherrett/oom/wiki/images/mixer-aux.png|float]]
+<br  />
 
 
 **EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
