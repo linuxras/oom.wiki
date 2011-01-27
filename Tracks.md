@@ -408,10 +408,10 @@ A little more explanation:
 
 In addition to the default automation parameters in an Output track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Output track header, those values will appear as well.
 
-
+<br  />
 **Synth**
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/track-synth.png)
+[[https://github.com/ccherrett/oom/wiki/images/track-synth.png|float]]
 
 Synth tracks are also unique as they are created by adding a synth plugin instrument to the list, and when the user right clicks the synth track name, a menu pops up with the option "Show Gui". This opens the user interface for the synth, and enables direct control over sounds the synth will produce, along with the many features and presets found in some of those synths. When opening a synth track in OOM2, the user is presented with 2 types, M.E.S.S, and DSSI. The M.E.S.S synths live in OOM2, and are compiled as part of OOM2. DSSI synths are those you choose to install on your system. OOM2 will look for DSSI plugin synths on your system, and list them.
 
@@ -430,10 +430,12 @@ The two pressable indicators are, in order:
 **Solo**   (Green)
 
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
+<br  />
+
+**Synth track mixer strip**
 
 
-
-![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-synth.png)
+[[https://github.com/ccherrett/oom/wiki/images/mixer-synth.png|float]]
 
 
 **EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
