@@ -1,3 +1,7 @@
+
+**Popup Windows**
+
+
 In the interest of giving user a quick view through OOM2, we've added this page, with a collection of other windows that you will use in the program. Please be aware OOM2 UI improvements are ongoing, and some of these windows will change in appearance at short notice.
 
 **The Connections Managers**
@@ -5,4 +9,8 @@ In the interest of giving user a quick view through OOM2, we've added this page,
 Like most Midi and Audio Sequencers, connecting ports is essential in the operation of the program. And all Daws have this function in one guise or another, some extremely efficient, and others not quite so. In OOM2, we've split the connections function into 2 windows, one for audio, and one for midi, for ease of use. Users will quickly identify which one is which, and how to use them.
 
 **The Audio Connections Manager**
-
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/audioconnections.png|float]]
+<br />
+<br />
+<br />
