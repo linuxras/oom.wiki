@@ -5,9 +5,10 @@
 
 The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It performs a very important function as part of the overall workflow, and that is the management and automation of bank and patch program changes. For experienced Midi writers and users, the handling of extremely large and complex sample libraries is always an important consideration in workflow. For an orchestral writer, who might insert several hundred, or thousands, of program changes in a project, often with repetitive sequences, i.e. Up and Down bows for strings, the workflow process is often extremely time consuming. The Patch Sequencer is built to take as much of the "donkey work" out of program change data input as possible.
 
-So how does it work?
+**So how does it work?**
+<br />
 
-![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/Pseq1.png)          
+[[https://github.com/ccherrett/oom/wiki/images/Pseq1.png|float]]         
      
      
 
@@ -16,29 +17,30 @@ The Patch Sequencer components:
 
 
 
-![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqtrackname.png)
+[[https://github.com/ccherrett/oom/wiki/images/pseqtrackname.png|float]]
+<br />
 
 This is the name of the track you're working in.
 
 
 
                         
-![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqpatchbutton.png)
+[[https://github.com/ccherrett/oom/wiki/images/pseqpatchbutton.png|float]]
 
 This is the patch button. You press this to open the group and patch selection for this track's loaded instrument set, and choose the patch you want to add to the patch list.
 
 
-
+<br />
              
            
-![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqpatchlist1.png)
+[[https://github.com/ccherrett/oom/wiki/images/pseqpatchlist1.png|float]]
 
 
 This is the heart of the Patch Sequencer, where you have listed all the patches you want to load for your current project.
 
+<br />
 
-
-![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/pseqeditbuttons.png)
+[[https://github.com/ccherrett/oom/wiki/images/pseqeditbuttons.png|float]]
 
 
 
@@ -49,9 +51,8 @@ The user can use the Patch Sequencer in this state as if he were inputting singl
 In this state, any highlighted patch can be inserted at the PB, with the \, and the user will do this pretty quickly as his chosen patches are all in view, and he can simply highlight which one he wants to insert next.
 
 
-
-
-![Patch Sequencer](https://github.com/ccherrett/oom/wiki/images/Pseq2.png)
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/Pseq2.png|float]]
 
 
 
