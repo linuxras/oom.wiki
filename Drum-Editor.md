@@ -63,7 +63,15 @@ Unlike it's cousin, the PR, the insertion of events is by drum type in a GM perc
 
 In this complete picture of the Drum Editor, is 3 distinct sections. At the top is the menu and tools section, with the requirements for administering the drum part, adding specialised plugins, and other editing options.
 
-[[https://github.com/ccherrett/oom/wiki/images/drumview1.png]]
+[[https://github.com/ccherrett/oom/wiki/images/drumview1.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+In the toolbar and menu section we see standard menus and the following tools:
+
 
 [[https://github.com/ccherrett/oom/wiki/images/drumview2.png]]
 
