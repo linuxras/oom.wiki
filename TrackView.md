@@ -102,7 +102,8 @@ You can mix or match any of these to appear in your track list, but you cannot e
 
 [[https://github.com/ccherrett/oom/wiki/images/trackview3.png|float]]
 
-
+<br />
+<br />
 Custom Track Views.
 
 
