@@ -89,7 +89,7 @@ This is the patch button. You press this to open the group and patch selection f
            
 [[https://github.com/ccherrett/oom/wiki/images/pseqpatchlist1.png|float]]
 
-
+<br />
 This is the heart of the Patch Sequencer, where you have listed all the patches you want to load for your current project.
 
 <br />
