@@ -10,7 +10,7 @@ The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It perfo
 
 [[https://github.com/ccherrett/oom/wiki/images/Pseq1.png|float]]         
      
-     
+<br />     
 
 The Patch Sequencer components:
 
