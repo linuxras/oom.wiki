@@ -72,6 +72,7 @@ In this complete picture of the Drum Editor, is 3 distinct sections. At the top 
 <br />
 <br />
 <br />
+<br />
 In the toolbar and menu section we see standard menus and the following tools:
 
 
