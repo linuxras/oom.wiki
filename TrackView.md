@@ -81,17 +81,17 @@ The TVM lives in the resource centre dock on the left of the window, and the tab
 [[https://github.com/ccherrett/oom/wiki/images/trackview2.png|float]]
 
 
-The Views list is a non-configurable list of views for your project. 
+The **Views** list is a non-configurable list of views for your project. 
 
-Working view, which we will come to shortly,
+**Working** view, which we will come to shortly,
 
-Inputs view, which shows all your input busses,
+**Inputs** view, which shows all your input busses,
 
-Outputs view, which shows all your output busses,
+**Outputs** view, which shows all your output busses,
 
-Buss view, which shows all your project busses, and
+**Buss** view, which shows all your project busses, and
 
-Aux view, which shows all your Aux busses.
+**Aux** view, which shows all your Aux busses.
 
 You can mix or match any of these to appear in your track list, but you cannot edit or change these views.
 
