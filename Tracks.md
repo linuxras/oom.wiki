@@ -120,8 +120,12 @@ The three pressable indicators are, in order:
 
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-wave.png|float]]
+**Wave track mixer strip**
+<br  />
 
+[[https://github.com/ccherrett/oom/wiki/images/mixer-wave.png|float]]
+<br  />
+<br  />
 The Wave track associated mixer strip has the following functions, reading from the top down:
 
 **EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
