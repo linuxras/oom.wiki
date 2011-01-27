@@ -15,7 +15,7 @@ The PianoRoll window contains 5 essential sections.
 **The Toolbar and Menu section**
 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/PR3.png]]
+[[https://github.com/ccherrett/oom/wiki/images/PR3.png|float]]
 
 
 In The Toolbar and Menu region, there are the tools normally associated with functions like adding notes, removing them, splitting notes, glueing them, line draw tool, the solo button, display value boxes for timeline bar count and note name, which is directly linked to the position of the mouse pointer, and drop down boxes for snap and quantize values. 
