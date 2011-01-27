@@ -121,10 +121,8 @@ The three pressable indicators are, in order:
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 
 **Wave track mixer strip**
-<br  />
-
+The Wave track associated mixer strip has the following functions, reading from the top down:
 [[https://github.com/ccherrett/oom/wiki/images/mixer-wave.png|float]]
-<br  />
 <br  />
 The Wave track associated mixer strip has the following functions, reading from the top down:
 
