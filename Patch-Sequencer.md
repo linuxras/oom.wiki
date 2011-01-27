@@ -93,6 +93,15 @@ This is the patch button. You press this to open the group and patch selection f
 This is the heart of the Patch Sequencer, where you have listed all the patches you want to load for your current project.
 
 <br />
+The picture shows a set of patches loaded, but none checked (no tick in the checkbox next to the patch name). 
+The user can use the Patch Sequencer in this state as if he were inputting single patch changes. The highlighted patch is the active patch and will be inserted in the ruler bar of the PianoRoll Editor when the user performs the action "insert program change" with the qwerty key "\". This is done at the playback cursor (PB), so it's important to position it on the timeline where you want to insert the change, before you press the key. Don't worry if you make a mistake however, as "CTRL +\" removes the programe change inserted, again only at the position of the PB.
+In this state, any highlighted patch can be inserted at the PB, with the \, and the user will do this pretty quickly as his chosen patches are all in view, and he can simply highlight which one he wants to insert next.
+
+<br />
+<br />
+<br />
+<br />
+<br />
 <br />
 <br />
 <br />
@@ -103,9 +112,7 @@ This is the heart of the Patch Sequencer, where you have listed all the patches 
 
 This set of buttons are used to move the highlighted patch up and down in the list (the arrow buttons, clone a highlighted patch and add it to the list (the clone button), and the delete patch button (trash button)
 
-The picture shows a set of patches loaded, but none checked (no tick in the checkbox next to the patch name). 
-The user can use the Patch Sequencer in this state as if he were inputting single patch changes. The highlighted patch is the active patch and will be inserted in the ruler bar of the PianoRoll Editor when the user performs the action "insert program change" with the qwerty key "\". This is done at the playback cursor (PB), so it's important to position it on the timeline where you want to insert the change, before you press the key. Don't worry if you make a mistake however, as "CTRL +\" removes the programe change inserted, again only at the position of the PB.
-In this state, any highlighted patch can be inserted at the PB, with the \, and the user will do this pretty quickly as his chosen patches are all in view, and he can simply highlight which one he wants to insert next.
+
 
 
 <br />
