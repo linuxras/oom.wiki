@@ -278,7 +278,8 @@ The three pressable indicators are, in order:
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 <br  />
 **Output track mixer strip**
-<br  />
+
+
 [[https://github.com/ccherrett/oom/wiki/images/mixer-output.png|float]]
 
 
