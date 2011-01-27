@@ -52,7 +52,10 @@ A midi track will not transmit midi data if it not record-armed.
 
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-midi.png|float]]
-
+<br  />
+<br  />
+<br  />
+<br  />
 
 The Midi track associated mixer strip above has the following functions, reading from the top down:
 
@@ -61,11 +64,17 @@ The Midi track associated mixer strip above has the following functions, reading
 **Rev** (Reverb. For manipulating the Reverb of any midi instrument set that responds to this command)
 
 **Cho** (Chorus. For manipulating the Chorus of any midi instrument set that responds to this command)
-
+<br  />
+<br  />
+<br  />
 **Slider and VU.** Midi VU events are calculated on the events that occur at points in the timeline. This is not a value driven VU display in the same sense as an Audio signal, but shows you the occurence of midi events. Useful for monitoring your midi playback, and input.
 
 **Pan.** This is midi pan, and while send a CC pan message to any device you're sending midi to.
-
+<br  />
+<br  />
+<br  />
+<br  />
+<br  />
 the six buttons at the bottom of the Midi Mixer strip are as follows:
 
 **Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the data signal is disabled.
