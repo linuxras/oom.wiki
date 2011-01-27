@@ -20,6 +20,8 @@ We're still building our manual, but we have some quick start pages you can acce
 
 [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
 
+[Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)
+
 [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
 
 [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
