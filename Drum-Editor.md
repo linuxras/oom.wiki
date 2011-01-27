@@ -1,4 +1,4 @@
-[Home](https://github.com/ccherrett/oom/wiki)    [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum Editor) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks) [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+[Home](https://github.com/ccherrett/oom/wiki)    [GettingStarted](https://github.com/ccherrett/oom/wiki/Drum Editor) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks) [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
 
 **The Drum Editor**
