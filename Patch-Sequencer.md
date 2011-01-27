@@ -18,11 +18,11 @@ The Patch Sequencer components:
 
 
 [[https://github.com/ccherrett/oom/wiki/images/pseqtrackname.png|float]]
-<br />
+
 
 This is the name of the track you're working in.
 
-
+<br />
 
                         
 [[https://github.com/ccherrett/oom/wiki/images/pseqpatchbutton.png|float]]
@@ -57,7 +57,7 @@ In this state, any highlighted patch can be inserted at the PB, with the \, and 
 
 
 
-In the picture above the user has checked 2 patches, with the intent of inserting a "sequence" of program changes in his project, in the order the patches are checked. And that's important enough to repeat. 
+In this picture the user has checked 2 patches, with the intent of inserting a "sequence" of program changes in his project, in the order the patches are checked. And that's important enough to repeat. 
 
 **The patch sequencer works in the order the patches are checked.** 
 
