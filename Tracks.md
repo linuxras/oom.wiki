@@ -18,7 +18,7 @@ The track types are as follows:
 
 **Midi Track Header**
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/track-midi.png)
+[[https://github.com/ccherrett/oom/wiki/images/track-midi.png[float]]
 
 
 
