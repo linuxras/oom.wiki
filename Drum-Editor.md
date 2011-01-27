@@ -1,1 +1,18 @@
-test
+**The Drum Editor**
+
+The Drum Editor in its basic form is a slightly different form of the PianoRoll Editor, specifically for Percussion.
+Unlike it's cousin, the PR, the insertion of events is by drum type in a GM percussion map, and the events are diamond shaped in appearance, represented as "hits". In OOM2, the Drum editor is opened to edit drum parts, from a special midi drum track.
+<br />
+<br />
+
+**The Drum Editor**
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/drumview.png|float]]
+<br />
+In this complete picture of the Drum Editor, is 3 distinct sections. At the top is the menu and tools section, with the requirements for administering the drum part, adding specialised plugins, and other editing options.
+
+[[https://github.com/ccherrett/oom/wiki/images/drumview1.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/drumview2.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/drumview3.png]]
