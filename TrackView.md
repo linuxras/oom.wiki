@@ -16,6 +16,36 @@ TrackViews are simple and easy to use, requiring only a click to turn them on an
 The TVM lives in the resource centre dock on the left of the window, and the tab is marked **Views**. Simply click on the tab to open the TVM window.  The TVM is made up of the following components:
 
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
 [[https://github.com/ccherrett/oom/wiki/images/trackview2.png|float]]
 
@@ -36,7 +66,7 @@ You can mix or match any of these to appear in your track list, but you cannot e
 
 
 
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview3.png)
+[[https://github.com/ccherrett/oom/wiki/images/trackview3.png|float]]
 
 
 Custom Track Views.
