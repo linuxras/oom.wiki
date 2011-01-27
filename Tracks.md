@@ -179,7 +179,7 @@ In addition to the default automation parameters in a Wave track, Volume and Pan
 <br  />
 **Audio Input**
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/track-input.png)
+[[https://github.com/ccherrett/oom/wiki/images/track-input.png|float]]
 
 An Input Buss/track is one half of your connections to the world outside OOM2. It's function is simple, to present external ports to OOM2 internal Wave tracks and Busses, and if required, OOM2 Outputs. 
 
@@ -257,7 +257,7 @@ In addition to the default automation parameters in an Input track, Volume and P
 
 **Audio Output**
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/track-output.png)
+[[https://github.com/ccherrett/oom/wiki/images/track-output.png|float]]
 
 
 An audio Output track/Buss is the other half of your connection with the world outside OOM2. It presents outputs externally, and in our use case at the OpenOctaveProject, does so using JACK client outputs. In the Output track picture above:
