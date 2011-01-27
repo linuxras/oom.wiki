@@ -18,7 +18,7 @@ The track types are as follows:
 
 **Midi Track Header**
 
-![[https://github.com/ccherrett/oom/wiki/images/track-midi.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/track-midi.png]]
 
 
 
@@ -43,7 +43,7 @@ A midi track will not transmit midi data if it not record-armed.
 **Midi track mixer strip**
 
 
-![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-midi.png)
+[[https://github.com/ccherrett/oom/wiki/images/mixer-midi.png|float]]
 
 
 The Midi track associated mixer strip above has the following functions, reading from the top down:
