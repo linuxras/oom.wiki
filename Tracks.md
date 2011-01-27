@@ -3,7 +3,8 @@
 
 
 **OOM2 Tracks**
-
+<br  />
+<br  />
 The OOM2 design structure is by track type. The user can select a track type to perform a particular task,and this is not limited to just Midi or Wave, as "Buss" type tracks can be created right in the arranger window. All tracks in OOM2 are common, in they can be all be viewed not just in the Arranger Window but in the mixers as well, as mixer tracks, or Strips.
 
 Midi and Audio, or Wave tracks have common functions, of Record (Red), Mute (Yellow), and Solo (Green). And they function in the same way. A track must be record-armed to hear anything. Multiple tracks can be record-armed, or muted, or soloed. In OOM2 we have a navigation function with a pair of shortcut actions, CTRL+ Up and Down arrows. When a track is record-armed, and in Global settings the option "Move single armed track with selection" is checked, the user can use these shortcuts to navigate quickly up and down the track list, with each highlighted track in turn record-armed, and unhighlighted tracks record dis-armed.
@@ -13,8 +14,12 @@ Tracks are colour coded for easy identification, so the user will quickly identi
 
 **Tracks**
 
-
+<br  />
+<br  />
+<br  />
 The track types are as follows:
+<br  />
+<br  />
 
 **Midi Track Header**
 
@@ -39,7 +44,10 @@ The three pressable indicators are, in order:
 Track name. This is where you name your track. OOM2 is designed to allow you to make the names as long as you want. Simply slide the main canvas across, if you need more space.
 
 A midi track will not transmit midi data if it not record-armed.
-
+<br  />
+<br  />
+<br  />
+<br  />
 **Midi track mixer strip**
 
 
