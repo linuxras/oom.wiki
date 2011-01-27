@@ -76,7 +76,7 @@ In this complete picture of the Drum Editor, is 3 distinct sections. At the top 
 In the toolbar and menu section we see standard menus and the following tools:
 
 
-[[https://github.com/ccherrett/oom/wiki/images/drumview2.png]]
+[[https://github.com/ccherrett/oom/wiki/images/drumview2.png|float]]
 <br />
 <br />
 <br />
