@@ -176,7 +176,7 @@ A little more explanation:
 In addition to the default automation parameters in a Wave track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Wave track header, those values will appear as well.
 
 
-
+<br  />
 **Audio Input**
 
 ![Tracks](https://github.com/ccherrett/oom/wiki/images/track-input.png)
@@ -197,9 +197,10 @@ The 2 pressable indicators in an Input track are, in order:
 **Solo**   (Green)
 
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
-
-![Tracks](https://github.com/ccherrett/oom/wiki/images/mixer-input.png)
-
+<br  />
+**Input track mixer strip**
+![[https://github.com/ccherrett/oom/wiki/images/mixer-input.png|float]]
+<br  />
 The Input track associated mixer strip has the following functions, reading from the top down:
 
 **EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
