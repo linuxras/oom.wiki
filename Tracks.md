@@ -70,7 +70,16 @@ the six buttons at the bottom of the Midi Mixer strip are as follows:
 
 **Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
 
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
+**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.       
+
+
+
+
+
+
+
+
+
 
 
 
