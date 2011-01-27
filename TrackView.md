@@ -95,6 +95,11 @@ You can mix or match any of these to appear in your track list, but you cannot e
 
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+
 [[https://github.com/ccherrett/oom/wiki/images/trackview3.png|float]]
 
 
@@ -105,9 +110,12 @@ Custom Track Views.
 It's here where the user can build a simple or complex sets of views to suit his project, or as a part of a template.
 In the example picture above, there are TVs for sections of the orchestra, as well as TVs for each instrument(s).
 
+<br />
+<br />
+<br />
+<br />
 
-
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview4.png)
+[[https://github.com/ccherrett/oom/wiki/images/trackview4.png|float]]
 
 
 
