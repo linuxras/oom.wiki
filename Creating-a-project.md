@@ -107,7 +107,7 @@ Close that window.
 <br />
 Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM2, so you can hear what you're playing.
 <br />
-Create an audio input buss track, and click on the mixer tab in the resource centre. You'll see a mixer strip for your Input buss track. Press *I* on the mixer strip, and your audio connections manager will open, with the input buss entry alreeady highlighted in the right hand window. (outputs) In the left window of the connections manager, choose the linuxsampler entries you want to connect to your input buss. The green connect button will light up, and if you're ok with the selection, click the button. You'll see a new entry in the bottom window, which confirms the connection has been made successfully.
+Create an audio input buss track, and click on the mixer tab in the resource centre. You'll see a mixer strip for your Input buss track. Press **I** on the mixer strip, and your audio connections manager will open, with the input buss entry alreeady highlighted in the right hand window. (outputs) In the left window of the connections manager, choose the linuxsampler entries you want to connect to your input buss. The green connect button will light up, and if you're ok with the selection, click the button. You'll see a new entry in the bottom window, which confirms the connection has been made successfully.
 <br />
 *If you try to connect any audio ports in the window to a connection that cannot be made, for example trying to connect an output to an input in the same chain, the connect button will stay dark, and not respond. This is to ensure you don't accidentally try and connect the wrong ports, and risk a feedback loop, or potentially excessive sound suddenly blaring out of your speakers, or worse, in your headphones.*
 <br />
@@ -129,11 +129,11 @@ Repeat this process for additional midi tracks, and audio inputs, to your requir
 <br />
 <br />
 **Audio**
-
+<br />
 Setting up an Audio track is similar to midi, but much simpler. An audio track only needs an audio input, and audio output, to function, once record armed.
 
 Add an Audio track, and select the mixer strip in the resource centre. You'll see the associated audio mixer strip for your track.
-Press the *I* button and the audio connections manager will open, with the Audio track highlighted in the right hand window. Select which input buss you want in the left hand window, and press connect. The new connection will appear in the bottom window as confirmation you've successfully made the connection.
+Press the **I** button and the audio connections manager will open, with the Audio track highlighted in the right hand window. Select which input buss you want in the left hand window, and press connect. The new connection will appear in the bottom window as confirmation you've successfully made the connection.
 <br />
 
 
