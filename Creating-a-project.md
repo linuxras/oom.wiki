@@ -11,14 +11,40 @@ Midi in OOM2 is, like any track based component, comprised of inputs and outputs
 An OOM2 midi track needs to following additional component, which is a midi instrument set (*.idf). By default, a midi track in OOM2 opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognise the patches.
 
 There is a seperate section on creating a midi instrument set, and we recommend you read that first, then come back here. (link to page)
-When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option "Midiports/softsynth".
+When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Midiports/softsynth**.
 This will open a popup window, and you'll see the main midi port list, and a section for softsynths.
 
 (pic of midiport popup)
 
 
-Starting from the top left of this window, the functions are:
+Starting from the top left of the **Midi connections** window, the functions are:
 
+**Port** This is the number of the port you've created.
+<br />
+**GUI** For those instruments like softsynths, which have a user interface.
+<br />
+**I and O** These columns show an icon which represents the capability of the instrument or instrument set to display Ins and/or Outs. Some instruments will only show 1 icon here, and some 2.
+**Instrument** This is the column for your instrument set, and you'll see in empty ports the default instrument is GM. By clicking on the down arrow, a list appears of the instrument sets you have on your system, including the default sets within the app, and those you created yourself.
+**Device name**
+In this column is the device you create for the port. You can either create a new jack device, or choose from the Alsa devices on your system. OOM2 is capable of managing both.
+**In routes Out routes**
+These columns are the ins and outs for the port device you're creating. If you have created a jack device for the port, then you can set aliases in the Ins port. for the out port, press the arrow and a list of jack clients capable of receiving jackmidi will appear, and you choose which one you want. 
+**Def in ch, Def out ch** When these are set to none, the port/device will transmit on all channels for the device. You can change this to the channel of your choice.
+**State* This describes the state of the port. when you've done it right, it will say OK!
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+In the lower window, called **Soft Synthesiser** are the soft synths currently installed on your computer, both the MESS internal synths, and any DSSI external synths. You choose from this list, and click **Add Instance**, and that synth will appear in the **Instances panel on the right, with the name of the instance and the port. At anytime, you can remove the synth instance by pressing "Remove Instance**.
+<br />
+<br />
+<br />
+It's a good idea to sort out all your midi porting first, as these port/devices will appear in a list to select from when creating midi tracks. Whatever you initially set in the track for the port, and channel number, these can be changed at anytime in the advanced section of the Patch Sequencer tab.
+<br />
+<br />
+*New Midi Track**
 
 
 
