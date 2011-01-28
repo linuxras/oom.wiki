@@ -42,7 +42,7 @@ These columns are the ins and outs for the port device you're creating. If you h
 <br />
 <br />
 <br />
-In the lower window, called **Soft Synthesiser** are the soft synths currently installed on your computer, both the MESS internal synths, and any DSSI external synths. You choose from this list, and click **Add Instance**, and that synth will appear in the **Instances panel on the right, with the name of the instance and the port. At anytime, you can remove the synth instance by pressing "Remove Instance**.
+In the lower window, called **Soft Synthesiser** are the soft synths currently installed on your computer, both the MESS internal synths, and any DSSI external synths. You choose from this list, and click **Add Instance**, and that synth will appear in the **Instances** panel on the right, with the name of the instance and the port. At anytime, you can remove the synth instance by pressing **Remove Instance**.
 <br />
 <br />
 <br />
