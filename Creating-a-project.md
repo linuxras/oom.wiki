@@ -120,6 +120,8 @@ Start playing your midi keyboard, and you should hear the sound.
 <br />
 Repeat this process for additional midi tracks, and audio inputs, to your requirements. You can route multiple input busses into busses, as you want, or route input busses straight to Master for a particular use case.
 <br />
+**Recording Midi**
+To record Midi in OOM2, ensure the track is record armed, then press the Global Record button in the Transport Icons set. Start playback with the Space bar, and play your notes. When you have finished recording, press Space again, and playback stops, disabling the Global recording state. You will see a new rectangle in your track, called a *part*. This part contains your recorded midi data.
 <br />
 <br />
 <br />
@@ -130,7 +132,8 @@ Setting up an Audio track is similar to midi, but much simpler. An audio track o
 
 
 Add an Audio track, and select the mixer strip in the resource centre. You'll see the associated audio mixer strip for your track.
-Press the **I** button and the audio connections manager will open, with the Audio track highlighted in the right hand window. Select which input buss you want in the left hand window, and press connect. The new connection will appear in the bottom window as confirmation you've successfully made the connection.
+Press the **I** button and the audio connections manager will open, with the Audio track highlighted in the right hand window. Select which input buss you want in the left hand window, and press connect. Do the same for the **O** button. Press it, open the dialog, and select the output for the track, selecting from the available ports. As before, check you have a signal chain from Input to Master Out.
+To record your audio, ensure the track is record armed, then press the global record button. Start playback with the Space bar, record your work, then hit Space again, and playback will stop, disabling the global recording state.
 <br />
 <br />
 <br />
