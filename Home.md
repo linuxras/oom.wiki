@@ -24,6 +24,8 @@ We're still building our manual, but we have some quick start pages you can acce
 
 [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)
 
+[Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
+
 [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
 
 [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
