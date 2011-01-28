@@ -38,18 +38,18 @@ At the top left of the window is the menu bar. A standard user tool that accesse
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/arranger1B-2.png|float]]
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 On the left is our OOM2 Resource Centre, and this tabbed dock is your space for track parameters, the Patch Sequencer, and Trackviews. User friendly in layout, and powerful in function, the Resource Centre is a working tool to aid your workflow and promote more efficient use, reducing the admin involved in creating music on a computer, and giving you more time to create that music.
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 <br />
 <br />
 <br />
