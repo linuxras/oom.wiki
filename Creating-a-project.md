@@ -97,7 +97,7 @@ Next is the button called **Record** This button by default records all midi inp
 <br />
 
 
-Select the **in**button, and choose your input device. Play a little on your keyboard and check the input is working. The light next to the button should glow while you play.
+Select the **in** button, and choose your input device. Play a little on your keyboard and check the input is working. The light next to the button should glow while you play.
 
 
 Your midi track is ready.
