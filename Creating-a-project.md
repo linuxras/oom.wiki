@@ -37,15 +37,9 @@ These columns are the ins and outs for the port device you're creating. If you h
 <br />
 **State** This describes the state of the port. when you've done it right, it will say OK!
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
 In the lower window, called **Soft Synthesiser** are the soft synths currently installed on your computer, both the MESS internal synths, and any DSSI external synths. You choose from this list, and click **Add Instance**, and that synth will appear in the **Instances** panel on the right, with the name of the instance and the port. At anytime, you can remove the synth instance by pressing **Remove Instance**.
 <br />
 It's a good idea to sort out all your midi porting first, as these port/devices will appear in a list to select from when creating midi tracks. Whatever you initially set in the track for the port, and channel number, these can be changed at anytime in the advanced section of the Patch Sequencer tab. 
-<br />
 <br />
 **New Midi Track**
 
