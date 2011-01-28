@@ -53,7 +53,8 @@ Once you've opened the advanced section, you'll see a set of midi controls and p
 [[https://github.com/ccherrett/oom/wiki/images/trackinfo.png|float]]
 
 These controls are as follows:
-<br />
+
+
 **ports** This drop down list is your output ports. 
 
 **CH** the value box below that is the **output** midi channel for the track. You can set this to the channel you wish to send midi data on.
