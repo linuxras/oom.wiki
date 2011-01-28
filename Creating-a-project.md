@@ -44,5 +44,19 @@ It's a good idea to sort out all your midi porting first, as these port/devices 
 **New Midi Track**
 
 Once you've created your ports, it's time to create a midi track, and set the in and out parameters for it. On the midi track header is a button marked **P**. This is your ports out button, and you can choose which port you want associated with that track from the list you created. Select a port, and then go to the Patch Sequencer tab in the Resources Centre, and check the box marked **Advanced**.
+<br />
+Once you opened the advanced section, you'll see a set of midi controls and parameters for your track.
+
+(pic of track info section)
+
+These controls are as follows:
+<br />
+**ports** This drop down list is your output ports. 
+<br />
+**CH** the value box below that is the **output** midi channel for the track. You can set this to the channel you wish to send midi data on.
+<br />
+**in** This is your **input** for the track, and in here you select which input device or port you want to supply midi dat a to the track. Press the button, and a list will come up.
+Next to the in button is a small red light, which will glow when you input midi. (Play your keyboard, for example) To the right if that is the icon for turning midi input on and off.
+<br />
 
 
