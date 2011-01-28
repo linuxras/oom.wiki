@@ -105,11 +105,14 @@ Go to the  **Midiports/softsynth** window, and for the track/port you've selecte
 <br />
 Close that window.
 <br />
-Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM2.
+Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM2, so you can hear what you're playing.
 <br />
 Create an audio input buss track, and click on the mixer tab in the resource centre. You'll see a mixer strip for your Input buss track. Press *I* on the mixer strip, and your audio connections manager will open, with the input buss entry alreeady highlighted in the right hand window. (outputs) In the left window of the connections manager, choose the linuxsampler entries you want to connect to your input buss. The green connect button will light up, and if you're ok with the selection, click the button. You'll see a new entry in the bottom window, which confirms the connection has been made successfully.
 <br />
 *If you try to connect any audio ports in the window to a connection that cannot be made, for example trying to connect an output to an input in the same chain, the connect button will stay dark, and not respond. This is to ensure you don't accidentally try and connect the wrong ports, and risk a feedback loop, or potentially excessive sound suddenly blaring out of your speakers, or worse, in your headphones.*
+<br />
+Now your input buss is created, you have external inputs into your project. We need to send the input signal somewhere. You can run the input straight to Master, or create a buss, and connect the input to that. For the sake of this example, create a buss, and connect the outputs of the input buss to the inputs of the buss. Then connect the outputs of the buss to the inputs of the Master. Finally, click on the *O* button in the Master, and connect the Master outputs to your jack ports, usually called something like system:playback, or alsa_pcm:playback.
+<br />
 
 
 
