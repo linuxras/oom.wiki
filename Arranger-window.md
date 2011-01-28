@@ -26,14 +26,7 @@ The arranger window is comprised of the following sections:
 **The Menu and Toolbar section**
 <br />
 <br />
-(pic of toolbar)
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
+[[https://github.com/ccherrett/oom/wiki/images/arranger1B-1.png]]
 <br />
 <br />
 At the top left of the window is the menu bar. A standard user tool that accesses many commands and function, the menu bar is fairly typical in it's layout, and the user can browse the entries using the mouse, or shortcut keys.
@@ -47,7 +40,7 @@ At the top left of the window is the menu bar. A standard user tool that accesse
 On the left is our OOM2 Resource Centre, and this tabbed dock is your space for track parameters, the Patch Sequencer, and Trackviews. User friendly in layout, and powerful in function, the Resource Centre is a working tool to aid your workflow and promote more efficient use, reducing the admin involved in creating music on a computer, and giving you more time to create that music.
 <br />
 <br />
-(pics of resource centre tabs in turn)
+[[https://github.com/ccherrett/oom/wiki/images/arranger1B-2.png]]
 <br />
 <br />
 **The Ruler section**
@@ -66,7 +59,7 @@ Above the main canvas is the ruler window. This is your timeline, and an "always
 The Main Canvas is your creative pallette, where you add tracks, and perform the 3 main DAW tasks, input,edit and remove, for your entire project. Whether you are viewing all your tracks, or selected tracks using the TrackView feature, the main canvas is likely to be where you spend most of your time, and with that in mind we've made it as efficient to use as possible.
 <br />
 <br />
-(pic of main canvas)
+[[https://github.com/ccherrett/oom/wiki/images/arranger1B-4.png]]
 <br />
 <br />
 **The Transport and Controls section**
@@ -75,7 +68,7 @@ The Main Canvas is your creative pallette, where you add tracks, and perform the
 At the bottom of the Arranger window we've put those controls and icons that we consider the user will want to have in view all the time, but not occupying valuable screen space elsewhere. From the left is the spinbox containing the current pointer position in the timeline. Then we have the grid dropdown button in which the user can set the grid size for the main window, and regulate the increments at which the PB cursor can move across the main canvas, left and right. Further across towards the right is firstly the tools icons, which the user can click to activate a particular tool he wishes to use, and the all important transport icons, and midi panic button. All the transport functions are hotkeyed, so the user can quickly manage transport, and there is an additional dedicated Transport bar, if the user wants a more detailed transport management choice.
 <br />
 <br />
-(pic of bottom section)
+[[https://github.com/ccherrett/oom/wiki/images/arranger1B-5.png]]
 <br />
 <br />
 <br />
