@@ -481,8 +481,12 @@ A little more explanation:
 **Effects Automation**
 
 In addition to the default automation parameters in an Synth track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Input track header, those values will appear as well.
-
-
+<br />
+<br />
+<br />
+<br />
+<br />
+[Home](https://github.com/ccherrett/oom/wiki)    [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)   [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)  [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)       [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
 
 

@@ -153,8 +153,13 @@ If the user gets to a note where he wants to insert a single change then go back
 The Patch Sequencer is a powerful tool for the user, that with practise, will considerably reduce midi editing time, and let the user get on with more individual editing tasks.
 
 We hope you enjoy using it.
-
-
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+[Home](https://github.com/ccherrett/oom/wiki)  [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted) [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)    [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks) [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project) 
 
 
 

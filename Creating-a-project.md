@@ -132,6 +132,8 @@ Setting up an Audio track is similar to midi, but much simpler. An audio track o
 Add an Audio track, and select the mixer strip in the resource centre. You'll see the associated audio mixer strip for your track.
 Press the **I** button and the audio connections manager will open, with the Audio track highlighted in the right hand window. Select which input buss you want in the left hand window, and press connect. The new connection will appear in the bottom window as confirmation you've successfully made the connection.
 <br />
-
+<br />
+<br />
+[Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
 
