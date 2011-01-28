@@ -103,13 +103,23 @@ Select the **in** button, and choose your input device. Play a little on your ke
 Your midi track is ready.
 
 **For any midi or audio track to be heard in OOM2, it must be record-armed.**
-
-
+<br />
+<br />
 Let's assume you're using an external synth or sampler, like Linuxsampler. You've set it up correctly and you're going to connect it to OOM2. It's a good idea to start LS or any external sound generator first, before starting OOM2, as a normal procedure.
-Go to the  **Midiports/softsynth** window, and for the track/port you've selected, go to the **outs** button, and press it. You'll see LinuxSampler midi inputs in the list. Pick one to use as the chosen port output.
+Go to the  **Midiports/softsynth** window, and for the track/port you've selected, go to the **outs** button, and press it. You'll see LinuxSampler midi inputs in the list. Pick one to use as the chosen port output. 
+<br />
+Close that window.
+<br />
+<br />
+Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM2.
+<br />
+<br />
+Create an audio input buss track, and click on the mixer tab in the resource centre. You'll see a mixer strip for your Input buss track. Press *I* on the mixer strip, and your audio connections manager will open, with the input buss entry alreeady highlighted in the right hand window. (outputs) In the left window of the connections manager, choose the linuxsampler entries you want to connect to your input buss. The green connect button will light up, and if you're ok with the selection, click the button. You'll see a new entry in the bottom window, which confirms the connection has been made successfully.
+<br />
+*If you try to connect any audio ports in the window to a connection that cannot be made, for example trying to connect an output to an input in the same chain, the connect button will stay dark, and not respond. This is to ensure you don't accidentally try and connect the wrong ports, and risk a feedback loop, or potentially excessive sound suddenly blaring out of your speakers, or worse, in your headphones.*
 
-
-
+ 
+<br />
 
 
 
