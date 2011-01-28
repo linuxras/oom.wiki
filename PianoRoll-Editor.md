@@ -1,4 +1,4 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)     [Tracks](https://github.com/ccherrett/oom/wiki/Tracks) [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[Home](https://github.com/ccherrett/oom/wiki)  [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)   [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)   [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)      [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
 
 **OOM2 PianoRoll Editor**
