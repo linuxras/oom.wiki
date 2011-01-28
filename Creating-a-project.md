@@ -49,7 +49,7 @@ In the lower window, called **Soft Synthesiser** are the soft synths currently i
 It's a good idea to sort out all your midi porting first, as these port/devices will appear in a list to select from when creating midi tracks. Whatever you initially set in the track for the port, and channel number, these can be changed at anytime in the advanced section of the Patch Sequencer tab.
 <br />
 <br />
-*New Midi Track**
+**New Midi Track**
 
 
 
