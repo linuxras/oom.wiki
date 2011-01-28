@@ -129,6 +129,8 @@ To record Midi in OOM2, ensure the track is record armed, then press the Global 
 <br />
 <br />
 **Audio**
+
+
 [[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
 
 Setting up an Audio track is similar to midi, but much simpler. An audio track only needs an audio input, and audio output, to function, once record armed.
