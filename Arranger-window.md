@@ -129,6 +129,10 @@ The Main Canvas is your creative pallette, where you add tracks, and perform the
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
 **The Transport and Controls section**
 <br />
 <br />
