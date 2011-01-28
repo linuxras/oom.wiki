@@ -141,6 +141,10 @@ Press the **I** button and the audio connections manager will open, with the Aud
 <br />
 **Recording Audio**
 
+
+[[https://github.com/ccherrett/oom/wiki/images/audio-header-armed.png]]
+
+
  Ensure the track is record armed, then press the global record button. Start playback with the Space bar, record your work, then hit Space again, and playback will stop, disabling the global recording state. You'll see a new part with a wave displayed in the part.
 <br />
 Recording and editing midi and audio will be covered in detail as this manual is developed further.
