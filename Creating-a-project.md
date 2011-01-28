@@ -97,11 +97,8 @@ Next is the button called **Record** This button by default records all midi inp
 <br />
 
 
-Select the **in** button, and choose your input device. Play a little on your keyboard and check the input is working. The light next to the button should glow while you play.
-
-
-Your midi track is ready.
-
+Select the **in** button, and choose your input device. Play a little on your keyboard and check the input is working. The light next to the button should glow while you play. Your midi track is ready.
+<br />
 **For any midi or audio track to be heard in OOM2, it must be record-armed.**
 <br />
 <br />
