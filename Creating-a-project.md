@@ -52,8 +52,11 @@ Once you opened the advanced section, you'll see a set of midi controls and para
 These controls are as follows:
 <br />
 **ports** This drop down list is your output ports. 
+
+
 **CH** the value box below that is the **output** midi channel for the track. You can set this to the channel you wish to send midi data on.
-<br />
+
+
 **in** This is your **input** for the track, and in here you select which input device or port you want to supply midi data to the track. Press the button, and a list will come up.
 
 
