@@ -51,5 +51,6 @@ It's a good idea to sort out all your midi porting first, as these port/devices 
 <br />
 **New Midi Track**
 
+Once you've created your ports, it's time to create a midi track, and set the in and out parameters for it. On the midi track header is a button marked **P**. This is your ports out button, and you can choose which port you want associated with that track from the list you created.
 
 
