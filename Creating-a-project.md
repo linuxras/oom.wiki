@@ -3,8 +3,6 @@
 <br />
 **Creating a project.**
 <br />
-<br />
-<br />
 We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM2. Creating a project in OOM2 is simple, and this guide to walk you through the stages involved.
 
 **Midi**.
