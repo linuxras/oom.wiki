@@ -5,7 +5,9 @@
 <br />
 We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM2. Creating a project in OOM2 is simple, and this guide to walk you through the stages involved.
 
-**Midi**.
+**Midi**
+
+[[https://github.com/ccherrett/oom/wiki/images/track-midi.png]]
 
 Midi in OOM2 is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, LinuxSampler.
 
@@ -127,7 +129,7 @@ To record Midi in OOM2, ensure the track is record armed, then press the Global 
 <br />
 <br />
 **Audio**
-
+[[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
 
 Setting up an Audio track is similar to midi, but much simpler. An audio track only needs an audio input, and audio output, to function, once record armed.
 

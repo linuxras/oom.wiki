@@ -96,18 +96,18 @@ the six buttons at the bottom of the Midi Mixer strip are as follows:
 <br  />
 <br  />
 
-**Wave**
+**Audio**
 
 [[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
 
 
 
-A Wave track contains functions common with recording audio. In the track picture above:
+An Audio track contains functions common with recording audio. In the track picture above:
 
-**A** (toggle button) is track automation. Wave track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
+**A** (toggle button) is track automation. Audio track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
 
 
-**P** (toggle button) This is the midi ports button and is disable in Wave tracks.
+**P** (toggle button) This is the midi ports button and is disabled in Audio tracks.
 
 The three pressable indicators are, in order:
 
@@ -119,12 +119,12 @@ The three pressable indicators are, in order:
 
 **Track name.** Choose the one you want, but remember track names in OOM2 are unique, and no 2 will be allowed to be the same.
 <br  />
-**Wave track mixer strip**
+**Audio track mixer strip**
 
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-wave.png|float]]
 <br  />
-The Wave track associated mixer strip has the following functions, reading from the top down:
+The Audio track associated mixer strip has the following functions, reading from the top down:
 
 **EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
 
@@ -136,21 +136,21 @@ The two buttons under the EffectsRack are:
 
 **P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do*
 
-**Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Wave Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Wave track, with the Wave track main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
+**Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Audio Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Audio track, with the Audio track main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
 
 **Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
 
 **Pan** (rotary fader, and value box) This is the pan control for the Wave mixer strip.
 
-the six buttons at the bottom of the Wave track Mixer strip are as follows:
+the six buttons at the bottom of the Audio track Mixer strip are as follows:
 
 **Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
 
-**Record** on/off (top right icon) Coupled with the record button in the Wave track header, and can be toggled on and off.
+**Record** on/off (top right icon) Coupled with the record button in the Audio track header, and can be toggled on and off.
 
-**Mute** on/off (middle left icon) Coupled with the mute button in the Wave track header, and can be toggled on and off.
+**Mute** on/off (middle left icon) Coupled with the mute button in the Audio track header, and can be toggled on and off.
 
-**Solo** on/off (middle right icon) Coupled with the solo button in the Wave track header, and can be toggled on and off.
+**Solo** on/off (middle right icon) Coupled with the solo button in the Audio track header, and can be toggled on and off.
 
 **Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
 
@@ -172,7 +172,7 @@ A little more explanation:
 
 **Effects Automation**
 
-In addition to the default automation parameters in a Wave track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Wave track header, those values will appear as well.
+In addition to the default automation parameters in an Audio track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Audio track header, those values will appear as well.
 
 
 <br  />
