@@ -18,6 +18,8 @@ We're still building our manual, but we have some quick start pages you can acce
 
 [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)
 
+[Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)
+
 [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
 
 [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)
