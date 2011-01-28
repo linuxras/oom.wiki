@@ -1,4 +1,4 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)     [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks) [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[Home](https://github.com/ccherrett/oom/wiki)  [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted) [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)    [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks) [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project) 
 
 
 **Patch Sequencer**
