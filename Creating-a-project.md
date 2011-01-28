@@ -35,7 +35,7 @@ These columns are the ins and outs for the port device you're creating. If you h
 <br />
 **Def in ch, Def out ch** When these are set to none, the port/device will transmit on all channels for the device. You can change this to the channel of your choice.
 <br />
-**State* This describes the state of the port. when you've done it right, it will say OK!
+**State** This describes the state of the port. when you've done it right, it will say OK!
 <br />
 <br />
 <br />
