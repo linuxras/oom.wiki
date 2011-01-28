@@ -4,7 +4,7 @@
 <br />
 We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM2. Creating a project in OOM2 is simple, and this guide to walk you through the stages involved.
 
-We'll start with **Midi**.
+**Midi**.
 
 Midi in OOM2 is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, LinuxSampler.
 
@@ -113,9 +113,28 @@ Create an audio input buss track, and click on the mixer tab in the resource cen
 <br />
 Now your input buss is created, you have external inputs into your project. We need to send the input signal somewhere. You can run the input straight to Master, or create a buss, and connect the input to that. For the sake of this example, create a buss, and connect the outputs of the input buss to the inputs of the buss. Then connect the outputs of the buss to the inputs of the Master. Finally, click on the *O* button in the Master, and connect the Master outputs to your jack ports, usually called something like system:playback, or alsa_pcm:playback.
 <br />
+You now have an audio signal chain going from Linuxsampler, to the input buss, to the buss, to the master. By default, the input buss is muted, so after making sure you have your input buss miser slider turned down, unmute the input buss. Raise the slider a little.
+<br />
+We're now ready to test your project setup.
+Go to the Arranger window, and highlight your midi track, and make sure the midi track is record armed.
+<br />
+Start playing your midi keyboard, and you should hear the sound.
+<br />
+<br />
+Repeat this process for additional midi tracks, and audio inputs, to your requirements. You can route multiple input busses into busses, as you want, or route input busses straight to Master for a particular use case.
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+**Audio**
 
+Setting up an Audio track is similar to midi, but much simpler. An audio track only needs an audio input, and audio output, to function, once record armed.
 
-
+Add an Audio track, and select the mixer strip in the resource centre. you'll see the associated audio mixer strip for your track.
+Press the *I* button and the audio connections manager will open, with the Audio track highlighted in the right hand window. Select which input buss you want in the left hand window, and press connect. The new connection will appear in the bottom window as confirmation you've successfully made the connection.
+<br />
 
 
 
