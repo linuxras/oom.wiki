@@ -95,22 +95,22 @@ Above the main canvas is the ruler window. This is your timeline, and an "always
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/arranger1B-4.png|float]]
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 The Main Canvas is your creative pallette, where you add tracks, and perform the 3 main DAW tasks, input,edit and remove, for your entire project. Whether you are viewing all your tracks, or selected tracks using the TrackView feature, the main canvas is likely to be where you spend most of your time, and with that in mind we've made it as efficient to use as possible.
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 <br />
 <br />
 <br />
