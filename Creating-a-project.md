@@ -55,17 +55,41 @@ These controls are as follows:
 **CH** the value box below that is the **output** midi channel for the track. You can set this to the channel you wish to send midi data on.
 <br />
 **in** This is your **input** for the track, and in here you select which input device or port you want to supply midi data to the track. Press the button, and a list will come up.
+
+
 Next to the **in** button is a small red light, which will glow when you input midi. (Play your keyboard, for example) To the right of that is the icon for turning midi input on and off.
+
+
 Next is the button called **Record** This button by default records all midi input to the track.
+
+
 **H-Bank** This is the high bank (MSB) value for the currently loaded bank and patch.
+
+
 **L-bank** This is the low bank (LSB) value for the currently loaded bank and patch.
+
+
 **Prog** this is the parameter for the Program Changes.
+
+
 **Vol** this is the parameter for the midi track volume.
+
+
 **Pan**  this is the parameter for the midi track pan.
+
+
 **transpos** this is the parameter for midi track transposition.
+
+
 **delay** this is the parameter for midi track delay.
+
+
 **length** this parameter sets the default length of an inputted midi note
+
+
 **compr.** this parameter sets the default midi compr of the midi track.
+
+
 **Velocity** this paramater sets the default velocity for the midi track. 
 <br />
 
