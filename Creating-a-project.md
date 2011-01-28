@@ -111,9 +111,9 @@ Create an audio input buss track, and click on the mixer tab in the resource cen
 <br />
 *If you try to connect any audio ports in the window to a connection that cannot be made, for example trying to connect an output to an input in the same chain, the connect button will stay dark, and not respond. This is to ensure you don't accidentally try and connect the wrong ports, and risk a feedback loop, or potentially excessive sound suddenly blaring out of your speakers, or worse, in your headphones.*
 <br />
-Now your input buss is created, you have external inputs into your project. We need to send the input signal somewhere. You can run the input straight to Master, or create a buss, and connect the input to that. For the sake of this example, create a buss, and connect the outputs of the input buss to the inputs of the buss. Then connect the outputs of the buss to the inputs of the Master. Finally, click on the *O* button in the Master, and connect the Master outputs to your jack ports, usually called something like system:playback, or alsa_pcm:playback.
+Now your input buss is created, you have external inputs into your project. We need to send the input signal somewhere. You can run the input straight to Master, or create a buss, and connect the input to that. For the sake of this example, create a buss, and connect the outputs of the input buss to the inputs of the buss. Then connect the outputs of the buss to the inputs of the Master. Finally, click on the **O** button in the Master, and connect the Master outputs to your jack ports, usually called something like system:playback, or alsa_pcm:playback.
 <br />
-You now have an audio signal chain going from Linuxsampler, to the input buss, to the buss, to the master. By default, the input buss is muted, so after making sure you have your input buss miser slider turned down, unmute the input buss. Raise the slider a little.
+You now have an audio signal chain going from Linuxsampler, to the input buss, to the buss, to the master. By default, the input buss is muted, so after making sure you have your input buss mixer slider turned down, unmute the input buss. Raise the slider a little.
 <br />
 We're now ready to test your project setup.
 Go to the Arranger window, and highlight your midi track, and make sure the midi track is record armed.
@@ -132,7 +132,7 @@ Repeat this process for additional midi tracks, and audio inputs, to your requir
 
 Setting up an Audio track is similar to midi, but much simpler. An audio track only needs an audio input, and audio output, to function, once record armed.
 
-Add an Audio track, and select the mixer strip in the resource centre. you'll see the associated audio mixer strip for your track.
+Add an Audio track, and select the mixer strip in the resource centre. You'll see the associated audio mixer strip for your track.
 Press the *I* button and the audio connections manager will open, with the Audio track highlighted in the right hand window. Select which input buss you want in the left hand window, and press connect. The new connection will appear in the bottom window as confirmation you've successfully made the connection.
 <br />
 
