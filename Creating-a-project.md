@@ -9,7 +9,7 @@ We hope you've had a look at our quick start pages, and familiarised yourself wi
 
 [[https://github.com/ccherrett/oom/wiki/images/track-midi.png]]
 
-Midi in OOM2 is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, LinuxSampler.
+Midi in OOM2 is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, [LinuxSampler](http://www.linuxsampler.org/about.html)
 
 An OOM2 midi track needs the following additional component, which is a midi instrument set (*.idf). By default, a midi track in OOM2 opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognise the patches.
 
