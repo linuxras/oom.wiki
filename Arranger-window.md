@@ -1,5 +1,4 @@
-
-
+[Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 **Arranger Window.**
 
 The arranger window is the user's overall picture of his project. Here, he can set global project settings, record music, data, automation, in a canvas that contains all the tracks he has in his project. The OOM2 arranger is linear, and tracks are read and played from left to right. OOM2 differs a little from other sequencers, with the resource centre on the left, which is tabbed, and contains all information about a specified track, our unique designed and built OOM2 Patch Sequencer, with which the user can automate much of the work involved in handling large sample library banks and patches, and the global feature TrackViews, which has also been designed and built by our own team at the OpenOctaveProject.
