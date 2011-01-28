@@ -50,7 +50,7 @@ Once you've created your ports, it's time to create a midi track, and set the in
 <br />
 Once you've opened the advanced section, you'll see a set of midi controls and parameters for your track.
 
-(pic of track info section)
+[[https://github.com/ccherrett/oom/wiki/Patch-Sequencer|float]]
 
 These controls are as follows:
 <br />
