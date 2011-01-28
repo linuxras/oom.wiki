@@ -24,12 +24,17 @@ Starting from the top left of the **Midi connections** window, the functions are
 **GUI** For those instruments like softsynths, which have a user interface.
 <br />
 **I and O** These columns show an icon which represents the capability of the instrument or instrument set to display Ins and/or Outs. Some instruments will only show 1 icon here, and some 2.
+<br />
 **Instrument** This is the column for your instrument set, and you'll see in empty ports the default instrument is GM. By clicking on the down arrow, a list appears of the instrument sets you have on your system, including the default sets within the app, and those you created yourself.
+<br />
 **Device name**
 In this column is the device you create for the port. You can either create a new jack device, or choose from the Alsa devices on your system. OOM2 is capable of managing both.
+<br />
 **In routes Out routes**
 These columns are the ins and outs for the port device you're creating. If you have created a jack device for the port, then you can set aliases in the Ins port. for the out port, press the arrow and a list of jack clients capable of receiving jackmidi will appear, and you choose which one you want. 
+<br />
 **Def in ch, Def out ch** When these are set to none, the port/device will transmit on all channels for the device. You can change this to the channel of your choice.
+<br />
 **State* This describes the state of the port. when you've done it right, it will say OK!
 <br />
 <br />
