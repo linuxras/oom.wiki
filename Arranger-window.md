@@ -36,11 +36,11 @@ At the top left of the window is the menu bar. A standard user tool that accesse
 <br />
 **The Resource Centre section**
 <br />
+[[https://github.com/ccherrett/oom/wiki/images/arranger1B-2.png|float]]
 <br />
 On the left is our OOM2 Resource Centre, and this tabbed dock is your space for track parameters, the Patch Sequencer, and Trackviews. User friendly in layout, and powerful in function, the Resource Centre is a working tool to aid your workflow and promote more efficient use, reducing the admin involved in creating music on a computer, and giving you more time to create that music.
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/arranger1B-2.png]]
 <br />
 <br />
 **The Ruler section**
@@ -55,11 +55,11 @@ Above the main canvas is the ruler window. This is your timeline, and an "always
 <br />
 **The Main Canvas section**
 <br />
+[[https://github.com/ccherrett/oom/wiki/images/arranger1B-4.png|float]]
 <br />
 The Main Canvas is your creative pallette, where you add tracks, and perform the 3 main DAW tasks, input,edit and remove, for your entire project. Whether you are viewing all your tracks, or selected tracks using the TrackView feature, the main canvas is likely to be where you spend most of your time, and with that in mind we've made it as efficient to use as possible.
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/arranger1B-4.png]]
 <br />
 <br />
 **The Transport and Controls section**
