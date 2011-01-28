@@ -83,11 +83,11 @@ On the left is our OOM2 Resource Centre, and this tabbed dock is your space for 
 <br />
 **The Ruler section**
 <br />
+[[https://github.com/ccherrett/oom/wiki/images/arranger1B-6.png|float]]
 <br />
 Above the main canvas is the ruler window. This is your timeline, and an "always on" visual reference of where you are in your project. The ruler contains not only time measured in bars and beats, but a marker strip where you can make note of reference points in your music. The ruler also has 2 indicators, left and right, which function as recording points. These are Punch In Punch Out indicators, so you can set a range using left and right, move your playback cursor (PB for short) to a point before the leftmost marker, and press record. Recording will only take place between the indicators, and will cease once the PB has passed the rightmost indicator. The indicators can be moved to the desired location with the left marker obeying the middle click on a mouse, and the right marker with the right click, when the mouse pointer is hovered over the ruler.
 <br />
 <br />
-(pic of ruler)
 <br />
 <br />
 <br />
