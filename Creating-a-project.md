@@ -102,7 +102,11 @@ Select the **in** button, and choose your input device. Play a little on your ke
 
 Your midi track is ready.
 
+**For any midi or audio track to be heard in OOM2, it must be record-armed.**
 
+
+Let's assume you're using an external synth or sampler, like Linuxsampler. You've set it up correctly and you're going to connect it to OOM2. It's a good idea to start LS or any external sound generator first, before starting OOM2, as a normal procedure.
+Go to the  **Midiports/softsynth** window, and for the track/port you've selected, go to the **outs** button, and press it. You'll see LinuxSampler midi inputs in the list. Pick one to use as the chosen port output.
 
 
 
