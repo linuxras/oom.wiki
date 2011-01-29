@@ -1,5 +1,8 @@
 [Home](https://github.com/ccherrett/oom/wiki)      [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)    [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks) [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 <br />
+In this page, and in order to keep the intent of a quick start guide for our users, this page contains other popup or menu windows outside of the main windows. 
+<br />
+<br />
 **Audio Connections Manager**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/routeconnect.png|float]]
