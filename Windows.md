@@ -17,12 +17,15 @@ The routing manager is your window for audio inputs and outputs. It's organised 
 **Current Routes window** The current routes window shows the connections currently made in OOM2. At any time you can remove a connection you've made, by pressing **remove**.
 
 In the routing manager you may see double entries for some items, these are inputs and outputs facing outwards, that is, they connect to external ports. The internal routing system intelligently determines whether you're using a mono or stereo track, and makes the connections, mono, or stereo, as a single track list item.
-
+<br />
+**Shortcuts Manager**
 [[https://github.com/ccherrett/oom/wiki/images/shortcutswindow.png]]
 
 **Shortcuts Manager** The shortcuts manager displays by category, or all, the shortcut definitions in OOM2. You can change these to your own requirements, by double clicking on the listed item in the right hand window, and then press **Define**. A new popup will appear. Be aware we're going to increase this list regularly as part of redesigning a professional default key set for OOM2.
-
+<br />
+**Shortcut define window**
 [[https://github.com/ccherrett/oom/wiki/images/shortcutpopup.png]]
 
 
 You press the key or Modifier + Key you want, and click **OK**. If you change your mind, press **Cancel**.
+
