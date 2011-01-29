@@ -17,7 +17,7 @@ There is a seperate section on creating a midi instrument set, and we recommend 
 When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Midiports/softsynth**.
 This will open a popup window, and you'll see the main midi port list, and a section for softsynths.
 
-[[https://github.com/ccherrett/oom/wiki/images/routeconnect.png]]
+<br />
 
 
 Starting from the top left of the **Midi connections** window, the functions are:
@@ -144,8 +144,9 @@ To record Midi in OOM2, ensure the track is record armed, then press the Global 
 [[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
 
 Setting up an Audio track is similar to midi, but much simpler. An audio track only needs an audio input, and audio output, to function, once record armed.
-
-
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/routeconnect.png]]
+<br />
 Add an Audio track, and select the mixer strip in the resource centre. You'll see the associated audio mixer strip for your track.
 Press the **I** button and the audio connections manager will open, with the Audio track highlighted in the right hand window. Select which input buss you want in the left hand window, and press connect. Do the same for the **O** button. Press it, open the dialog, and select the output for the track, selecting from the available ports. As before, check you have a signal chain from Input to Master Out.
 <br />
