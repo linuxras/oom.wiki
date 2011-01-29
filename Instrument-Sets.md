@@ -17,6 +17,8 @@ The sections of the IDF manager are as follows:
 <br />
 **Intrument Sets Manager** OOM2 has an fundamental midi structure that relies on a instrument set. There are default instrument sets in OOM2, but the Instrument Sets Manager enables the user to build their own instruments sets, according to requirements. This window is a list of current instrument sets built by the user. In the window pictured, as an example, and as well as the default sets, there are 3 complete orchestral groups of instrument sets, 28, 40, and 128, so the number of sets you can create is, well, unlimited. OOM2 uses the *.idf format for instrument sets, and you can set the default directory to store your sets in the Global Settings menu.
 <br />
+When you create ports in the Midi Port Manager, you'll use one of these instruments as part of the port, and in the track, the groups and patches sets you've built will appear in the track's patch drop down list. Be sure to save your instrument set after building it, and using common sense when naming your set.
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/mie3.png]]
 <br />
 <br />
