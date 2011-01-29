@@ -1,4 +1,4 @@
-[Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+[Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 <br />
 In this page, and in order to keep the intent of a quick start guide for our users, this page contains other popup or menu windows outside of the main windows. 
 <br />
@@ -43,4 +43,4 @@ Press the key or Modifier + Key you want, and click **OK**. If you change your m
 **The Midi Instrument Editor**
 <br />
 
-
+[Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
