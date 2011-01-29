@@ -12,6 +12,17 @@ OOM2 is developed from the base code of MusE (Muse Sequencer) written by the mig
 and maintained and modified to the present day, by the current Muse2 maintainer Robert Jonsson and his team.
 
 We not only willingly credit Werner for his code, but add our deepest respect and admiration as well.
+
+29.01.2011
+
+We've been updating steadily, but we'd like to mention one in particular.
+
+Nedko Arnaudov has supplied a patch to enable Ladish Level 1 in OOM2.
+
+Many Thanks Nedko.
+
+Onwards and Upwards.
+<br />
 <br />
 <br />
 We're still building our manual, but we have some quick start pages you can access now:
