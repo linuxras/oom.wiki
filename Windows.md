@@ -33,7 +33,14 @@ In the routing manager you may see double entries for some items, these are inpu
 **Shortcut define window**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/shortcutpopup.png]]
-
-
+<br />
 Press the key or Modifier + Key you want, and click **OK**. If you change your mind, press **Cancel**.
+<br />
+<br />
+**The Midi Instrument Editor**
+<br /> 
+<br />
+<br />
+**The Midi Instrument Editor**
+<br />
 
