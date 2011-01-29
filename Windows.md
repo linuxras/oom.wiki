@@ -2,7 +2,7 @@
 <br />
 **Audio Connections Manager**
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/routeconnect.png]]
+[[https://github.com/ccherrett/oom/wiki/images/routeconnect.png|float]]
 <br />
 The routing manager is your window for audio inputs and outputs. It's organised as follows:
 **Track List** The track list is a complete list of all your ports, both internal, and external. As you highlight a particular item in the list, the other windows will only show you what you can connect to, or from, and the current connections for that item. In the bottom window, it shows you what's connected already. At any time, you can highlight the connection in the **current routes** window, and press **remove** to disconnect that connection.
@@ -14,4 +14,7 @@ The routing manager is your window for audio inputs and outputs. It's organised 
 **Outputs** The window for outputs is the outputs available to the highlighted item in the track list. You can choose the output you want, press connect, and the new connection will appear in the **current routes** window. At any time you can highlight that connection in the **current routes** window, and press **remove**.
 
 
-**Current Routes window**
+**Current Routes window** The current routes window shows the connections currently made in OOM2. At any time you can remove a connection you've made, by pressing **remove**.
+
+In the routing manager you may see double entries for some items, these are inputs and outputs facing outwards, that is, they connect to external ports. The internal routing system intelligently determines whether you're using a mono or stereo track, and makes the connections, mono, or stereo, as a single track list item.
+
