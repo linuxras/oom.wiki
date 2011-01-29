@@ -33,8 +33,8 @@ We're always keen to promote the importance of LinuxSampler to the OpenOctavePro
 To find out more, go to:
 
 http://www.linuxsampler.org/
-
-
+<br />
+_________________________________
 <br />
 <br />
 Mailing lists are up and running, and you can subscribe by sending a blank email with the relevent email address as follows:
@@ -52,8 +52,8 @@ midi@openoctave.org
 
 development@openoctave.org
 
-
-
+<br />
+_______________________________
 
 <br />
 We're still building our manual, but we have some quick start pages you can access now:
