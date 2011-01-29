@@ -159,6 +159,9 @@ Press the **I** button and the audio connections manager will open, with the Aud
 <br />
 Recording and editing midi and audio will be covered in detail as this manual is developed further.
 <br />
+<br />
+*Work in progress.....*
+<br />
 [Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
 
