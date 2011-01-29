@@ -291,68 +291,10 @@ Stored plugin presets
  
 
 Note that midifile can mean a standard MIDI file, or *.oom, *.oom.bz2, and *.oom.gz files.
-
-
-
-
+<br />
+*work in progress.......*
+<br />
 Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM2 as indicated above.
-
-
-
-
-
-
-
-
-
-_____________________________________________________________________________________________________________________
-
-
-
-**OOM2 windows.**
-
-OOM2, like many midi and audio sequencers, is based on a central Arranger window where the user's work is laid out horizontally across the screen left to right. This is a familiar structure for linear sequencer, and OOM2 is similar in its design.
-
-The following is a list of the windows available to the user, with a brief description of each.
-
-
-
-
-
-
-
-
-**Event List Editor**
-
-The Event List Editor is the text editor's workstation, where midi events and data are listed in a time sequential format, with clear distinctions between type, and the tools to manipulate the data, in a further window, with a complete set of parameter tools for all types of midi data, and events. 
-
-(Pic of Event List Editor)
-
-**Graphic Mastertrack Editor**
-
-The graphical Mastertrack Editor is your window into the tempo and time signature(s) of your project. The GME interface is presented in a controller lane format, and gives the user the opportunity to create variations in Tempo for the project.
-
-(Pic of GME)
-
-**List Mastertrack Editor**
-
-The List Mastertrack Editor is a list format representation of the tempo variations, and time signature(s) for your project. While some users may wish to use the GME, others may feel more comfortable editing midi tempo and TS data in a list format, and the LME is designed for that workflow choice.
-
-(Pic of LME)
-
-**Midiport/softsynth Editor**
-
-The Midiport/softsynth Editor is your window for all your ports in and out, selection of instruments sets per port, and user defined addition of soft synth instances.
-
-(Pic of MSE)
-
-**Transport Bar**
-
-
-The Transport Bar is a compact, and easy to follow window, for your transport controls.
-
-![Transport Bar](https://github.com/ccherrett/oom/wiki/images/transportbar.png)
-
 <br/>
 <br/>
 <br/>
@@ -362,35 +304,6 @@ The Transport Bar is a compact, and easy to follow window, for your transport co
 <br/>
 <br/>
 [Home](https://github.com/ccherrett/oom/wiki)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer) [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
