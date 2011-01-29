@@ -24,6 +24,24 @@ Many Thanks Nedko.
 Onwards and Upwards.
 <br />
 <br />
+Mailing lists are up and running, and you can subscribe by sending a blank email with the relevent email address as follows:
+<br />
+midi-subscribe@openoctave.org
+
+development-subscribe@openoctave.org
+<br />
+<br />
+For posting to these mailing lists, once subscribed, please use:
+
+
+midi@openoctave.org
+
+
+development@openoctave.org
+
+
+
+
 <br />
 We're still building our manual, but we have some quick start pages you can access now:
 
