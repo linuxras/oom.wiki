@@ -21,7 +21,20 @@ Nedko Arnaudov has supplied a patch to enable Ladish Level 1 in OOM2.
 
 Many Thanks Nedko.
 
-Onwards and Upwards.
+for more information about the LADI session handler, pay a visit to:
+<br />
+[Ladish](http://ladish.org/)
+<br />
+_________________________________
+<br />
+We're always keen to promote the importance of LinuxSampler to the OpenOctaveProject pipeline. It's our professional Sampler of choice, and is the powerful engine that drives our substantial sample libs effortlessly.
+
+
+To find out more, go to:
+
+http://www.linuxsampler.org/
+
+
 <br />
 <br />
 Mailing lists are up and running, and you can subscribe by sending a blank email with the relevent email address as follows:
