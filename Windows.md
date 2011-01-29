@@ -5,6 +5,7 @@
 [[https://github.com/ccherrett/oom/wiki/images/routeconnect.png|float]]
 <br />
 The routing manager is your window for audio inputs and outputs. It's organised as follows:
+<br />
 **Track List** The track list is a complete list of all your ports, both internal, and external. As you highlight a particular item in the list, the other windows will only show you what you can connect to, or from, and the current connections for that item. In the bottom window, it shows you what's connected already. At any time, you can highlight the connection in the **current routes** window, and press **remove** to disconnect that connection.
 
 
@@ -24,10 +25,9 @@ In the routing manager you may see double entries for some items, these are inpu
 **Shortcuts Manager** The shortcuts manager displays by category, or all, the shortcut definitions in OOM2. You can change these to your own requirements, by double clicking on the listed item in the right hand window, and then press **Define**. A new popup will appear. Be aware we're going to increase this list regularly as part of redesigning a professional default key set for OOM2.
 <br />
 **Shortcut define window**
-
-
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/shortcutpopup.png]]
 
 
-You press the key or Modifier + Key you want, and click **OK**. If you change your mind, press **Cancel**.
+Press the key or Modifier + Key you want, and click **OK**. If you change your mind, press **Cancel**.
 
