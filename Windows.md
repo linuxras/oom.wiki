@@ -24,6 +24,8 @@ In the routing manager you may see double entries for some items, these are inpu
 **Shortcuts Manager** The shortcuts manager displays by category, or all, the shortcut definitions in OOM2. You can change these to your own requirements, by double clicking on the listed item in the right hand window, and then press **Define**. A new popup will appear. Be aware we're going to increase this list regularly as part of redesigning a professional default key set for OOM2.
 <br />
 **Shortcut define window**
+
+
 [[https://github.com/ccherrett/oom/wiki/images/shortcutpopup.png]]
 
 
