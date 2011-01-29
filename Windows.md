@@ -40,7 +40,7 @@ Press the key or Modifier + Key you want, and click **OK**. If you change your m
 **The Midi Instrument Editor**
 <br /> 
 <br />
-<br />
 **The Midi Instrument Editor**
 <br />
+
 
