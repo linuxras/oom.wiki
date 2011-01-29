@@ -18,6 +18,6 @@ The sections of the IDF manager are as follows:
 [[https://github.com/ccherrett/oom/wiki/images/mie4.png]]
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/mie4.png]]
+[[https://github.com/ccherrett/oom/wiki/images/mie5.png]]
 <br />
 <br />
