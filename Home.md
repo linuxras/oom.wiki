@@ -27,12 +27,12 @@ for more information about the LADI session handler, pay a visit to:
 <br />
 _________________________________
 <br />
-We're always keen to promote the importance of LinuxSampler to the OpenOctaveProject pipeline. It's our professional Sampler of choice, and is the powerful engine that drives our substantial sample libs effortlessly.
+We're always keen to promote the importance of LinuxSampler to the OpenOctaveProject pipeline. It's our professional sampler of choice, and is the powerful engine that drives our substantial sample libs effortlessly.
 
 
 To find out more, go to:
 
-http://www.linuxsampler.org/
+[LinuxSampler](http://www.linuxsampler.org/)
 <br />
 _________________________________
 <br />
