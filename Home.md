@@ -13,6 +13,7 @@ and maintained and modified to the present day, by the current Muse2 maintainer 
 
 We not only willingly credit Werner for his code, but add our deepest respect and admiration as well.
 <br />
+**NOTE: At the moment we are tracking down a rather nasty race condition, and a very loud sound in the presend function. Please don't switch from stereo to mono while the presend button is activated. Turn the presend off, make the switch, then re-activate the pre-send. It's still not working properly even then, but we're working to fix this as soon as possible. For now, it would make more sense not to use it. We'll let you know as soon as we have it working.**  
 <br />
 We're still building our manual, but we have some quick start pages you can access now:
 
