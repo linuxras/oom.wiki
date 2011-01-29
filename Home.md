@@ -32,4 +32,7 @@ We're still building our manual, but we have some quick start pages you can acce
 
 [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
+[Windows](https://github.com/ccherrett/oom/wiki/Windows)
+
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+
