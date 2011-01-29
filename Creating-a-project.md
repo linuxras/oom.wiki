@@ -150,7 +150,7 @@ Setting up an Audio track is similar to midi, but much simpler. An audio track o
 [[https://github.com/ccherrett/oom/wiki/images/routeconnect.png]]
 <br />
 Add an Audio track, and select the mixer strip in the resource centre. You'll see the associated audio mixer strip for your track.
-Press the **I** button and the audio connections manager will open, with the Audio track highlighted in the track list on the left. Select the input buss you want for the highlighted track in the left hand window, and press connect. Do the same for the **O** button. Press it, open the dialog, and select the output for the track, selecting from the available ports. As before, check you have a signal chain from Input to Master Out.
+Press the **I** button and the **audio connections manager** will open, with the Audio track highlighted in the track list on the left. Select the input buss you want for the highlighted track in the left hand window, and press connect. Do the same for the **O** button. Press it, open the dialog, and select the output for the track, selecting from the available ports. As before, check you have a signal chain from Input to Master Out.
 <br />
 Our custom designed Audio Connections window seeks to remove as much as possible of the work involved in handling large track lists.
 Your current connections are listed in the bottom window.
