@@ -76,5 +76,7 @@ We're still building our manual, but we have some quick start pages you can acce
 
 [Windows](https://github.com/ccherrett/oom/wiki/Windows)
 
+[Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 

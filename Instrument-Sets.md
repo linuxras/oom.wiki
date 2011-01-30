@@ -1,3 +1,4 @@
+[Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)  [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
 
 **Instrument Sets**
@@ -157,9 +158,16 @@ We've now added more patches to our group, with each new patch getting the next 
 When you've added groups and patches to suit your needs for that instrument set, click on the **Controller tab** and it opens into the controller parameters for your set. The CC definitions you set here will appear in a quick list drop down menu in the PianoRoll Editor, when you create a controller lane for added events, so choose the types you will use most often. *Volume and Velocity controller lanes appear by default in the PR*.
 <br />
 <br />
+*Make sure you save your instrument set.** *You will be prompted to do this.*
+<br />
+You can now build more instrument sets to your requirements. In the **Midi Ports Manager**, in the menu **Global Settings**, you'll now find your instrument sets available to you to associate with a chosen port.
+<br />
+By default, Instrument Sets are stored in ~/.config/OOMidi/Instruments. It's recommended you keep this as it is, but you can change it if required, in the Global Settings menu, under the MIDI tab.
+<br />
+*Work in progress...*
 <br />
 
-
+[Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)  [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
 
 
