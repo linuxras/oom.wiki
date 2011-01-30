@@ -1,8 +1,7 @@
 [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)  [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-
-
+<br />
 **Instrument Sets**
 
 OOM2 has a powerful feature called instruments sets. This is a complete file you save for each instrument you choose to build, and although there are some default instrument set (IDF) files that come with OOM2 for many instrument brands, we'll concern ourselves here with building our own.

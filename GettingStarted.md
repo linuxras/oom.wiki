@@ -2,8 +2,7 @@
 
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-
-
+<br />
 This quickstart manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
 
 

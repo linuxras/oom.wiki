@@ -2,9 +2,7 @@
 
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-
-
-
+<br />
 **The TrackView Manager**
 
 
