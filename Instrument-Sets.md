@@ -106,6 +106,13 @@ In our patch window, we see a list window, and a set of options on the right. In
 Here we've added a group, by clicking the **New Group** button and called it **legato**. You can add as many groups as you want, to suit your particular needs. We now have an empty "container" ready to fill.
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/mie9.png|float]]
 Now we start populating our group with patches. Here we've added a new patch, using the **Add patch**button, and called it **1stviolins Up bow**. Note that the patch has the parameters High Bank (MSB), Low Bank (LSB), and Program. Each is set to 1, as want the patch to be the first patch of the first bank, or the first bank. When we add another patch, the banks will remain the same and the patch number will increase sequentially, and so on.
 <br />
