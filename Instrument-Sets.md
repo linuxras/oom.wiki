@@ -86,7 +86,9 @@ To create an instrument set, select New, then add a name of your choice. We've c
 <br />
 <br />
 <br />
-
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/mie7.png]]
 <br />
 In our patch window, we see a list window, and a set of options on the right.
