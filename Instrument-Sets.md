@@ -117,6 +117,11 @@ Here we've added a group, by clicking the **New Group** button and called it **l
 Now we start populating our group with patches. Here we've added a new patch, using the **Add patch** button, and called it **1stviolins Up bow**. Note that the patch has the parameters High Bank (MSB), Low Bank (LSB), and Program. Each is set to 1, as want the patch to be the first patch of the first bank, of the first bank. When we add another patch, the banks will remain the same and the patch number will increase sequentially, and so on.
 <br />
 <br />
+[[https://github.com/ccherrett/oom/wiki/images/mie10.png|float]] We've now added more patches to our group, with each new patch getting the next patch number in turn. It's common sense when adding groups and patches to make the names concise, but clear. If you create a project that has many bank and program changes, you'll soon recognise the value.
+<br />
+<br />
+<br />
+<br />
 
 
 
