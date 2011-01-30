@@ -50,7 +50,7 @@ The right hand panel of the Instrument set window has 3 tabs, Patch, Controller 
 [[https://github.com/ccherrett/oom/wiki/images/mie3.png]]
 <br />
 <br />
-**The Sysex Panel
+**The Sysex Panel**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie5.png]]
 <br />
