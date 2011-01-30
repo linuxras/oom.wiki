@@ -132,6 +132,10 @@ Now we start populating our group with patches. Here we've added a new patch, us
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/mie11.png|float]] When you've added groups and patches to suit your needs for that instrument set, click on the **Controller tab** and it opens into the controller parameters for your set. The CC definitions you set here will appear in a quick list drop down menu in the PianoRoll Editor, when you create a controller lane for added events, so choose the types you will use most often. *Volume and Velocity controller lanes appear by default in the PR*.
 <br />
 <br />
