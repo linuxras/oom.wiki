@@ -1,4 +1,7 @@
-[Home](https://github.com/ccherrett/oom/wiki)    [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)   [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)  [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[Home](https://github.com/ccherrett/oom/wiki)    [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)   [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)  [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  
+
+
+[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
 
 **OOM2 Tracks**
@@ -479,7 +482,10 @@ In addition to the default automation parameters in an Synth track, Volume and P
 <br />
 <br />
 <br />
-[Home](https://github.com/ccherrett/oom/wiki)    [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)   [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)  [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[Home](https://github.com/ccherrett/oom/wiki)    [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)   [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)  [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   
+
+
+[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
 
 
