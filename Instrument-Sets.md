@@ -19,11 +19,38 @@ The sections of the IDF manager are as follows:
 <br />
 When you create ports in the Midi Port Manager, you'll use one of these instruments as part of the port, and in the track, the groups and patches sets you've built will appear in the track's patch drop down list. Be sure to save your instrument set after building it, and using common sense when naming your set.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/mie3.png]]
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+The right hand panel of the Instrument set window has 3 tabs, Patch, Controller and sysex:
+<br />
+<br />
+**The Patches Panel**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie4.png]]
 <br />
+<br />
+**The Controller Panel**
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/mie3.png]]
+<br />
+<br />
+**The Sysex Panel
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie5.png]]
 <br />
