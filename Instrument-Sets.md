@@ -147,13 +147,6 @@ We've now added more patches to our group, with each new patch getting the next 
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 [[https://github.com/ccherrett/oom/wiki/images/mie11.png|float]] 
 <br />
 <br />
