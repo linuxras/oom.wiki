@@ -44,7 +44,9 @@ Press the key or Modifier + Key you want, and click **OK**. If you change your m
 <br />
 <br />
 The Midi Routing Manager is your ports configuration component. It's here you set the parameters for midi ports, and they are as follows, from the left:
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/midiport2.png]]
+<br />
 **Port Number** This is the number of your port. OOM2 currently has an arbitrary limit of 200 midi ports, but we are planning to remove this limit in the near future.
 
 
