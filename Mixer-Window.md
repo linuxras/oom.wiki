@@ -74,9 +74,7 @@ The Wave track associated mixer strip has the following functions, reading from 
 The two buttons under the EffectsRack are:
 
 **mono/stereo** (left button) This button changes your wave track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
-
-**P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do*
-
+<br />
 **Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Wave Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Wave track, with the Wave track main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
 
 **Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
@@ -137,7 +135,6 @@ The two buttons under the EffectsRack are:
 
 **mono/stereo** (left button) This button changes your Input track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
 
-**P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do*
 
 **Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Input Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Input mixer strip, with the Input buss main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
 
@@ -195,7 +192,6 @@ The two buttons under the EffectsRack are:
 
 **mono/stereo** (left button) This button changes your Output track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
 
-**P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do.*
 
 
 **Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
@@ -251,7 +247,6 @@ The two buttons under the EffectsRack are:
 
 **mono/stereo** (left button) This button changes your Aux track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
 
-**P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do.*
 
 
 **Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
@@ -301,7 +296,6 @@ The two buttons under the EffectsRack are:
 
 **mono/stereo** (left button) This button changes your Synth track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo) *Note that some synths are mono by design, and only one strip will appear.*
 
-**P** (right button) This is the pre and post fader button. *Note, we are aware of an issue with this function, and it's on our list of things to do*
 
 **Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Synth Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Synth mixer strip, with the Synth buss main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
 
