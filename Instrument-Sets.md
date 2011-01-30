@@ -55,3 +55,76 @@ The right hand panel of the Instrument set window has 3 tabs, Patch, Controller 
 [[https://github.com/ccherrett/oom/wiki/images/mie5.png]]
 <br />
 <br />
+**Create an instrument**
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/mie6.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+To create an instrument set, select New, then add a name of your choice. We've called our instrument **test1**. It's now added to our instrument set list.
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
+[[https://github.com/ccherrett/oom/wiki/images/mie7.png]]
+<br />
+In our patch window, we see a list window, and a set of options on the right.
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
