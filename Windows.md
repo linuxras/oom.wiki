@@ -8,7 +8,7 @@ In this page, and in order to keep the intent of a quick start guide for our use
 <br />
 **Audio Connections Manager**
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/routeconnect.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/connectionmanager1.png|float]]
 <br />
 The routing manager is your window for audio inputs and outputs. It's organised as follows:
 <br />
