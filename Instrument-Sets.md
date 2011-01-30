@@ -8,7 +8,7 @@ To start the process, we go to the Midi menu, and select the **Edit Instrument**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie1.png]]
 <br />
-The sections of the IDF manager are as follows:
+The sections of the Instrument Set manager are as follows:
 <br />
 **Instrument Sets Manager**
 
@@ -104,7 +104,6 @@ In our patch window, we see a list window, and a set of options on the right. In
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie8.png|float]]
-<br />
 <br />
 Here we've added a group, by clicking the **New Group** button and called it **legato**. You can add as many groups as you want, to suit your particular needs. We now have an empty "container" ready to fill.
 <br />
