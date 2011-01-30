@@ -99,10 +99,13 @@ To create an instrument set, select New, then add a name of your choice. We've c
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie7.png]]
 <br />
+<br />
 In our patch window, we see a list window, and a set of options on the right. In OOM2 you can organise your patches into what's called groups, for easier management, regardless of bank and patch numbers. The group is more or less just a container to fill.
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie8.png|float]]
+<br />
+<br />
 Here we've added a group, by clicking the **New Group** button and called it **legato**. You can add as many groups as you want, to suit your particular needs. We now have an empty "container" ready to fill.
 <br />
 <br />
@@ -114,6 +117,11 @@ Here we've added a group, by clicking the **New Group** button and called it **l
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie9.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
 Now we start populating our group with patches. Here we've added a new patch, using the **Add patch** button, and called it **1stviolins Up bow**. Note that the patch has the parameters High Bank (MSB), Low Bank (LSB), and Program. Each is set to 1, as want the patch to be the first patch of the first bank, of the first bank. When we add another patch, the banks will remain the same and the patch number will increase sequentially, and so on.
 <br />
 <br />
@@ -122,7 +130,14 @@ Now we start populating our group with patches. Here we've added a new patch, us
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/mie10.png|float]] We've now added more patches to our group, with each new patch getting the next patch number in turn. It's common sense when adding groups and patches to make the names concise and compact. If you create a project that has many bank and program changes, you'll soon recognise the value.
+[[https://github.com/ccherrett/oom/wiki/images/mie10.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+We've now added more patches to our group, with each new patch getting the next patch number in turn. It's common sense when adding groups and patches to make the names concise and compact. If you create a project that has many bank and program changes, you'll soon recognise the value.
 <br />
 <br />
 <br />
@@ -136,10 +151,21 @@ Now we start populating our group with patches. Here we've added a new patch, us
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/mie11.png|float]] When you've added groups and patches to suit your needs for that instrument set, click on the **Controller tab** and it opens into the controller parameters for your set. The CC definitions you set here will appear in a quick list drop down menu in the PianoRoll Editor, when you create a controller lane for added events, so choose the types you will use most often. *Volume and Velocity controller lanes appear by default in the PR*.
 <br />
 <br />
-
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/mie11.png|float]] 
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+When you've added groups and patches to suit your needs for that instrument set, click on the **Controller tab** and it opens into the controller parameters for your set. The CC definitions you set here will appear in a quick list drop down menu in the PianoRoll Editor, when you create a controller lane for added events, so choose the types you will use most often. *Volume and Velocity controller lanes appear by default in the PR*.
+<br />
+<br />
+<br />
 
 
 
