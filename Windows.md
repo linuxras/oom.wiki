@@ -43,6 +43,26 @@ Press the key or Modifier + Key you want, and click **OK**. If you change your m
 [[https://github.com/ccherrett/oom/wiki/images/midiport1.png]]
 <br />
 <br />
+The Midi Routing Manager is your ports configuration component. It's here you set the parameters for midi ports, and they are as follows, from the left:
+[[https://github.com/ccherrett/oom/wiki/images/midiport2.png]]
+**Port Number** This is the number of your port. OOM2 currently has an arbitrary limit of 200 midi ports, but we are planning to remove this limit in the near future.
+
+
+**GUI** Some midi devices or synths have a GUI function, it here that you will see a highlighted button to signify if this is the case.
+
+
+**I** This is an indicator the device is capable of receiving midi data. (In)
+
+**O** This is an indicator the device is capable of transmitting midi data (Out)
+
+**Instr** It's here that you nominate which of your instruments sets you want to use.
+
+**D-name** This is the type of device you want to use. OOM2 can handle both JACK and ALSA midi. If you're using ALSA, the devices you can access that are connected or available on your computer will be listed by name. If you create a new JACK device, it will be created and you can name it as you want. It's this name that will appear in your track list as a port name.
+
+
+**In** The midi In port, if capable of accepting midi data in, will give you a list of ports that can be used as a supply of midi data.
+
+**Out** The midi outs for the port, if capable of sending midi data out, will give you a list of ports that can be used as the receiver of midi data.
 <br />
 <br />
 [Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
