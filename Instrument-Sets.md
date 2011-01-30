@@ -102,7 +102,7 @@ To create an instrument set, select New, then add a name of your choice. We've c
 In our patch window, we see a list window, and a set of options on the right. In OOM2 you can organise your patches into what's called groups, for easier management, regardless of bank and patch numbers. The group is more or less just a container to fill.
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/mie8|float.png]]
+[[https://github.com/ccherrett/oom/wiki/images/mie8.png|float]]
 Here we've added a group and called it **legato**. You can add as many groups as you want, to suit your particular needs.
 <br />
 <br />
