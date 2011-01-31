@@ -96,6 +96,16 @@ Handling lots of tracks? Maybe 40? Or 400? OOM2 has a unique feature to help you
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 _______________________________
 <br />
 We're still building our manual, but we have some quick start pages you can access now:
