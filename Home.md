@@ -71,7 +71,9 @@ _______________________________
 <br />
 Handling lots of tracks? Maybe 40? Or 400? OOM2 has a unique feature to help you manage large track counts, and target tracks or groups of track for quick editing, called **TrackViews**. you can use the built-in non-configurable Views, or customize your own, with our TrackView Manager. Create any groups of tracks you want, or use our working view that only shows the tracks you have parts in. Now you can create 1 template with everything you want and have, and with custom views, only see what you want to see, with 1 click. You'll find it in the Resource Centre on the left of your window, and you can find out more about it on the wiki page [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
 
-**TrackViews** is built and developed by the OpenOctaveProject team, for you, the user.
+
+
+**TrackViews** is built and developed by Andrew Williams, of the OpenOctaveProject team, for you, the user.
 
 Enjoy!
 <br />
