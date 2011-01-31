@@ -42,10 +42,10 @@ In this column is the device you create for the port. You can either create a ne
 These columns are the ins and outs for the port device you're creating. If you have created a jack device for the port, then you can set aliases in the Ins port. for the out port, press the arrow and a list of jack clients capable of receiving jackmidi will appear, and you choose which one you want. 
 
 
-**Def in ch, Def out ch** When these are set to none, the port/device will transmit on all channels for the device. You can change this to the channel of your choice.
+**in ch, out ch** *partially out of view*  When these are set to none, the port/device will transmit on all channels for the device. You can change this to the channel of your choice.
 
 
-**State** This describes the state of the port. when you've done it right, it will say OK!
+**State** *out of view* This describes the state of the port. when you've done it right, it will say OK!
 
 
 It's a good idea to sort out all your midi porting first, as these port/devices will appear in a list to select from when creating midi tracks. Whatever you initially set in the track for the port, and channel number, these can be changed at anytime in the advanced section of the Patch Sequencer tab. 
