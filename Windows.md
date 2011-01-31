@@ -67,7 +67,9 @@ The Midi Routing Manager is your ports configuration component. It's here you se
 
 **In** The midi In port, if capable of accepting midi data in, will give you a list of ports that can be used as a supply of midi data.
 
-**Out** The midi outs for the port, if capable of sending midi data out, will give you a list of ports that can be used as the receiver of midi data.
+**Out** * out of view * The midi outs for the port, if capable of sending midi data out, will give you a list of ports that can be used as the receiver of midi data.
+
+**State** *out of view* This describes the state of the port. when you've done it right, it will say OK!
 <br />
 <br />
 [Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   
