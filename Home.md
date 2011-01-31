@@ -75,6 +75,8 @@ Handling lots of tracks? Maybe 40? Or 400? OOM2 has a unique feature to help you
 
 **TrackViews** is built and developed by Andrew Williams, of the OpenOctaveProject team, for you, the user.
 
+Thanks Andrew.
+
 Enjoy!
 <br />
 <br />
