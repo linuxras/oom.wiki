@@ -58,9 +58,11 @@ Once you've created your ports, it's time to create a midi track, and set the in
 <br />
 Once you've opened the advanced section, you'll see a set of midi controls and parameters for your track.
 
-[[https://github.com/ccherrett/oom/wiki/images/trackinfo.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/trackinfo1.png|float]]
 
 These controls are as follows:
+
+**Snap and Quantize panel** This is the values for snap and quantize you set for your grid size. It also determines the jump size the playback cursor takes, when you move it forwards and backwards with shortcut keys.
 
 
 **ports** This drop down list is your output ports. 
