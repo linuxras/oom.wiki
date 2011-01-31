@@ -57,7 +57,7 @@ _______________________________
 <br />
 *Quick Feature Profile* 
 
-**TrackView**
+**TrackViews**
 
 
 [[https://github.com/ccherrett/oom/wiki/images/trackviews2.png|float]]
