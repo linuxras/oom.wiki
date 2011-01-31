@@ -55,60 +55,7 @@ development@openoctave.org
 <br />
 _______________________________
 
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-
-_______________________________
-<br />
+<br /><br />
 We're still building our manual, but we have some quick start pages you can access now:
 
 [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)
