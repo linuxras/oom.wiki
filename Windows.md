@@ -40,10 +40,10 @@ In the routing manager you may see double entries for some items, these are inpu
 Press the key or Modifier + Key you want, and click **OK**. If you change your mind, press **Cancel**.
 <br />
 <br />
-**The Midi Instrument Editor**
+**The Midi Ports Manager**
 <br /> 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/midiport1.png]]
+[[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
 <br />
 <br />
 The Midi Routing Manager is your ports configuration component. It's here you set the parameters for midi ports, and they are as follows, from the left:
