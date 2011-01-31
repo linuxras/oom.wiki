@@ -67,7 +67,14 @@ The Midi Routing Manager is your ports configuration component. It's here you se
 
 **In** The midi In port, if capable of accepting midi data in, will give you a list of ports that can be used as a supply of midi data.
 
-**Out** *out of view* The midi outs for the port, if capable of sending midi data out, will give you a list of ports that can be used as the receiver of midi data.
+**Out** The midi outs for the port, if capable of sending midi data out, will give you a list of ports that can be used as the receiver of midi data. Once you select an output to connect to, the name will appear. You can only select 1 output name per port.
+
+
+**In Ch** *out of view* You can define here which midi channel you want the port to receive. *None* signifies the port will receive on all 16 channels, and is the default.
+
+
+**Out Ch** *out of view* You can define here which midi channel you want the port to send. *None* signifies the port will send on all 16 channels, and is the default.
+
 
 **State** *out of view* This describes the state of the port. when you've done it right, it will say OK!
 <br />
