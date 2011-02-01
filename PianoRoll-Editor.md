@@ -206,9 +206,9 @@ This action is also useful when you want to record some midi notes live, but ste
 
 **DOWN arrow** Increase velocity for selection.
 
-**\** Insert program change.
+** \ ** Insert program change.
 
-**CTRL + \** Delete program change.
+** CTRL + \ ** Delete program change.
 
 
 
