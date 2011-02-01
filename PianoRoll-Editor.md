@@ -204,7 +204,7 @@ This action is also useful when you want to record some midi notes live, but ste
 
 **UP arrow** Increase velocity for selection.
 
-**DOWN arrow** Increase velocity for selection.
+**DOWN arrow** Decrease velocity for selection.
 
 ** \ ** Insert program change.
 
