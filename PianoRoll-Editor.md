@@ -138,6 +138,80 @@ This action is also useful when you want to record some midi notes live, but ste
 
 **RIGHT** Select nearest part/event to the right. This is a quick navigation action, and the natural partner of **LEFT**, to make notes active in turn going forwards, or right.
 
+**SHIFT + LEFT arrow** Add nearest part/event on the left to selection. This action adds the next note to the left to the currently active note.
+
+**SHIFT + RIGHT arrow** Add nearest part/event on the right to selection. This action adds the next note to the right to the currently active note.
+
+**CTRL + UP arrow** Increase pitch. This action moves the currently active note up by 1 semitone in pitch at a time.
+
+**CTRL + DOWN arrow** Decrease pitch. This action moves the currently active note down by 1 semitone in pitch at a time.
+
+**CTRL + RIGHT arrow** Increase event position. This action moves the active note to the right by the currently selected grid designation.
+
+**CTRL + LEFT arrow** Decrease event position. This action moves the active note to the left by the currently selected grid designation.
+
+**ALT + P** Set locators to selection. This action move the indicators to either side of the active note, or set of active notes.
+
+**INSERT (ins)** Insert at location. This action insert an event at the current position of the PB.
+
+**CTRL + SHIFT + RIGHT** Increase length. This action increases the length of the note by the currently selected grid value.
+
+**CTRL + SHIFT + LEFT** Decrease length. This action decreases the length of the note by the currently selected grid value.
+
+**CTRL + PgUp** Zoom in. 
+
+**CTRL + PgUp** Zoom out.
+
+**CTRL + J** Go to current position.
+
+**H** Scroll left. This action scrolls the view left.
+
+**L** Scroll right. This action scrolls the view right.
+
+**ALT + L** Set fixed length on midi notes. This action sets a pre-determined length on selected midi notes.
+
+**SHIFT + E** Over Quantize.
+
+**SHIFT + R** Note on quantize.
+
+**SHIFT + T** Note on/off quantize.
+
+**CTRL + ALT + Q** Configure quantize.
+
+**0** Set quantize/snap to Off.
+
+**1** Set quantize/snap to 1/1
+
+**2** Set quantize/snap to 1/2
+
+**3** Set quantize/snap to 1/4
+
+**4** Set quantize/snap to 1/8
+
+**5** Set quantize/snap to 1/16
+
+**6** Set quantize/snap to 1/32
+
+**7** Set quantize/snap to 1/64
+
+**T** Toggle triplet quantization.
+
+**.** Toggle punctuation quantization.
+
+**,** Toggle punctuation quantization. (2)
+
+**CTRL + F8** Toggle step input.
+
+**UP arrow** Increase velocity for selection.
+
+**DOWN arrow** Increase velocity for selection.
+
+**\** Insert program change.
+
+**CTRL + \** Delete program change.
+
+
+
 *Work in progress....*
 <br />
 <br />
