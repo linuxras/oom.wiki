@@ -109,6 +109,37 @@ The controller lanes are your window to expression. In the controller lanes, wit
 
 The transport section contains all the essentials for managing transport state, the midi panic button, and values for the part, or active note you're working with.
 <br />
+**Workflow**
+
+We're designing the PR with one aim in mind. To carry out the 3 DAW essentials, input,edit, and remove, with as few actions as possible. It's a common standard that a robust shortcut set aids the workflow more than any other means of doing so. Long time users of DAWs will know that there are long term potential health issues with using a mouse for every single task, and that using the mouse for large scale work is much slower.
+
+In the OOM2 PR, nearly every action can be carried out with a qwerty, at speed.
+Here's a list of the default shortcuts, and their explained action, currently available in the PR. We plan to add more  and further tune and refine these in the near future.
+
+
+**CTRL + SPACE** Move PB (playback cursor) to active note. *This action is designed to keep you moving forward, by having the PB in close proximity to the phrase you're working on. A typical use case is: You've recorded a phrase of notes live, that is you've played them in, recording them while playback is running. The PB has stopped a little way past the phrase. You open the PR with **CTRL + E**, and you have the notes in front of you, with the PB out of view. Tap the **RIGHT or LEFT arrrow keys**, and one note will turn yellow. This is your active note. Now hit the **CTRL + SPACE** shortcut, and the PB will appear next to the active note.
+This action is also useful when you want to record some midi notes live, but step input a few more in the same phrase. Open the PR, and press **CTRL + F8** to toggle on step input, and you can start entering notes with your midi keyboard.
+
+**CTRL + A** Select all. This is the standard select all function for most operating systems.
+
+**CTRL + SHIFT + A** Select none. The natural partner of **CTRL + A**
+
+**CTRL + I** Invert Selection. This action will reverse a group of notes in order.
+
+**ALT + Y** Select events/parts inside locators. This action will highlight all notes inside the locators. You can perform group edit functions on these notes, like raising or lowering velocities with the **UP arrow** and **Down arrow** keys.
+
+**ALT + U** Select events/parts outside locators. This action will highlight all notes outside locators. Useful for editing groups of notes, but leaving those inside the locators untouched.
+
+**ALT + LEFT arrow** Select previous part. OOM2's PR can open multiple parts in one window. This action enables you to cycle backwards, highlighting each part in turn, for editing.
+
+**ALT + RIGHT arrow** Select  next part. This action is the natural partner of **ALT + LEFT arrow** and enables you to cycle forwards, highlighting each part in turn.
+
+**LEFT** Select nearest part/event to the left. This is a quick navigation action to make notes active in turn going backwards, or left on your screen.
+
+**RIGHT Select nearest part/event to the right. This is a quick navigation action, and the natural partner of **LEFT**, to make notes active in turn going forwards, or right.
+
+*Work in progress....*
+<br />
 <br />
 [Home](https://github.com/ccherrett/oom/wiki)  [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted)   [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)   [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)      [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   
 
