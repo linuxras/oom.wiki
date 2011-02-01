@@ -109,7 +109,7 @@ The controller lanes are your window to expression. In the controller lanes, wit
 
 The transport section contains all the essentials for managing transport state, the midi panic button, and values for the part, or active note you're working with.
 <br />
-**Workflow**
+**Workflow Shortcuts**
 
 We're designing the PR with one aim in mind. To carry out the 3 DAW essentials, input,edit, and remove, with as few actions as possible. It's a common standard that a robust shortcut set aids the workflow more than any other means of doing so. Long time users of DAWs will know that there are long term potential health issues with using a mouse for every single task, and that using the mouse for large scale work is much slower.
 
