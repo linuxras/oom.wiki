@@ -136,7 +136,7 @@ This action is also useful when you want to record some midi notes live, but ste
 
 **LEFT** Select nearest part/event to the left. This is a quick navigation action to make notes active in turn going backwards, or left on your screen.
 
-**RIGHT Select nearest part/event to the right. This is a quick navigation action, and the natural partner of **LEFT**, to make notes active in turn going forwards, or right.
+**RIGHT** Select nearest part/event to the right. This is a quick navigation action, and the natural partner of **LEFT**, to make notes active in turn going forwards, or right.
 
 *Work in progress....*
 <br />
