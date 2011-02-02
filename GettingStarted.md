@@ -1,4 +1,4 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows) 
+[Home](https://github.com/ccherrett/oom/wiki)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
 
 
 
@@ -306,7 +306,7 @@ Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 
 <br/>
 <br/>
 <br/>
-[Home](https://github.com/ccherrett/oom/wiki)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer) 
+[Home](https://github.com/ccherrett/oom/wiki)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 

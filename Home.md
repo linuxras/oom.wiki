@@ -150,5 +150,7 @@ We're still building our manual, but we have some quick start pages you can acce
 
 [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
 
+[Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
+
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
