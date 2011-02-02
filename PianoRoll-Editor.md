@@ -206,7 +206,7 @@ This action is also useful when you want to record some midi notes live, but ste
 
 **DOWN arrow** Decrease velocity for selection.This action enables you to decrease the velocity of the active note, or active notes, in real time
 
-** \ ** Insert program change. This action enables you to insert a program change at the PB cursor. Simply position the PB cursor at the required point in the ruler, and press **\**, and the PC will appear as a small green flag in the uppermost bar of the ruler.
+** \ ** Insert program change. This action enables you to insert a program change at the PB cursor. Simply position the PB cursor at the required point in the ruler, and press ** \ ** , and the PC will appear as a small green flag in the uppermost bar of the ruler.
 
 ** CTRL + \ ** Delete program change. This action is the natural partner of **\**, and will delete a PC at the PB cursor position.
 
