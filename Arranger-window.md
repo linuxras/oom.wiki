@@ -145,6 +145,10 @@ The Main Canvas is your creative pallette, where you add tracks, and perform the
 At the bottom of the Arranger window we've put those controls and icons that we consider the user will want to have in view all the time, but not occupying valuable screen space elsewhere. From the left is the spinbox containing the current pointer position in the timeline. Next is an experimental feature we've add called the Program Change loader (PC). This is designed to allow you to load all the program changes for your project, before you hit playback. Then we have the grid dropdown button in which the user can set the grid size for the main window, and regulate the increments at which the PB cursor can move across the main canvas, left and right. Further across towards the right is firstly the tools icons, which the user can click to activate a particular tool he wishes to use, and the all important transport icons, and midi panic button. All the transport functions are hotkeyed, so the user can quickly manage transport, and there is an additional dedicated Transport bar, if the user wants a more detailed transport management choice.
 <br />
 <br />
+*Work in progress.....*
+<br />
+<br />
+
 
 [Home](https://github.com/ccherrett/oom/wiki)  [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)   [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer) [Windows](https://github.com/ccherrett/oom/wiki/Windows)   [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   
 
