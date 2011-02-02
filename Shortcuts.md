@@ -29,8 +29,65 @@ Here's a list of the default shortcuts, and their explained action, currently av
 
 **SHIFT + DOWN** Add nearest part on track below. This action adds and highlights the part on the track below.
 
+**CTRL + A** Select all.
 
+**SHIFT + CTRL + A** Select none.
+
+**CTRL + I** Invert selection.
+
+**ALT + Y** Select parts/events inside locators. 
+
+**ALT + U** Select parts/events outside locators.
+
+**LEFT arrow** Select previous part.
+
+**RIGHT arrow** Select next part.
+
+**ALT + P** Set locators to selection. This moves the locators to either side of a highlighted part or parts.
+
+
+**A** Pointer. This tool shortcut changes the mouse cursor to a pointer.
+
+**D** Pencil. This tool shortcut changes the mouse cursor to a pencil.
+
+**B** Eraser. This tool shortcut changes the mouse cursor to an eraser.
+
+**J** Scissors. This action cuts a part in 2 when positioned over the part, and the left mouse button is clicked.
+
+**G** Glue. This actions glues parts together. To use, select the part to the left of where you wish to begin glueing, and click the left mouse button. If you wish to glue additional parts, click again, and the glue function will keep adding parts into the one you're on.
+
+**F6** Go to next marker.
+
+**F5** Go to previous marker.
+
+**CTRL + N** New project. This action creates a new project using default.oom as your starting point.
+
+**CTRL + O** Open from disk. This action opens a browser window from which you can select an existing project to open.
+
+**CTRL + S** Save. This action saves your project, or any updates you do within the project, at any time.
+
+**CTRL + L** Open recent project. This action pops up a list of recent projects for you to choose from. Select which one you want, and it will load.
+
+**CTRL + M** Open Graphical Mastertrack editor. This action opens the GME, in which you can use a visual controller lane representation of the timeline. You can, just like a controller lane, then edit as you want using the pencil tool to draw tempo variations in your project timeline.
+
+**CTRL + SHIFT + M** Open List Mastertrack editor. This action open the LME, which is a list format representation, in which you can add event entries to vary or change your tempo. Note that the LME is where you set the time signature for your project, and can insert time signatures changes at any point in the timeline.
+
+**CTRL + T** Open midi transformer. This action open the midi transformer window, which is a tool for filtering and transforming the way midi data is received into OOM2.
+
+**F11** Toggle transport window** This action opens a floating, fully featured transport bar.
+
+**F12** Toggle bigtime window** This action opens the bigtime window, a large display value box, showing current timeline position display, and constantly updated playback position, when playback is running.
+
+**F10** Open Mixer (1) window. This action opens the first of 2 mixers, as a floating window.
+
+**CTRL + F10**  Open Mixer (2) window. This action opens the 2nd of the 2 mixers.
+
+**F9** Open marker window. This action opens a list format window for adding, editing, and removing markers.
+
+**F7** Open routing window. This action opens the audio connection manager in which you manage the audio routing for your project.
 <br />
+<br />
+
 **PianoRoll Window**
 <br />
 <br />
