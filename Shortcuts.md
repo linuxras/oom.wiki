@@ -21,6 +21,15 @@ Here's a list of the default shortcuts, and their explained action, currently av
 
 **RETURN** Edit selected aprt. This action opens the PR editor, when a part is selected, and you press **RETURN**. Note, you can also use **CTRL + E** to do the same, and this action will open the PR when multiple parts are selected for editing.
 
+**UP** Select nearest part on track above. This action moves the highlight to the part on the track above. Note that if you have tracks with no parts in them, the highlight will bypass them, and highlight the next part, however many tracks away that is.
+
+**SHIFT + UP** Add nearest part on track above. This action adds and highlights the part on the track above.
+
+**DOWN** Select nearest part on track below. This action moves the highlight to the part on the track below, containing an existing part. 
+
+**SHIFT + DOWN** Add nearest part on track below. This action adds and highlights the part on the track below.
+
+
 <br />
 **PianoRoll Window**
 <br />
