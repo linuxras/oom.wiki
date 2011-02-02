@@ -200,15 +200,15 @@ This action is also useful when you want to record some midi notes live, but ste
 
 **,** Toggle punctuation quantization. (2)
 
-**CTRL + F8** Toggle step input.
+**CTRL + F8** Toggle step input. This action toggles step input, and enables the insertion of notes with a midi keyboard at the PB.
 
-**UP arrow** Increase velocity for selection.
+**UP arrow** Increase velocity for selection. This action enables you to increase the velocity of the active note, or active notes, in real time
 
-**DOWN arrow** Decrease velocity for selection.
+**DOWN arrow** Decrease velocity for selection.This action enables you to decrease the velocity of the active note, or active notes, in real time
 
-** \ ** Insert program change.
+** \ ** Insert program change. This action enables you to insert a program change at the PB cursor. Simply position the PB cursor at the required point in the ruler, and press **\**, and the PC will appear as a small green flag in the uppermost bar of the ruler.
 
-** CTRL + \ ** Delete program change.
+** CTRL + \ ** Delete program change. This action is the natural partner of **\**, and will delete a PC at the PB cursor position.
 
 **I** Select Instrument. This shortcut is used in the patch sequencer to open the drop down list of all the patches for the instrument set in that track.
 
