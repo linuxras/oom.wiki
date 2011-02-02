@@ -210,7 +210,7 @@ This action is also useful when you want to record some midi notes live, but ste
 
 ** CTRL + \ ** Delete program change.
 
-*I** Select Instrument. This shortcut is used in the patch sequencer to open the drop down list of all the patches for the instrument set in that track.
+**I** Select Instrument. This shortcut is used in the patch sequencer to open the drop down list of all the patches for the instrument set in that track.
 
 **A** Pointer. This tool shortcut changes the mouse cursor to a pointer.
 
