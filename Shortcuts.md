@@ -193,6 +193,69 @@ This action is also useful when you want to record some midi notes live, but ste
 **B** Eraser. This tool shortcut changes the mouse cursor to an eraser.
 
 **F** Line. This tool shortcut changes the mouse cursor to a line tool.
+<br />
+<br />
+**Drum Editor**
+<br />
+<br />
+**CTRL + A** Select all.
+
+**CTRL + SHIFT + A** Select none.
+
+**CTRL + I** Invert Selection. This action will reverse a group of notes in order.
+
+**ALT + Y** Select events/parts inside locators. This action will highlight all notes inside the locators. You can perform group edit functions on these notes, like raising or lowering velocities with the **UP arrow** and **Down arrow** keys.
+
+**ALT + U** Select events/parts outside locators. This action will highlight all notes outside locators. Useful for editing groups of notes, but leaving those inside the locators untouched.
 
 
+**LEFT** Select nearest part/event to the left. This is a quick navigation action to make notes active in turn going backwards, or left on your screen.
+
+**RIGHT** Select nearest part/event to the right. This is a quick navigation action, and the natural partner of **LEFT**, to make notes active in turn going forwards, or right.
+
+**SHIFT + LEFT arrow** Add nearest part/event on the left to selection. This action adds the next note to the left to the currently active note.
+
+**SHIFT + RIGHT arrow** Add nearest part/event on the right to selection. This action adds the next note to the right to the currently active note.
+
+**CTRL + UP arrow** Increase pitch. This action moves the currently active note up by 1 semitone in pitch at a time.
+
+**CTRL + DOWN arrow** Decrease pitch. This action moves the currently active note down by 1 semitone in pitch at a time.
+
+**CTRL + RIGHT arrow** Increase event position. This action moves the active note to the right by the currently selected grid designation.
+
+**CTRL + LEFT arrow** Decrease event position. This action moves the active note to the left by the currently selected grid designation.
+
+**ALT + P** Set locators to selection. This action move the indicators to either side of the active note, or set of active notes.
+
+**CTRL + PgUp** Zoom in. 
+
+**CTRL + PgUp** Zoom out.
+
+**CTRL + J** Go to current position.
+
+**H** Scroll left. This action scrolls the view left.
+
+**L** Scroll right. This action scrolls the view right.
+
+**ALT + L** Set fixed length on midi notes. This action sets a pre-determined length on selected midi notes.
+<br />
+<br />
+**List Editor**
+<br />
+<br />
+**CTRL + N** Insert note.
+
+**ALT + S** Insert sysex.
+
+**CTRL + T** Insert control.
+
+**CTRL + A** Insert Channel Aftertouch.
+
+**CTRL + P** Insert Key Aftertouch.
+<br />
+<br />
+**List Mastertrack**
+<br />
+<br />
+**ALT + T** Insert tempo.
 
