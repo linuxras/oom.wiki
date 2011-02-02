@@ -221,6 +221,9 @@ This action is also useful when you want to record some midi notes live, but ste
 **F** Line. This tool shortcut changes the mouse cursor to a line tool.
 
 
+As we refine the workflow further, the default shortcuts may change, but as users, you can define your own anyway. Simply double click the entry in the shortcuts manager, and press define, then enter the shortcut you want. press apply, and it will be update to reflect your change.
+<br />
+<br />
 *Work in progress....*
 <br />
 <br />
