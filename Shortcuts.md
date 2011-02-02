@@ -7,12 +7,26 @@ Here's a list of the default shortcuts, and their explained action, currently av
 
 **Arranger Window**
 
+**SHIFT + M** Add midi track.
 
+**SHIFT + D** Add drum track.
+
+**SHIFT + W** Add audio track.
+
+**SHIFT + O** Add audio output.
+
+**SHIFT + G** Add audio buss.
+
+**SHIFT + I** Add audio input.
+
+**RETURN** Edit selected aprt. This action opens the PR editor, when a part is selected, and you press **RETURN**. Note, you can also use **CTRL + E** to do the same, and this action will open the PR when multiple parts are selected for editing.
+
+<br />
 **PianoRoll Window**
 <br />
 <br />
 **CTRL + SPACE** Move PB (playback cursor) to active note. *This action is designed to keep you moving forward, by having the PB in close proximity to the phrase you're working on. A typical use case is: You've recorded a phrase of notes live, that is you've played them in, recording them while playback is running. The PB has stopped a little way past the phrase. You open the PR with **CTRL + E**, and you have the notes in front of you, with the PB out of view. Tap the **RIGHT or LEFT arrrow keys**, and one note will turn yellow. This is your active note. Now hit the **CTRL + SPACE** shortcut, and the PB will appear next to the active note.
-This action is also useful when you want to record some midi notes live, but step input a few more in the same phrase. Open the PR, and press **CTRL + F8** to toggle on step input, and you can start entering notes with your midi keyboard.
+This action is also useful when you want to record some midi notes live, but step input a few more in the same phrase. Press **CTRL + F8** to toggle on step input, and you can start entering notes with your midi keyboard.
 
 **CTRL + A** Select all. This is the standard select all function for most operating systems.
 
