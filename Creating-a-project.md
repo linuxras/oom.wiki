@@ -202,7 +202,12 @@ You begin to write music, and that zombified client does it's thing. Restart the
 <br />
 **NOTE. Stop playback before running any map changes.**
 <br />
-
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 **Association**
 
 If you have a project with a defined portmap, that is you're not going to change it, then you can associate the map with the project.
