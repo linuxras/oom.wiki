@@ -169,6 +169,60 @@ The track list is on the left. Next to that at the top of the window are the pos
 Recording and editing midi and audio will be covered in detail as this manual is developed further.
 <br />
 <br />
+
+**Restoring connections automatically**
+
+[[https://github.com/ccherrett/oom/wiki/images/portconnecttab.png|float]]
+
+The 4th panel in the Resource Centre is a brand feature just added to OOM2. Called the **Port Connector**, this feature performs an important function in managing ports into and out of OOM2, as templates. 
+
+Here's a possible scenario:
+
+You've got 500 ports, both midi and audio. You've also got multiple clients plugged into OOM2, and you've spent hours manually creating and connecting your working template, ports, and connections. Finally, after hours and possibly days of work (based on personal experience), you've got your big orchestral template set up, at least before the finetuning starts. You take a deep breath, and start all your clients, with OOM2 last. You've got the creative rush, and start recording. Without noticing, because you've got most of your clients in another desktop, and possibly multiple terminals, you fail to notice a client has zombified because it's in the middle of a complex part of your project with lots going on, you didn't quite hear it, and now you've lost those port connections. 
+
+Then you save.
+
+Now you have a project saved with ports missing. You finally notice they're gone, and set about restarting the mischievous client, and manually re-connecting the ports. However, if the client is a big sampler, into which you're routing 100 or 200 or more ports, then you've got all those ports to connect again, and, well, there's another sizable period of time gone, not creating music, but administering your system. Get it all running again, and a little while later, the same thing happens.
+
+Add the time up, and you've quite probably spent more time administering, than creating. 
+
+This is a real and frustrating scenario that is just as valid in the commercial world, and we decided to do something about it.
+
+The port connector is your safe haven for restoring your port session. It's this window that not only gives you an automated escape from dying clients, and consequent manual port connecting, by simply restoring a port map, but much more than that, it's a place where you can create multiple port maps for many purposes, and as you can see in the picture, you can create quite a selection, to your specific needs.
+
+All port maps are global, and can be applied to any project.
+
+**So, how does it work?**
+
+You create a desired setup, with your OOM2 project, and all connected external clients. Make sure everything is up and running properly.
+
+Then you go to the port connector window in the Resource centre, and click the green plus button at the bottom. A popup window appears, and you name your portmap to anything you want, and add comments if you wish. Click save, and your portmap is created and appears as a new entry in the window.
+
+You begin to write music, and that zombified client does it's thing. Restart the client, highlight the port map that you want to invoke, and click the rotating arrow button at the bottom left of the window. It will stay darker until the port connection restoration is complete. Your portmap has now restored the "good" set of connections you saved. 
+<br />
+**NOTE. Stop playback before running any map changes.**
+<br />
+
+**Association**
+
+If you have a project with a defined portmap, that is you're not going to change it, then you can associate the map with the project.
+At the bottom of the route connector window is a set of icons. In the upper row to the right, there are two icons, represented by a pair of scissors, and a set of plugs. These are your association icons, to assign a portmap to a project, and un-assign.
+
+When your project is up and running, and you've created a portmap for the project, press the assign icon, and the portmap is assigned.
+You now have a specific portmap/project association, and when you use the rotating arrow icon on the left, to run a map, it will use the project associated portmap to rebuild your connections automatically. You can un-assign a portmap from a project using the scissors icon. 
+
+
+Get on with your music.
+
+Simple?
+
+Yes.
+
+Time saving?
+
+Definitely.
+<br />
+<br />
 *Work in progress.....*
 <br />
 [Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer) [Windows](https://github.com/ccherrett/oom/wiki/Windows)   [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
