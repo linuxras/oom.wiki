@@ -14,10 +14,14 @@ The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. A
 
 The PianoRoll window contains 5 essential sections.
 <br />
-**The Toolbar and Menu section**
+**The Menu section**
 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/PR3.png]]
+<br />
+In the Menu region, there are the menus for Pianoroll related options and functions.
+
+
 <br />
 **The Transport section**
 
@@ -26,8 +30,7 @@ The PianoRoll window contains 5 essential sections.
 
 The transport section contains all the essentials for managing transport state, the midi panic button, and values for the part, or active note you're working with.
 
-In the Menu region, there are the menus for Pianoroll related options and functions.
-<br />
+
 
 As a more definite description:
 <br />
