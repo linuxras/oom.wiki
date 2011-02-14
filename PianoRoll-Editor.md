@@ -32,7 +32,7 @@ The transport section contains all the essentials for managing transport state, 
 
 
 
-As a more definite description:
+*The Tool icons:*
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]
 
@@ -60,7 +60,7 @@ As a more definite description:
 <br />
 
 <br />
-The Transport icons:
+*The Transport icons:*
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/looptool.png]] 
 
