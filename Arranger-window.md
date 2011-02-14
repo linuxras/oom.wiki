@@ -161,6 +161,9 @@ The tools icons are:
 **Line**  [[https://github.com/ccherrett/oom/wiki/images/linetool.png]] (shortcut **F**) This is the line tool, which when used in the arranger window, engages automation mode.
 <br />
 <br />
+The transport icons are:
+<br />
+**Loop** 
 *Work in progress.....*
 <br />
 <br />
