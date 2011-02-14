@@ -6,9 +6,9 @@
 
 **Automation**
 
-Automation has had varying degrees of success in many apps, more often than not, in the way it's presented to the user. Some apps will use bezier curves to present automation data and a means of edit to the user, while others will use straight lines between "nodes", and the user can add as many as they want to create nice curves, or silence noise, and other artifacts in a recorded wave.
+Automation has had varying degrees of success in many apps, more often than not, in the way it's presented to the user. Some apps will use bezier curves to present automation data and a means of edit to the user, while others will use straight lines between "nodes", and the user can add as many as they want to create nice curves, or silence noise, and other artifacts in a recorded wave. Automation is, in more than one case, poorly presented, with tiny nodes making it hard to locate and select with a mouse, cramped automation tracks or lanes, and often badly functional management of multiple lanes in a single track.
 <br />
-We've opted for the second approach in OOM2, and decided the user should have the choice where and how they want to manipulate automation data, without the often remarked comments about bezier curves, in that they can distort the data either side of the edited node. Either way suits some users and not others, and both are valid for particular use cases, but for editing artifacts out of waves, a set of straight lines is a definitive function, and so, in OOM2, that's what we considered important enough when building the automation.
+We've opted for a simple approach in OOM2, and decided the user should have the choice where and how they want to manipulate automation data, without the often remarked comments about bezier curves, in that they can distort the data either side of the edited node. Either way suits some users and not others, and both are valid for particular use cases, but for editing artifacts out of waves, a set of straight lines is a definitive function, and so, in OOM2, that's what we considered important enough when building the automation. At some stage in the future, we'd like to have both formats in OOM, so all users have a choice, but this won't make it into OOM2.
 <br />
 OOM2 automation is entered and edited on the track itself, over the wave. There are 2 builtin per track automation lines, or as we call them, lanes, which are Volume and Pan. Both are commonly used for automation writing. Contrary to many apps, OOM2 doesn't use fade ins/fade outs (which may be included in OOM3), but leaves the choice of fade shapes to the user, using the Volume automation data to do the job. With that in mind, we've worked hard to make the process of manually creating automation curves and fades as simple as possible. 
 <br />
@@ -30,7 +30,7 @@ Once the user has pressed the line tool icon, and is in automation mode, the cur
 
 With multiple automation lanes displayed in a track, things can get confusing fairly quickly as to which node is active, and which one will respond to the mouse. We've taken the guesswork out of this, and created a priority system for all automation lanes, being **active**, and **inactive**. When a lane is active, the user can add and remove nodes from that lanes, and any active lane renders any other lane inactive. The user simply selects a node in the desired lane to make it active, and the lane will brighten in colour, with inactive lanes becoming semi-transparent, so the user has a clear visual cue as to which lane is active.
 
-The user can select multiple nodes by click dragging with the mouse, then dragging any of the selected nodes to move the whole selection at once.
+The user can select multiple nodes by selecting a node, pressing shift, then clicking on additional nodes to add to the selection. The user can then click on any of the highlighted nodes, and move the selection. To deselect, simply click away from the lane.
 
 Nodes can be removed by making the desired lane active, then hovering the mouse over the node, and pressing **Delete**.
 
