@@ -6,13 +6,13 @@
 
 **Automation**
 
-Automation has had varying degrees of success in many apps, more often than not, in the way it's presented to the user. Some apps will use bezier curves to present automation data and a menas of edit to the user, while others will use straight lines between "nodes", and the user can add as many as they want to create nice curves, or silence noise, and other artifacts in a recorded wave.
+Automation has had varying degrees of success in many apps, more often than not, in the way it's presented to the user. Some apps will use bezier curves to present automation data and a means of edit to the user, while others will use straight lines between "nodes", and the user can add as many as they want to create nice curves, or silence noise, and other artifacts in a recorded wave.
 <br />
 We've opted for the second approach in OOM2, and decided the user should have the choice where and how they want to manipulate automation data, without the often remarked comments about bezier curves, in that they can distort the data either side of the edited node. Either way suits some users and not others, and both are valid for particular use cases, but for editing artifacts out of waves, a set of straight lines is a definitive function, and so, in OOM2, that's what we considered important enough when building the automation.
 <br />
 OOM2 automation is entered and edited on the track itself, over the wave. There are 2 builtin per track automation lines, or as we call them, lanes, which are Volume and Pan. Both are commonly used for automation writing. Contrary to many apps, OOM2 doesn't use fade ins/fade outs (which may be included in OOM3), but leaves the choice of fade shapes to the user, using the Volume automation data to do the job. With that in mind, we've worked hard to make the process of manually creating automation curves and fades as simple as possible. 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/auto1.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/auto1.png]]
 <br />
 In the simple example picture, we can see 2 thick coloured lines, one orange and one green. The user can have one or both of these visible, selecting and deselecting them in the track header, using the **A** button. This opens a menu in which the user selects which automation he wishes to see in the track. The orange line is Volume, and the green line is Pan. This is consistent for all tracks and busses capable of automation writable lanes.
 
