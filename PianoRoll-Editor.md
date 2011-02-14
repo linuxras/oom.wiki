@@ -13,7 +13,7 @@ The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. A
 [[https://github.com/ccherrett/oom/wiki/images/PR8.png]]
 
 The PianoRoll window contains 5 essential sections.
-
+<br />
 **The Toolbar and Menu section**
 
 <br />
