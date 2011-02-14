@@ -163,7 +163,26 @@ The tools icons are:
 <br />
 The transport icons are:
 <br />
-**Loop** 
+**Loop** [[https://github.com/ccherrett/oom/wiki/images/looptool.png]] This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
+<br />
+**Left Indicator** [[https://github.com/ccherrett/oom/wiki/images/leftindicator.png]] This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator.
+<br />
+**Right Indicator** [[https://github.com/ccherrett/oom/wiki/images/rightindicator.png]] This is the natural partner of the Left Indicator.
+<br />
+**Home** [[https://github.com/ccherrett/oom/wiki/images/backtostart.png]] (Shortcut **Home** ) This function is to return the playback cursor to the start of your project.
+<br />
+**Reverse** [[https://github.com/ccherrett/oom/wiki/images/reverse.png]]  (Shortcut **CTRL + Left Arrow**) This function moves the playback cursor back in the timeline, by grid, according the the snap value you have set.
+<br />
+**Forwards** [[https://github.com/ccherrett/oom/wiki/images/forwards.png]]  (Shortcut **CTRL + Right Arrow**)  This function moves the playback cursor forward in the timeline, by grid, according the the snap value you have set.
+<br />
+**Stop**  [[https://github.com/ccherrett/oom/wiki/images/stop.png]] (Shortcut **SPACE** as a toggle with the **play** function) This function stops playback.
+<br />
+**Play** [[https://github.com/ccherrett/oom/wiki/images/play.png]]  (Shortcut **SPACE** as a toggle with the **stop** function)  This function starts playback.
+<br />
+**Record** [[https://github.com/ccherrett/oom/wiki/images/record.png]] (Shortcut toggle **R** on/off ) This function arms and dis-arms the global record state, and arms a selected track as well, if the track is not armed already. 
+<br />
+**Panic** [[https://github.com/ccherrett/oom/wiki/images/panic.png]] (Shortcut **P** ) This function is Midi Panic, and it sends an all notes off message globally, immediately stopping any midi events playing at the time. Highly useful for cutting off hanging midi notes, if the sampler or synth fails to responds to normal note off events, or the event was lost, for some reason.
+<br />
 *Work in progress.....*
 <br />
 <br />
