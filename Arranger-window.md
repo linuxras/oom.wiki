@@ -144,6 +144,21 @@ The Main Canvas is your creative pallette, where you add tracks, and perform the
 <br />
 At the bottom of the Arranger window we've put those controls and icons that we consider the user will want to have in view all the time, but not occupying valuable screen space elsewhere. From the left is the spinbox containing the current pointer position in the timeline. Next is an experimental feature we've add called the Program Change loader (PC). This is designed to allow you to load all the program changes for your project, before you hit playback. Then we have the grid dropdown button in which the user can set the grid size for the main window, and regulate the increments at which the PB cursor can move across the main canvas, left and right. Further across towards the right is firstly the tools icons, which the user can click to activate a particular tool he wishes to use, and the all important transport icons, and midi panic button. All the transport functions are hotkeyed, so the user can quickly manage transport, and there is an additional dedicated Transport bar, if the user wants a more detailed transport management choice.
 <br />
+The tools icons are:
+**Pointer**  [[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]  (shortcut **A**) This is the general cursor for navigation with the mouse, clicking on located functions, and normal activities one associates with a mouse driven pointer. 
+<br />
+**Pencil** [[https://github.com/ccherrett/oom/wiki/images/drawingtool.png]]   (shortcut **D**) This is the pencil or drawing tool, which is used to draw new parts, extend or reduce them when the end of a part is clicked on and held dragged, draw notes and control lane data in the Pianoroll editor, drum editor, and mastertrack editor, plus tasks normally associated with a mouse driven drawing cursor.
+<br />
+**Eraser** [[https://github.com/ccherrett/oom/wiki/images/erasertool.png]]  (shortcut **B**) This is the eraser tool, which is ised to delete events and parts.
+<br />
+**Split** [[https://github.com/ccherrett/oom/wiki/images/splittool.png]] (shortcut **J**) This is the split or scissor tool, used to cut parts into pieces.
+<br />
+**Glue**  [[https://github.com/ccherrett/oom/wiki/images/jointool.png]] (shortcut **G**) This is the glue or join tool, which is used to glue parts together into one.
+<br />
+**Mute**  [[https://github.com/ccherrett/oom/wiki/images/mutetool.png]] This is the mute tool, which is used for muting individual parts. This tool works for midi and audio parts.
+<br />
+**Line**  [[https://github.com/ccherrett/oom/wiki/images/linetool.png]] This is the line tool, which when used in the arranger window, engages automation mode.
+<br />
 <br />
 *Work in progress.....*
 <br />
