@@ -18,10 +18,17 @@ The PianoRoll window contains 5 essential sections.
 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/PR3.png]]
+<br />
+**The Transport section**
 
+[[https://github.com/ccherrett/oom/wiki/images/PR7.png]]
+
+
+The transport section contains all the essentials for managing transport state, the midi panic button, and values for the part, or active note you're working with.
 
 In the Menu region, there are the menus for Pianoroll related options and functions.
 <br />
+
 As a more definite description:
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]
@@ -167,12 +174,7 @@ The PR canvas is your canvas, ready for your creative input. It's here that note
 The controller lanes are your window to expression. In the controller lanes, with the pencil tool (shortcut is D) you can draw curves, lines, edit events of all types and any function that is CC editable. By default, the PR opens with Volume and Velocity lanes open, but with the **CTRL** button at the bottom of the controller lane section, you can popup a menu to add more lanes. Each lane has an S and a X in its header. S opens the menu to change the CC type, and X closes the lane.
 
 
-**The Transport section**
 
-[[https://github.com/ccherrett/oom/wiki/images/PR7.png]]
-
-
-The transport section contains all the essentials for managing transport state, the midi panic button, and values for the part, or active note you're working with.
 <br />
 <br />
 <br />
