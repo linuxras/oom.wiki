@@ -22,7 +22,7 @@ The **Volume** lane has some additional information displayed when it is active,
 
 The **Pan** lane is structured in the same way, but where the Volume lane displays dB when a node is being moved, the Pan nodes display a value between -1 (the lower half of the track ), and 1 (the upper half of the track), with 0 being the centre line. When pan is displayed, a light centre line is displayed as a guide for the user.
 
-To edit automation manually, the user presses the line tool icon at the bottom of the arranger window. (Shortcut is the "F" key)
+To edit automation manually, the user presses the **line tool** icon at the bottom of the arranger window. (Shortcut is the "F" key)
 
 
 Once the user has pressed the line tool icon, and is in automation mode, the cursor changes to a hand. To add a node to an active lane, the user hovers the hand cursor over the active lane, presses and holds the CTRL key, and hold clicks on the lane, moving the mouse slightly. The hand cursor will disappear, and the user will see the new node, with a small blue circle defining that node as active, as well as value text next to the active node.
