@@ -29,8 +29,8 @@ In the Menu region, there are the menus for Pianoroll related options and functi
 
 
 The transport section contains all the essentials for managing transport state, the midi panic button, and values for the part, or active note you're working with.
-
-
+<br />
+<br />
 
 *The Tool icons:*
 <br />
