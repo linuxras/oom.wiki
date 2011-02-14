@@ -14,13 +14,13 @@ OOM2 automation is entered and edited on the track itself, over the wave. There 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/auto1.png]]
 <br />
-In the simple example picture, we can see 2 thick coloured lines, one orange and one green. The user can have one or both of these visible, selecting and deselecting them in the track header, using the **A** button. This opens a menu in which the user selects which automation he wishes to see in the track. The orange line is Volume, and the green line is Pan. This is consistent for all tracks and busses capable of automation writable lanes.
+In the simple example picture, we can see 2 thick coloured lines, one orange and one green. The user can have one or both of these visible, selecting and deselecting them in the track header, using the **A** button. This opens a menu in which the user selects which automation he wishes to see in the track. The orange line is **Volume**, and the green line is **Pan**. This is consistent for all tracks and busses capable of automation writable lanes.
 
 
-The Volume lane has some additional information displayed when it is active, which are the faint lines marked 0dB, and -12dB. These are guides for the user when locating nodes. In addition to these guides, each node when active and being moved displays a dB value. When a node is selected the mouse cursor disappears, so the user can see a blue target circle, and locate the node more precisely.
+The **Volume** lane has some additional information displayed when it is active, which are the faint lines marked 0dB, and -12dB. These are guides for the user when locating nodes. In addition to these guides, each node when active and being moved displays a dB value. When a node is selected the mouse cursor disappears, so the user can see a blue target circle, and locate the node more precisely.
 
 
-The Pan lane is structured in the same way, but where the Volume lane displays dB when a node is being moved, the Pan nodes display a value between -1 (the lower half of the track ), and 1 (the upper half of the track), with 0 being the centre line. When pan is displayed, a light centre line is displayed as a guide for the user.
+The **Pan** lane is structured in the same way, but where the Volume lane displays dB when a node is being moved, the Pan nodes display a value between -1 (the lower half of the track ), and 1 (the upper half of the track), with 0 being the centre line. When pan is displayed, a light centre line is displayed as a guide for the user.
 
 To edit automation manually, the user presses the line tool icon at the bottom of the arranger window. (Shortcut is the "F" key)
 
@@ -33,6 +33,8 @@ With multiple automation lanes displayed in a track, things can get confusing fa
 The user can select multiple nodes by selecting a node, pressing shift, then clicking on additional nodes to add to the selection. The user can then click on any of the highlighted nodes, and move the selection. To deselect, simply click away from the lane.
 
 Nodes can be removed by making the desired lane active, then hovering the mouse over the node, and pressing **Delete**.
+
+As well as the builtin lanes for Volume and Pan, automation for plugins is also displayed in the track, if the plugin is built with that capability. All plugin lanes are grey, and carry no visible value. To avoid confusion, we recommend to users that they follow the common sense principle of viewing one or two plugin lanes at a time, at least to begin with. Given there are hundred of LADSPA plugins available, with a wide range of variables, it's beyond our intent at this time to display correct value types for each one in turn.
 
 
 When you've finished with your automation editing, press any other icon in the toolkit to exit automation mode, with the pointer cursor (shortcut is "A") returning you to normal operation. If you wish to hide the automation from view once you've written it, then simply uncheck the lanes in the track **A** icon popup menu.
