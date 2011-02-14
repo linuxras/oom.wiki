@@ -22,7 +22,7 @@ The **Volume** lane has some additional information displayed when it is active,
 
 The **Pan** lane is structured in the same way, but where the Volume lane displays dB when a node is being moved, the Pan nodes display a value between -1 (the lower half of the track ), and 1 (the upper half of the track), with 0 being the centre line. When pan is displayed, a light centre line is displayed as a guide for the user.
 
-To edit automation manually, the user presses the **line tool** icon at the bottom of the arranger window. (Shortcut is the "F" key)
+To edit automation manually, the user presses the **line tool** icon [[https://github.com/ccherrett/oom/wiki/images/linetool.png]] at the bottom of the arranger window. (Shortcut is the "F" key)
 
 
 Once the user has pressed the line tool icon, and is in automation mode, the cursor changes to a hand. To add a node to an active lane, the user hovers the hand cursor over the active lane, presses and holds the CTRL key, and hold clicks on the lane, moving the mouse slightly. The hand cursor will disappear, and the user will see the new node, with a small blue circle defining that node as active, as well as value text next to the active node.
@@ -37,7 +37,7 @@ Nodes can be removed by making the desired lane active, then hovering the mouse 
 As well as the builtin lanes for Volume and Pan, automation for plugins is also displayed in the track, if the plugin is built with that capability. All plugin lanes are grey, and carry no visible value. To avoid confusion, we recommend to users that they follow the common sense principle of viewing one or two plugin lanes at a time, at least to begin with. Given there are hundred of LADSPA plugins available, with a wide range of variables, it's beyond our intent at this time to display correct value types for each one in turn.
 
 
-When you've finished with your automation editing, press any other icon in the toolkit to exit automation mode, with the pointer cursor (shortcut is "A") returning you to normal operation. If you wish to hide the automation from view once you've written it, then simply uncheck the lanes in the track **A** icon popup menu.
+When you've finished with your automation editing, press any other icon in the toolkit to exit automation mode, with the pointer tool [[https://github.com/ccherrett/oom/wiki/images/pointertool.png]] (shortcut is "A") returning you to normal operation. If you wish to hide the automation from view once you've written it, then simply uncheck the lanes in the track **A** icon popup menu.
 <br />
 <br />
 <br />
