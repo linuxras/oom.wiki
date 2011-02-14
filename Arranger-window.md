@@ -183,7 +183,7 @@ The transport icons are:
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/leftindicator.png]] 
 
-**Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator.
+**Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/rightindicator.png]] 
 
