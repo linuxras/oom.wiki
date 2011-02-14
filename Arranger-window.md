@@ -158,7 +158,7 @@ The tools icons are:
 <br />
 **Mute**  [[https://github.com/ccherrett/oom/wiki/images/mutetool.png]] This is the mute tool, which is used for muting individual parts. This tool works for midi and audio parts.
 <br />
-**Line**  [[https://github.com/ccherrett/oom/wiki/images/linetool.png]] This is the line tool, which when used in the arranger window, engages automation mode.
+**Line**  [[https://github.com/ccherrett/oom/wiki/images/linetool.png]] (shortcut **F**) This is the line tool, which when used in the arranger window, engages automation mode.
 <br />
 <br />
 *Work in progress.....*
