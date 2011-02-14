@@ -21,16 +21,80 @@ The PianoRoll window contains 5 essential sections.
 
 
 In The Toolbar and Menu region, there are the tools normally associated with functions like adding notes, removing them, splitting notes, glueing them, line draw tool, the solo button, display value boxes for timeline bar count and note name, which is directly linked to the position of the mouse pointer, and drop down boxes for snap and quantize values. 
-As a more definite description, going from right to left:
+As a more definite description:
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]
 
-**step input** This toggle button (CTRL + F8) turn step inputting on and off.
+**Pointer**  The pointer is your default to navigate and select with. 
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/drawingtool.png]]
+
+**Pencil** The pencil can be used to draw notes in the main canvas and draw events in the controller lanes. Hold the SHIFT key with the pencil, and draw any curve or shape you want. 
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/erasertool.png]]
+
+**Eraser** The Eraser tool removes events you click on.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/linetool.png]] 
+
+**Linetool**   The line tool, used in the controller lanes, is used as a click once, click again tool to create smooth sets of events. After selecting the line tool, you click where you want the line to start, and then move the mouse to where you want the line to end, and click again. This draws a line across events, and modifies them accordingly.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/stepinput.png]]
+
+**step input** This toggle button (CTRL + F8) turns step inputting on and off.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/audio.png]]
 
 **Speaker** The speaker button turns on and off the ability to hear the currently active note.
+<br />
 
-**Edit tools**  Pointer, Pencil, Eraser, and Linedraw. The pointer is your default to navigate and select with. The pencil can be used to draw notes in the main canvas and draw events in the controller lanes. Hold the SHIFT key with the pencil, and draw any curve or shape you want. The Eraser tool removes events you click on. The line tool, used in the controller lanes, is used as a click once, click again tool to create smooth sets of events. After selecting the line tool, you click where you want the line to start, and then move the mouse to where you want the line to end, and click again.
+<br />
+The Transport icons:
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/looptool.png]] 
 
-**Solo Button** As the name says, this is the solo button for the track you're working in. (shortcut is S, the same as the solo function in the main Arranger window)
+**Loop** This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/leftindicator.png]] 
 
+**Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/rightindicator.png]] 
+
+**Right Indicator** This is the natural partner of the Left Indicator.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/backtostart.png]] 
+
+**Home** (Shortcut **Home** ) This function is to return the playback cursor to the start of your project.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/reverse.png]] 
+
+**Reverse** (Shortcut **CTRL + Left Arrow**) This function moves the playback cursor back in the timeline, by grid, according the the snap value you have set.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/forwards.png]] 
+
+**Forwards** (Shortcut **CTRL + Right Arrow**)  This function moves the playback cursor forward in the timeline, by grid, according the the snap value you have set.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/stop.png]] 
+
+**Stop** (Shortcut **SPACE** as a toggle with the **play** function) This function stops playback.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/play.png]] 
+
+**Play** (Shortcut **SPACE** as a toggle with the **stop** function)  This function starts playback.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/record.png]] 
+
+**Record** (Shortcut toggle **R** on/off ) This function arms and dis-arms the global record state, and arms a selected track as well, if the track is not armed already. 
+
+[[https://github.com/ccherrett/oom/wiki/images/solo.png]]
+<br />
+**Solo Button** As the name says, this is the solo button for the track you're working in. (shortcut is **S** , the same as the solo function in the main Arranger window)
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/panic.png]] 
+
+**Panic**  (Shortcut **P** ) This function is Midi Panic, and it sends an all notes off message globally, immediately stopping any midi events playing at the time. Highly useful for cutting off hanging midi notes, if the sampler or synth fails to responds to normal note off events, or the event was lost, for some reason.
+<br />
 
 
 
