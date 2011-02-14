@@ -99,7 +99,7 @@ The Transport icons:
 **Record** (Shortcut toggle **R** on/off ) This function arms and dis-arms the global record state, and arms a selected track as well, if the track is not armed already. 
 
 [[https://github.com/ccherrett/oom/wiki/images/solo.png]]
-<br />
+
 **Solo Button** As the name says, this is the solo button for the track you're working in. (shortcut is **S** , the same as the solo function in the main Arranger window)
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/panic.png]] 
