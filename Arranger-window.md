@@ -146,42 +146,42 @@ At the bottom of the Arranger window we've put those controls and icons that we 
 <br />
 The tools icons are:
 <br />
-**Pointer**  [[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]  (shortcut **A**) This is the general cursor for navigation with the mouse, clicking on located functions, and normal activities one associates with a mouse driven pointer. 
+[[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]  **Pointer**  (shortcut **A**) This is the general cursor for navigation with the mouse, clicking on located functions, and normal activities one associates with a mouse driven pointer. 
 <br />
-**Pencil** [[https://github.com/ccherrett/oom/wiki/images/drawingtool.png]]   (shortcut **D**) This is the pencil or drawing tool, which is used to draw new parts, extend or reduce them when the end of a part is clicked on and held dragged, draw notes and control lane data in the Pianoroll editor, drum editor, and mastertrack editor, plus tasks normally associated with a mouse driven drawing cursor.
+[[https://github.com/ccherrett/oom/wiki/images/drawingtool.png]] **Pencil**  (shortcut **D**) This is the pencil or drawing tool, which is used to draw new parts, extend or reduce them when the end of a part is clicked on and held dragged, draw notes and control lane data in the Pianoroll editor, drum editor, and mastertrack editor, plus tasks normally associated with a mouse driven drawing cursor.
 <br />
-**Eraser** [[https://github.com/ccherrett/oom/wiki/images/erasertool.png]]  (shortcut **B**) This is the eraser tool, which is ised to delete events and parts.
+[[https://github.com/ccherrett/oom/wiki/images/erasertool.png]] **Eraser** (shortcut **B**) This is the eraser tool, which is ised to delete events and parts.
 <br />
-**Split** [[https://github.com/ccherrett/oom/wiki/images/splittool.png]] (shortcut **J**) This is the split or scissor tool, used to cut parts into pieces.
+[[https://github.com/ccherrett/oom/wiki/images/splittool.png]] **Split** (shortcut **J**) This is the split or scissor tool, used to cut parts into pieces.
 <br />
-**Glue**  [[https://github.com/ccherrett/oom/wiki/images/jointool.png]] (shortcut **G**) This is the glue or join tool, which is used to glue parts together into one.
+[[https://github.com/ccherrett/oom/wiki/images/jointool.png]] **Glue**  (shortcut **G**) This is the glue or join tool, which is used to glue parts together into one.
 <br />
-**Mute**  [[https://github.com/ccherrett/oom/wiki/images/mutetool.png]] This is the mute tool, which is used for muting individual parts. This tool works for midi and audio parts.
+[[https://github.com/ccherrett/oom/wiki/images/mutetool.png]] **Mute** This is the mute tool, which is used for muting individual parts. This tool works for midi and audio parts.
 <br />
-**Line**  [[https://github.com/ccherrett/oom/wiki/images/linetool.png]] (shortcut **F**) This is the line tool, which when used in the arranger window, engages automation mode.
+[[https://github.com/ccherrett/oom/wiki/images/linetool.png]] **Line** (shortcut **F**) This is the line tool, which when used in the arranger window, engages automation mode.
 <br />
 <br />
 The transport icons are:
 <br />
-**Loop** [[https://github.com/ccherrett/oom/wiki/images/looptool.png]] This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
+[[https://github.com/ccherrett/oom/wiki/images/looptool.png]] **Loop** This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
 <br />
-**Left Indicator** [[https://github.com/ccherrett/oom/wiki/images/leftindicator.png]] This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator.
+[[https://github.com/ccherrett/oom/wiki/images/leftindicator.png]] **Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator.
 <br />
-**Right Indicator** [[https://github.com/ccherrett/oom/wiki/images/rightindicator.png]] This is the natural partner of the Left Indicator.
+[[https://github.com/ccherrett/oom/wiki/images/rightindicator.png]] **Right Indicator** This is the natural partner of the Left Indicator.
 <br />
-**Home** [[https://github.com/ccherrett/oom/wiki/images/backtostart.png]] (Shortcut **Home** ) This function is to return the playback cursor to the start of your project.
+[[https://github.com/ccherrett/oom/wiki/images/backtostart.png]] **Home** (Shortcut **Home** ) This function is to return the playback cursor to the start of your project.
 <br />
-**Reverse** [[https://github.com/ccherrett/oom/wiki/images/reverse.png]]  (Shortcut **CTRL + Left Arrow**) This function moves the playback cursor back in the timeline, by grid, according the the snap value you have set.
+[[https://github.com/ccherrett/oom/wiki/images/reverse.png]] **Reverse** (Shortcut **CTRL + Left Arrow**) This function moves the playback cursor back in the timeline, by grid, according the the snap value you have set.
 <br />
-**Forwards** [[https://github.com/ccherrett/oom/wiki/images/forwards.png]]  (Shortcut **CTRL + Right Arrow**)  This function moves the playback cursor forward in the timeline, by grid, according the the snap value you have set.
+[[https://github.com/ccherrett/oom/wiki/images/forwards.png]] **Forwards** (Shortcut **CTRL + Right Arrow**)  This function moves the playback cursor forward in the timeline, by grid, according the the snap value you have set.
 <br />
-**Stop**  [[https://github.com/ccherrett/oom/wiki/images/stop.png]] (Shortcut **SPACE** as a toggle with the **play** function) This function stops playback.
+[[https://github.com/ccherrett/oom/wiki/images/stop.png]] **Stop** (Shortcut **SPACE** as a toggle with the **play** function) This function stops playback.
 <br />
-**Play** [[https://github.com/ccherrett/oom/wiki/images/play.png]]  (Shortcut **SPACE** as a toggle with the **stop** function)  This function starts playback.
+[[https://github.com/ccherrett/oom/wiki/images/play.png]] **Play** (Shortcut **SPACE** as a toggle with the **stop** function)  This function starts playback.
 <br />
-**Record** [[https://github.com/ccherrett/oom/wiki/images/record.png]] (Shortcut toggle **R** on/off ) This function arms and dis-arms the global record state, and arms a selected track as well, if the track is not armed already. 
+[[https://github.com/ccherrett/oom/wiki/images/record.png]] **Record** (Shortcut toggle **R** on/off ) This function arms and dis-arms the global record state, and arms a selected track as well, if the track is not armed already. 
 <br />
-**Panic** [[https://github.com/ccherrett/oom/wiki/images/panic.png]] (Shortcut **P** ) This function is Midi Panic, and it sends an all notes off message globally, immediately stopping any midi events playing at the time. Highly useful for cutting off hanging midi notes, if the sampler or synth fails to responds to normal note off events, or the event was lost, for some reason.
+[[https://github.com/ccherrett/oom/wiki/images/panic.png]] **Panic**  (Shortcut **P** ) This function is Midi Panic, and it sends an all notes off message globally, immediately stopping any midi events playing at the time. Highly useful for cutting off hanging midi notes, if the sampler or synth fails to responds to normal note off events, or the event was lost, for some reason.
 <br />
 *Work in progress.....*
 <br />
