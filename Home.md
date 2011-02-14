@@ -1,3 +1,4 @@
+
 Welcome to the OOM2 wiki!
 
 This is the new home for the openoctave code, as part of the OpenOctave Project, a collaboration to build a professional workflow pipeline in Linux, for orchestral and film based projects.
@@ -166,4 +167,6 @@ We're still building our manual, but we have some quick start pages you can acce
 [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+
+[Automation](https://github.com/ccherrett/oom/wiki/Automation)
 
