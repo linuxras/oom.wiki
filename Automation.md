@@ -1,1 +1,49 @@
-test
+[Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  
+
+
+
+
+
+**Automation**
+
+Automation has had varying degrees of success in many apps, more often than not, in the way it's presented to the user. Some apps will use bezier curves to present automation data and a menas of edit to the user, while others will use straight lines between "nodes", and the user can add as many as they want to create nice curves, or silence noise, and other artifacts in a recorded wave.
+<br />
+We've opted for the second approach in OOM2, and decided the user should have the choice where and how they want to manipulate automation data, without the often remarked comments about bezier curves, in that they can distort the data either side of the edited node. Either way suits some users and not others, and both are valid for particular use cases, but for editing artifacts out of waves, a set of straight lines is a definitive function, and so, in OOM2, that's what we considered important enough when building the automation.
+<br />
+OOM2 automation is entered and edited on the track itself, over the wave. There are 2 builtin per track automation lines, or as we call them, lanes, which are Volume and Pan. Both are commonly used for automation writing. Contrary to many apps, OOM2 doesn't use fade ins/fade outs (which may be included in OOM3), but leaves the choice of fade shapes to the user, using the Volume automation data to do the job. With that in mind, we've worked hard to make the process of manually creating automation curves and fades as simple as possible. 
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/auto1.png|float]]
+<br />
+In the simple example picture, we can see 2 thick coloured lines, one orange and one green. The user can have one or both of these visible, selecting and deselecting them in the track header, using the **A** button. This opens a menu in which the user selects which automation he wishes to see in the track. The orange line is Volume, and the green line is Pan. This is consistent for all tracks and busses capable of automation writable lanes.
+
+
+The Volume lane has some additional information displayed when it is active, which are the faint lines marked 0dB, and -12dB. These are guides for the user when locating nodes. In addition to these guides, each node when active and being moved displays a dB value. When a node is selected the mouse cursor disappears, so the user can see a blue target circle, and locate the node more precisely.
+
+
+The Pan lane is structured in the same way, but where the Volume lane displays dB when a node is being moved, the Pan nodes display a value between -1 (the lower half of the track ), and 1 (the upper half of the track), with 0 being the centre line. When pan is displayed, a light centre line is displayed as a guide for the user.
+
+To edit automation manually, the user presses the line tool icon at the bottom of the arranger window. (Shortcut is the "F" key)
+
+
+Once the user has pressed the line tool icon, and is in automation mode, the cursor changes to a hand. To add a node to an active lane, the user hovers the hand cursor over the active lane, presses and holds the CTRL key, and hold clicks on the lane, moving the mouse slightly. The hand cursor will disappear, and the user will see the new node, with a small blue circle defining that node as active, as well as value text next to the active node.
+
+
+With multiple automation lanes displayed in a track, things can get confusing fairly quickly as to which node is active, and which one will respond to the mouse. We've taken the guesswork out of this, and created a priority system for all automation lanes, being **active**, and **inactive**. When a lane is active, the user can add and remove nodes from that lanes, and any active lane renders any other lane inactive. The user simply selects a node in the desired lane to make it active, and the lane will brighten in colour, with inactive lanes becoming semi-transparent, so the user has a clear visual cue as to which lane is active.
+
+The user can select multiple nodes by click dragging with the mouse, then dragging any of the selected nodes to move the whole selection at once.
+
+Nodes can be removed by making the desired lane active, then hovering the mouse over the node, and pressing **Delete**.
+
+
+When you've finished with your automation editing, press any other icon in the toolkit to exit automation mode, with the pointer cursor (shortcut is "A") returning you to normal operation. If you wish to hide the automation from view once you've written it, then simply uncheck the lanes in the track **A** icon popup menu.
+<br />
+<br />
+<br />
+<br />
+<br />
+OOM2 automation is designed to be quick and easy to use, with simplicity in mind. With a lazy select system, large highlights on a selected node, and value indicators, the user can get a lot of work done in a short time.
+<br />
+<br />
+<br />
+[Home](https://github.com/ccherrett/oom/wiki) [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  
+
