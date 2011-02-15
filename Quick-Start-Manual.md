@@ -1,3 +1,5 @@
+[Home](https://github.com/ccherrett/oom/wiki)
+
 [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)
 
 [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)
