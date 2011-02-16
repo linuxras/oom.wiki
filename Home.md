@@ -1,4 +1,3 @@
-
 Welcome to the OOM2 wiki!
 
 This is the new home for the openoctave code, as part of the OpenOctave Project, a collaboration to build a professional workflow pipeline in Linux, for orchestral and film based projects.
@@ -41,6 +40,7 @@ http://www.famfamfam.com/lab/icons/silk/
 <br />
 ___________________________
 <br />
+
 *Quick Feature Profile* 
 
 **TrackViews**
