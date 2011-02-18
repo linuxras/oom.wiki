@@ -20,15 +20,113 @@ The base UI components of Fantasia are:
 
 This is the LS toolbar, containing menus and icons with which you can manage your LS configuration, load .lscp files, save midi-instrument maps, and many other functions.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSmidimaps.png]]
+[[https://github.com/ccherrett/oom/wiki/images/LSmidimaps.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 <br />
 This section is where you build your midi maps, or create an orchestra of your required gig files, or both.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannels.png]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannels.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 <br />
 Here in the centre of LS are your channel strip lanes. You have 8 to choose from, and can organise your created channels as you require.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSdevices.png]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSdevices.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 <br />
 This is the LS devices section, where you create devices, in which you add the number of ports you require. LS has no arbitrary limits on how many you create, so your project can be as small or large as you want.
 <br />
