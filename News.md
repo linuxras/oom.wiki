@@ -1,3 +1,5 @@
+[[Home]]
+
 Welcome to our News page.
 
 It's here that we'll add occasional updates for users as to where we are, and what we're working on, as well as snippets of news we feel would benefit our users, in the quest to have a great setup.
@@ -26,3 +28,6 @@ _____________________________________________________________________
 And while we're on Drums, check out the SimpleDrums internal synth in OOM2, called simplesynth in your new synth track menu. We've had quite a bit of fun with it, and so have some of our users, as they've reported. SimpleDrums takes wavs in 16 slots and has lots of controls to tweak, so there's plenty of room to express yourself!
 
 _____________________________________________________________________
+
+
+[[Home]]
