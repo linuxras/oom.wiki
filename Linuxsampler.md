@@ -37,6 +37,9 @@ This is the LS devices section, where you create devices, in which you add the n
 This is the keyboard, which can be shown or hidden from view. It's a useful tool for those who may not use a hardware midi keyboard, or simply wish to test gig files in channels, to give just 2 examples. Click on the keys with the mouse, or use your midi keyboard as an input device.
 <br />
 <br />
+__________________________________
+<br />
+<br />
 **New Configuration**
 <br />
 Starting with a blank canvas, a configuration file, which is an *.lscp file in LS, can be created in Fantasia. The user begins with creating the required number of devices and ports he will require. These can be modified at any time, so a general idea of you want can be a good place to start.
