@@ -530,6 +530,15 @@ You can now go on with creating the rest of your map, and as you can see in this
 [[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog4.png|float]]
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 In the above picture, in the Midi Instrument Map section, we've loaded a midi map called test. When OOM2 sends bank and patch change data to this channel, the patches listed in the map will respond, and change to a new patch. 
 <br />
 <br />
