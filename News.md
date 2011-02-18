@@ -12,7 +12,7 @@ When used with lv2_jack_host, the plugin is loaded in a terminal, and will by de
 From OOM2, I created a "composite" jackmidi port, and directed the outs to composite/lv2_jack_host, then ran the plugin audio back into OOM2.
 Then I created a midi drum track, and set composite as the midi out port.
 
-It all just worked, and from the track input, my midi keyboard, i was able to "play" the kit just fine, with good timing, during recording and playback. 
+It all just worked, and from the track input, my midi keyboard, i was able to "play" the kit just fine, with good timing, during recording and playback. Using OOM2's Drum editor, i was able to "draw" some nifty drum sequences, using Composite as the Drum Engine, so for those who want or need Drums, and don;t have a gig file to do the same in Linuxsampler, then Composite may be a good alternative for you.
 
 Had a great time with Composite, and it ran all day without complaint, or crash. This is definitely one to keep, and i'll be watching Gabriel's site for updates, and news. 
 
@@ -21,4 +21,8 @@ For more about Composite, and Gabriel's Tritium engine project, go to:
 http://gabe.is-a-geek.org/composite/
 
 Thanks Gabriel, nice work.
+_____________________________________________________________________
 
+And while we're on Drums, check out the SimpleDrums internal synth in OOM2, called simplesynth in your new synth track menu. We've had quite a bit of fun with it, and so have some of our users, as they've reported. SimpleDrums takes wavs in 16 slots and has lots of controls to tweak, so there's plenty of room to express yourself!
+
+_____________________________________________________________________
