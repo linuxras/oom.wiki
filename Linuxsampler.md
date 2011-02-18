@@ -135,6 +135,8 @@ To create a new channel, press the power button, in the centre vertical column i
 <br />
 The channel strip has been created, and the component parts are as follows:
 <br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2powericon.png|float]]
 This button when lit means the channel is active. When you click on a lit button, you will delete the channel strip, after being prompted by a popup dialog box, asking you if this is really what you intend.
 <br />
