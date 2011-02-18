@@ -59,6 +59,24 @@ This section is where you build your midi maps, or create an orchestra of your r
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannels.png|float]]
 <br />
 <br />
