@@ -96,7 +96,7 @@ Now you're ready to create your audio device, or cancel it. Click on **create** 
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice1.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice2.png|float]]
 Your device is created, and you can see what you've chosen as the configuration.
 
 
