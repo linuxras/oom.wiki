@@ -179,7 +179,7 @@ This is the options section of the channel strip where you define midi and audio
 <br />
 <br />
 **Midi Input** This section deals with midi input parameters. From the left is: 
-
+<br />
 **0** The device number with a drop down box to select another device if you've created more than one. 
 
 **midi...** The midi port name, with a drop down box listing the ports you've created for that device. 
@@ -198,6 +198,7 @@ It's here that you'll assign audio outputs for the strip.
 
 **CR** Press this button and a dialog will appear in which you can define audio output for the channel strip. Note that the default is stereo, meaning you may see something like 0 and 1. If you want the strip to be mono, assign the same number to both outputs.
 <br />
+
 
 
 
