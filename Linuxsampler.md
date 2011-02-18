@@ -31,3 +31,10 @@ Here in the centre of LS are your channel strip lanes. You have 8 to choose from
 [[https://github.com/ccherrett/oom/wiki/images/LSdevices.png]]
 <br />
 This is the LS devices section, where you create devices, in which you add the number of ports you require. LS has no arbitrary limits on how many you create, so your project can be as small or large as you want.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSkeyboard.png]]
+<br />
+This is the keyboard, which can be shown or hidden from view. It's a useful tool for those who may not use a hardware midi keyboard, or simply wish to test gig files in channels, to give just 2 examples.
+<br />
+<br />
+*work in progress......*
