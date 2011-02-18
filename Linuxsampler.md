@@ -142,6 +142,7 @@ This is where you load your instrument into the channel. click on the strip and 
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2parameters.png|float]]
 In this section of the channel strip are 4 settings. 
 <br />
+<br />
 **FX sends** this opens a dialog where you can create FX sends for the channel strip, that can be controlled by user defined midi CC numbers.
 
 
@@ -152,6 +153,8 @@ In this section of the channel strip are 4 settings.
 This component shows the number of voices you're using for the strip, when a loaded instrument is playing. **--/--** means the strip is not playing anything at the moment.
 
 **0dB** This function shows the default dB value for the channel strip.
+<br />
+<br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2values.png|float]]
 In this section you have **mute** and **solo** , which locally affect the state of the channel strip, the **volume** know, with which you can set the volume for the channel strip, and the **options** button, which shows or hides additional midi and audio options.
