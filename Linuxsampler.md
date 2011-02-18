@@ -105,7 +105,7 @@ At any time you can change the channel name, in the **NAME** line to something y
 
 Next you'll see the **IS_MIX_CHANNEL** checkbox.
 
-Finally, we have the **JACK_BINDINGS** dropdown list, in which you'll see currently running inputs to whcih you can bind LS channel outputs, per channel, when you click on the box.
+Finally, we have the **JACK_BINDINGS** dropdown list, in which you'll see currently running inputs to which you can bind LS channel outputs, per channel, when you click on the box.
 <br />
 <br />
 <br />
@@ -118,6 +118,10 @@ Finally, we have the **JACK_BINDINGS** dropdown list, in which you'll see curren
 <br />
 <br />
 <br />
+
+At this point we diverge into two directions. The first is using LS as a simple sampler where GIG, SFZ, or SF2 files are loaded directly into channel strips, and the second is a more complex configuration using midi maps to create a bank and patch structure with which channels can load different files when triggered with bank and program change messages from OOM2. (or your midi keyboard, if it has this capability)
+
+**Case 1, The Simple Sampler**
 
 
 
