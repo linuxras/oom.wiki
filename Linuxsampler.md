@@ -275,10 +275,6 @@ In the picture, we can see a flute gig file has been selected from our sample di
 [[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog2.png|float]]
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
 In the final dialog for creating a new bank and patch, we can see the name of our selected instrument, the volume slider for that instrument, should we wish to adjust it, the name of the map we're assigning the patch to, the bank value box, and the program value box. when we're sure we have it right, we press the fnish button, and our new bank and patch is created. For subsequent patches which we want to add to the same bank, in the same running session of Fantasia, the patch numbers will increase incrementally for each new patch we add. Be aware that if you mess one up, and delete it, the incremental function will not automatically step back one patch number, so check this carefully when you continue on.
 
 
