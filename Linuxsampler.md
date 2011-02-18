@@ -37,4 +37,34 @@ This is the LS devices section, where you create devices, in which you add the n
 This is the keyboard, which can be shown or hidden from view. It's a useful tool for those who may not use a hardware midi keyboard, or simply wish to test gig files in channels, to give just 2 examples. Click on the keys with the mouse, or use your midi keyboard as an input device.
 <br />
 <br />
+**New Configuration**
+<br />
+Starting with a blank canvas, a configuration file, which is an *.lscp file in LS, can be created in Fantasia. The user begins with creating the required number of devices and ports he will require. These can be modified at any time, so a general idea of you want can a good place to start.
+<br />
+
+<br />
+To create a midi device, press the "power" button icon in the top left of the midi section.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSmididevice1powericon.png]]
+<br />
+The window will open into a dialog, in which you can set your parameters for the new midi device.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSmididevice1.png|float]]
+From the top, we can see the driver dropdown list, and in this example, we've chosen Jack as the midi format. Depending on how you compiled LS, you can also choose from Alsa and Arts.
+
+Next is the checkbox to make the device active. We obviously want to tick this to use the device.
+
+Next is the name of the midi device. You can choose your own, and in the examples to follow, we've created 2 midi devices, entitled *Linuxsampler* and *Linuxsampler1* . You can add as many devices as you want, and name them anything you like provided no two devices have the same name. 
+
+Under the name, is the ports configuration. In keeping with LS's design, of no arbitrary limits where possible, you can add as many ports to the devices as you want, within any restrictions that might be present based on your hardware capability.
+
+And finally, two buttons, labelled **Create** and **Cancel**. Select create to create the device you've built, and Cancel to quit the device configuration.
+
+ 
+
+
+
+
+
+<br /> 
 *work in progress......*
