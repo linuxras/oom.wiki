@@ -175,6 +175,30 @@ In this section you have **mute** and **solo** , which locally affect the state 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2options.png|float]]
 This is the options section of the channel strip where you define midi and audio settings.
+<br />
+<br />
+<br />
+**Midi Input** This section deals with midi input parameters. From the left is: 
+
+**0** The device number with a drop down box to select another device if you've created more than one. 
+
+**midi...** The midi port name, with a drop down box listing the ports you've created for that device. 
+
+**Channel 1** The midi channel number for the channel strip, which can be 1-16, and All.
+<br />
+
+**Midi Instrument Map** This value and drop down box deals with assigning a midi map to the channel strip, and will be covered more thoroughly in the second of our use cases.
+<br />
+
+**Audio Output**
+<br />
+It's here that you'll assign audio outputs for the strip.
+
+**0** followed by an arrow. This is the audio device assigned to the track.
+
+**CR** Press this button and a dialog will appear in which you can define audio output for the channel strip. Note that the default is stereo, meaning you may see something like 0 and 1. If you want the strip to be mono, assign the same number to both outputs.
+<br />
+
 
 
 
