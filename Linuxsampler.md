@@ -561,10 +561,10 @@ My test.lscp is in my home directory, in a folder called templates, so the cat c
 cat /home/myname/templates/test.lscp | nc localhost 8888
 <br />
 <br />
-The nc stands for netcat, and localhost represents the computer/ip linuxsampler is installed on. If i had linuxsampler installed on another machine inside my LAN, with an ip, for example, of 192.168.0.101, then my command would look like this:
+The nc stands for netcat, and localhost represents the computer/ip linuxsampler is installed on. If i had linuxsampler installed on another machine inside my LAN, with an ip, for example, of 127.0.0.10, then my command would look like this:
 <br />
 <br />
-cat /home/myname/templates/test.lscp | nc 192.168.0.101 8888
+cat /home/myname/templates/test.lscp | nc 127.0.0.10 8888
 <br />
 <br />
 The linuxsampler backend can be run from anywhere as long as we can issue netcat commands to it, so LS can load the contents of the test.lscp file. This is particularly useful in a LAN where the user seeks to spread the load of running a DAW environment across his LAN, or to use a modern phrase, his "local cloud".
