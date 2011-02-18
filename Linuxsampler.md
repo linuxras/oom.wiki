@@ -164,7 +164,7 @@ In this section of the channel strip are 4 settings.
 
 **--/--** This component shows the number of voices you're using for the strip, when a loaded instrument is playing. **--/--** means the strip is not playing anything at the moment.
 
-**0dB** This function shows the default dB value for the channel strip.
+**0dB** This function shows the dB value set for the channel strip.
 <br />
 <br />
 <br />
