@@ -150,7 +150,7 @@ This button when lit means the channel is active. When you click on a lit button
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2load.png|float]]
-This is where you load your instrument into the channel. click on the strip and a dialog will open up asking you how you want to load the instrument, from your prebuilt orchestra, the database, or from a file directory.
+This is where you load your instrument into the channel. click on the strip and a dialog will open up asking you how you want to load the instrument, from your prebuilt orchestra, the database, or from a file directory. 
 <br />
 <br />
 <br />
@@ -204,11 +204,63 @@ It's here that you'll assign audio outputs for the strip.
 
 
 
+**Case 2, The Complex Sampler**
+<br />
+<br />
+As well as the simple configuration described in Case 1, LS is more than capable of taking on a complex role, using bank and patch changes to switch out loaded gig files from channels and replacing them with new ones. In order to understand this further, it's important to note the following:
+<br />
+When creating a midi map, and laying out the instruments, their load state, and how they behave, can be one of 4 definitions.
+The user creates a new midi map with a name in the top left section of Fantasia, using the **MIDI Instruments** tab. Below that is the working area for creating the maps themselves, and using the new addition button, the user opens the **Midi Instrument Wizard** dialog.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog.png|float]]
+<br />
+The componenets are relatively self-explanatory, with file loading, an index list for gig files that contain more than one instrument/articulation, the engine type, and the Load Mode. It's here in the load mode that we can see the 4 definitions of loaded sample behaviour.
+
+Their function is as follows:
+
+**Persistent** This is the state for loading a sample that is not a default, but is persistent in it's determination to stay loaded in the channel.
+
+**Default** This is the state for loading a default gig file/index that gets loaded by default when the LS *.lscp file is loaded (The * defines "some" file name)
+
+**ON_DEMAND** This is, in essence, a non-live state, where a sample will only be loaded when called upon. When another sample is requested for the same channel, the previous sample is unloaded, not only from the channel, but it's pre-sample portion is unloaded from RAM as well, freeing up resource. For sequencer based bank and patch changes sent to an ON_DEMAND gig file, there is an obviously delay while the old sample is unloaded, and the new sample is loaded, and this may prove unsuitable for accurate playback, where quick switching between bank and patch changes means the gig file doesn't have time to load before the next one is called. ON_DEMAND is ideal for those users who record from a sampler directly into an OOM2 audio track, using the midi keyboard input to switch banks and patches, but only recording audio, and not midi. The time it takes to load a gig file is fairly short, but with enough delay that the user can prepare himself for recording straight audio from his live playing.
+
+**ON_DEMAND_HOLD** This is, one could say, the *sequencer* mode, where samples are loaded, and stay loaded, that is, their pre-sample portion that is loaded in RAM stays there, so the user can make multiple bank and patch changes in the same channel once all the gigs have been loaded, and any bank and patch changes from there are instant, with no delay in file playback even when issued with closely stacked bank and program changes. So the user can operate many gig files from the same track in OOM2, switching banks and patches, and the playback is accurate, with every event being played as it should. For big scores, and lots of tracks, the user should note that even if multiple articulations are called from a single gig file that's loaded, LS only concerns itself with loaded the pre-sample for the file, so does so as a single instance, no matter how many times that file is used, in multiple channels if requested. The user should also note that as ON_DEMAND_HOLD retains the pre-sample portion, if the user continues to load different gig files, then the RAM usage will increase accordingly, so it's worth keeping an eye on the RAM in something like Htop, just to make sure you keep within a reasonable usage amount. At the OpenOctaveProject, we've tested LS with some sizable configurations, using lots of gig files, and LS remains remarkably efficient. RAM resources are finite, and if you keep loading gig files, you will eventually run out.
 
 
+Now load mode has been explained, we'll continue with creating a new bank and patch for the midi map.
+<br />
 
-
-
+[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog2.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+In the picture, we can see a flute gig file has been selected from our sample directory, and that gig file contains multiple indexes. We choose the one we want, check we have the right engine (gig in this case), check the load mode, and then go to the next window to define a bank and patch number for this instrument.
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog2.png|float]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+In the final dialog for creating a new bank and patch, we can see the name of our selected instrument, the volume slider for that instrument, should we wish to adjust it, the name of the map we're assigning the patch to, the bank value box, and the program value box. when we're sure we have it right, we press the fnish button, and our new bank and patch is created. For subsequent patches which we want to add to the same bank, in the same running session of Fantasia, the patch numbers will increase incrementally for each new patch we add. Be aware that if you mess one up, and delete it, the incremental function will not automatically step back one patch number, so check this carefully when you continue on.
 
 
 
