@@ -48,7 +48,7 @@ To create a midi device, press the "power" button icon [[https://github.com/cche
 The window will open into a dialog, in which you can set your parameters for the new midi device.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1.png|float]]
-From the top, we can see the driver dropdown list, and in this example, we've chosen Jack as the midi format. Depending on how you compiled LS, you can also choose from Alsa and Arts.
+From the top, we can see the driver dropdown list, and in this example, we've chosen Jack as the midi format. Depending on how you compiled LS in Linux, you can also choose from Alsa and Arts.
 
 Next is the checkbox to make the device active. We obviously want to tick this to use the device.
 
