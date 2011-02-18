@@ -77,6 +77,8 @@ In this complete picture of the Drum Editor, is 3 distinct sections. At the top 
 <br />
 <br />
 <br />
+<br />
+<br />
 In the toolbar and menu section we see standard menus and the following tools:
 
 The menu bar across the top.
@@ -110,6 +112,12 @@ The menu bar across the top.
 In the main drum canvas....
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/drumview3.png]]
+<br />
+<br />
+<br />
+<br />
+<br />
+And the Drum Editor controller lanes. In the Drum Editor, velocity events are shown for each instrument, when the corresponding header name is selected.
 <br />
 <br />
 <br />
