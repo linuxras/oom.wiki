@@ -99,6 +99,26 @@ Now you're ready to create your audio device, or cancel it. Click on **create** 
 [[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice2.png|float]]
 Your device is created, and you can see what you've chosen as the configuration.
 
+The Name of the device and the samplerate were set during creation, and can't be changed unless you destroy the device and build another one, but the number of channels at the top of the device dialog can be changed at will. 
+
+At any time you can change the channel name, in the **NAME** line to something you'll recognise easily. This is more than useful when you have a lot of channels.
+
+Next you'll see the **IS_MIX_CHANNEL** checkbox.
+
+Finally, we have the **JACK_BINDINGS** dropdown list, in which you see currently running inputs to whcih you can bind LS channel outputs, per channel.
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
 
 
 
