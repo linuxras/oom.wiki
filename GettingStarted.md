@@ -36,7 +36,12 @@ In that spirit, let's continue.....
 
 **Installation**
 
-Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM2. (We are working towards our first release of OOM2, and hope to have an Ebuild in the Gentoo pro-audio overlay as soon as possible)
+Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM2. We have our own overlay, which Gentoo users can install as root with the command:
+<br />
+layman -a oomidi-overlay
+<br />
+
+
 
 For those who want to build from source, ensure you have the following installed. (Please note  if some distros provide specifically built packages for OOM2, those distros may split required libs  and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.
 
