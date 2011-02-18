@@ -355,7 +355,7 @@ In the above picture, in the Midi Instrument Map section, we've loaded a midi ma
 <br />
 <br />
 <br />
-There's one more task to do here, and that's save not only our map in a separate file, but save our new *.lscp file as well. Using the Hard Drive icon at the top left of the app, we can save the project into the directory of our choice. As our project for examples is called *test*, we're going to save this as *test.lscp*, in a directory/folder we've created called templates. .lscp files are just data, and have no significant size, so using a templates directory/folder on out home drive is of little concern. Be sure to regularly save this folder somewhere else, as a backup.
+There's one more task to do here, and that's save not only our midimap in a separate file, but save our new test.lscp file as well. Using the Hard Drive icon at the top left of the app, we can save the project into the directory of our choice. As our project for examples is called *test*, we're going to save this as *test.lscp*, in a directory/folder we've created called templates. .lscp files are just data, and have no significant size, so using a templates directory/folder on out home drive is of little concern. Be sure to regularly save this folder somewhere else, as a backup.
 <br />
 <br />
 **Running your LS template from a terminal**
