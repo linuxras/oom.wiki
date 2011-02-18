@@ -162,9 +162,7 @@ In this section of the channel strip are 4 settings.
 
 **Gig engine** This dropdown selection box lists the engine types you can use for the strip, GIG, SFZ, or SF2. You can only use one engine type for a channel strip.
 
-**--/--**
-
-This component shows the number of voices you're using for the strip, when a loaded instrument is playing. **--/--** means the strip is not playing anything at the moment.
+**--/--** This component shows the number of voices you're using for the strip, when a loaded instrument is playing. **--/--** means the strip is not playing anything at the moment.
 
 **0dB** This function shows the default dB value for the channel strip.
 <br />
