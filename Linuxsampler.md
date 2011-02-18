@@ -214,7 +214,21 @@ The user creates a new midi map with a name in the top left section of Fantasia,
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog.png|float]]
 <br />
-The componenets are relatively self-explanatory, with file loading, an index list for gig files that contain more than one instrument/articulation, the engine type, and the Load Mode. It's here in the load mode that we can see the 4 definitions of loaded sample behaviour.
+<br />
+<br />
+<br />
+<br />
+<br />
+
+The components are relatively self-explanatory, with file loading, an index list for gig files that contain more than one instrument/articulation, the engine type, and the **Load Mode** . It's here in the load mode that we can see the 4 definitions of loaded sample behaviour.
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
 Their function is as follows:
 
@@ -226,7 +240,8 @@ Their function is as follows:
 
 **ON_DEMAND_HOLD** This is, one could say, the *sequencer* mode, where samples are loaded, and stay loaded, that is, their pre-sample portion that is loaded in RAM stays there, so the user can make multiple bank and patch changes in the same channel once all the gigs have been loaded, and any bank and patch changes from there are instant, with no delay in file playback even when issued with closely stacked bank and program changes. So the user can operate many gig files from the same track in OOM2, switching banks and patches, and the playback is accurate, with every event being played as it should. For big scores, and lots of tracks, the user should note that even if multiple articulations are called from a single gig file that's loaded, LS only concerns itself with loaded the pre-sample for the file, so does so as a single instance, no matter how many times that file is used, in multiple channels if requested. The user should also note that as ON_DEMAND_HOLD retains the pre-sample portion, if the user continues to load different gig files, then the RAM usage will increase accordingly, so it's worth keeping an eye on the RAM in something like Htop, just to make sure you keep within a reasonable usage amount. At the OpenOctaveProject, we've tested LS with some sizable configurations, using lots of gig files, and LS remains remarkably efficient. RAM resources are finite, and if you keep loading gig files, you will eventually run out.
 
-
+<br />
+<br />
 Now load mode has been explained, we'll continue with creating a new bank and patch for the midi map.
 <br />
 
