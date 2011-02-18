@@ -238,7 +238,7 @@ The components are relatively self-explanatory, with file loading, an index list
 
 The load mode functions are as follows:
 
-**Persistent** This is the state for loading a sample that is not a default, but is persistent in it's determination to stay loaded in the channel.
+**Persistent** This is the state for loading a sample that is not a default, but is persistent in it's determination to stay loaded in the channel. 
 
 **Default** This is the state for loading a default gig file/index that gets loaded by default when the LS *.lscp file is loaded (The * defines "some" file name)
 
@@ -273,8 +273,6 @@ In the picture, we can see a flute gig file has been selected from our sample di
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog2.png|float]]
-<br />
-<br />
 <br />
 <br />
 <br />
