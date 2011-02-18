@@ -8,6 +8,8 @@ We're continuing to improve OOM2, including a better, more intelligent, qwerty b
 
 Stay tuned!
 
+[News](https://github.com/ccherrett/oom/wiki/News)
+
 OOM2 is developed from the base code of MusE (Muse Sequencer) written by the mighty Werner Schweer, 
 and maintained and modified to the present day, by the current Muse2 maintainer Robert Jonsson and his team.
 
