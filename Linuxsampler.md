@@ -48,13 +48,13 @@ To create a midi device, press the "power" button icon [[https://github.com/cche
 The window will open into a dialog, in which you can set your parameters for the new midi device.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1.png|float]]
-From the top, we can see the driver dropdown list, and in this example, we've chosen Jack as the midi format. Depending on how you compiled LS in Linux, you can also choose from Alsa and Arts.
+From the top, we can see the **DRIVER** dropdown list, and in this example, we've chosen Jack as the midi format. Depending on how you compiled LS in Linux, you can also choose from Alsa and Arts.
 
-Next is the checkbox to make the device active. We obviously want to tick this to use the device.
+Next is the checkbox to make the device **ACTIVE**. We obviously want to tick this to use the device.
 
-Next is the name of the midi device. You can choose your own, and in the examples to follow, we've created 2 midi devices, entitled *Linuxsampler* and *Linuxsampler1* . You can add as many devices as you want, and name them anything you like provided no two devices have the same name. 
+Next is the **NAME** of the midi device. You can choose your own, and in the examples to follow, we've created 2 midi devices, entitled *Linuxsampler* and *Linuxsampler1* . You can add as many devices as you want, and name them anything you like provided no two devices have the same name. 
 
-Under the name, is the ports configuration. In keeping with LS's design, of no arbitrary limits where possible, you can add as many ports to the devices as you want, within any restrictions that might be present based on your hardware capability.
+Under the name, is the **PORTS** configuration. In keeping with LS's design of no arbitrary limits where possible, you can add as many ports to the devices as you want, within any restrictions that might be present based on your hardware capability.
 
 And finally, two buttons, labelled **Create** and **Cancel**. Select create to create the device you've built, or Cancel to quit the device configuration.
 <br />
@@ -82,15 +82,15 @@ Note that a new line has appeared, which is **JACK_BINDINGS**. For those who hav
 [[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice1.png|float]]
 The same procedure follows for creating an audio device. Press the power button, and a dialog will appear enabling the configuration of your audio device, and once again, you can create as many devices as your hardware will handle.
 
-At the top of the dialog is the driver dropdown list, and here we've chosen Jack.
+At the top of the dialog is the **DRIVER** dropdown list, and here we've chosen Jack.
 
-Next is the active checkbox.
+Next is the **ACTIVE** checkbox.
 
-After that is the number of Channels you can enable for the device. Channel strips in LS can be mono or stereo, so take some time to figure out what you're likely to need, then define the number of channels for your device. *There is no left and right when deciding how many channels you want, only the total number*.
+After that is the number of **CHANNELS** you can enable for the device. Channel strips in LS can be mono or stereo, so take some time to figure out what you're likely to need, then define the number of channels for your device. *There is no left and right when deciding how many channels you want, only the total number*.
 
-Next is the name, and as for midi devices, you can decide what to name your audio device.
+Next is the **NAME** line, and as for midi devices, you can decide what to name your audio device.
 
-Next is the samplerate, which you can set to your requirements. When using LS with jack, it's often a good idea to match samplerates where possible, reducing the resampling on the fly required. Many soundcards in Linux have a default samplerate of 48000, so check your local soundcard parameters, and see what samplerate you're currently running.
+Next is the **SAMPLERATE** line, which you can set to your requirements. When using LS with jack, it's often a good idea to match samplerates where possible, reducing the resampling on the fly required. Many soundcards in Linux have a default samplerate of 48000, so check your local soundcard parameters, and see what samplerate you're currently running.
 
 Now you're ready to create your audio device, or cancel it. Click on **create** or **cancel** .
 <br />
