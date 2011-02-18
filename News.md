@@ -18,7 +18,7 @@ Had a great time with Composite, and it ran all day without complaint, or crash.
 
 For more about Composite, and Gabriel's Tritium engine project, go to:
 
-http://gabe.is-a-geek.org/composite/
+[Composite](http://gabe.is-a-geek.org/composite/)
 
 Thanks Gabriel, nice work.
 _____________________________________________________________________
