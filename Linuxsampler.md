@@ -41,7 +41,7 @@ This is the keyboard, which can be shown or hidden from view. It's a useful tool
 <br />
 Starting with a blank canvas, a configuration file, which is an *.lscp file in LS, can be created in Fantasia. The user begins with creating the required number of devices and ports he will require. These can be modified at any time, so a general idea of you want can be a good place to start.
 <br />
-
+**New Midi Device**
 <br />
 To create a midi device, press the "power" button icon [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1powericon.png]] in the top left of the midi section.
 <br />
@@ -63,11 +63,44 @@ Here's our newly created device, showing the configuration of the new device, en
 <br />
 Note that a new line has appeared, which is **JACK_BINDINGS**. For those who have a static template.lscp of some sort, and are using the same devices all the time, but not neccessarily using OOM2, you can bind midi ports direct to any currently running midi device. *Be aware that if you bind multiple ports to the same jackmidi input device, then any midi data you feed into LS will play on all those ports at once.*
 
+<br />
+**New Audio Device**
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice1.png|float]]
+The same procedure follows for creating an audio device. Press the power button, and a dialog will appear enabling the configuration of your audio device, and once again, you can create as many devices as your hardware will handle.
+
+At the top of the dialog is the driver dropdown list, and here we've chosen Jack.
+
+Next is the active checkbox.
+
+After that is the number of Channels you can enable for the device. Channel strips in LS can be mono or stereo, so take some time to figure out what you're likely to need, then define the number of channels for your device. *There is no left and right when deciding how many channels you want, only the total number*.
+
+Next is the name, and as for midi devices, you can decide what to name your audio device.
+
+Next is the samplerate, which you can set to your requirements. When using LS with jack, it's often a good idea to match samplerates where possible, reducing the resampling on the fly required. Many soundcards in Linux have a default samplerate of 48000, so check your local soundcard parameters, and see what samplerate you're currently running.
+
+Now you're ready to create your audio device, or cancel it. Click on **create** or **cancel** .
+<br />
+<br />
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice1.png|float]]
+Your device is created, and you can see what you've chosen as the configuration.
 
 
 
 
 
 
+
+
+
+
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 <br /> 
 *work in progress......*
