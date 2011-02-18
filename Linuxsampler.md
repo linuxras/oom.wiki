@@ -146,8 +146,12 @@ The channel strip has been created, and the component parts are as follows:
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2powericon.png|float]]
 This button when lit means the channel is active. When you click on a lit button, you will delete the channel strip, after being prompted by a popup dialog box, asking you if this is really what you intend.
 <br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2load.png|float]]
 This is where you load your instrument into the channel. click on the strip and a dialog will open up asking you how you want to load the instrument, from your prebuilt orchestra, the database, or from a file directory.
+<br />
+<br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2parameters.png|float]]
 In this section of the channel strip are 4 settings. 
