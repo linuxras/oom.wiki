@@ -57,8 +57,13 @@ Next is the name of the midi device. You can choose your own, and in the example
 Under the name, is the ports configuration. In keeping with LS's design, of no arbitrary limits where possible, you can add as many ports to the devices as you want, within any restrictions that might be present based on your hardware capability.
 
 And finally, two buttons, labelled **Create** and **Cancel**. Select create to create the device you've built, and Cancel to quit the device configuration.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSmididevice2.png|float]]
+Here's our newly created device, showing the configuration of the new device, entitled "Linuxsampler". Should you required more ports, simply increase the number in the value box. The port we've created can be renamed to anything you lie, by double clicking on the port name itself in the **PORTS** line.
+<br />
+Note that a new line has appeared, which is **JACK_BINDINGS**. For those who have a static template.lscp of some sort, and are using the same devices all the time, but not neccessarily using OOM2, you can bind midi ports direct to any currently running midi device. *Be aware that if you bind multiple ports to the same jackmidi input device, then any midi data you feed into LS will play on all those ports at once.*
 
- 
+
 
 
 
