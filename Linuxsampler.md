@@ -122,6 +122,45 @@ Finally, we have the **JACK_BINDINGS** dropdown list, in which you'll see curren
 At this point we diverge into two directions. The first is using LS as a simple sampler where GIG, SFZ, or SF2 files are loaded directly into channel strips, and the second is a more complex configuration using midi maps to create a bank and patch structure with which channels can load different files when triggered with bank and program change messages from OOM2. (or your midi keyboard, if it has this capability)
 
 **Case 1, The Simple Sampler**
+<br />
+LS serves a strong role as a simple sampler, where GIG, SFZ, and SF2 files are loaded directly into channels.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png|float]]
+<br />
+To create a new channel, press the power button, in the centre vertical column in Fantasia. A new channel strip will appear.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2.png|float]]
+<br />
+The channel strip has been created, and the component parts are as follows:
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2powericon.png|float]]
+This button when lit means the channel is active. When you click on a lit button, you will delete the channel strip, after being prompted by a popup dialog box, asking you if this is really what you intend.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2load.png|float]]
+This is where you load your instrument into the channel. click on the strip and a dialog will open up asking you how you want to load the instrument, from your prebuilt orchestra, the database, or from a file directory.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2parameters.png|float]]
+In this section of the channel strip are 4 settings. 
+<br />
+**FX sends** this opens a dialog where you can create FX sends for the channel strip, that can be controlled by user defined midi CC numbers.
+
+
+**Gig engine** This dropdown selection box lists the engine types you can use for the strip, GIG, SFZ, or SF2. You can only use one engine type for a channel strip.
+
+**--/--**
+
+This component shows the number of voices you're using for the strip, when a loaded instrument is playing. **--/--** means the strip is not playing anything at the moment.
+
+**0dB** This function shows the default dB value for the channel strip.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2values.png|float]]
+In this section you have **mute** and **solo** , which locally affect the state of the channel strip, the **volume** know, with which you can set the volume for the channel strip, and the **options** button, which shows or hides additional midi and audio options.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2options.png|float]]
+This is the options section of the channel strip where you define midi and audio settings.
+
+
+
 
 
 
