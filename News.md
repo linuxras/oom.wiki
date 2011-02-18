@@ -29,5 +29,13 @@ And while we're on Drums, check out the SimpleDrums internal synth in OOM2, call
 
 _____________________________________________________________________
 
+For our Gentoo users, we now have our own overlay, which can be installed with layman, called oomidi.
+
+Our newest team member Goran Mekic organised this in a very short time indeed.
+
+Thanks Goran!
+
+_____________________________________________________________________
+
 
 [[Home]]
