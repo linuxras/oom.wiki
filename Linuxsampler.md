@@ -131,6 +131,8 @@ To create a new channel, press the power button, in the centre vertical column i
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2.png|float]]
 <br />
+<br />
+<br />
 The channel strip has been created, and the component parts are as follows:
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2powericon.png|float]]
@@ -157,7 +159,9 @@ This component shows the number of voices you're using for the strip, when a loa
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2values.png|float]]
-In this section you have **mute** and **solo** , which locally affect the state of the channel strip, the **volume** know, with which you can set the volume for the channel strip, and the **options** button, which shows or hides additional midi and audio options.
+In this section you have **mute** and **solo** , which locally affect the state of the channel strip, the **volume** knob, with which you can set the volume for the channel strip, and the **options** button, which shows or hides additional midi and audio options.
+<br />
+<br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2options.png|float]]
 This is the options section of the channel strip where you define midi and audio settings.
