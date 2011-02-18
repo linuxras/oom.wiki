@@ -120,10 +120,11 @@ Finally, we have the **JACK_BINDINGS** dropdown list, in which you'll see curren
 <br />
 
 At this point we diverge into two directions. The first is using LS as a simple sampler where GIG, SFZ, or SF2 files are loaded directly into channel strips, and the second is a more complex configuration using midi maps to create a bank and patch structure with which channels can load different files when triggered with bank and program change messages from OOM2. (or your midi keyboard, if it has this capability)
-
+<br />
+<br />
 **Case 1, The Simple Sampler**
 <br />
-LS serves a strong role as a simple sampler, where GIG, SFZ, and SF2 files are loaded directly into channels.
+LS serves a strong role as a simple sampler, where GIG, SFZ, and SF2 files are loaded directly into channels. If the user has the hardware capability, with sufficient RAM, fast hard drives, and multiple core CPU's, a simple sampler structure can be significant in size, and with multiple ports, and channel strips covering a wide range of usage. A typical setup, with a dual core AMD, 4GB of RAM, and 2 7,200 rpm HD, with 64mb of cache can run a large template effortlessly. (As tested here at the OpenOctaveProject) More powerful, and faster hardware, will yield even better results in a decently tuned system, where the "bloat" of multiple GUI heavy apps and Window Managers, are reduced where possible, leaving the hardware resource to more efficiently run LS, and other audio related apps.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png|float]]
 <br />
