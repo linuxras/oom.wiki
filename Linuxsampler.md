@@ -347,4 +347,43 @@ You can now go on with creating the rest of your map, and as you can see in this
 <br />
 <br />
 <br /> 
+
+[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog4.png|float]]
+<br />
+<br />
+In the above picture, in the Midi Instrument Map section, we've loaded a midi map called test. When OOM2 sends bank and patch change data to this channel, the patches listed in the map will respond, and change to a new patch. 
+<br />
+<br />
+<br />
+There's one more task to do here, and that's save not only our map in a separate file, but save our new *.lscp file as well. Using the Hard Drive icon at the top left of the app, we can save the project into the directory of our choice. As our project for examples is called *test*, we're going to save this as *test.lscp*, in a directory/folder we've created called templates. .lscp files are just data, and have no significant size, so using a templates directory/folder on out home drive is of little concern. Be sure to regularly save this folder somewhere else, as a backup.
+<br />
+<br />
+**Running your LS template from a terminal**
+<br />
+<br />
+As we've created our LS template successfully, we can now take advantage of the backend/GUI structure of Linuxsampler, and leave the GUI out, running our test.lscp file from a terminal, and save valuable CPU cycles in the process of doing so.
+<br />
+This is a simple process requiring just 2 terminals. First, and after you have JACK up and running, open a terminal, and type:
+<br />
+linuxsampler
+<br />
+This starts the LS backend.
+<br />
+<br />
+Now open the 2nd terminal, and using test.lsp as our example, we use the cat command to read firstly the path to our test.lscp file, then issue a netcat command to LS.
+My test.lscp is in my home directory, in a folder called templates, so the cat command in the terminal will look like this:
+<br />
+<br />
+cat /home/myname/templates/test.lscp | nc localhost 8888
+<br />
+<br />
+The nc stands for netcat, and localhost represents the computer/ip linuxsampler is installed on. If i had linuxsampler installed on another machine, aside from the one i'm working on, with an ip for example, of 192.168.0.101, then my command would look like this:
+<br />
+<br />
+cat /home/myname/templates/test.lscp | nc 192.168.0.101 8888
+<br />
+<br />
+
+
+
 *work in progress......*
