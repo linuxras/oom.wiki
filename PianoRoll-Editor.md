@@ -180,6 +180,25 @@ The controller lanes are your window to expression. In the controller lanes, wit
 
 <br />
 <br />
+**Some useful commands**
+<br />
+There are some shortcuts in the PR that will help speed up your workflow, and enhance your midi editing experience. Here's a few:
+<br />
+**U** This shortcut enables you the chance to start the playback cursor from the same spot in the timeline, when toggled on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on, simply press **U** again, and move the PB to a new location, repeating the process again, if desired.
+<br />
+**RETURN** The return key performs a specific task in the PR, and that is move the focus from the patch sequencer to the main canvas. When you have selected a patch in the PS, then press **RETURN**, the focus moves to the main canvas, and you can then insert program changes at the PB cursor location, with the **/** key. To remove a program change flag, locate the PB cursor directly under the flag, and press ** CTRL + \ **.
+<br />
+<br />
+**Zoom and Scroll** The zoom and scroll features in the PR are excellent, and easy to use with few shortcuts to learn. In summary:
+<br />
+* Vertical Zoom * CTRL + SHIFT + PgUp/Pgdown.
+
+*Horizontal zoom* CTRL + PgUp/PgDown.
+
+*Scroll canvas up and down* SHIFT + PgUp/PgDown.
+
+*Scroll canvas horizontally* H/L
+<br />
 <br />
 *Work in progress....*
 <br />
