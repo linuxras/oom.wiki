@@ -191,13 +191,13 @@ There are some shortcuts in the PR that will help speed up your workflow, and en
 <br />
 **Zoom and Scroll** The zoom and scroll features in the PR are excellent, and easy to use with few shortcuts to learn. In summary:
 <br />
-* Vertical Zoom * CTRL + SHIFT + PgUp/Pgdown.
+* Vertical Zoom --  **CTRL + SHIFT + PgUp/Pgdown** .
 
-*Horizontal zoom* CTRL + PgUp/PgDown.
+* Horizontal zoom -- **CTRL + PgUp/PgDown** .
 
-*Scroll canvas up and down* SHIFT + PgUp/PgDown.
+* Scroll canvas up and down -- **SHIFT + PgUp/PgDown** .
 
-*Scroll canvas horizontally* H/L
+* Scroll canvas horizontally -- **H/L**  (left/right).  
 <br />
 <br />
 *Work in progress....*
