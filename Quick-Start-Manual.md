@@ -36,3 +36,5 @@ The quick start pages are, and will continue to be, a work in progress for some 
 OOM2 is built and developed by the OpenOctaveProject team, and is a big part of our continuing goal to create a professional standard workflow pipeline, for professional use, every day.
 
 Thanks.
+
+[[http://www.openoctave.org]]
