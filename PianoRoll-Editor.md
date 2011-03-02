@@ -200,6 +200,24 @@ There are some shortcuts in the PR that will help speed up your workflow, and en
 * Scroll canvas horizontally -- **H/L**  (left/right).  
 <br />
 <br />
+** Working in the PianoRoll **
+<br />
+The PianoRoll (PR) will be familiar to experienced users as a matrix style editor. Notes are entered in the main canvas, and underneath that, the user can use and add controller lanes to edit CC data. By default, the PR opens with the Volume and Velocity CC lanes visible by default. To add additional lanes, press the ** CTRL ** button at the bottom of the window, and a new lane will appear, which is Velocity by default. Press the ** S ** button in the header, and a list of possible CC lane types will appear. This list is initially populated with lane types you specified for the instrument set when you built the .idf file, but you can add any type you want from the sub menu. You can remove a lane at any time by pressing the ** X ** button.
+<br />
+<br />
+On the left of the window is your bank and program change (patch) management system. This is laid out in 2 windows, which are the group and patch lists you built in your .idf file in a tree format, and under that is the patch sequencer. To add a patch to your patch sequencer (PS), simply select the required patch, and either doubleclick it, or press the ** I ** button. You can quickly build up sets of your favourite patches in the PS, as well as organising them in any order you like with the up and down arrows, or deleting them from the PS altogether. This system of bank and patch management has proved to be highly efficient here at the OpenOctaveProject, and puts your entire sample lib collection at your fingertips. Inputting many bank and patch changes across many tracks is a time consuming task, and our unique system, designed and built by the OpenOctaveProject team, seeks to reduce that workload as much as possible.
+<br />
+** Step Inputting **
+<br />
+For any serious midi user's toolbox, Step Inputting is an essential addition. When confronted with a phrase you wish to write that is beyond effective or physical input from a midi keyboard when live recording, Step Inputting takes over, and enables you the chance to bring any phrase or complex set of notes to life. In OOM2 it's a simple process. Press the ** Step Input **  toggle button (shortcut is CTRL + F8) to enable it, and then set your grid size with the numerical keys, 1-7. When you enter a note, the playback cursor will advance to the end of the newly entered note, ready for the next entry. Simple. Using the grid size integers to determine the length of the note about to be inputted, the user can, with a little practise, enter notes at speed, and quickly build up a song, entirely within the PR, using both step input note entry, and manipulation of CC data in the controller lanes to make that masterpiece sound more real.
+<br />
+**Multiple parts in the PR **
+<br />
+Step inputting shows it's real strength when coupled with multiple parts loaded in the PR, and this a big part of what makes the OOM2 PR so powerful. The process, like so much of OOM2's design is user friendly, and simple. In the arranger window, select the parts you want to use at the same time in the PR. When all are highlighted, open the PR, and using ALT + Left/Right arrows, you can quickly switch between selected parts. Whichever part you have currently selected is coloured, but the other parts are still visible in the "background" as greyed notes, if you've entered any. You can check at any time which part you're in, by looking at the window header.
+The part you have selected will sound correctly, according to which instrument you've defined for the track in which the part is created. Should you wish to continue step inputting notes beyond the end of the current part length, switch to the arranger window, and drag the part with the pencil tool to increase the length.
+<br />
+*User's tip.  When building your song, it's worth having a quick think about how you wish to record your midi data. If Step inputting is the bulk of your intended input process, then add empty parts in the arranger for the expected length of the song (as a start point) for each track you wish to step input into. This will save you time later on dragging parts in the arranger, as that masterpiece takes shape. If you live midi record into tracks where you've added full song length parts, the live record will merge with the existing part, and you can then edit that input in the same part you're working in, in the PR, so there's no need to add extra tracks, or glue parts together.  
+<br />
 *Work in progress....*
 <br />
 <br />
