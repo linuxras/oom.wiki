@@ -19,7 +19,7 @@ The PianoRoll window contains 5 essential sections.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/PR3.png]]
 <br />
-In the Menu region, there are the menus for Pianoroll related options and functions. On the right of this bar is the text box current patch loaded for the active part. When you have program change flags for the part, it will change accordingly.
+In the Menu region, there are the menus for Pianoroll related options and functions. On the right of this bar is a text box showing current patch loaded for the active part. When you have program change flags for the part, it will change accordingly.
 
 
 <br />
