@@ -62,6 +62,8 @@ The transport section contains all the essentials for managing transport state, 
 <br />
 *The Transport icons:*
 <br />
+[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] This is the re-playback tool. 
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/looptool.png|float]] 
 
 **Loop** This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
