@@ -128,11 +128,6 @@ The transport section contains all the essentials for managing transport state, 
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
 It's here in the Track Parameters region that we notice a similarity with the main arranger window resource centre tab "Patch Sequencer". This section, and that tab, are linked, and any changes made in the PR Patch Sequence will reflect in the Resource Centre tab. In the above picture, you can see there are a set of tabs already loaded with some checked, ready to use the Patch Sequencer. (You can find our more about the Patch Sequencer and how it works, in the Patch Sequencer page of this manual)
 
 <br />
