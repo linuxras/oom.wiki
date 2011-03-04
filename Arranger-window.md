@@ -122,7 +122,7 @@ At the bottom of the Arranger window we've put those controls and icons that we 
 <br />
 The tools icons are:
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]    **Pointer** (shortcut **A**) This is the general cursor for navigation with the mouse, clicking on located functions, and normal activities one associates with a mouse driven pointer. 
+[[https://github.com/ccherrett/oom/wiki/images/pointertool.png|float]]    **Pointer** (shortcut **A**) This is the general cursor for navigation with the mouse, clicking on located functions, and normal activities one associates with a mouse driven pointer. 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/drawingtool.png]]    **Pencil** (shortcut **D**) This is the pencil or drawing tool, which is used to draw new parts, extend or reduce them when the end of a part is clicked on and held dragged, draw notes and control lane data in the Pianoroll editor, drum editor, and mastertrack editor, plus tasks normally associated with a mouse driven drawing cursor.
 <br />
