@@ -118,12 +118,6 @@ The Main Canvas is your creative pallette, where you add tracks, and perform the
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 **The Transport and Controls section**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/arranger1B-5.png]]
