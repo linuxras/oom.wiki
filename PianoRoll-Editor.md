@@ -168,7 +168,7 @@ The PR canvas is your canvas, ready for your creative input. It's here that note
 [[https://github.com/ccherrett/oom/wiki/images/PR6.png]]
 
 
-The controller lanes are your window to expression. In the controller lanes, with the pencil tool (shortcut is D) you can draw curves, lines, edit events of all types and any function that is CC editable. By default, the PR opens with Volume and Velocity lanes open, but with the **CTRL** button at the bottom of the controller lane section, you can popup a menu to add more lanes. Each lane has an S and a X in its header. S opens the menu to change the CC type, and X closes the lane.
+The controller lanes are your window to expression. In the controller lanes, with the pencil tool (shortcut is ** D ** ) you can draw curves, lines, edit events of all types and any function that is CC editable. By default, the PR opens with Volume and Velocity lanes open, but with the **CTRL** button at the bottom of the controller lane section, you can popup a menu to add more lanes. Each lane has an S and a X in its header. S opens the menu to change the CC type, and X closes the lane.
 
 
 
