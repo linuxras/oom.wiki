@@ -34,27 +34,27 @@ The transport section contains all the essentials for managing transport state, 
 
 *The Tool icons:*
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]
+[[https://github.com/ccherrett/oom/wiki/images/pointertool.png|float]]
 
 **Pointer**  The pointer is your default to navigate and select with. 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/drawingtool.png]]
+[[https://github.com/ccherrett/oom/wiki/images/drawingtool.png|float]]
 
 **Pencil** The pencil can be used to draw notes in the main canvas and draw events in the controller lanes. Hold the SHIFT key with the pencil, and draw any curve or shape you want. 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/erasertool.png]]
+[[https://github.com/ccherrett/oom/wiki/images/erasertool.png|float]]
 
 **Eraser** The Eraser tool removes events you click on.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/linetool.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/linetool.png|float]] 
 
 **Linetool**   The line tool, used in the controller lanes, is used as a click once, click again tool to create smooth sets of events. After selecting the line tool, you click where you want the line to start, and then move the mouse to where you want the line to end, and click again. This draws a line across events, and modifies them accordingly.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/stepinput.png]]
+[[https://github.com/ccherrett/oom/wiki/images/stepinput.png|float]]
 
 **step input** This toggle button (CTRL + F8) turns step inputting on and off.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/audio.png]]
+[[https://github.com/ccherrett/oom/wiki/images/audio.png|float]]
 
 **Speaker** The speaker button turns on and off the ability to hear the currently active note.
 <br />
@@ -62,47 +62,47 @@ The transport section contains all the essentials for managing transport state, 
 <br />
 *The Transport icons:*
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/looptool.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/looptool.png|float]] 
 
 **Loop** This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/leftindicator.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/leftindicator.png|float]] 
 
 **Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/rightindicator.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/rightindicator.png|float]] 
 
 **Right Indicator** This is the natural partner of the Left Indicator.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/backtostart.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/backtostart.png|float]] 
 
 **Home** (Shortcut **Home** ) This function is to return the playback cursor to the start of your project.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/reverse.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/reverse.png|float]] 
 
 **Reverse** (Shortcut **CTRL + Left Arrow**) This function moves the playback cursor back in the timeline, by grid, according the the snap value you have set.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/forwards.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/forwards.png|float]] 
 
 **Forwards** (Shortcut **CTRL + Right Arrow**)  This function moves the playback cursor forward in the timeline, by grid, according the the snap value you have set.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/stop.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/stop.png|float]] 
 
 **Stop** (Shortcut **SPACE** as a toggle with the **play** function) This function stops playback.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/play.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/play.png|float]] 
 
 **Play** (Shortcut **SPACE** as a toggle with the **stop** function)  This function starts playback.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/record.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/record.png|float]] 
 
 **Record** (Shortcut toggle **R** on/off ) This function arms and dis-arms the global record state, and arms a selected track as well, if the track is not armed already. 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/solo.png]]
+[[https://github.com/ccherrett/oom/wiki/images/solo.png|float]]
 
 **Solo Button** As the name says, this is the solo button for the track you're working in. (shortcut is **S** , the same as the solo function in the main Arranger window)
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/panic.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/panic.png|float]] 
 
 **Panic**  (Shortcut **P** ) This function is Midi Panic, and it sends an all notes off message globally, immediately stopping any midi events playing at the time. Highly useful for cutting off hanging midi notes, if the sampler or synth fails to responds to normal note off events, or the event was lost, for some reason.
 <br />
