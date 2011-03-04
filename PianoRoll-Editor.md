@@ -198,7 +198,7 @@ For any serious midi user's toolbox, Step Inputting is an essential addition. Wh
 Step inputting shows it's real strength when coupled with multiple parts loaded in the PR, and this is a big part of what makes the OOM2 PR so powerful. The process, like so much of OOM2's design is user friendly, and simple. In the arranger window, select the parts you want to use at the same time in the PR. When all are highlighted, open the PR, and using ALT + Left/Right arrows, you can quickly switch between selected parts. Whichever part you have currently selected is coloured, but the other parts are still visible in the "background" as greyed notes, if you've entered any. You can check at any time which part you're in, by looking at the window header.
 The part you have selected will sound correctly, according to which instrument you've defined for the track in which the part is created. Should you wish to continue step inputting notes beyond the end of the current part length, just keep going. OOM2 will extend the part as you write.
 <br />
-* User's tip.  When building your song, it's worth having a quick think about how you wish to record your midi data. In the PR, you can step input, or record live, and either method will extend the part to any length you want. Just keep writing/recording. *
+*User's tip.  When building your song, it's worth having a quick think about how you wish to record your midi data. In the PR, you can step input, or record live, and either method will extend the part to any length you want. Just keep writing/recording.*
 <br />
 *Work in progress....*
 <br />
