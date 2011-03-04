@@ -77,15 +77,6 @@ On the left is our OOM2 Resource Centre, and this tabbed dock is your space for 
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 **The Ruler section**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/arranger1B-6.png|float]]
