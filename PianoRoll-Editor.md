@@ -168,7 +168,7 @@ There are some shortcuts in the PR that will help speed up your workflow, and en
 <br />
 **U** This shortcut enables you the chance to start the playback cursor from the same spot in the timeline, when toggled on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on, simply press **U** again, and move the PB to a new location, repeating the process again, if desired.
 <br />
-**RETURN** The return key performs a specific task in the PR, and that is move the focus from the patch sequencer to the main canvas. When you have selected a patch in the PS, then press **RETURN**, the focus moves to the main canvas, and you can then insert program changes at the PB cursor location, with the **/** key. To remove a program change flag, locate the PB cursor directly under the flag, and press ** CTRL + \ **.
+**RETURN** The return key performs a specific task in the PR, and that is move the focus from the patch sequencer to the main canvas. When you have selected a patch in the PS, then press **RETURN**, the focus moves to the main canvas, and you can then insert program changes at the PB cursor location, with the ** / ** key. To remove a program change flag, locate the PB cursor directly under the flag, and press ** CTRL + \ **.
 <br />
 <br />
 **Zoom and Scroll** The zoom and scroll features in the PR are excellent, and easy to use with few shortcuts to learn. In summary:
