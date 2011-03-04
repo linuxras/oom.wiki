@@ -123,74 +123,57 @@ At the bottom of the Arranger window we've put those controls and icons that we 
 The tools icons are:
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/pointertool.png]]  
-
-**Pointer**  (shortcut **A**) This is the general cursor for navigation with the mouse, clicking on located functions, and normal activities one associates with a mouse driven pointer. 
+**Pointer** (shortcut **A**) This is the general cursor for navigation with the mouse, clicking on located functions, and normal activities one associates with a mouse driven pointer. 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/drawingtool.png]] 
-
-**Pencil**  (shortcut **D**) This is the pencil or drawing tool, which is used to draw new parts, extend or reduce them when the end of a part is clicked on and held dragged, draw notes and control lane data in the Pianoroll editor, drum editor, and mastertrack editor, plus tasks normally associated with a mouse driven drawing cursor.
+**Pencil** (shortcut **D**) This is the pencil or drawing tool, which is used to draw new parts, extend or reduce them when the end of a part is clicked on and held dragged, draw notes and control lane data in the Pianoroll editor, drum editor, and mastertrack editor, plus tasks normally associated with a mouse driven drawing cursor.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/erasertool.png]] 
-
 **Eraser** (shortcut **B**) This is the eraser tool, which is ised to delete events and parts.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/splittool.png]] 
-
 **Split** (shortcut **J**) This is the split or scissor tool, used to cut parts into pieces.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/jointool.png]] 
-
 **Glue**  (shortcut **G**) This is the glue or join tool, which is used to glue parts together into one.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mutetool.png]] 
-
 **Mute** This is the mute tool, which is used for muting individual parts. This tool works for midi and audio parts.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/linetool.png]] 
-
 **Line** (shortcut **F**) This is the line tool, which when used in the arranger window, engages automation mode.
 <br />
 <br />
 The transport icons are:
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/looptool.png]] 
-
 **Loop** This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/leftindicator.png]] 
-
 **Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/rightindicator.png]] 
-
 **Right Indicator** This is the natural partner of the Left Indicator.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/backtostart.png]] 
-
 **Home** (Shortcut **Home** ) This function is to return the playback cursor to the start of your project.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/reverse.png]] 
-
 **Reverse** (Shortcut **CTRL + Left Arrow**) This function moves the playback cursor back in the timeline, by grid, according the the snap value you have set.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/forwards.png]] 
-
 **Forwards** (Shortcut **CTRL + Right Arrow**)  This function moves the playback cursor forward in the timeline, by grid, according the the snap value you have set.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/stop.png]] 
-
 **Stop** (Shortcut **SPACE** as a toggle with the **play** function) This function stops playback.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/play.png]] 
-
 **Play** (Shortcut **SPACE** as a toggle with the **stop** function)  This function starts playback.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/record.png]] 
-
 **Record** (Shortcut toggle **R** on/off ) This function arms and dis-arms the global record state, and arms a selected track as well, if the track is not armed already. 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/panic.png]] 
-
 **Panic**  (Shortcut **P** ) This function is Midi Panic, and it sends an all notes off message globally, immediately stopping any midi events playing at the time. Highly useful for cutting off hanging midi notes, if the sampler or synth fails to responds to normal note off events, or the event was lost, for some reason.
 <br />
 *Work in progress.....*
