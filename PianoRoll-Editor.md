@@ -62,7 +62,7 @@ The transport section contains all the essentials for managing transport state, 
 <br />
 *The Transport icons:*
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Audition** This is the audition tool. This toggle function enable you to set a playback postion with the cursor, start playback, and when you press stop, the PB will return to the position you set automatically. A highly useful feature for tweaking and editing the same phrase until it's what you want.
+[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Audition** This is the audition tool. This toggle function enables you to set a playback position with the cursor, start playback, and when you press stop, the PB will return to the position you set automatically. A highly useful feature for tweaking and editing the same phrase until it's what you want.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/looptool.png|float]] 
 
