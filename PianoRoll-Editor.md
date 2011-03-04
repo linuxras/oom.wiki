@@ -7,7 +7,7 @@
 
 If the Arranger Window is the panoramic view of your project, then the PianoRoll editor is the workshop. It's in the PianoRoll Editor where experienced midi users do much of their work, shaping and molding a midi performance with the primary tool of their trade.
 
-The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. Any midi data can be inputted, edited, or removed, in the PR. The OOM2 PR can hold several parts at a time, doing away with the need for multiple PR windows, one for each part.
+The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. Any midi data can be inputted, edited, or removed, in the PR. The OOM2 PR can hold several parts at a time, doing away with the need for multiple PR windows, one for each part. For example, in the picture below you can see in the controller lane for volume, some faint lines running across the drawn volume swell. These are the current volume settings for inactive parts you've loaded into the PR. They serve as a guid when you're editing controller data across multiple parts, and make it easy to "match" data you're inputting across those parts. 
 
 
 [[https://github.com/ccherrett/oom/wiki/images/PR8.png]]
