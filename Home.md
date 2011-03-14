@@ -8,6 +8,20 @@ We're continuing to improve OOM2, including a better, more intelligent, qwerty b
 
 Stay tuned!
 
+
+
+<br /><br />
+We're still building our manual, but we have some quick start pages you can access now:
+<br />
+[QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)
+<br />
+<br />
+<br />
+
+
+
+
+
 [News](https://github.com/ccherrett/oom/wiki/News)
 
 OOM2 is developed from the base code of MusE (Muse Sequencer) written by the mighty Werner Schweer, 
