@@ -174,7 +174,7 @@ Recording and editing midi and audio will be covered in detail as this manual is
 
 [[https://github.com/ccherrett/oom/wiki/images/portconnecttab.png|float]]
 
-The 4th panel in the Resource Centre is a brand feature just added to OOM2. Called the **Port Connector**, this feature performs an important function in managing ports into and out of OOM2, as templates. 
+The 4th panel in the Resource Centre is a brand new feature just added to OOM2. Called the **Port Connector**, this feature performs an important function in managing ports into and out of OOM2, as templates. 
 
 Here's a possible scenario:
 
