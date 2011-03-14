@@ -161,6 +161,26 @@ The above is only a recommendation, and does not constitute a defined minimum re
 _______________________________
 
 
+The OpenOctaveProject team is:
+
+Christopher Cherrett
+Andrew Williams
+Remon Sijrier
+Alex Stone.
+
+We'd also like to extend a warm welcome our newest team member, Goran Mekic.
+
+If you'd like to join the team, as a contributor, be it coding, or additional important contribution (all tasks are treated with equal importance at OOM2, however big or small), then please contact us at:
+
+ccherrett@openoctave.org
+
+alexstone@openoctave.org
+
+
+_______________________________
+
+
+
 
 <br /><br />
 We're still building our manual, but we have some quick start pages you can access now:
