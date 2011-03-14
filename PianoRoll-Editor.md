@@ -5,7 +5,7 @@
 <br />
 **OOM2 PianoRoll Editor**
 
-If the Arranger Window is the panoramic view of your project, then the PianoRoll editor is the workshop. It's in the PianoRoll Editor where experienced midi users do much of their work, shaping and molding a midi performance with the primary tool of their trade.
+If the Arranger Window is the panoramic view of your project, then the PianoRoll editor is the workshop. It's in the PianoRoll Editor where dedicated midi users do much of their work, shaping and molding a midi performance with the primary tool of their trade.
 
 The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. Any midi data can be inputted, edited, or removed, in the PR. The OOM2 PR can hold several parts at a time, doing away with the need for multiple PR windows, one for each part. For example, in the picture below you can see in the controller lane for volume, with some faint lines running across the drawn volume swell. These are the current volume settings for inactive parts you've loaded into the PR. They serve as a guide when you're editing controller data across multiple parts, and make it easy to "match" data you're inputting across those parts. 
 
@@ -200,6 +200,9 @@ The PianoRoll (PR) will be familiar to experienced users as a matrix style edito
 <br />
 <br />
 On the left of the window is your bank and program change (patch) management system. This is laid out in 2 windows, which are the group and patch lists you built in your .idf file in a tree format, and under that is the patch sequencer. To add a patch to your patch sequencer (PS), simply select the required patch, and either doubleclick it, or press the ** I ** button. You can quickly build up sets of your favourite patches in the PS, as well as organising them in any order you like with the up and down arrows, or deleting them from the PS altogether. This system of bank and patch management has proved to be highly efficient here at the OpenOctaveProject, and puts your entire sample lib collection at your fingertips. Inputting many bank and patch changes across many tracks is a time consuming task, and our unique system, designed and built by the OpenOctaveProject team, seeks to reduce that workload as much as possible.
+
+In the patch list above the PS, you can audition your patches first. We added this particularly for users of large sample libraries, who may be used to a familiar set of patches, and don't always remember the sound or effect of those patches they only use occasionally. Simply single click the patch and it will load, then try it out. Remember you will hear the last patch loaded, so if you want to go back to a patch, for comparison, as an example, you single click on it.
+
 <br />
 ** Step Inputting **
 <br />
@@ -211,6 +214,17 @@ Step inputting shows it's real strength when coupled with multiple parts loaded 
 The part you have selected will sound correctly, according to which instrument you've defined for the track in which the part is created. Should you wish to continue step inputting notes beyond the end of the current part length, just keep going. OOM2 will extend the part as you write.
 <br />
 *User's tip.  When building your song, it's worth having a quick think about how you wish to record your midi data. In the PR, you can step input, or record live, and either method will extend the part to any length you want. Just keep writing/recording.*
+<br />
+
+**Adding program changes**
+<br />
+If there's a workflow function that can be done badly, or as an afterthought, it's adding program changes to a timeline. We put a great deal of thought into ours, and as a result, have a highly efficient system that takes much of the manual work out of adding, editing, and removing program changes, or as they are more commonly known, patches.
+
+The process, like so much of OpenOctaveMidi's structure is simple, and user friendly. Select a patch in the patch sequencer, and add it at the playback cursor. This can be done with the mouse, or using qwerty shortcuts. In the case of simply adding a patch, using the mouse, select the patch in the PS, and then click in the timline where you want the patch to be added. For shortcut users, click on the patch in the PS, then press **backslash** . This will add the patch at the PB cursor.
+
+ Now we've added the patch, we may want to remove it. Click on it with the mouse, and press delete, and for shortcut users, position the PB cursor directly under the flag, and use the shortcut **CTRL + backslash**. If you want to move the patch along the timeline, for example after you've moved the corresponding note, then select it with the mouse left button, and holding the button, drag it left or right. Using shortcuts, you can highlight the patch flag with **ALT + S**, then move it left and right with **CTRL + ALT + greater/less** keys (period and comma). To unhighlight the current flag, and highlight a new one, position the PB cursor under the new one, and press **ALT + S ** . This will unhighlight the old flag, and highlight the new one. To move between flags, selecting each one in turn, either click on the next patch with the mouse, or using shortcuts, select each patch in turn using **CTRL + ALT + LEFT/RIGHT** .
+<br />
+A simply, efficient, and fast way of managing your program changes, as you edit, resulting in much less manual work.
 <br />
 *Work in progress....*
 <br />
