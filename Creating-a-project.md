@@ -222,8 +222,15 @@ You now have a specific portmap/project association, and when you use the rotati
 **Bounce to file or track**
 
 
-OOM2 is equipped with 2 options for you the user, to finalise your masterpiece, and produce a stereo wav of all that you have created. The **Bounce** function is capable of two requirements, bounce a Master to file or track, and bounce an audio part or parts to a new audio track, quite possibly as part of a mixdown for like instruments, i.e. all 1st violins to one stereo track, or orchestra percussion to the same. Bounce is simple to use. For a Master bounce, simply press the record button in the master out track, and a dialog will appear, asking you to set the range of bounce with the left/right indicators, if you have not already done so. Once you've done this, a new dialog will appear when you press the Master record button, with options to record the file to your desired location, and the format of the wav file you want, being Stereo, Mono, or 5.1, and Wav 16bit, 24bit, or 32bit float. Once you've selected your options, and click ok in the dialog, the bounce process will begin.
-To bounce to an audio track is even simpler. Go to the Audio Menu, and select "bounce to track". You will be asked to set a source audio track or tracks, and a destination track, be it an existing audio track, one that the bounce to track function will create for you. Hit ok, and the bounce process will begin.
+OOM2 is equipped with 2 options for you the user, to finalise your masterpiece, and produce a wav of selected, or all, recorded audio.
+
+
+The **Bounce** function is capable of two requirements, bounce a Master to file or track, and bounce an audio part or parts to a new audio track, quite possibly as part of a mixdown for like instruments, i.e. all 1st violins to one stereo track, or orchestra percussion to the same. Bounce is simple to use. For a Master bounce, simply press the record button in the master out track, and a dialog will appear, asking you to set the range of bounce with the left/right indicators, if you have not already done so. Once you've done this, a new dialog will appear when you press the Master record button, with options to record the file to your desired location, and the format of the wav file you want, being Stereo, Mono, or 5.1, and Wav 16bit, 24bit, or 32bit float. Once you've selected your options, and click ok in the dialog, the bounce process will begin.
+
+
+To bounce to an audio track is even simpler. 
+
+Go to the Audio Menu, and select "bounce to track". You will be asked to set a source audio track or tracks, and a destination track, be it an existing audio track, one that the bounce to track function will create for you. Hit ok, and the bounce process will begin.
 <br />
 <br />
 <br />
