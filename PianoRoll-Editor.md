@@ -182,7 +182,7 @@ There are some shortcuts in the PR that will help speed up your workflow, and en
 
 To turn the Universal Position function off, press **CTRL + U** .
 <br />
-**RETURN** The return key performs a specific task in the PR, and that is move the focus from the patch sequencer to the main canvas. When you have selected a patch in the PS, then press **RETURN**, the focus moves to the main canvas, and you can then insert program changes at the PB cursor location, with the ** / ** key. To remove a program change flag, locate the PB cursor directly under the flag, and press ** CTRL + \ **.
+**RETURN** The return key performs a specific task in the PR, and that is move the focus from the patch sequencer to the main canvas. When you have selected a patch in the PS, then press **RETURN**, the focus moves to the main canvas, and you can then insert program changes at the PB cursor location, with the ** \ ** key. To remove a program change flag, locate the PB cursor directly under the flag, and press ** CTRL + \ **.
 <br />
 <br />
 **Zoom and Scroll** The zoom and scroll features in the PR are excellent, and easy to use with few shortcuts to learn. In summary:
