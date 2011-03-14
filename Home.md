@@ -169,6 +169,8 @@ Andrew Williams
 
 Remon Sijrier
 
+Wendy Cherrett
+
 Alex Stone.
 
 We'd also like to extend a warm welcome our newest team member, Goran Mekic.
