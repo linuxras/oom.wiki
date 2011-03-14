@@ -178,7 +178,7 @@ The controller lanes are your window to expression. In the controller lanes, wit
 <br />
 There are some shortcuts in the PR that will help speed up your workflow, and enhance your midi editing experience. Here's a few:
 <br />
-**Universal return** (Shortcut is **U** )This shortcut enables you the chance to start the playback cursor from the same spot in the timeline, when turned on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on and select a new universal position, simply press **U** again, and move the PB to a new location, repeating the process again, if desired. you can reset the position at any time, even during playback.
+[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Universal return** (Shortcut is **U** )This shortcut enables you the chance to start the playback cursor from the same spot in the timeline, when turned on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on and select a new universal position, simply press **U** again, and move the PB to a new location, repeating the process again, if desired. you can reset the position at any time, even during playback.
 
 To turn the Universal Position function off, press **CTRL + U** .
 <br />
