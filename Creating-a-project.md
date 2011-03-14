@@ -156,7 +156,7 @@ Press the **I** button and the **audio connections manager** will open, with the
 <br />
 Our custom designed Audio Connections window seeks to remove as much as possible of the work involved in handling large track lists.
 Your current connections are listed in the bottom window, and are laid out as follows:
-The track list is on the left. Next to that at the top of the window are the possible inputs and outputs for that track/buss. In the bottom window are your connections. They show the input to your track and the output from your track as seperate entries. This is to maximise ease of view, especially with large track counts, as you can see in the picture. For further ease of use, the connections window only shows the connections for the track highlighted, so you're not scrolling through a very long list and trying to figure out what's connected to where. 
+The track list is in the middle. Next to that at the top of the window are the possible inputs one the left, and outputs on the right, for that track/buss. In the bottom window are your connections. They show the inputs and outputs for the selected track/buss as seperate entries. This is to maximise ease of view, especially with large track counts, as you can see in the picture. For further ease of use, the connections window only shows the connections for the track highlighted, so you're not scrolling through a very long list and trying to figure out what's connected to where. 
 <br />
 **Recording Audio**
 
