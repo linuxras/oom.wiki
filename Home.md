@@ -164,8 +164,11 @@ _______________________________
 The OpenOctaveProject team is:
 
 Christopher Cherrett
+
 Andrew Williams
+
 Remon Sijrier
+
 Alex Stone.
 
 We'd also like to extend a warm welcome our newest team member, Goran Mekic.
