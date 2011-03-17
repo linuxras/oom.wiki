@@ -165,6 +165,39 @@ You can now build more instrument sets to your requirements. In the **Midi Ports
 <br />
 By default, Instrument Sets are stored in ~/.config/OOMidi/Instruments. It's recommended you keep this as it is, but you can change it if required, in the Global Settings menu, under the MIDI tab.
 <br />
+<br />
+**LinuxSampler and OOM2**
+<br />
+One of the more thankless tasks in setting up a big template is creating midi instrument maps, across more than one application. This is not only time consuming, but prone to error, as users have to replicate maps across apps, and the debugging process can often take as long as the map building itself. In OOM2, we've built a much more robust framework for using, and sending and receiving LSCP messages, using LinuxSampler's own .lscp format, to reduce the work involved.
+
+The process works as follows:
+The user creates a .lscp file, consisting of midi instrument maps for all their sample libraries, in both gig and SFZ formats if that's what they have, adds midi and audio devices, with the required numbers of ports for each, and channels, in which gig files are loaded and unloaded. This is a normal LS operation, and the user should end with the .lscp of their choice, complete with all the neccessary elements and functions.
+
+We then open OOM2, and in the Midi menu, select **Edit Instrument** . The following dialog pops up.
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/minst1.png]]
+<br />
+At the bottom the popup is a button marked **import instruments** . Press the button, and a further dialog opens.
+[[https://github.com/ccherrett/oom/wiki/images/minst2.png]] 
+<br />
+This is your window into the automated function we've built to directly import your .lscp midi instrument maps into OOM2, and automatically create .idf instrument files for OOM2.
+<br />
+The elements in the window, and their functions, are:
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/minst3.png|float]] These controls are the netcat and list functions to directly communicate with the LS server. As for any client that communicates with LS, the hostname and port number are required, and we've used the LS defaults in this example, as this will be the case for most users. On the right is the connect button, to make the connection to the LS server, and the list instruments button, which will display the entire list of instruments OOM2 has found, from reading the midi instrument maps loaded in the LS server. (Your loaded .lscp file)
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/minst4.png|float]] These 2 value boxes are to regulate the import process, and can be set by the user to control how quickly, and how many times, the import function will search for, and attempt to extract the neccessary information from the gig file related to the instrument map. The first box, **Wait Timeout** , sets the number of seconds between each retry. The second box, **Retries**, determines the number of attempts made. We put these in for users, as no two of us will have exactly the same hardware, and speed of drive read, and CPU speed, will vary. If you're on a slower machine, then higher numbers will give the import function more chance of success the first time around, but if your import doesn't work the first time, simply select the instrument from the list, and import again. For those with faster machines, an example being 4 core, SSD sample lib drives, more RAM, etc, you can lower these numbers. Either way, you have the means to regulate the import process to your specific needs, and the chance to re-import the same file information, if the import doesn't work the first time. (Which is possible with very large gig files, or those whose information is a little tougher to read, and translate)
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/minst5.png]]
+
+This is your entire list of instruments read from your LS server lscp file instance. You can pick and choose in this list, by checking and unchecking boxes, which instruments you wish to import. The list works for multiple selections too, so if you're confident that your hardware is up to the task, you can check more than one. 
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/minst6.png|float]] These are the controls to manage your import process. The **import** button starts the import process, after you've selected an instrument, or instruments, from your list. Once the import is complete, you press the **save** button to create an .idf from that import. The **close** button closes the dialog.
+<br />
+Once the .idf is created, you'll have not only a mirror of the instrument from your .lscp file midi instrument map, but in the PR, the keyrange and any keyswitches for the imported gig file info will appear in the vertical keyboard, next to the PR main canvas. These are updated in realtime as you switch program changes during playback, so if you have program changes with different ranges added to your timeline, you'll have an instant reminder of the range and keyswitch info for that loaded patch. Highly useful for those with large sample libs, who can't quite remember the information for a rarely used patch, or just as importantly, the ranges of, for example, percussion instruments in gig files that have multiple areas on the keyboard, that are mapped in collections.
+<br />
+The OOM2 LS import function was created specifically to reduce the manual work involved in setting up mirrored instrument maps across LinuxSampler and OOM2, and was designed and built in-house, by the OpenOctaveTeam.
+
 *Work in progress...*
 <br />
 
