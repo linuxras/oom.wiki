@@ -4,6 +4,8 @@
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 <br />
+[[**Introduction**]](https://github.com/ccherrett/oom/wiki/GettingStarted/)
+<br />
 This quickstart manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
 
 
@@ -17,7 +19,7 @@ OOM2 is a linear midi and audio sequencer for Linux operating systems, both 32 a
 This manual is intended as a guide for users to get them started and running using OOM2.
 
 
-**Introduction**
+[[**Introduction**]](https://github.com/ccherrett/oom/wiki/GettingStarted/)
 
 Using a DAW, like OOM2, to record and compose music isn't a new idea. Since computers first used a monitor, the concept of producing music of some sort or other has had a prominent place in the exploration of possibilities using a computer to perform tasks.
 And in this context, and that of a DAW, the computer continues that role, as a tool of use. The same was true of the software, with a significant evolution of music based applications from DOS, and command line applications, to the complex graphically based interfaces we've come to assume is normal today. As hardware gets faster and more powerful, so software is written to exploit these attributes, and hardware and software regularly swap places in the priority with hardware more powerful, then software attempting to exceed hardware capability.
