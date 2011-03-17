@@ -141,7 +141,7 @@ The transport icons are:
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/looptool.png|float]]  **Loop** This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/leftindicator.png|float]]  **Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording.
+[[https://github.com/ccherrett/oom/wiki/images/leftindicator.png|float]]  **Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording. When the left or right indicators are engaged, a vertical line appears on your canvas, and when the indicators are off, no line appears in the canvas, the punch in and out state is off. A simple recognition state for users.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/rightindicator.png|float]]  **Right Indicator** This is the natural partner of the Left Indicator.
 <br />
