@@ -95,11 +95,6 @@ In this state, any highlighted patch can be inserted at the PB, with the ** \ **
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-
-
 [[https://github.com/ccherrett/oom/wiki/images/pseqeditbuttons.png|float]]
 
 
