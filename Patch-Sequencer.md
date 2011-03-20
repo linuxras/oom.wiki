@@ -58,6 +58,18 @@ Remember:
 
 If the user gets to a note where he wants to insert a single change then go back to the sequence, he can highlight an unchecked patch, insert it at the PB, then move the highlight back his sequence, choosing the patch he wants to insert first. A good example of this is sample libaries with non-release (NR) and release (R) samples. For a series of notes the user inserts NR program changes, using the sequencer, Up,Down,Up,Down, and so on. When he reached the note he wants to use a R sample for, he highlights the non-checked patch, then inserts it into the timeline at the PB. He can then go back to his sequence, or uncheck the patches in that sequence, and quickly build up a new sequence.
 
+
+The shortcuts for this feature are:
+
+** \ ** insert a patch in the timeline at the PB cursor
+
+**CTRL + \ ** remove an existing patch at the PB cursor
+
+** CTRL + ENTER ** rotate the focus between the main PR canvas, the patch list, and the patch sequencer
+
+** I ** inserts a patch from the patch list into the patch sequencer
+<br />
+
 The Patch Sequencer is a powerful tool for the user, that with practise, will considerably reduce midi editing time, and let the user get on with more individual editing tasks.
 
 We hope you enjoy using it.
