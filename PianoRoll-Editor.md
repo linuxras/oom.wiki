@@ -170,11 +170,11 @@ The controller lanes are your window to expression. In the controller lanes, wit
 <br />
 There are some shortcuts in the PR that will help speed up your workflow, and enhance your midi editing experience. Here's a few:
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Universal return** (Shortcut is **U** )This shortcut enables you the chance to start the playback cursor from the same spot in the timeline, when turned on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on and select a new universal position, simply press **U** again, and move the PB to a new location, repeating the process again, if desired. you can reset the position at any time, even during playback.
+[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Universal return** (Shortcut is **U** )This shortcut gives you the opportunity to start the playback cursor from the same spot in the timeline, when turned on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on and select a new universal position, simply press **U** again, and move the PB to a new location, repeating the process again, if desired. you can reset the position at any time, even during playback.
 
 To turn the Universal Position function off, press **CTRL + U** .
 <br />
-**RETURN** The return key performs a specific task in the PR, and that is move the focus from the patch sequencer to the main canvas. When you have selected a patch in the PS, then press **RETURN**, the focus moves to the main canvas, and you can then insert program changes at the PB cursor location, with the ** \ ** key. To remove a program change flag, locate the PB cursor directly under the flag, and press ** CTRL + \ **.
+**CTRL + RETURN** The ctrl + return action performs a specific task in the PR, and that is move the focus around what we consider to be the working trio of panels, being the patch list, patch sequencer, and main canvas. From inside either the patch sequencer, or main canvas, you can insert patches in the timeline where the PB cursor is located. It is more than reasonable to assume that when inserting patch changes in, for example, a song length part, you need never leave the patch sequencer when inserting patches in the timeline, for the entire length of the part. CTRL + return will enable you to rotate from panel to panel quickly, without using the mouse, if so desired. And this function proves highly useful when adding patches to the PS from the patch list. Add the patches you want, with the **I** key, then press ctrl + return to move the focus to the PS, and start adding patche to your masterpiece. Both the patch list, and the patch sequencer can be navigated with the up and down arrows. *Note that pressing left or right arrows moves the focus back to the main canvas automatically.*
 <br />
 <br />
 **Zoom and Scroll** The zoom and scroll features in the PR are excellent, and easy to use with few shortcuts to learn. In summary:
@@ -187,6 +187,7 @@ Scroll canvas up and down -- **SHIFT + PgUp/PgDown** .
 
 Scroll canvas horizontally -- **H/L**  (left/right).  
 <br />
+Note movement navigation -- **ALT + left/right/up/down arrows**
 <br />
 ** Working in the PianoRoll **
 <br />
