@@ -59,15 +59,11 @@ This set of buttons are used to move the highlighted patch up and down in the li
 
 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/Pseq2.png|float]]
-
-
-
+[[https://github.com/ccherrett/oom/wiki/images/Pseq5.png|float]]
 
 In this picture the user has checked 2 patches, with the intent of inserting a "sequence" of program changes in his project, in the order the patches are checked. And that's important enough to repeat. 
 
 **The patch sequencer works in the order the patches are checked.** 
-
 
 
 If you're editing a long phrase of notes where the patch changes you're inserting are in a particular order, then check them in that order. Don't forget, you can change the order of patches in the list, so if you feel you'd be more confident by putting a sequence of patches one after the other, to remember the order of the sequence, then do so.
@@ -77,7 +73,6 @@ This is particularly useful for extended phrases, where the string section is al
 Remember:
 
 **The sequencer always works from the highlighted note.**
-
 
 
 If the user gets to a note where he wants to insert a single change then go back to the sequence, he can highlight an unchecked patch, insert it at the PB, then move the highlight back his sequence, choosing the patch he wants to insert first. A good example of this is sample libaries with non-release (NR) and release (R) samples. For a series of notes the user inserts NR program changes, using the sequencer, Up,Down,Up,Down, and so on. When he reached the note he wants to use a R sample for, he highlights the non-checked patch, then inserts it into the timeline at the PB. He can then go back to his sequence, or uncheck the patches in that sequence, and quickly build up a new sequence.
