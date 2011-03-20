@@ -10,41 +10,20 @@ The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It perfo
 **So how does it work?**
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/Pseq4.png|float]]
-
-[[https://github.com/ccherrett/oom/wiki/images/Pseq5.png]]
-
-
-The Patch Sequencer components:
-
-
-[[https://github.com/ccherrett/oom/wiki/images/pseqtrackname.png|float]]
-
-
-This is the name of the track you're working in.
-
+[[https://github.com/ccherrett/oom/wiki/images/Pseq4.png|float]] This is the patch list, detailing all the patches you have for the instruments set you loaded for the track. To add a patch from this list, to the patch sequencer, simply select or highlight a patch and either double click on it, or press the shortcut ** I ** . In addition to adding patches to the PS, the user can single click on an entry in the patch list, and that patch will be loaded, so the user can audition his patches before deciding which one to add to the PS. 
 <br />
 <br />
 <br />
 <br />
 <br />
-                        
-[[https://github.com/ccherrett/oom/wiki/images/pseqpatchbutton.png|float]]
-
-This is the patch button. You press this to open the group and patch selection for this track's loaded instrument set, and choose the patch you want to add to the patch list.
-
-
 <br />
 <br />
 <br />
 <br />
-<br />             
-           
-[[https://github.com/ccherrett/oom/wiki/images/pseqpatchlist1.png|float]]
-
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/Pseq5.png|float]]
 <br />
 This is the heart of the Patch Sequencer, where you have listed all the patches you want to load for your current project.
-
 <br />
 The picture shows a set of patches loaded, but none checked (no tick in the checkbox next to the patch name). 
 The user can use the Patch Sequencer in this state as if he were inputting single patch changes. The highlighted patch is the active patch and will be inserted in the ruler bar of the PianoRoll Editor when the user performs the action "insert program change" with the qwerty key ** \ ** .(backslash) This is done at the playback cursor (PB), so it's important to position it on the timeline where you want to insert the change, before you press the key. Don't worry if you make a mistake however, as ** CTRL +\ ** removes the programe change inserted, again only at the position of the PB.
