@@ -21,6 +21,10 @@ The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It perfo
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/Pseq5.png|float]]
 <br />
 This is the heart of the Patch Sequencer, where you have listed all the patches you want to load for your current project.
