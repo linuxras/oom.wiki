@@ -230,7 +230,7 @@ The **Bounce** function is capable of two requirements, bounce a Master to file 
 
 To bounce to an audio track is even simpler. 
 
-Go to the Audio Menu, and select "bounce to track". You will be asked to set a source audio track or tracks, and a destination track, be it an existing audio track, one that the bounce to track function will create for you. Hit ok, and the bounce process will begin.
+Go to the Audio Menu, and select "bounce to track". You will be asked to set a source audio track or tracks, and a destination track, be it an existing audio track, or one that the bounce to track function will create for you. Hit ok, and the bounce process will begin.
 <br />
 <br />
 <br />
