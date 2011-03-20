@@ -10,7 +10,11 @@ The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It perfo
 **So how does it work?**
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/Pseq4.png|float]] This is the patch list, detailing all the patches you have for the instruments set you loaded for the track. To add a patch from this list, to the patch sequencer, simply select or highlight a patch and either double click on it, or press the shortcut ** I ** . In addition to adding patches to the PS, the user can single click on an entry in the patch list, and that patch will be loaded, so the user can audition his patches before deciding which one to add to the PS. 
+[[https://github.com/ccherrett/oom/wiki/images/Pseq4.png|float]] **Patch List ** 
+
+This is the patch list, detailing all the patches you have for the instruments set you loaded for the track. To add a patch from this list, to the patch sequencer, simply select or highlight a patch and either double click on it, or press the shortcut ** I ** . In addition to adding patches to the PS, the user can single click on an entry in the patch list, and that patch will be loaded, so the user can audition his patches before deciding which one to add to the PS. 
+<br />
+<br />
 <br />
 <br />
 <br />
