@@ -51,8 +51,6 @@ The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It perfo
 The Patch Sequencer components:
 
 
-
-
 [[https://github.com/ccherrett/oom/wiki/images/pseqtrackname.png|float]]
 
 
@@ -100,10 +98,7 @@ In this state, any highlighted patch can be inserted at the PB, with the \, and 
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
+
 
 [[https://github.com/ccherrett/oom/wiki/images/pseqeditbuttons.png|float]]
 
