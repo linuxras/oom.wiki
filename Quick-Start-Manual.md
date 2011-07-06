@@ -6,8 +6,6 @@
 
 [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
 
-[Drum Editor](https://github.com/ccherrett/oom/wiki/Drum-Editor)
-
 [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 
 [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
