@@ -103,17 +103,16 @@ debug, release, RelWithDebInfo and MinSizeRel. # If no CMAKE_BUILD_TYPE is given
 
 cached value, or else 'empty' (plain unoptimized). # ('Release' type is recommended, otherwise it builds a plain unoptimized program.) cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../
 
-Compile oom
+Compile oom:
 
 **make**
 
-- Install OOMidi:
-
-Run 
+-To install OOMidi, run: 
 
 **make install** (as root user, without the quotes)
 
-running OOMidi
+
+Running OOMidi
 
 OOMidi is a realtime program which requires special rights to work properly.
 
@@ -123,19 +122,23 @@ Recommended setup:
 
 - make sure you can acces the realtime clock (RTC)
 
-chmod 660 /dev/rtc
+**chmod 660 /dev/rtc**
 
-chgrp audio /dev/rtc
+**chgrp audio /dev/rtc**
 
 Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications.
 
-- make sure OOMidi can set the rtc clock: echo 8192 > /proc/sys/dev/rtc/max-user-freq
+- make sure OOMidi can set the rtc clock: 
 
-inspect with: cat /proc/sys/dev/rtc/max-user-freq
+**echo 8192 > /proc/sys/dev/rtc/max-user-freq**
+
+inspect with: 
+
+**cat /proc/sys/dev/rtc/max-user-freq**
 
 - some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module with:
 
-/sbin/modprobe snd-seq
+**/sbin/modprobe snd-seq**
 
 - start qjackctl - start JACK with qjackctl (JACK and all its clients (qjackctl & OOMidi) must run with the same user id)
 
@@ -143,11 +146,11 @@ Starting OOM
 
 OOM can be started by typing
 
-oomidi
+**oomidi**
 
 at the command line.
 
-You can also start OOM2 with options and an existing project file, or midi file. Example: oomidi -P ~/audio-projects/myfile.med
+You can also start OOM with options and an existing project file, or midi file. Example: oomidi -P ~/audio-projects/myfile.med
 
 The following is a list of options oom2 will take:
 
@@ -185,33 +188,33 @@ Instrument folder of instrument sets ~/.config/OOMidi/Instruments/
 
 OOM2 song file;
 
-internal OOM2 format .oom midi file;
+internal OOM2 format **.oom** 
 
-can be imported
+midi file; can be imported
 
-.mid
+**.mid**
 
 karaoke: midi file with additional information; some types can be imported
 
-.kar
+**.kar**
 
 Stored midi parts, these are an alternative way of storing structures in muse.
 
-.mpt
+**.mpt**
 
 Stored plugin presets
 
-.pre
+**.pre**
 
 Note that midifile can mean a standard MIDI file, or .oom, *.oom.bz2, and *.oom.gz files.
 
-known bugs quite a few!
+known bugs = quite a few!
 
 Let us know whether OOMidi works for you !!!
 
 Have a look at the webpage http://www.openoctave.org for details.
 
-Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM2 as indicated above.
+Note: OOM does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM as indicated above.
 
 
 <br/>
