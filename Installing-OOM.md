@@ -45,258 +45,173 @@ layman -a oomidi
 
 For those who want to build from source, ensure you have the following installed. (Please note  if some distros provide specifically built packages for OOM, those distros may split required libs  and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.
 
-These Installation notes are taken from the README available with the source code.
+
+**OOMidi is distributed under the GNU General Public License (GPL). Please check out the file COPYING in this directory for more details.
+
+NOTICE Some parts of OOMidi code are EXPERIMENTAL, and may well result in a CRASH, and who knows what other ill effects.
+
+RUN THIS SOFTWARE AT YOUR OWN RISK.**
+
+Requirements
+
+- CMake >= 2.4 http:/www.cmake.org/HTML/Download.html
+
+- QT: Qt >= 4.2.0 ftp://ftp.trolltech.com/qt/source OOMidi does _not_ compile with older versions
+
+- gcc >= 4.x.x
+
+- libsndfile >= 1.0.1 http://www.mega-nerd.com/libsndfile/
+
+- libsamplerate - JACK >= 0.103 http://jackit.sourceforge.net/download/
+
+Optional:
+
+- fluidsynth >= 1.0.3 (formerly known as iiwusynth) from http://savannah.nongnu.org/download/fluid
+
+- OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI vst plugins. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
+
+Note that DSSI and VST implementation is due to be removed from OOM. This code has remained problematic, and isn't part of the OpenOctaveProject pipeline, so It's unlikely to be further supported now or in the future. For those who require VST or DSSI instruments and effects as part of a daily workflow, there are existing Linux apps that do support these protocols. OOM is built primarily to cater for large sample lib use. Users can route external hosts supporting VST and DSSI into and out of OOM, using the powerful OOM ALSA and JACK connection manager. Although DSSI and VST still exist as build options, we are in the process of removing them, but you are encouraged not to build with either until they disappear completely.
+
+- LASH Audio Session Handler - ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
 
 
-OOMidi  ---  Open Octave Midi and Audio Editor
+Compiling
 
-Welcome to OOMidi, the open source MIDI/Audio sequencer.
+- Download source from git://github.com/ccherrett/oom.git
 
-OOMidi is distributed under the GNU General Public License (GPL).
-Please check out the file COPYING in this directory for more
-details.
+- Command line to unpack source: tar xvofz oom-x.y.z.tar.gz where x.y.z is the version number. Or just use a graphical de-compressor to unpack it somewhere.
 
+- To compile OOMidi, run the following commands from the top level directory where the source code was unpacked (the directory where THIS README FILE is):
 
-                                                        NOTICE                                                          
-
-Some parts of OOMidi code are EXPERIMENTAL, and may well result 
-in a CRASH, and who knows what other ill effects.               
-RUN THIS SOFTWARE AT YOUR OWN RISK.                             
+Create build directory. Choose any name like 'build'.
 
 
-      **Requirements**
-      
+**mkdir build**
 
-      - CMake >= 2.4 
-        http:/www.cmake.org/HTML/Download.html
+Enter build directory.
 
-      - QT: Qt >= 4.2.0 
-        ftp://ftp.trolltech.com/qt/source
-        OOMidi does _not_ compile with older versions
+**cd build**
 
-      - gcc >= 4.x.x
+Create make system in the build directory.
 
-      - libsndfile >= 1.0.1
-        http://www.mega-nerd.com/libsndfile/
+Optional
+is the location to install OOMidi, default /usr/local.
 
-      - libsamplerate
+Build type can be blank (to reset a previous cached type to 'empty'),
 
-      - JACK >= 0.103
-          http://jackit.sourceforge.net/download/
+debug, release, RelWithDebInfo and MinSizeRel. # If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous
 
-      Optional:
+cached value, or else 'empty' (plain unoptimized). # ('Release' type is recommended, otherwise it builds a plain unoptimized program.) cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../
 
-      - fluidsynth >= 1.0.3 (formerly known as iiwusynth) from
-        http://savannah.nongnu.org/download/fluid
+Compile oom
 
-      - OSC (Open Sound Control) 
-      - DSSI (Disposable Soft Synth Interface) with support for DSSI vst plugins.
-        (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
+**make**
 
-      - LASH Audio Session Handler
-      
-      - ConTeXt (for building documentation, by default the build
-               script tries to build documentation, can be
-               disabled by setting ENABLE_DOCUMENTATION to OFF)
+- Install OOMidi:
 
+Run "make install" (as root user, without the quotes)
 
-      **Compiling:**
+running OOMidi
 
+OOMidi is a realtime program which requires special rights to work properly.
 
-      - Download source from git://github.com/ccherrett/oom.git
+Recommended setup:
 
-      - Command line to unpack source:
-            tar xvofz oom-x.y.z.tar.gz 
-         where x.y.z is the version number.
-        Or just use a graphical de-compressor to unpack it somewhere.  
+- check if you are running a sufficiently new linux kernel > 2.6.x - create an "audio" group if it does not already exists and put yourself into this group
 
-      - To compile OOMidi, run the following commands from the 
-         top level directory where the source code was unpacked
-         (the directory where THIS README FILE is): 
-        
-          # Create build directory. Choose any name like 'build'.
-              mkdir build                                      
-          # Enter build directory.
-              cd build                                         
-          
-          # Create make system in the build directory.
-          # Optional <Prefix> is the location to install OOMidi, default /usr/local.
-          # Build type can be blank (to reset a previous cached type to 'empty'), 
-          #  debug, release, RelWithDebInfo and MinSizeRel.
-          # If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous 
-          #  cached value, or else 'empty' (plain unoptimized).
-          # ('Release' type is recommended, otherwise it builds a plain unoptimized program.)
-              cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=<prefix>] ../
-          
-          # Compile oom
-              make                                             
-            
-      - Install OOMidi:
-              Run "make install"  (as root user)
+- make sure you can acces the realtime clock (RTC)
 
+chmod 660 /dev/rtc
 
-
-      **running OOMidi**
-
-
-      OOMidi is a realtime program which requires special rights to
-      work poperly.
-      Recommended setup:
-
-      - check if you are running a sufficiently new linux kernel > 2.6.x
-
-      - create an "audio" group if it does not already exists
-        and put yourself into this group
-
-      - make sure you can acces the realtime clock (RTC)
-            chmod 660 /dev/rtc
-            chgrp audio /dev/rtc
+chgrp audio /dev/rtc
 
 Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications.
 
-      - make sure OOMidi can set the rtc clock:
-            echo 8192 > /proc/sys/dev/rtc/max-user-freq
-            inspect with:
-            cat /proc/sys/dev/rtc/max-user-freq
+- make sure OOMidi can set the rtc clock: echo 8192 > /proc/sys/dev/rtc/max-user-freq
 
-      - some distros do not load the alsa sequencer module by default.
-        if necessary, load the alsa sequencer module with:
-            /sbin/modprobe snd-seq
+inspect with: cat /proc/sys/dev/rtc/max-user-freq
 
-      - start qjackctl
-            - start JACK with qjackctl
+- some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module with:
 
-      - start OOMidi
-               /usr/local/bin/oomidi
+/sbin/modprobe snd-seq
 
-      (JACK and all its clients (qjackctl & OOMidi) must run with the
-      same user id)
+- start qjackctl - start JACK with qjackctl (JACK and all its clients (qjackctl & OOMidi) must run with the same user id)
 
-     
+Starting OOM
 
- known bugs
-
-
-- quite a few!
-
-
-Let us know whether OOMidi works for you !!!
-Have a look at the webpage http://www.openoctave.org for details.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**Starting OOM**
-
-OOM can be started by typing 
+OOM can be started by typing
 
 oomidi
 
 at the command line.
 
-You can also start OOM with options and an existing project file, or midi file.
-
-Example: 
-
-oomidi -P ~/audio-projects/myfile.med
+You can also start OOM2 with options and an existing project file, or midi file. Example: oomidi -P ~/audio-projects/myfile.med
 
 The following is a list of options oom2 will take:
-            
--a start in midi-only mode 
--d debug mode: no threads 
--D debug mode: enable some debug messages 
--m debug mode: trace midi Input 
--M debug mode: trace midi Output 
--s debug mode: trace sync 
--P set real time priority to n (default: 50) 
--p don't load LADSPA plugins 
--v print version 
+
+-a start in midi-only mode
+
+-d debug mode: no threads
+
+-D debug mode: enable some debug messages
+
+-m debug mode: trace midi Input
+
+-M debug mode: trace midi Output
+
+-s debug mode: trace sync
+
+-P set real time priority to n (default: 50)
+
+-p don't load LADSPA plugins
+
+-v print version
+
+ 
 
 For most users, the majority of these options will be unnecessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
 
+OOM2 recognises the following file types:
 
+OOM2 Configuration File ("~" refers to your home directory aka "/home/tux") ~/.config/OOMidi/OOMidi.cfg
 
+Hidden Project File; stores list of last projects ~/.config/OOMidi/projects
 
+Instrument folder of instrument sets ~/.config/OOMidi/Instruments/
 
-
-
-
-
-
-
-
-
-
-OOM recognises the following file types:
-
-OOM Configuration File ("~" refers to your home directory aka "/home/tux") 
-  ~/.config/OOMidi/OOMidi.cfg
-Hidden Project File; stores list of last projects 
-  ~/.config/OOMidi/projects
-Instrument folder of instrument sets
-    ~/.config/OOMidi/Instruments/
-
-OOM2 song file; internal OOM2 format 
- 
-**.oom**
-
-midi file; can be imported 
- 
-**.mid**
-
-karaoke: midi file with additional information; some types can be imported 
- 
-**.kar**
-
-Stored midi parts, these are an alternative way of storing structures in muse. 
- 
-**.mpt**
-
-Stored plugin presets 
- 
-**.pre**
  
 
-Note that midifile can mean a standard MIDI file, or *.oom, *.oom.bz2, and *.oom.gz files.
-<br />
-*work in progress.......*
-<br />
-Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM as indicated above.
+OOM2 song file;
+
+internal OOM2 format .oom midi file;
+
+can be imported
+
+.mid
+
+karaoke: midi file with additional information; some types can be imported
+
+.kar
+
+Stored midi parts, these are an alternative way of storing structures in muse.
+
+.mpt
+
+Stored plugin presets
+
+.pre
+
+Note that midifile can mean a standard MIDI file, or .oom, *.oom.bz2, and *.oom.gz files.
+
+known bugs quite a few!
+
+Let us know whether OOMidi works for you !!!
+
+Have a look at the webpage http://www.openoctave.org for details.
+
+Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM2 as indicated above.
+
+
 <br/>
 <br/>
 <br/>
