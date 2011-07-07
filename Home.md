@@ -1,10 +1,10 @@
-Welcome to the OOM2 wiki!
+Welcome to the OOM wiki!
 
 This is the new home for the openoctave code, as part of the OpenOctave Project, a collaboration to build a professional workflow pipeline in Linux, for orchestral and film based projects.
 
-OOM2 is a linux-based classic midi/audio sequencer with a look and feel users will find in commercial equivalents. The midi tools are powerful, and available in a user friendly format favourable to a fast and efficient workflow. With alsa and jack midi, and jack audio, as well as comprehensive instrument sets the user can build templates to his or her specific needs, oom2 gets the admin out of the way where possible, leaving the user more time to write music, and bring their creativity to life.
+OOM is a linux-based classic midi/audio sequencer with a look and feel users will find in commercial equivalents. The midi tools are powerful, and available in a user friendly format favourable to a fast and efficient workflow. With alsa and jack midi, and jack audio, as well as comprehensive instrument sets the user can build templates to his or her specific needs, OOM gets the admin out of the way where possible, leaving the user more time to write music, and bring their creativity to life.
 
-We're continuing to improve OOM2, including a better, more intelligent, qwerty based workflow, in addition to the usual mouse use, and refining the tools further to reduce the number of unnecessary actions the user needs to carry out. 
+We're continuing to improve OOM, including a better, more intelligent, qwerty based workflow, in addition to the usual mouse use, and refining the tools further to reduce the number of unnecessary actions the user needs to carry out. 
 
 Stay tuned!
 
@@ -24,10 +24,9 @@ We're still building our manual, but we have some quick start pages you can acce
 
 [News](https://github.com/ccherrett/oom/wiki/News)
 
-OOM2 is developed from the base code of MusE (Muse Sequencer) written by the mighty Werner Schweer, 
+OOM is developed from the base code of MusE (Muse Sequencer) written by Werner Schweer, 
 and maintained and modified to the present day, by the current Muse2 maintainer Robert Jonsson and his team.
 
-We not only willingly credit Werner for his code, but add our deepest respect and admiration as well.
 
 29.01.2011
 
@@ -45,7 +44,7 @@ for more information about the LADI session handler, pay a visit to:
 
 _________________________________
 <br />
-OOM2 uses icons from the SILK icon set developed by Mark James. We duly attribute Mark 
+OOM uses icons from the SILK icon set developed by Mark James. We duly attribute Mark 
 with credit for these icons which are licensed under the CC attribution license 3.0.
 
 Legal confirmation done, we'd like to thank Mark personally from the OOP team for this amazing set, 
@@ -71,7 +70,7 @@ ___________________________
 <br />
 <br />
 <br />
-Handling lots of tracks? Maybe 40? Or 400? OOM2 has a unique feature to help you manage large track counts, and target tracks or groups of track for quick editing, called **TrackViews**. You can use the built-in non-configurable Views, or customize your own, with our TrackView Manager. Create any groups of tracks you want, or use our working view that only shows the tracks you have parts in. Now you can create 1 template with everything you want and have, and with custom views, only see what you want to see, with 1 click. You'll find it in the Resource Centre on the left of your window, and you can find out more about it on the wiki page [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
+Handling lots of tracks? Maybe 40? Or 400? OOM has a unique feature to help you manage large track counts, and target tracks or groups of track for quick editing, called **TrackViews**. You can use the built-in non-configurable Views, or customize your own, with our TrackView Manager. Create any groups of tracks you want, or use our working view that only shows the tracks you have parts in. Now you can create 1 template with everything you want and have, and with custom views, only see what you want to see, with 1 click. You'll find it in the Resource Centre on the left of your window, and you can find out more about it on the wiki page [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
 
 
 
@@ -140,7 +139,7 @@ _______________________________
 **System Requirements**
 <br />
 
-OOM2 is built to run on reasonably solid computers, when combined with LinuxSampler, Jconvolver, Composite, Jack, and a number of other utility apps.
+OOM is built to run on reasonably solid computers, when combined with LinuxSampler, Jconvolver, Composite, Jack, and a number of other utility apps.
 
 As tested at the OpenOctaveProject, we recommend the following as a reasonable hardware and software minimum for professional use:
 
@@ -152,11 +151,11 @@ A solid graphics card, but run as 2D, minimising the cycles involved to run grap
 
 Our window manager is Fluxbox, which is more than suitable in terms of efficiency. We run no desktop icons, or any other functions that may reduce cycles we want dedicated to audio performance. Shortcuts are your friends.
 
-Where possible, we run associated apps, aside from OOM2, from the terminal, negating the need to use a dedicated GUI. This is not as disconcerting as it sounds for new users, as, for example, you can build configuration files for Linuxsampler from a GUI, then run the config file from the terminal, saving a lot of CPU cycles and RAM in the process. The same is true for setting up a configuration file to define IRs for jconvolver.
+Where possible, we run associated apps, aside from OOM, from the terminal, negating the need to use a dedicated GUI. This is not as disconcerting as it sounds for new users, as, for example, you can build configuration files for Linuxsampler from a GUI, then run the config file from the terminal, saving a lot of CPU cycles and RAM in the process. The same is true for setting up a configuration file to define IRs for jconvolver.
 
 With a little effort on the part of the user, and a personal reality check on just how many GUI based apps you want open at once, the above system requirements should yield solid performance results.
 
-The above is only a recommendation, and does not constitute a defined minimum requirement to run OOM2 on your machine, nor does it imply an endorsement of one hardware or software component over another, save those we use on a daily basis, and have good experiences with, providing the stability and efficiency we set as a minimum standard of professional use, at the OpenOctaveProject. 
+The above is only a recommendation, and does not constitute a defined minimum requirement to run OOM on your machine, nor does it imply an endorsement of one hardware or software component over another, save those we use on a daily basis, and have good experiences with, providing the stability and efficiency we set as a minimum standard of professional use, at the OpenOctaveProject. 
 
 _______________________________
 
