@@ -78,6 +78,14 @@ Now we have an input, we click OFF the input view, and in the track column, we a
 
 Open the Connection Manager again. In the audio tab, a new entry has appeared in the middle panel which is your newly created Audio track. Highlight it, and then look in the left hand panel for your input track. Select that, and press the Green connect button. You'll see a new connection appear in the bottom panel.
 
+By default, creating an audio track ensures it's outputs route directly to the Master output. If you want to route your audio to a buss, then the Master, you'll need to create a Buss track. Go to the track column, right click, add a Buss track (shortcut is Shift + G), click on the Views panel in the Orchestral Pit, and check the entry Buss Views. Open the connection manager if you haven't left it open, and in the middle column, you'll see your newly created Buss track. As for an audio track, or an input, your selected object has inputs on the left and outputs on the right. Select the Buss, and in the input panel, select your audio track, then click connect. A new entry will appear in the bottom panel.
+
+_Reminder: your audio track is still routed to Master, so select the audio track in the middle column, to show its connections, then go to the bottom panel, selcted the audio track to Master connection, and press the remove button. Your audio track is now routed only to the Buss. Reselect the Buss entry in the middle column, select Master as output, and click connect under the right hand panel. Your Buss is now routed to the Master._
+
+
+
+
+
  
 
 Work in progress.......
