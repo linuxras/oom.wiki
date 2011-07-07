@@ -1,4 +1,3 @@
-Getting Started
 
 Once you have OOM installed, it's a good idea to have a look at our Windows section in the manual to familiarise yourself with the basic windows, and functions of the programme.
 
