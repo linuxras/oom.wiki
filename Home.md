@@ -13,6 +13,7 @@ Stay tuned!
 <br /><br />
 We're still building our manual, but we have some quick start pages you can access now:
 <br />
+<br />
 [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)
 <br />
 <br />
