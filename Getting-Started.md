@@ -1,4 +1,7 @@
+[Home](https://github.com/ccherrett/oom/wiki)  **Getting started**  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
+[PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)    [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)    [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)   [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
+[Automation](https://github.com/ccherrett/oom/wiki/Automation)
 Once you have OOM installed, it's a good idea to have a look at our Windows section in the manual to familiarise yourself with the basic windows, and functions of the programme.
 
  
@@ -77,3 +80,6 @@ Open the Connection Manager again. In the audio tab, a new entry has appeared in
  
 
 Work in progress.......
+
+[Home](https://github.com/ccherrett/oom/wiki)  **Getting started**  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
+[PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)    [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)    [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)   [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
