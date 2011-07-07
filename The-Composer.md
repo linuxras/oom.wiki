@@ -5,13 +5,13 @@
 <br />
 <br />
 <br />
-**Arranger Window.**
+**The Composer**
 <br />
-The arranger window is the user's overall picture of his project. Here, he can set global project settings, record music, data, automation, in a canvas that contains all the tracks he has in his project. The OOM2 arranger is linear, and tracks are read and played from left to right. OOM2 differs a little from other sequencers, with the resource centre on the left, which is tabbed, and contains all information about a specified track, our unique designed and built OOM2 Patch Sequencer, with which the user can automate much of the work involved in handling large sample library banks and patches, and the global feature TrackViews, which has also been designed and built by our own team at the OpenOctaveProject.
+The Composer is the user's overall picture of his project. Here, he can set global project settings, record music, data, automation, in a canvas that contains all the tracks he has in his project. The Composer is linear, and tracks are read and played from left to right. OOM differs a little from other sequencers, with the resource centre on the left, which is tabbed, and contains all information about a specified track, our unique designed and built OOM Patch Sequencer, with which the user can automate much of the work involved in handling large sample library banks and patches, and the global feature TrackViews, which has also been designed and built by our own team at the OpenOctaveProject.
 <br />
 
 
-At first glance, the OOM2 arranger window may seem a little...spartan in appearance compared to other DAWs. Contrary to what seems to be a case of one DAW following another, OOM2 starts with minimal defaults, and non-essential toolbars are not loaded by default. You can change this by right clicking on a vacant space in the window, and select which toolbars you want to see. Our OOM2 Resource Centre will, in time, contain many more functions, browsers, and menu items in unique tabs, and this will include in the future some toolbar items that the user is unlikely to use more than once or maybe twice in a session, if at all. Why have we done this? To give the user the maximum space in the main Arranger canvas as possible, and only load those commands and functions directly associated with working in the project.
+At first glance, the Composer window may seem a little...spartan in appearance compared to other DAWs. Contrary to what seems to be a case of one DAW following another, OOM starts with minimal defaults, and non-essential toolbars are not loaded by default. You can change this by right clicking on a vacant space in the window, and select which toolbars you want to see. Our Orchestra Pit will, in time, contain many more functions, browsers, and menu items in unique tabs, and this will include in the future some toolbar items that the user is unlikely to use more than once or maybe twice in a session, if at all. Why have we done this? To give the user the maximum space in the main Arranger canvas as possible, and only load those commands and functions directly associated with working in the project.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/arranger2.png]]
 <br />
@@ -24,7 +24,7 @@ And another view with Midi and Audio together.
 [[https://github.com/ccherrett/oom/wiki/images/arranger1.png]]
 <br />
 <br />
-The arranger window is comprised of the following sections:
+The Composer is comprised of the following sections:
 <br />
 <br />
 <br />
@@ -54,7 +54,7 @@ At the top left of the window is the menu bar. A standard user tool that accesse
 <br />
 <br />
 <br />
-On the left is our OOM2 Resource Centre, and this tabbed dock is your space for track parameters, the Patch Sequencer, and Trackviews. User friendly in layout, and powerful in function, the Resource Centre is a working tool to aid your workflow and promote more efficient use, reducing the admin involved in creating music on a computer, and giving you more time to create that music.
+On the left is the Orchestra Pit, and this tabbed dock is your space for track parameters, the Patch Sequencer, and Trackviews. User friendly in layout, and powerful in function, the Orchestra Pit is a working tool to aid your workflow and promote more efficient use, reducing the admin involved in creating music on a computer, and giving you more time to create that music.
 <br />
 <br />
 <br />
@@ -118,7 +118,7 @@ The Main Canvas is your creative pallette, where you add tracks, and perform the
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/arranger1B-5.png]]
 <br />
-At the bottom of the Arranger window we've put those controls and icons that we consider the user will want to have in view all the time, but not occupying valuable screen space elsewhere. From the left is the spinbox containing the current pointer position in the timeline. Next is an experimental feature we've add called the Program Change loader (PC). This is designed to allow you to load all the program changes for your project, before you hit playback. Then we have the grid dropdown button in which the user can set the grid size for the main window, and regulate the increments at which the PB cursor can move across the main canvas, left and right. Further across towards the right is firstly the tools icons, which the user can click to activate a particular tool he wishes to use, and the all important transport icons, and midi panic button. All the transport functions are hotkeyed, so the user can quickly manage transport, and there is an additional dedicated Transport bar, if the user wants a more detailed transport management choice.
+At the bottom of the Composer we've put those controls and icons that we consider the user will want to have in view all the time, but not occupying valuable screen space elsewhere. From the left is the spinbox containing the current pointer position in the timeline. Next is the Program Change loader (PC). This is designed to allow you to load all the program changes for your project, before you hit playback. Then we have the grid dropdown button in which the user can set the grid size for the main window, and regulate the increments at which the PB cursor can move across the main canvas, left and right. Further across towards the right is firstly the tools icons, which the user can click to activate a particular tool he wishes to use, and the all important transport icons, and midi panic button. All the transport functions are hotkeyed, so the user can quickly manage transport, and there is an additional dedicated Transport bar, if the user wants a more detailed transport management choice.
 <br />
 The tools icons are:
 <br />
