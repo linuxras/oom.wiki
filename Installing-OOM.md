@@ -109,7 +109,9 @@ Compile oom
 
 - Install OOMidi:
 
-Run "make install" (as root user, without the quotes)
+Run 
+
+**make install** (as root user, without the quotes)
 
 running OOMidi
 
