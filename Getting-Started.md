@@ -74,7 +74,7 @@ We go to the Views tab in the Orchestra Pit dock, and in the top window, called 
 
 An input connection into OOM is now created, and can be routed to audio track, audio busses, the master track, or a combination of these.
 
-Now we have an input, we click OFF the input view, and in the track column, we add an audio track, using right click. (Shortcut for an audio track is Shift + W) Name the track as you want, and save the project.
+Now we have an input, we click OFF the input view, and in the track column, we add an audio track, using right click. (Shortcut for an audio track is **Shift + W** ) Name the track as you want, and save the project.
 
 Open the Connection Manager again. In the audio tab, a new entry has appeared in the middle panel which is your newly created Audio track. Highlight it, and then look in the left hand panel for your input track. Select that, and press the Green connect button. You'll see a new connection appear in the bottom panel.
 
