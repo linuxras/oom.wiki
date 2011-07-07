@@ -80,8 +80,13 @@ Open the Connection Manager again. In the audio tab, a new entry has appeared in
 
 By default, creating an audio track ensures it's outputs route directly to the Master output. If you want to route your audio to a buss, then the Master, you'll need to create a Buss track. Go to the track column, right click, add a Buss track (shortcut is **Shift + G** ), click on the Views panel in the Orchestral Pit, and check the entry Buss Views. Open the connection manager ( **F2** ) if you haven't left it open, and in the middle column, you'll see your newly created Buss track. As for an audio track, or an input, your selected object has inputs on the left and outputs on the right. Select the Buss, and in the input panel, select your audio track, then click connect. A new entry will appear in the bottom panel.
 
-_Reminder: your audio track is still routed to Master, so select the audio track in the middle column, to show its connections, then go to the bottom panel, selcted the audio track to Master connection, and press the remove button. Your audio track is now routed only to the Buss. Reselect the Buss entry in the middle column, select Master as output, and click connect under the right hand panel. Your Buss is now routed to the Master._
+_Reminder: your audio track is still routed to Master, so select the audio track in the middle column, to show its connections, then go to the bottom panel, select the audio track to Master connection, and press the remove button. Your audio track is now routed only to the Buss. Reselect the Buss entry in the middle column, select Master as output, and click connect under the right hand panel. Your Buss is now routed to the Master._
 
+The audio signal, into OOM, and out of OOM, is now complete. From the Input buss, to the Audio track, to the Buss, to the Master Out.
+
+One last task remains, and that is unmuting the input buss. Select the Inputs view in the Orchestra Pit Views tab, and when the input appears, unmute it.
+
+This is a walkthrough for the creation of a single audio signal path. When creating multiples of each audio object, it makes sense to do each type at a time, and considerably speed up the project creation process.
 
 
 
