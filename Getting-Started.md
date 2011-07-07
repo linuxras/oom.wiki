@@ -8,7 +8,7 @@ The OOM project structure is fairly simple, but does require some pre-configurat
 
 We'll start with the structure of a functioning
 
-Midi track.
+**Midi track**
 
 Each midi track requires an instrument set. OOM has a general midi (GM) set as default, but if you're using sample libraries in Linuxsampler, as our example here, and you've created a bank and patch based midi map in LinuxSampler, then you can import that LS map into OOM, and create a mirrored instrument set. Creating this type of Instrument set is explained here, in more detail.
 
@@ -60,7 +60,7 @@ User Tip: At OpenOctave we use OOM to write music with, not just code the app,  
 
  
 
-Audio Tracks 
+**Audio Track**
 
 As previously explained we use OOM for orchestral and fim scoring. Like most Daws, OOM can be used for many type of recording and creating, and in OOM, the audio structure is linear, from input busses, to the Master output, as it is for Midi, from input port to output port.
 
