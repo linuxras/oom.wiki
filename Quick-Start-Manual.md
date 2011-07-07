@@ -2,7 +2,7 @@
 
 [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)
 
-[Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window)
+[The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
 
 [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
 
