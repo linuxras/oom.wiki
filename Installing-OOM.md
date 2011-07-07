@@ -1,4 +1,4 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual) Getting Started [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
+[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual) Installing OOM [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 
 
 
@@ -8,24 +8,24 @@
 This quickstart manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
 
 
-# OOM2 Midi and Audio Sequencer #
+# OOM Midi and Audio Sequencer #
 
 
 
-OOM2 is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commerical applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM2 was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
+OOM is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commerical applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
 
 
-This manual is intended as a guide for users to get them started and running using OOM2.
+This manual is intended as a guide for users to get them started and running using OOM.
 
 
  **Introduction** 
 
-Using a DAW, like OOM2, to record and compose music isn't a new idea. Since computers first used a monitor, the concept of producing music of some sort or other has had a prominent place in the exploration of possibilities using a computer to perform tasks.
+Using a DAW, like OOM, to record and compose music isn't a new idea. Since computers first used a monitor, the concept of producing music of some sort or other has had a prominent place in the exploration of possibilities using a computer to perform tasks.
 And in this context, and that of a DAW, the computer continues that role, as a tool of use. The same was true of the software, with a significant evolution of music based applications from DOS, and command line applications, to the complex graphically based interfaces we've come to assume is normal today. As hardware gets faster and more powerful, so software is written to exploit these attributes, and hardware and software regularly swap places in the priority with hardware more powerful, then software attempting to exceed hardware capability.
 
-In the OOM2 build philosophy lies a common truth. The user experience is paramount. OOM2 may not be replete with irridescent, heavily saturated colours, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM2 is 2D, functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM2 on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unneccessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
+In the OOM build philosophy lies a common truth. The user experience is paramount. OOM may not be replete with irridescent, heavily saturated colours, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM is 2D, functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unneccessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
 
-So you won't find endless menus, sub-menus, sub-sub-menus in OOM2, or a small army of popup windows to deal with. OOM2 does what it says on the tin.
+So you won't find endless menus, sub-menus, sub-sub-menus in OOM, or a small army of popup windows to deal with. OOM does what it says on the tin.
 
 In that spirit, let's continue.....
 
@@ -36,14 +36,14 @@ In that spirit, let's continue.....
 
 **Installation**
 
-Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM2. We have our own overlay, which Gentoo users can install as root with the command:
+Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM. We have our own overlay, which Gentoo users can install as root with the command:
 <br />
 layman -a oomidi
 <br />
 
 
 
-For those who want to build from source, ensure you have the following installed. (Please note  if some distros provide specifically built packages for OOM2, those distros may split required libs  and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.
+For those who want to build from source, ensure you have the following installed. (Please note  if some distros provide specifically built packages for OOM, those distros may split required libs  and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.
 
 These Installation notes are taken from the README available with the source code.
 
@@ -159,12 +159,6 @@ Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC ba
             inspect with:
             cat /proc/sys/dev/rtc/max-user-freq
 
-      - for OOMidi to gain RT priviledges load the "realtime-lsm"
-        modul; the modul should be configured to give all "audio"
-        group members realtime priviledges
-
-Note: The Realtime-lsm module is depreciated in later kernel verions. See your distro specific RT requirements for more up to date information on creating the “audio” group, and other related information.
-
       - some distros do not load the alsa sequencer module by default.
         if necessary, load the alsa sequencer module with:
             /sbin/modprobe snd-seq
@@ -227,15 +221,15 @@ Have a look at the webpage http://www.openoctave.org for details.
 
 
 
-**Starting OOM2**
+**Starting OOM**
 
-OOM2 can be started by typing 
+OOM can be started by typing 
 
 oomidi
 
 at the command line.
 
-You can also start OOM2 with options and an existing project file, or midi file.
+You can also start OOM with options and an existing project file, or midi file.
 
 Example: 
 
@@ -268,9 +262,9 @@ For most users, the majority of these options will be unnecessary, but may prove
 
 
 
-OOM2 recognises the following file types:
+OOM recognises the following file types:
 
-OOM2 Configuration File ("~" refers to your home directory aka "/home/tux") 
+OOM Configuration File ("~" refers to your home directory aka "/home/tux") 
   ~/.config/OOMidi/OOMidi.cfg
 Hidden Project File; stores list of last projects 
   ~/.config/OOMidi/projects
@@ -302,7 +296,7 @@ Note that midifile can mean a standard MIDI file, or *.oom, *.oom.bz2, and *.oom
 <br />
 *work in progress.......*
 <br />
-Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM2 as indicated above.
+Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM as indicated above.
 <br/>
 <br/>
 <br/>
@@ -311,7 +305,7 @@ Note: OOM2 does not currently import or open .RG files. (openoctavemidi version 
 <br/>
 <br/>
 <br/>
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)  Getting Started  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Automation](https://github.com/ccherrett/oom/wiki/Automation)
+[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)  Installing OOM  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
