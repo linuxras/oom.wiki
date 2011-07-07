@@ -32,11 +32,11 @@ With an input port, and and output port created, it's time to move onto creating
 
 In the blank Composer track column, right click, and a menu will appear, listing a selection of track types. Choose midi, and a track will appear. (the hotkey is Shift + M) Go to the Orchestra Pit dock on the left of the window, and click on the Conductor tab, then tick the checkbox at the bottom, called "Advanced." It's here that you assign your created input and output ports to the track.
 
- 
+[https://github.com/ccherrett/oom/wiki/images/advanced1.png]
 
  In the picture above, the output port is shown as port 5:combined-1VL, and below that is the output midi channel you select for this track. In OOM, each track equals a single midi channel. Below that is the In button. When you press this, it shows a list of ports you can choose from to input into OOM. Select one, and in our case it will be the midi keyboard.
 
- 
+[https://github.com/ccherrett/oom/wiki/images/advanced2.png] 
 
  This picture has been condensed from a large menu for an orchestral template. But it shows the input port as an ALSA usb midi keyboard "MK-249 USB keyboard MIDI 1", and to the right of that the channel selected as input to the track in OOM, as channel 1.
 
@@ -46,7 +46,7 @@ Note that in the right hand list, there an entry called " Set Global Channel 1".
 
 In the event that users have 2 midi keyboards, for example, 1 for inputting notes and recording midi, and the other to control CC parameters, or keyswitches to select patches, then each input device should be set to Global channel 1. The same is true for any combination or number of midi hardware or software devices that the user wants to use for input. Set each device in turn to input, and use the Global Channel 1 entry to have them transmit into OOM, all on channel 1.
 
- 
+[https://github.com/ccherrett/oom/wiki/images/advanced3.png] 
 
 In the next picture, and this is for the same track, we can see the patch and patch sequencer windows showing the instrument set assigned to the port we're using for this track. In this example, it's a 1stviolins .idf, and the top panel picture clearly shows separate articulation groups that contain patches assigned to each group by articulation. This particular example .idf was taken directly from a LinuxSampler .lscp file, using the Import function, and is a mirror of the midi map for this instrument in LS. This saves a lot of time when setting up a sample library based studio, but is equally as useful for more modest use. See here for a more detailed explanation of building instrument sets from Linuxsampler midi maps.
 
