@@ -147,17 +147,17 @@ _______________________________
 
 OOM is built to run on reasonably solid computers, when combined with LinuxSampler, Jconvolver, Composite, Jack, and a number of other utility apps.
 
-As tested at the OpenOctaveProject, we recommend the following as a reasonable hardware and software minimum for professional use:
+As tested in the OpenOctaveProject basement/dungeon, we recommend the following as a reasonable hardware and software minimum for professional use:
 
 Dual Core AMD64 X2 5600+
 4GB Ram
 3 x 7,200 rpm HD 64mb cache, with one for a system Drive, and the other 2 as dedicated Sample Lib drives.
 A dedicated professional grade soundcard.
-A solid graphics card, but run as 2D, minimising the cycles involved to run graphics. We've tested the current OpenSource Nouveau graphics driver, and it does a good job of giving decent GUI performance, in a 2D professional environment. As mileage with graphics can vary wildly, it's up to you to determine what constitutes good performance for your particular use case.
+A solid graphics card, but run as 2D, minimizing the cycles involved to run graphics. We're using an NVIDIA GTX 550 with the NVIDIA binary driver, but as mileage with graphics can vary wildly, it's up to you to determine what constitutes good performance for your particular use case.
 
 Our window manager is Fluxbox, which is more than suitable in terms of efficiency. We run no desktop icons, or any other functions that may reduce cycles we want dedicated to audio performance. Shortcuts are your friends.
 
-Where possible, we run associated apps, aside from OOM, from the terminal, negating the need to use a dedicated GUI. This is not as disconcerting as it sounds for new users, as, for example, you can build configuration files for Linuxsampler from a GUI, then run the config file from the terminal, saving a lot of CPU cycles and RAM in the process. The same is true for setting up a configuration file to define IRs for jconvolver.
+Where possible, we run associated apps, outside of OOM, from the terminal, negating the need to use a dedicated GUI. This is not as disconcerting as it sounds for new users, as, for example, you can build configuration files for Linuxsampler from a GUI, then run the config file from the terminal, saving a lot of CPU cycles and RAM in the process. The same is true for setting up a configuration file to define IRs for jconvolver.
 
 With a little effort on the part of the user, and a personal reality check on just how many GUI based apps you want open at once, the above system requirements should yield solid performance results.
 
@@ -180,7 +180,7 @@ Alex Stone.
 
 We'd also like to extend a warm welcome our newest team member, Goran Mekic.
 
-If you'd like to join the team, as a contributor, be it coding, or additional important contribution (all tasks are treated with equal importance at OOM2, however big or small), then please contact us at:
+If you'd like to join the team, as a contributor, be it coding, or additional important contribution (all tasks are treated with equal importance at OOM, however big or small), then please contact us at:
 
 ccherrett@openoctave.org
 
