@@ -135,6 +135,11 @@ midi@openoctave.org
 development@openoctave.org
 
 <br />
+
+
+You can also find us on IRC at #openoctave (freenode)
+
+
 _______________________________
 <br />
 **System Requirements**
