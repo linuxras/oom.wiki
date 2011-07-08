@@ -97,7 +97,9 @@ At the bottom of the Composer we've put those controls and icons that we conside
 <br />
 Further across towards the right is firstly the tools icons, which the user can click to activate a particular tool he wishes to use, and the all important transport icons, and midi panic button. All the transport functions are hotkeyed, so the user can quickly manage transport, and there is an additional dedicated Transport bar, if the user wants a more detailed transport management choice.
 <br />
+<br />
 The tools icons are:
+<br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/pointertool.png|float]]    **Pointer** (shortcut **A**) This is the general cursor for navigation with the mouse, clicking on located functions, and normal activities one associates with a mouse driven pointer. 
 
