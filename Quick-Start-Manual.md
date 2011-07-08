@@ -20,13 +20,9 @@
 
 [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
-
-
 [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
 
 [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
-
-
 
 [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 <br />
