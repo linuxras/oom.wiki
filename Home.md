@@ -29,6 +29,7 @@ OOM is developed from the base code of MusE (Muse Sequencer) written by Werner S
 and maintained and modified to the present day, by the current Muse2 maintainer Robert Jonsson and his team.
 
 05.07.2011
+
 A quick update for users that we're working hard in the background, finetuning OOM, to improve the stability, and daily useability of OOM.
 
 29.01.2011
