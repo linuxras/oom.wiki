@@ -24,7 +24,7 @@ The Composer is comprised of the following sections:
 **The Menu and Toolbar section**
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/arranger1B-1.png]]
+[[https://github.com/ccherrett/oom/wiki/images/newcomposer2.png]]
 <br />
 <br />
 At the top left of the window is the menu bar. A standard user tool that accesses many commands and function, the menu bar is fairly typical in it's layout, and the user can browse the entries using the mouse, or shortcut keys.
@@ -32,9 +32,9 @@ At the top left of the window is the menu bar. A standard user tool that accesse
 <br />
 <br />
 <br />
-**The Resource Centre section**
+**The Orchestra Pit**
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/arranger1B-2.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/newcomposer3.png|float]]
 <br />
 <br />
 <br />
@@ -77,7 +77,7 @@ Above the main canvas is the ruler window. This is your timeline, and an "always
 <br />
 **The Main Canvas section**
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/arranger1B-4.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/newcomposer4.png|float]]
 <br />
 <br />
 <br />
@@ -109,7 +109,7 @@ The Main Canvas is your creative pallette, where you add tracks, and perform the
 <br />
 **The Transport and Controls section**
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/arranger1B-5.png]]
+[[https://github.com/ccherrett/oom/wiki/images/newcomposer5.png]]
 <br />
 At the bottom of the Composer we've put those controls and icons that we consider the user will want to have in view all the time, but not occupying valuable screen space elsewhere. From the left is the spinbox containing the current pointer position in the timeline. Next is the Program Change loader (PC). This is designed to allow you to load all the program changes for your project, before you hit playback. Then we have the grid dropdown button in which the user can set the grid size for the main window, and regulate the increments at which the PB cursor can move across the main canvas, left and right. Further across towards the right is firstly the tools icons, which the user can click to activate a particular tool he wishes to use, and the all important transport icons, and midi panic button. All the transport functions are hotkeyed, so the user can quickly manage transport, and there is an additional dedicated Transport bar, if the user wants a more detailed transport management choice.
 <br />
