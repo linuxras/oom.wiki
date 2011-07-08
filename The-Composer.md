@@ -13,15 +13,8 @@ The Composer is the user's overall picture of his project. Here, he can set glob
 
 At first glance, the Composer window may seem a little...spartan in appearance compared to other DAWs. Contrary to what seems to be a case of one DAW following another, OOM starts with minimal defaults, and non-essential toolbars are not loaded by default. You can change this by right clicking on a vacant space in the window, and select which toolbars you want to see. Our Orchestra Pit will, in time, contain many more functions, browsers, and menu items in unique tabs, and this will include in the future some toolbar items that the user is unlikely to use more than once or maybe twice in a session, if at all. Why have we done this? To give the user the maximum space in the main Arranger canvas as possible, and only load those commands and functions directly associated with working in the project.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/arranger2.png]]
+[[https://github.com/ccherrett/oom/wiki/images/newcomposer1.png]]
 <br />
-<br />
-<br />
-<br />
-<br />
-And another view with Midi and Audio together.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/arranger1.png]]
 <br />
 <br />
 The Composer is comprised of the following sections:
