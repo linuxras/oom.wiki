@@ -50,7 +50,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 
 NOTICE Some parts of OOMidi code are EXPERIMENTAL, and may well result in a CRASH, and who knows what other ill effects.
 
-**RUN THIS SOFTWARE AT YOUR OWN RISK.**
+RUN THIS SOFTWARE AT YOUR OWN RISK.
 
 Requirements
 
