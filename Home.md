@@ -140,7 +140,7 @@ development@openoctave.org
 <br />
 
 
-You can also find us on IRC at #openoctave (freenode)
+You can also find us on IRC at **#openoctave** (freenode)
 
 
 _______________________________
