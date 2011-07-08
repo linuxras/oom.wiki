@@ -4,6 +4,8 @@
 
 [Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
+[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+
 [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
 
 [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
@@ -22,7 +24,7 @@
 
 [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
 
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+
 
 [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 <br />
