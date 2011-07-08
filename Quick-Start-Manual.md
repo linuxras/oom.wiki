@@ -6,6 +6,8 @@
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
+[Windows](https://github.com/ccherrett/oom/wiki/Windows)
+
 [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
 
 [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
@@ -18,7 +20,7 @@
 
 [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
-[Windows](https://github.com/ccherrett/oom/wiki/Windows)
+
 
 [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
 
