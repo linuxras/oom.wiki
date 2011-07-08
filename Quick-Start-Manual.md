@@ -1,6 +1,6 @@
 [Home](https://github.com/ccherrett/oom/wiki)
 
-[Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)
+[Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
 
