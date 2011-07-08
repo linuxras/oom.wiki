@@ -8,23 +8,23 @@
 
 [Windows](https://github.com/ccherrett/oom/wiki/Windows)
 
-[The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
+     [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
 
-[PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
+     [PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
 
-[Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
+     [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 
-[TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
+     [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
 
-[Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
+     [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
 
-[Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+     [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
-[Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+     [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
 
-[Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
+     [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
 
-[Automation](https://github.com/ccherrett/oom/wiki/Automation)
+     [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 <br />
 <br />
 <br />
