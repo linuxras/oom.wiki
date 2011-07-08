@@ -46,7 +46,7 @@ layman -a oomidi
 For those who want to build from source, ensure you have the following installed. (Please note  if some distros provide specifically built packages for OOM, those distros may split required libs  and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.
 
 
-**OOMidi is distributed under the GNU General Public License (GPL). Please check out the file COPYING in this directory for more details.
+OOMidi is distributed under the GNU General Public License (GPL). Please check out the file COPYING in this directory for more details.
 
 NOTICE Some parts of OOMidi code are EXPERIMENTAL, and may well result in a CRASH, and who knows what other ill effects.
 
