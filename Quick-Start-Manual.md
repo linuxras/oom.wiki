@@ -1,5 +1,7 @@
 [Home](https://github.com/ccherrett/oom/wiki)
 
+[Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+
 [Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
