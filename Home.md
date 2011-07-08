@@ -19,8 +19,12 @@ We're still building our manual, but we have some quick start pages you can acce
 <br />
 <br />
 
+<br />
+We've also done a quick start guide to creating a Linuxsampler template:
 
-
+[Linuxsampler Guide](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+<br />
+<br />
 
 
 [News](https://github.com/ccherrett/oom/wiki/News)
@@ -195,10 +199,6 @@ _______________________________
 
 
 
-<br /><br />
-We're still building our manual, but we have some quick start pages you can access now:
-<br />
-[QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)
 <br />
 We've also done a quick start guide to creating a Linuxsampler template:
 
