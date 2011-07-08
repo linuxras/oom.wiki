@@ -12,7 +12,7 @@ This quickstart manual is defined as ongoing, and as a result, we offer no respo
 
 
 
-OOM is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commerical applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
+OOM is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commercial applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
 
 
 This manual is intended as a guide for users to get them started and running using OOM.
@@ -23,7 +23,7 @@ This manual is intended as a guide for users to get them started and running usi
 Using a DAW, like OOM, to record and compose music isn't a new idea. Since computers first used a monitor, the concept of producing music of some sort or other has had a prominent place in the exploration of possibilities using a computer to perform tasks.
 And in this context, and that of a DAW, the computer continues that role, as a tool of use. The same was true of the software, with a significant evolution of music based applications from DOS, and command line applications, to the complex graphically based interfaces we've come to assume is normal today. As hardware gets faster and more powerful, so software is written to exploit these attributes, and hardware and software regularly swap places in the priority with hardware more powerful, then software attempting to exceed hardware capability.
 
-In the OOM build philosophy lies a common truth. The user experience is paramount. OOM may not be replete with irridescent, heavily saturated colours, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM is 2D, functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unneccessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
+In the OOM build philosophy lies a common truth. The user experience is paramount. OOM may not be replete with iridescent, heavily saturated colours, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM is 2D, functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unnecessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
 
 So you won't find endless menus, sub-menus, sub-sub-menus in OOM, or a small army of popup windows to deal with. OOM does what it says on the tin.
 
@@ -43,7 +43,7 @@ layman -a oomidi
 
 
 
-For those who want to build from source, ensure you have the following installed. (Please note  if some distros provide specifically built packages for OOM, those distros may split required libs  and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.
+For those who want to build from source, ensure you have the following installed. (Please note  if some distros provide specifically built packages for OOM, those distros may split required libs and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.
 
 
 OOMidi is distributed under the GNU General Public License (GPL).
@@ -120,7 +120,7 @@ Recommended setup:
 
 - check if you are running a sufficiently new linux kernel > 2.6.x - create an "audio" group if it does not already exists and put yourself into this group
 
-- make sure you can acces the realtime clock (RTC)
+- make sure you can access the realtime clock (RTC)
 
 **chmod 660 /dev/rtc**
 
@@ -176,7 +176,7 @@ The following is a list of options oom2 will take:
 
 For most users, the majority of these options will be unnecessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
 
-OOM2 recognises the following file types:
+OOM2 recognizes the following file types:
 
 OOM2 Configuration File ("~" refers to your home directory aka "/home/tux") ~/.config/OOMidi/OOMidi.cfg
 
