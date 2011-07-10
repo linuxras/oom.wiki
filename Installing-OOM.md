@@ -68,9 +68,9 @@ Optional:
 
 - fluidsynth >= 1.0.3 (formerly known as iiwusynth) from http://savannah.nongnu.org/download/fluid
 
-- OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI vst plugins. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
+- OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
 
-Note that DSSI and VST implementation is due to be removed from OOM. This code has remained problematic, and isn't part of the OpenOctaveProject pipeline, so It's unlikely to be further supported now or in the future. For those who require VST or DSSI instruments and effects as part of a daily workflow, there are existing Linux apps that do support these protocols. OOM is built primarily to cater for large sample lib use. Users can route external hosts supporting VST and DSSI into and out of OOM, using the powerful OOM ALSA and JACK connection manager. Although DSSI and VST still exist as build options, we are in the process of removing them, but you are encouraged not to build with either until they disappear completely.
+Note that VST implementation is due to be removed from OOM. This code has remained problematic, and isn't part of the OpenOctaveProject pipeline, so It's unlikely to be further supported now or in the future. For those who require VST instruments and effects as part of a daily workflow, there are existing Linux apps that do support these protocols. OOM is built primarily to cater for large sample lib use. Users can route external hosts supporting VST into and out of OOM, using the powerful OOM ALSA and JACK connection manager. Although VST still exists as a build option, we are in the process of removing it, but you are encouraged not to build with it until it disappears completely.
 
 - LASH Audio Session Handler - ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
 
