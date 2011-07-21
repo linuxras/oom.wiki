@@ -195,6 +195,9 @@ Then you go to the port connector window in the Resource centre, and click the g
 
 You begin to write music, and that naughty zombified client does it's thing. Restart the client, highlight the port map that you want to invoke, and click the rotating arrow button at the bottom left of the window. It will stay darker until the port connection restoration is complete. Your portmap has now restored the "good" set of connections you saved. 
 <br />
+<br />
+<br />
+<br />
 **NOTE. Stop playback before running any map changes.**
 <br />
 <br />
