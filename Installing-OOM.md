@@ -126,7 +126,16 @@ Recommended setup:
 
 **chgrp audio /dev/rtc**
 
-Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications.
+Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
+For newer kernels with the portable rtc interface
+            
+**chmod 660 /dev/rtc0**
+            
+**chgrp audio /dev/rtc0**
+	
+	  - create a udev rule for the permissions in this file: /etc/udev/rules.d/85-hwclock.rules
+	  		KERNEL=="rtc0", GROUP:="audio"
+
 
 - make sure OOMidi can set the rtc clock: 
 
@@ -135,6 +144,20 @@ Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC ba
 inspect with: 
 
 **cat /proc/sys/dev/rtc/max-user-freq**
+
+For newer kernels there is a new portable rtc interface that is configured
+        via the /sys filesystem.
+            
+**echo 2048 >/sys/class/rtc/rtc0/max_user_freq**
+            
+**echo 2048 >/proc/sys/dev/hpet/max-user-freq**
+			
+inspect with:
+			
+**cat /sys/class/rtc/rtc0/max_user_freq**
+			
+**cat /proc/sys/dev/hpet/max-user-freq**
+
 
 - some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module with:
 
