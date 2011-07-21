@@ -58,7 +58,7 @@ The transport section contains all the essentials for managing transport state, 
 
 **Speaker** The speaker button turns on and off the ability to hear the currently active note.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/multipart.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/multiparttool.png|float]]
 
 **Multipart** The multipart button shows or hides any ghosted parts or notes in the main canvas.
 <br />
