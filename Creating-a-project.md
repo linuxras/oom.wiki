@@ -141,24 +141,24 @@ To record Midi in OOM2, ensure the track is record armed, then press the Global 
 <br />
 <br />
 <br />
-**Audio**
+Audio Tracks 
 
+As previously explained we use OOM for orchestral and fim scoring. Like most Daws, OOM can be used for many type of recording and creating, and in OOM, the audio structure is linear, from input busses, to the Master output, as it is for Midi, from input port to output port.
 
-[[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
+The first step is creating input buss/tracks to accept audio into OOM.
 
-Setting up an Audio track is similar to midi, but much simpler. An audio track only needs an audio input, and audio output, to function, once record armed.
-<br />
-**Audio Connections Mananger**
-<br />
+We go to the Views tab in the Orchestra Pit dock, and in the top window, called Views, click on the entry called Inputs view. The track view will now change, and you'll have an empty track column. right click in the column and select Input track from the list. (shortcut is Shift + I) An input track will appear, and it will do so in a muted state. Name the track, save the project, then open the Connections Manager again (F2), and click on the Audio Connections tab. 
+
 [[https://github.com/ccherrett/oom/wiki/images/audioport1.png]]
-[audioport1.png]
 <br />
-Add an Audio track, and select the mixer strip in the resource centre. You'll see the associated audio mixer strip for your track.
-Press the **I** button and the **audio connections manager** will open, with the Audio track highlighted in the track list on the left. Select the input buss you want for the highlighted track in the left hand window, and press connect. Do the same for the **O** button. Press it, open the dialog, and select the output for the track, selecting from the available ports. As before, check you have a signal chain from Input to Master Out.
 <br />
-Our custom designed Audio Connections window seeks to remove as much as possible of the work involved in handling large track lists.
-Your current connections are listed in the bottom window, and are laid out as follows:
-The track list is in the middle. Next to that at the top of the window are the possible inputs one the left, and outputs on the right, for that track/buss. In the bottom window are your connections. They show the inputs and outputs for the selected track/buss as seperate entries. This is to maximise ease of view, especially with large track counts, as you can see in the picture. For further ease of use, the connections window only shows the connections for the track highlighted, so you're not scrolling through a very long list and trying to figure out what's connected to where. 
+Your input will be listed in the centre panel. Any audio output channels from currently running external apps, like LinuxSampler, will appear in the left hand panel. Select your input port in the middle, then select the port you wish to capture coming into OOM, in the left hand panel. If the connection is valid, then you'll see the button marked connect, highlight Green. Click on it, and a new port connection will appear in the bottom panel, showing you have made a successful connection. (The ESC key closes the connections manager)
+
+An input connection into OOM is now created, and can be routed to audio track, audio busses, the master track, or a combination of these.
+
+Now we have an input, we click OFF the input view, and in the track column, we add an audio track, using right click. (Shortcut for an audio track is Shift + W) Name the track as you want, and save the project.
+
+Open the Connection Manager again. In the audio tab, a new entry has appeared in the middle panel which is your newly created Audio track. Highlight it, and then look in the left hand panel for your input track. Select that, and press the Green connect button. You'll see a new connection appear in the bottom panel.
 <br />
 **Recording Audio**
 
