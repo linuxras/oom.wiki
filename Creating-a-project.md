@@ -15,8 +15,9 @@ Midi in OOM2 is, like any track based component, comprised of inputs and outputs
 An OOM2 midi track needs the following additional component, which is a midi instrument set (*.idf). By default, a midi track in OOM2 opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognise the patches.
 
 There is a separate section on creating a midi instrument set, and we recommend you read that first, then come back here. [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
-When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Midi ports manager**.
-This will open a popup window, and you'll see the main midi port list.
+When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Connections manager**.
+This will open a popup window, and you'll see a tabbed selection of options, being Audio Routing Manager, Midi Port Manager, Midi Sync/Presets, and Midi Assign.
+Select the tab, **Midi Port Manager** .
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
 <br />
