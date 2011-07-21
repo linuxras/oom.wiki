@@ -89,7 +89,7 @@ Next is the button called **Record** This button by default records all midi inp
 
 **delay** this is the parameter for midi track delay.
 
-**length** this parameter sets the default length of an inputted midi note
+**length** this parameter sets the default length of an inputted midi note. Be aware that the note will still appear as full length in the Performer Canvas, if you have input the note by Step Input, for example. It will "sound" relative to the percentage you've set.
 
 **compr.** this parameter sets the default midi compr of the midi track.
 
@@ -108,19 +108,24 @@ Go to the  **Midiports/softsynth** window, and for the track/port you've selecte
 Close that window.
 
 
-Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM2, so you can hear what you're playing.
+Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM2, so you can hear what you're playing. 
 
 
-Create an audio input buss track, and click on the mixer tab in the resource centre. You'll see a mixer strip for your Input buss track. Press **I** on the mixer strip, and your audio connections manager will open, with the input buss entry alreeady highlighted in the right hand window. (outputs) In the left window of the connections manager, choose the linuxsampler entries you want to connect to your input buss. The green connect button will light up, and if you're ok with the selection, click the button. You'll see a new entry in the bottom window, which confirms the connection has been made successfully.
+
+Create an audio input buss track, and click on the mixer tab in the resource centre. You'll see a mixer strip for your Input buss track. Press **I** on the mixer strip, and the connections manager will open. The audio tab is set out in 4 panels, being **input**  on the left, the port selection panel in the middle, and the outputs panel for the selected port on the right. Below that is the connections panel, showing the current connections for your selected port. Choose the input buss in the middle panel that you want to port to. Then go to the left panel and select the linuxsampler entries you want to connect to your input buss. The green connect button will light up, and if you're ok with the selection, click the button. You'll see a new entry in the bottom window, which confirms the connection has been made successfully.
 
 
 *If you try to connect any audio ports in the window to a connection that cannot be made, for example trying to connect an output to an input in the same chain, the connect button will stay dark, and not respond. This is to ensure you don't accidentally try and connect the wrong ports, and risk a feedback loop, or potentially excessive sound suddenly blaring out of your speakers, or worse, in your headphones.*
 
 
-Now your input buss is created, you have external inputs into your project. We need to send the input signal somewhere. You can run the input straight to Master, or create a buss, and connect the input to that. For the sake of this example, create a buss, and connect the outputs of the input buss to the inputs of the buss. Then connect the outputs of the buss to the inputs of the Master. Finally, click on the **O** button in the Master, and connect the Master outputs to your jack ports, usually called something like system:playback, or alsa_pcm:playback.
+Now your input buss is created, you have external inputs into your project. We need to send the input signal somewhere. You can run the input straight to Master, or create a buss, and connect the input to that. For the sake of this example, create a buss, and connect the outputs of the input buss to the inputs of the buss. Then connect the outputs of the buss to the inputs of the Master. Finally, select the Master in the middle panel, and connect the Master outputs to your jack ports, usually called something like system:playback, or alsa_pcm:playback.
 
 
-You now have an audio signal chain going from Linuxsampler, to the input buss, to the buss, to the master. By default, the input buss is muted, so after making sure you have your input buss mixer slider turned down, unmute the input buss. Raise the slider a little.
+You now have an audio signal chain going from Linuxsampler, to the input buss, to the buss, to the master and out to your jack audio inputs. By default, the input buss is muted, so after making sure you have your input buss mixer slider turned down, unmute the input buss. Raise the slider a little.
+
+Here's an example of a 1stviolins input buss, with connections showing in the bottom panel, and the lists of possible connects for input and output, either side of the middle panel.
+[[https://github.com/ccherrett/oom/wiki/images/audioport1.png]]
+<br />
 
 
 We're now ready to test your project setup.
