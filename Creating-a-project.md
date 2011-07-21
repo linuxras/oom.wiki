@@ -1,8 +1,11 @@
 [Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual) **Creating a project** [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [Arranger Window](https://github.com/ccherrett/oom/wiki/Arranger-window) [Performer](https://github.com/ccherrett/oom/wiki/Performer)    [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 <br />
+<br />
 *Please note, this page is constantly updated, so information and pictures will change regularly, as we fix bugs, enhance existing features, and build new ones, that will enhance the getting started process.....*
 <br />
+<br />
 **Creating a project.**
+<br />
 <br />
 We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM2. Creating a project in OOM2 is simple, and this guide to walk you through the stages involved.
 
@@ -19,7 +22,7 @@ When you've created one or more instrument sets of your choice, if you don't wis
 This will open a popup window, and you'll see a tabbed selection of options, being Audio Routing Manager, Midi Port Manager, Midi Sync/Presets, and Midi Assign.
 Select the tab, **Midi Port Manager** .
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/midiport1.png]]
+[[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
 <br />
 Starting from the top left of the **Midi connections** window, the functions are:
 
