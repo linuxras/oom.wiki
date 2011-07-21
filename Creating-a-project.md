@@ -7,15 +7,15 @@
 **Creating a project.**
 <br />
 <br />
-We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM2. Creating a project in OOM2 is simple, and this guide to walk you through the stages involved.
+We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM. Creating a project in OOM is simple, and this guide to walk you through the stages involved.
 
 **Midi**
 
 [[https://github.com/ccherrett/oom/wiki/images/track-midi.png ]]
 
-Midi in OOM2 is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, [LinuxSampler](http://www.linuxsampler.org/about.html)
+Midi in OOM is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, [LinuxSampler](http://www.linuxsampler.org/about.html)
 
-An OOM2 midi track needs the following additional component, which is a midi instrument set (*.idf). By default, a midi track in OOM2 opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognize the patches.
+An OOM midi track needs the following additional component, which is a midi instrument set (*.idf). By default, a midi track in OOM opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognize the patches.
 
 There is a separate section on creating a midi instrument set, and we recommend you read that first, then come back here. [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
 When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Connections manager**.
@@ -39,7 +39,7 @@ Starting from the top left of the **Midi connections** window, the functions are
 
 
 **Device name**
-In this column is the device you create for the port. You can either create a new jack device, or choose from the Alsa devices on your system. OOM2 is capable of managing both.
+In this column is the device you create for the port. You can either create a new jack device, or choose from the Alsa devices on your system. OOM is capable of managing both.
 
 
 **In routes Out routes**
@@ -101,10 +101,10 @@ Next is the button called **Record** This button by default records all midi inp
 <br />
 Select the **in** button, and choose your input device. Play a little on your keyboard and check the input is working. The light next to the button should glow while you play. Your midi track is ready.
 <br />
-**For any midi or audio track to be heard in OOM2, it must be record-armed.**
+**For any midi or audio track to be heard in OOM, it must be record-armed.**
 
 
-Let's assume you're using an external synth or sampler, like Linuxsampler. You've set it up correctly and you're going to connect it to OOM2. It's a good idea to start LS or any external sound generator first, before starting OOM2, as a normal procedure.
+Let's assume you're using an external synth or sampler, like Linuxsampler. You've set it up correctly and you're going to connect it to OOM. It's a good idea to start LS or any external sound generator first, before starting OOM2, as a normal procedure.
 Go to the  **Midiports/softsynth** window, and for the track/port you've selected, go to the **outs** button, and press it. You'll see LinuxSampler midi inputs in the list. Pick one to use as the chosen port output. 
 
 
@@ -130,7 +130,7 @@ Repeat this process for additional midi tracks, and audio inputs, to your requir
 [[https://github.com/ccherrett/oom/wiki/images/midi-header-armed.png]]
 
 
-To record Midi in OOM2, ensure the track is record armed, then press the Global Record button in the Transport Icons set. Start playback with the Space bar, and play your notes. When you have finished recording, press Space again, and playback stops, disabling the Global recording state. You will see a new rectangle in your track, called a **part**. This part contains your recorded midi data.
+To record Midi in OOM, ensure the track is record armed, then press the Global Record button in the Transport Icons set. Start playback with the Space bar, and play your notes. When you have finished recording, press Space again, and playback stops, disabling the Global recording state. You will see a new rectangle in your track, called a **part**. This part contains your recorded midi data.
 <br />
 <br />
 <br />
@@ -169,11 +169,11 @@ Recording and editing midi and audio will be covered in detail as this manual is
 
 [[https://github.com/ccherrett/oom/wiki/images/portconnecttab.png|float]]
 
-The 4th panel in the Resource Centre is a brand new feature just added to OOM2. Called the **Port Connector**, this feature performs an important function in managing ports into and out of OOM2, as templates. 
+The 4th panel in the Orchestra Pit is a brand new feature just added to OOM. Called the **Port Connector**, this feature performs an important function in managing ports into and out of OOM, as templates. 
 
 Here's a possible scenario:
 
-You've got 500 ports, both midi and audio. You've also got multiple clients plugged into OOM2, and you've spent hours, days, weeks, and possibly months, manually creating and connecting your working template, ports, and connections. Finally, after a LOT of work (based on personal experience), you've got your big orchestral template set up, at least before the fine tuning starts. You take a deep breath, and start all your clients, with OOM2 last. You've got the creative rush, and start recording. Without noticing, because you've got most of your clients in another desktop, and possibly multiple terminals, you fail to notice a client has zombified because it's in the middle of a complex part of your project with lots going on, you didn't quite hear it, and now you've lost those port connections. 
+You've got 500 ports, both midi and audio. You've also got multiple clients plugged into OOM, and you've spent hours, days, weeks, and possibly months, manually creating and connecting your working template, ports, and connections. Finally, after a LOT of work (based on personal experience), you've got your big orchestral template set up, at least before the fine tuning starts. You take a deep breath, and start all your clients, with OOM last. You've got the creative rush, and start recording. Without noticing, because you've got most of your clients in another desktop, and possibly multiple terminals, you fail to notice a client has zombified because it's in the middle of a complex part of your project with lots going on, you didn't quite hear it, and now you've lost those port connections. 
 
 Then you save.
 
@@ -183,13 +183,13 @@ Add the time up, and you've quite probably spent more time administering, than c
 
 This is a real and frustrating scenario that is just as valid in the commercial world, and we decided to do something about it.
 
-The port connector is your safe haven for restoring your port session. It's this window that not only gives you an automated escape from dying clients, and consequent manual port connecting, by simply restoring a port map, but much more than that, it's a place where you can create multiple port maps for many purposes, and as you can see in the picture, you can create quite a selection, to your specific needs.
+The port connector is your safe haven for restoring your port session. It's this window that not only gives you an automated escape from dying clients, and consequent manual port connecting, by simply restoring a port map, but much more than that, it's a place where you can create multiple port maps for many purposes. You can create as many port maps as you require, and from our experience, if you have more than one .oom file that you use as templates, to "save as" from, then it's a good idea to create a port map for each of these.
 
 All port maps are global, and can be applied to any project.
 
 **So, how does it work?**
 
-You create a desired setup, with your OOM2 project, and all connected external clients. Make sure everything is up and running properly.
+You create a desired setup, with your OOM project, and all connected external clients. Make sure everything is up and running properly.
 
 Then you go to the port connector window in the Resource centre, and click the green plus button at the bottom. A popup window appears, and you name your portmap to anything you want, and add comments if you wish. Click save, and your portmap is created and appears as a new entry in the window.
 
@@ -217,7 +217,7 @@ You now have a specific portmap/project association, and when you use the rotati
 **Bounce to file or track**
 
 
-OOM2 is equipped with 2 options for you the user, to finalise your masterpiece, and produce a wav of selected, or all, recorded audio.
+OOM is equipped with 2 options for you the user, to finalise your masterpiece, and produce a wav of selected, or all, recorded audio.
 
 
 The **Bounce** function is capable of two requirements, bounce a Master to file or track, and bounce an audio part or parts to a new audio track, quite possibly as part of a mixdown for like instruments, i.e. all 1st violins to one stereo track, or orchestra percussion to the same. Bounce is simple to use. For a Master bounce, simply press the record button in the master out track, and a dialog will appear, asking you to set the range of bounce with the left/right indicators, if you have not already done so. Once you've done this, a new dialog will appear when you press the Master record button, with options to record the file to your desired location, and the format of the wav file you want, being Stereo, Mono, or 5.1, and Wav 16bit, 24bit, or 32bit float. Once you've selected your options, and click ok in the dialog, the bounce process will begin.
