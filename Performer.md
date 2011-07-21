@@ -217,7 +217,7 @@ Any patch that's added appears in the top strip of the timeline, as a flag.
 
 (Picture of patch flags in the timeline)
 
-Now we've added the patch, we may want to remove it. Click on it with the mouse, and press delete, and for shortcut users, position the PB cursor directly under the flag, and use the shortcut **CTRL + \ **. If you want to move the patch along the timeline, for example after you've moved the corresponding note, then select it with the mouse left button, and holding the button, drag it left or right. *Note: We are currently working to provide a shortcut set to carry out these functions, but they're not ready yet.*
+Now we've added the patch, we may want to remove it. Click on it with the mouse, and press delete, and for shortcut users, position the PB cursor directly under the flag, and use the shortcut **CTRL + \ ** . If you want to move the patch along the timeline, for example after you've moved the corresponding note, then select it with the mouse left button, and holding the button, drag it left or right. *Note: We are currently working to provide a shortcut set to carry out these functions, but they're not ready yet.*
 <br />
 A simply, efficient, and fast way of managing your program changes, as you edit, resulting in much less manual work.
 <br />
