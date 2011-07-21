@@ -12,7 +12,7 @@ We hope you've had a look at our quick start pages, and familiarised yourself wi
 
 Midi in OOM2 is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, [LinuxSampler](http://www.linuxsampler.org/about.html)
 
-An OOM2 midi track needs the following additional component, which is a midi instrument set (*.idf). By default, a midi track in OOM2 opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognise the patches.
+An OOM2 midi track needs the following additional component, which is a midi instrument set (*.idf). By default, a midi track in OOM2 opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognize the patches.
 
 There is a separate section on creating a midi instrument set, and we recommend you read that first, then come back here. [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
 When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Connections manager**.
@@ -151,6 +151,7 @@ Setting up an Audio track is similar to midi, but much simpler. An audio track o
 **Audio Connections Mananger**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/audioport1.png]]
+[[audioport1.png]]
 <br />
 Add an Audio track, and select the mixer strip in the resource centre. You'll see the associated audio mixer strip for your track.
 Press the **I** button and the **audio connections manager** will open, with the Audio track highlighted in the track list on the left. Select the input buss you want for the highlighted track in the left hand window, and press connect. Do the same for the **O** button. Press it, open the dialog, and select the output for the track, selecting from the available ports. As before, check you have a signal chain from Input to Master Out.
