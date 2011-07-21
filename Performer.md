@@ -58,7 +58,9 @@ The transport section contains all the essentials for managing transport state, 
 
 **Speaker** The speaker button turns on and off the ability to hear the currently active note.
 <br />
+[[https://github.com/ccherrett/oom/wiki/images/multiparttool.png|float]]
 
+**Multipart** The multipart button shows or hides any ghosted parts or notes in the main canvas.
 <br />
 *The Transport icons:*
 <br />
@@ -204,7 +206,7 @@ More about the Patch Sequencer, and it's powerful functions can be found on the 
 <br />
 ** Step Inputting **
 <br />
-For any serious midi user's toolbox, Step Inputting is an essential addition. When confronted with a phrase you wish to write that is beyond effective or physical input from a midi keyboard when live recording, Step Inputting takes over, and enables you the chance to bring any phrase or complex set of notes to life. In OOM2 it's a simple process. Press the [[https://github.com/ccherrett/oom/wiki/images/stepinput.png]] ** Step Input **  toggle button (shortcut is ** CTRL + F8 ** ) to enable it, and then set your grid size with the numerical keys, 1-7. When you enter a note, the playback cursor will advance to the end of the newly entered note, ready for the next entry. Simple. Using the grid size integers to determine the length of the note about to be inputted, the user can, with a little practise, enter notes at speed, and quickly build up a song, entirely within the PR, using step input note entry, live record right in the PR, and manipulation of CC data in the controller lanes to make that masterpiece sound more real.
+For any serious midi user's toolbox, Step Inputting is an essential addition. When confronted with a phrase you wish to write that is beyond effective or physical input from a midi keyboard when live recording, Step Inputting takes over, and enables you the chance to bring any phrase or complex set of notes to life. In OOM2 it's a simple process. Press the [[https://github.com/ccherrett/oom/wiki/images/stepinput.png]]     **Step Input**  toggle button (shortcut is **CTRL + F8** ) to enable it, and then set your grid size with the numerical keys, 1-7. When you enter a note, the playback cursor will advance to the end of the newly entered note, ready for the next entry. Simple. Using the grid size integers to determine the length of the note about to be inputted, the user can, with a little practise, enter notes at speed, and quickly build up a song, entirely within the PR, using step input note entry, live record right in the PR, and manipulation of CC data in the controller lanes to make that masterpiece sound more real.
 <br />
 
 **Adding program changes**
