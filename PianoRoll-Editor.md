@@ -3,23 +3,23 @@
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 <br />
-**OOM2 PianoRoll Editor**
+**The Performer**
 
-If the Arranger Window is the panoramic view of your project, then the PianoRoll editor is the workshop. It's in the PianoRoll Editor where dedicated midi users do much of their work, shaping and molding a midi performance with the primary tool of their trade.
+If the Arranger Window is the panoramic view of your project, then the Performer is the workshop. It's in this pianoroll style canvas where dedicated midi users do much of their work, shaping and molding a midi performance with the primary tool of their trade.
 
-The OOM2 PianoRoll editor (PR) is, using the same analogy, a complete toolset. Any midi data can be inputted, edited, or removed, in the PR. The OOM2 PR can hold several parts at a time, doing away with the need for multiple PR windows, one for each part. For example, in the picture below you can see in the controller lane for volume, with some faint lines running across the drawn volume swell. These are the current volume settings for inactive parts you've loaded into the PR. They serve as a guide when you're editing controller data across multiple parts, and make it easy to "match" data you're inputting across those parts. 
+The Performer (PR) is, using the same analogy, a complete toolset. Any midi data can be inputted, edited, or removed, in the PR. The PR can hold several parts at a time, doing away with the need for multiple PR windows, one for each part. For example, in the picture below you can see in the controller lane for volume, with some faint lines running across the drawn volume swell. These are the current volume settings for inactive parts you've loaded into the PR. They serve as a guide when you're editing controller data across multiple parts, and make it easy to "match" data you're inputting across those parts. 
 
 
 [[https://github.com/ccherrett/oom/wiki/images/PR8.png]]
 
-The PianoRoll window contains 5 essential sections.
+The Performer contains 5 essential sections.
 <br />
 **The Menu section**
 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/PR3.png]]
 <br />
-In the Menu region, there are the menus for Pianoroll related options and functions. On the right of this bar is a text box showing current patch loaded for the active part. When you have program change flags for the part, it will change accordingly.
+In the Menu region, there are the menus for PR related options and functions. On the right of this bar is a text box showing current patch loaded for the active part. When you have program change flags for the part, it will change accordingly.
 
 
 <br />
@@ -62,11 +62,11 @@ The transport section contains all the essentials for managing transport state, 
 <br />
 *The Transport icons:*
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Universal return** (Shortcut ** U ** ) This is the universal return tool. This function enables you to set a playback position with the cursor, start playback, and when you press stop, the PB will return to the position you set automatically. A highly useful feature for tweaking and editing the same phrase until it's what you want. To turn it off, press CTRL + U, and the PB cursor will behave normally.
+[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Universal return** (Shortcut ** U ** ) This is the universal return tool. This function enables you to set a playback position with the cursor (PB), start playback, and when you press stop, the PB will return to the position you set automatically. A highly useful feature for tweaking and editing the same phrase until it's what you want. To turn it off, press CTRL + U, and the PB cursor will behave normally.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/looptool.png|float]] 
 
-**Loop** This is the loop function tool. Please be aware we've not tested this extensively, so your mileage may vary. (It's not at the top of our list)
+**Loop** This is the loop function tool. 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/leftindicator.png|float]] 
 
@@ -111,7 +111,7 @@ The transport section contains all the essentials for managing transport state, 
 
 
 
-**The track parameters section**
+**The Orchestra Pit**
 
 
 [[https://github.com/ccherrett/oom/wiki/images/PR4.png|float]]
@@ -125,7 +125,7 @@ The transport section contains all the essentials for managing transport state, 
 <br />
 <br />
 <br />
-It's here in the Track Parameters region that we notice a similarity with the main arranger window resource centre tab "Patch Sequencer". This section, and that tab, are linked, and any changes made in the PR Patch Sequence will reflect in the Resource Centre tab. In the above picture, you can see there are a set of tabs already loaded with some checked, ready to use the Patch Sequencer. (You can find our more about the Patch Sequencer and how it works, in the Patch Sequencer page of this manual)
+It's here in the Conductor tab of the Orchestra Pit that we notice a similarity with the main arranger window resource centre tab "Patch Sequencer". This section, and that tab, are linked, and any changes made in the Performer (PR) Patch Sequence will reflect in the Resource Centre tab. In the above picture, you can see there are a set of tabs already loaded with some checked, ready to use the Patch Sequencer. (You can find our more about the Patch Sequencer and how it works, in the Patch Sequencer page of this manual)
 
 <br />
 <br />
@@ -145,7 +145,7 @@ It's here in the Track Parameters region that we notice a similarity with the ma
 <br />
 <br />
 
-**The PR canvas**
+**The Performer canvas**
 
 
 [[https://github.com/ccherrett/oom/wiki/images/PR5.png]]
@@ -189,26 +189,22 @@ Scroll canvas horizontally -- **H/L**  (left/right).
 <br />
 Note movement navigation -- **ALT + left/right/up/down arrows**
 <br />
-** Working in the PianoRoll **
 <br />
-The PianoRoll (PR) will be familiar to experienced users as a matrix style editor. Notes are entered in the main canvas, and underneath that, the user can use and add controller lanes to edit CC data. The PR opens with the Volume and Velocity CC lanes visible by default. To add additional lanes, press the ** CTRL ** button at the bottom of the window, and a new lane will appear, which is Velocity by default. Press the ** S ** button in the header, and a list of possible CC lane types will appear. This list is initially populated with lane types you specified for the instrument set when you built the .idf file, but you can add any type you want from the sub menu. You can remove a lane at any time by pressing the ** X ** button.
+** Working in the Performer (PR) **
+<br />
+The PR will be familiar to experienced users as a matrix or pianoroll style editor. Notes are entered in the main canvas, and underneath that, the user can use and add controller lanes to edit CC data. The PR opens with the Volume, Velocity, and modulation CC lanes visible by default. To add additional lanes, press the ** CTRL ** icon at the bottom of the window, and a new lane will appear, which is Velocity by default. Press the ** S ** button in the header, and a list of possible CC lane types will appear. This list is initially populated with lane types you specified for the instrument set when you built the .idf file, but you can add any type you want from the sub menu. You can remove a lane at any time by pressing the ** X ** button.
 <br />
 <br />
-On the left of the window is your bank and program change (patch) management system. This is laid out in 2 windows, which are the group and patch lists you built in your .idf file in a tree format, and under that is the patch sequencer. To add a patch to your patch sequencer (PS), simply select the required patch, and either doubleclick it, or press the ** I ** button. You can quickly build up sets of your favourite patches in the PS, as well as organising them in any order you like with the up and down arrows, or deleting them from the PS altogether. This system of bank and patch management has proved to be highly efficient here at the OpenOctaveProject, and puts your entire sample lib collection at your fingertips. Inputting many bank and patch changes across many tracks is a time consuming task, and our unique system, designed and built by the OpenOctaveProject team, seeks to reduce that workload as much as possible.
+On the left of the window, in the Orchestra Pit, is your bank and program change (patch) menu tab, called the **Conductor** . This is laid out in 2 panels vertically, which are firstly the group and patch lists you built in your .idf file in a tree format, and under that the patch sequencer. To add a patch to your patch sequencer (PS), simply select the required patch, and either doubleclick it, or press the ** I ** button. You can quickly build up sets of your favourite patches in the PS, as well as organising them in any order you like with the up and down arrows, or deleting them from the PS altogether. This system of bank and patch management has proved to be highly efficient here at the OpenOctaveProject, and puts your entire sample lib collection at your fingertips. Inputting many bank and patch changes across many tracks is a time consuming task, and our unique system, designed and built by the OpenOctaveProject team, seeks to reduce that workload as much as possible.
 
 In the patch list above the PS, you can audition your patches first. We added this particularly for users of large sample libraries, who may be used to a familiar set of patches, and don't always remember the sound or effect of those patches they only use occasionally. Simply single click the patch and it will load, then try it out. Remember you will hear the last patch loaded, so if you want to go back to a patch, for comparison, as an example, you single click on it.
+
+More about the Patch Sequencer, and it's powerful functions can be found on the Patch Sequencer page in this quick start manual.
 
 <br />
 ** Step Inputting **
 <br />
 For any serious midi user's toolbox, Step Inputting is an essential addition. When confronted with a phrase you wish to write that is beyond effective or physical input from a midi keyboard when live recording, Step Inputting takes over, and enables you the chance to bring any phrase or complex set of notes to life. In OOM2 it's a simple process. Press the [[https://github.com/ccherrett/oom/wiki/images/stepinput.png]] ** Step Input **  toggle button (shortcut is ** CTRL + F8 ** ) to enable it, and then set your grid size with the numerical keys, 1-7. When you enter a note, the playback cursor will advance to the end of the newly entered note, ready for the next entry. Simple. Using the grid size integers to determine the length of the note about to be inputted, the user can, with a little practise, enter notes at speed, and quickly build up a song, entirely within the PR, using step input note entry, live record right in the PR, and manipulation of CC data in the controller lanes to make that masterpiece sound more real.
-<br />
-**Multiple parts in the PR **
-<br />
-Step inputting shows it's real strength when coupled with multiple parts loaded in the PR, and this is a big part of what makes the OOM2 PR so powerful. The process, like so much of OOM2's design is user friendly, and simple. In the arranger window, select the parts you want to use at the same time in the PR. When all are highlighted, open the PR, and using CTRL + Greater/less keys (Comma and Period), you can quickly switch between selected parts. Whichever part you have currently selected is coloured, but the other parts are still visible in the "background" as greyed notes, if you've entered any. You can check at any time which part you're in, by looking at the window header.
-The part you have selected will sound correctly, according to which instrument you've defined for the track in which the part is created. Should you wish to continue step inputting notes beyond the end of the current part length, just keep going. OOM2 will extend the part as you write.
-<br />
-*User's tip.  When building your song, it's worth having a quick think about how you wish to record your midi data. In the PR, you can step input, or record live, and either method will extend the part to any length you want. Just keep writing/recording.*
 <br />
 
 **Adding program changes**
@@ -217,10 +213,46 @@ If there's a workflow function that can be done badly, or as an afterthought, it
 
 The process, like so much of OpenOctaveMidi's structure is simple, and user friendly, and this can be done with the mouse, or using qwerty shortcuts. In the case of simply adding a patch, using the mouse, select the patch in the PS, and then click in the timeline where you want the patch to be added. For shortcut users, click on the patch in the PS, then press ** \ ** (backslash). This will add the patch at the PB cursor.
 
- Now we've added the patch, we may want to remove it. Click on it with the mouse, and press delete, and for shortcut users, position the PB cursor directly under the flag, and use the shortcut **CTRL + \ **. If you want to move the patch along the timeline, for example after you've moved the corresponding note, then select it with the mouse left button, and holding the button, drag it left or right. *Note: We are currently working to provide a shortcut set to carry out these functions, but they're not ready yet.*
+Any patch that's added appears in the top strip of the timeline, as a flag.
+
+(Picture of patch flags in the timeline)
+
+Now we've added the patch, we may want to remove it. Click on it with the mouse, and press delete, and for shortcut users, position the PB cursor directly under the flag, and use the shortcut **CTRL + \ **. If you want to move the patch along the timeline, for example after you've moved the corresponding note, then select it with the mouse left button, and holding the button, drag it left or right. *Note: We are currently working to provide a shortcut set to carry out these functions, but they're not ready yet.*
 <br />
 A simply, efficient, and fast way of managing your program changes, as you edit, resulting in much less manual work.
 <br />
+<br />
+**Multiple Parts in the Performer**
+<br />
+<br />
+OOM, unlike many other programs, has a multi-part PR. Users can open multiple parts in one instance of the PR, compared to many commercial and opensource DAWs that require you to open a separate PianoRoll or matrix style instance for each part, or equivalent of a part.
+We've taken this a big step further, and built tools that enable the user to work entirely in the PR, without referring to the Composer at all. The pianoroll interface has been around for quite some time now, and many users "read" pianoroll as easily, for example, as they read notation. We've concentrated on making it as easy as possible to work this way.
+
+The PR has, in harmony with the powerful patch sequencer, an essential tool called the TrackList.
+This feature is a list of your tracks, and parts, in an easy to see and use format, that enables you to build any profile of tracks and parts you want to work with in the PR, in any combination, at any time.
+You can find the Tracklist in the PR Orchestra Pit, as a tab. 
+The Tracklist contains every midi track you've added to your project, and if parts are already added to tracks, will list them as well.
+At the bottom of the Tracklist is a checkbox called working view. Like the working view in the Composer, when checked, it only shows those tracks which have existing parts, so if you're working, for example, in 6 tracks, then when the Working View box is checked, you'll only see 6 tracks, and the parts listed for each track. Uncheck the box to view all your existing midi tracks.
+
+To use the Tracklist is simple.
+
+Check on and off the parts you want to see in the canvas. That's it. To bring any part to the top or active state, click on the part name on the Tracklist. The part will become active in the main canvas and the other parts will change colour, or more popularly recognised as identified in a "ghosted" state.
+
+We've taken this further, and given you some important extra options.
+You can add new parts directly in the PR for a track, at any point in the timeline, by positioning the PB (playback cursor) at the timeline point at which you wish to add a new part, then right clicking in the trackname, and choosing one of 2 options, **Add Part** , and **Add Part and Select** . **Add Part** will add a part to the track, but not appear straight away (you might want to add a part, for use later on). **Add Part and Select** will add the new part to the track, and show up immediately in the main canvas, ready for your input.
+
+OOM is built with a strong emphasis on easy user choice colour coded identification for management of tracks, parts, etc. We've continued this philosophy in the track list. You can change a track or part colour at any time, by right clicking on a track name, or part name, and selecting a new colour from the menu. This is particularly useful for identifying particular parts that might be Verse, Chorus, "This part needs some extra work", and so on. 
+
+Setting the Track colour means any new parts will use that colour.
+
+Setting the part colour means the colour change affects that part.
+
+With a lot of parts added to the main canvas, it could all too easily turn into a mess, and a lot of ghosted notes displayed at once tends to build fairly quickly into a grey "mass" over which you're trying to edit an active part. This is made a bit more complicated in a multi colour philosophy, so we solved this challenge by adding an alpha setting in the **note info** tab in the Orchestra Pit, giving you the choice of how much transparency you want for a particular colour scheme. This means that ghosted notes themselves have a variation in shade, and transparency, which effectively renders them individually readable, even in their ghosted state, and doesn't interfere with the active part.
+
+At any time you can cycle through multiple parts, which will change in realtime by simply clicking either directly on parts, or left  clicking on a track name, and using the Up and Down arrows to navigate the list for both tracks and parts.
+
+ 
+ 
 *Work in progress....*
 <br />
 <br />
