@@ -19,7 +19,7 @@ When you've created one or more instrument sets of your choice, if you don't wis
 This will open a popup window, and you'll see a tabbed selection of options, being Audio Routing Manager, Midi Port Manager, Midi Sync/Presets, and Midi Assign.
 Select the tab, **Midi Port Manager** .
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
+[[https://github.com/ccherrett/oom/wiki/images/midiport1.png]]
 <br />
 Starting from the top left of the **Midi connections** window, the functions are:
 
