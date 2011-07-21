@@ -110,16 +110,6 @@ Close that window.
 
 Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM2, so you can hear what you're playing. 
 
-See the section below, called **Audio** for an explanation on how to set up a basic audio chain.
-
-Create an audio input buss track, and click on the mixer tab in the resource centre. You'll see a mixer strip for your Input buss track. Press **I** on the mixer strip, and the connections manager will open. The audio tab is set out in 4 panels, being **input**  on the left, the port selection panel in the middle, and the outputs panel for the selected port on the right. Below that is the connections panel, showing the current connections for your selected port. Choose the input buss in the middle panel that you want to port to. Then go to the left panel and select the linuxsampler entries you want to connect to your input buss. The green connect button will light up, and if you're ok with the selection, click the button. You'll see a new entry in the bottom window, which confirms the connection has been made successfully.
-
-
-*If you try to connect any audio ports in the window to a connection that cannot be made, for example trying to connect an output to an input in the same chain, the connect button will stay dark, and not respond. This is to ensure you don't accidentally try and connect the wrong ports, and risk a feedback loop, or potentially excessive sound suddenly blaring out of your speakers, or worse, in your headphones.*
-
-
-Now your input buss is created, you have external inputs into your project. We need to send the input signal somewhere. You can run the input straight to Master, or create a buss, and connect the input to that. For the sake of this example, create a buss, and connect the outputs of the input buss to the inputs of the buss. Then connect the outputs of the buss to the inputs of the Master. Finally, select the Master in the middle panel, and connect the Master outputs to your jack ports, usually called something like system:playback, or alsa_pcm:playback.
-
 
 You now have an audio signal chain going from Linuxsampler, to the input buss, to the buss, to the master and out to your jack audio inputs. By default, the input buss is muted, so after making sure you have your input buss mixer slider turned down, unmute the input buss. Raise the slider a little.
 
@@ -141,7 +131,7 @@ To record Midi in OOM2, ensure the track is record armed, then press the Global 
 <br />
 <br />
 <br />
-Audio Tracks 
+**Audio Tracks** 
 
 As previously explained we use OOM for orchestral and fim scoring. Like most Daws, OOM can be used for many type of recording and creating, and in OOM, the audio structure is linear, from input busses, to the Master output, as it is for Midi, from input port to output port.
 
@@ -156,9 +146,9 @@ Your input will be listed in the centre panel. Any audio output channels from cu
 
 An input connection into OOM is now created, and can be routed to audio track, audio busses, the master track, or a combination of these.
 
-Now we have an input, we click OFF the input view, and in the track column, we add an audio track, using right click. (Shortcut for an audio track is Shift + W) Name the track as you want, and save the project.
+Now we have an input, we click OFF the input view in the Orchestra Pit tab, and in the track column, we add an audio track, using right click. (Shortcut for an audio track is Shift + W) Name the track as you want, and save the project.
 
-Open the Connection Manager again. In the audio tab, a new entry has appeared in the middle panel which is your newly created Audio track. Highlight it, and then look in the left hand panel for your input track. Select that, and press the Green connect button. You'll see a new connection appear in the bottom panel.
+Open the Connection Manager again ( **F2** ). In the audio connections tab, a new entry has appeared in the middle panel which is your newly created Audio track. Highlight it, and then look in the left hand panel for your input track. Select that, and press the Green connect button. You'll see a new connection appear in the bottom panel.
 <br />
 **Recording Audio**
 
@@ -180,11 +170,11 @@ The 4th panel in the Resource Centre is a brand new feature just added to OOM2. 
 
 Here's a possible scenario:
 
-You've got 500 ports, both midi and audio. You've also got multiple clients plugged into OOM2, and you've spent hours manually creating and connecting your working template, ports, and connections. Finally, after hours and possibly days of work (based on personal experience), you've got your big orchestral template set up, at least before the finetuning starts. You take a deep breath, and start all your clients, with OOM2 last. You've got the creative rush, and start recording. Without noticing, because you've got most of your clients in another desktop, and possibly multiple terminals, you fail to notice a client has zombified because it's in the middle of a complex part of your project with lots going on, you didn't quite hear it, and now you've lost those port connections. 
+You've got 500 ports, both midi and audio. You've also got multiple clients plugged into OOM2, and you've spent hours, days, weeks, and possibly months, manually creating and connecting your working template, ports, and connections. Finally, after a LOT of work (based on personal experience), you've got your big orchestral template set up, at least before the fine tuning starts. You take a deep breath, and start all your clients, with OOM2 last. You've got the creative rush, and start recording. Without noticing, because you've got most of your clients in another desktop, and possibly multiple terminals, you fail to notice a client has zombified because it's in the middle of a complex part of your project with lots going on, you didn't quite hear it, and now you've lost those port connections. 
 
 Then you save.
 
-Now you have a project saved with ports missing. You finally notice they're gone, and set about restarting the mischievous client, and manually re-connecting the ports. However, if the client is a big sampler, into which you're routing 100 or 200 or more ports, then you've got all those ports to connect again, and, well, there's another sizable period of time gone, not creating music, but administering your system. Get it all running again, and a little while later, the same thing happens.
+Now you have a project saved with ports missing. You finally notice they're gone, and set about restarting the mischievous client, and manually re-connecting the ports. However, if the client is a big sampler, into which you're routing 100 or 200 or more ports, then you've got all those ports to connect again, and, well, there's another sizable period of time gone, not creating music, but administering your system. Get it all running again, and a little while later.......
 
 Add the time up, and you've quite probably spent more time administering, than creating. 
 
@@ -200,7 +190,7 @@ You create a desired setup, with your OOM2 project, and all connected external c
 
 Then you go to the port connector window in the Resource centre, and click the green plus button at the bottom. A popup window appears, and you name your portmap to anything you want, and add comments if you wish. Click save, and your portmap is created and appears as a new entry in the window.
 
-You begin to write music, and that zombified client does it's thing. Restart the client, highlight the port map that you want to invoke, and click the rotating arrow button at the bottom left of the window. It will stay darker until the port connection restoration is complete. Your portmap has now restored the "good" set of connections you saved. 
+You begin to write music, and that naughty zombified client does it's thing. Restart the client, highlight the port map that you want to invoke, and click the rotating arrow button at the bottom left of the window. It will stay darker until the port connection restoration is complete. Your portmap has now restored the "good" set of connections you saved. 
 <br />
 **NOTE. Stop playback before running any map changes.**
 <br />
