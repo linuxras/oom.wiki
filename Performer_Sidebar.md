@@ -1,6 +1,6 @@
 [Home](https://github.com/ccherrett/oom/wiki)
 
-[Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+[Installing OOM][Installing-OOM]
 
 [Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
