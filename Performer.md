@@ -230,28 +230,6 @@ A simply, efficient, and fast way of managing your program changes, as you edit,
 OOM, unlike many other programs, has a multi-part PR. Users can open multiple parts in one instance of the PR, compared to many commercial and opensource DAWs that require you to open a separate PianoRoll or matrix style instance for each part, or equivalent of a part.
 We've taken this a big step further, and built tools that enable the user to work entirely in the PR, without referring to the Composer at all. The pianoroll interface has been around for quite some time now, and many users "read" pianoroll as easily, for example, as they read notation. We've concentrated on making it as easy as possible to work this way.
 
-The PR has, in harmony with the powerful patch sequencer, an essential tool called the TrackList.
-This feature is a list of your tracks, and parts, in an easy to see and use format, that enables you to build any profile of tracks and parts you want to work with in the PR, in any combination, at any time.
-You can find the Tracklist in the PR Orchestra Pit, as a tab. 
-The Tracklist contains every midi track you've added to your project, and if parts are already added to tracks, will list them as well.
-At the bottom of the Tracklist is a checkbox called working view. Like the working view in the Composer, when checked, it only shows those tracks which have existing parts, so if you're working, for example, in 6 tracks, then when the Working View box is checked, you'll only see 6 tracks, and the parts listed for each track. Uncheck the box to view all your existing midi tracks.
-
-To use the Tracklist is simple.
-
-Check on and off the parts you want to see in the canvas. That's it. To bring any part to the top or active state, click on the part name on the Tracklist. The part will become active in the main canvas and the other parts will change colour, or more popularly recognised as identified in a "ghosted" state.
-
-We've taken this further, and given you some important extra options.
-You can add new parts directly in the PR for a track, at any point in the timeline, by positioning the PB (playback cursor) at the timeline point at which you wish to add a new part, then right clicking in the trackname, and choosing one of 2 options, **Add Part** , and **Add Part and Select** . **Add Part** will add a part to the track, but not appear straight away (you might want to add a part, for use later on). **Add Part and Select** will add the new part to the track, and show up immediately in the main canvas, ready for your input.
-
-OOM is built with a strong emphasis on easy user choice colour coded identification for management of tracks, parts, etc. We've continued this philosophy in the track list. You can change a track or part colour at any time, by right clicking on a track name, or part name, and selecting a new colour from the menu. This is particularly useful for identifying particular parts that might be Verse, Chorus, "This part needs some extra work", and so on. 
-
-Setting the Track colour means any new parts will use that colour.
-
-Setting the part colour means the colour change affects that part.
-
-With a lot of parts added to the main canvas, it could all too easily turn into a mess, and a lot of ghosted notes displayed at once tends to build fairly quickly into a grey "mass" over which you're trying to edit an active part. This is made a bit more complicated in a multi colour philosophy, so we solved this challenge by adding an alpha setting in the **note info** tab in the Orchestra Pit, giving you the choice of how much transparency you want for a particular colour scheme. This means that ghosted notes themselves have a variation in shade, and transparency, which effectively renders them individually readable, even in their ghosted state, and doesn't interfere with the active part.
-
-At any time you can cycle through multiple parts, which will change in realtime by simply clicking either directly on parts, or left  clicking on a track name, and using the Up and Down arrows to navigate the list for both tracks and parts.
 
  
  
