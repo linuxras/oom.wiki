@@ -23,7 +23,7 @@ This manual is intended as a guide for users to get them started and running usi
 Using a DAW, like OOM, to record and compose music isn't a new idea. Since computers first used a monitor, the concept of producing music of some sort or other has had a prominent place in the exploration of possibilities using a computer to perform tasks.
 And in this context, and that of a DAW, the computer continues that role, as a tool of use. The same was true of the software, with a significant evolution of music based applications from DOS, and command line applications, to the complex graphically based interfaces we've come to assume is normal today. As hardware gets faster and more powerful, so software is written to exploit these attributes, and hardware and software regularly swap places in the priority with hardware more powerful, then software attempting to exceed hardware capability.
 
-In the OOM build philosophy lies a common truth. The user experience is paramount. OOM may not be replete with iridescent, heavily saturated colours, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM is 2D, functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unnecessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
+In the OOM build philosophy lies a common truth. The user experience is paramount. OOM may not be replete with iridescent, heavily saturated colours, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM is functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unnecessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
 
 So you won't find endless menus, sub-menus, sub-sub-menus in OOM, or a small army of popup windows to deal with. OOM does what it says on the tin.
 
@@ -175,7 +175,7 @@ at the command line.
 
 You can also start OOM with options and an existing project file, or midi file. Example: oomidi -P ~/audio-projects/myfile.med
 
-The following is a list of options oom2 will take:
+The following is a list of options OOM will take:
 
 -a start in midi-only mode
 
@@ -199,9 +199,9 @@ The following is a list of options oom2 will take:
 
 For most users, the majority of these options will be unnecessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
 
-OOM2 recognizes the following file types:
+OOM recognizes the following file types:
 
-OOM2 Configuration File ("~" refers to your home directory aka "/home/tux") ~/.config/OOMidi/OOMidi.cfg
+OOM Configuration File ("~" refers to your home directory aka "/home/tux") ~/.config/OOMidi/OOMidi.cfg
 
 Hidden Project File; stores list of last projects ~/.config/OOMidi/projects
 
@@ -209,7 +209,7 @@ Instrument folder of instrument sets ~/.config/OOMidi/Instruments/
 
  
 
-OOM2 song file;
+OOM song file;
 
 internal OOM2 format **.oom** 
 
