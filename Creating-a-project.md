@@ -1,4 +1,3 @@
-
 <br />
 *Please note, this page is constantly updated, so information and pictures will change regularly, as we fix bugs, enhance existing features, and build new ones, that will enhance the getting started process.....*
 <br />
