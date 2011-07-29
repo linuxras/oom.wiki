@@ -25,3 +25,12 @@
 [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
 
 [Automation](https://github.com/ccherrett/oom/wiki/Automation)
+
+________________________________
+
+**Links**
+
+www.openoctave.org
+
+www.linuxsampler.org
+
