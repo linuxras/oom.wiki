@@ -1,6 +1,6 @@
 [Home](https://github.com/ccherrett/oom/wiki)
 
-[Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)                                                              [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
+[Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)        ___                                                    [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 
 [Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)                                                              [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
 
