@@ -1,7 +1,6 @@
 [Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual) Installing OOM  [Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)   [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)   [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 
 
-
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 <br />
 <br />
