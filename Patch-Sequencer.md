@@ -56,9 +56,9 @@ If the user gets to a note where he wants to insert a single change then go back
 
 The shortcuts for this feature are:
 
-\** \ ** insert a patch in the timeline at the PB cursor
+** \ ** insert a patch in the timeline at the PB cursor
 
-\**CTRL + \ ** remove an existing patch at the PB cursor
+**CTRL + \ ** remove an existing patch at the PB cursor
 
 ** CTRL + ENTER ** rotate the focus between the main PR canvas, the patch list, and the patch sequencer
 
