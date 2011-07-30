@@ -378,11 +378,9 @@ You can now go on with creating the rest of your map, and as you can see in this
 <br />
 <br />
 <br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog4.png]]
-<br />
-<br />
-<br />
-<br />
 <br />
 <br />
 <br />
