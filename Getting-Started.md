@@ -1,4 +1,3 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)  **Getting started**  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)    [Performer](https://github.com/ccherrett/oom/wiki/Performer)    [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)    [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)   [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 
 
 
@@ -94,4 +93,3 @@ This is a walkthrough for the creation of a single audio signal path. When creat
 
 Work in progress.......
 
-[Home](https://github.com/ccherrett/oom/wiki)   [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)  **Getting started**  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)    [Performer](https://github.com/ccherrett/oom/wiki/Performer)    [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)    [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)    [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)   [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
