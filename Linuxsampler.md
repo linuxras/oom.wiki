@@ -234,15 +234,7 @@ To create a new channel, press the power button, in the centre vertical column i
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2.png|float]]
 <br />
-<br />
-<br />
 The channel strip has been created, and the component parts are as follows:
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 <br />
 <br />
 <br />
