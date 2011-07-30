@@ -1,9 +1,3 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)   [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)   [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)  [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  Shortcuts  [Automation](https://github.com/ccherrett/oom/wiki/Automation) 
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-
-
 **Workflow Shortcuts**
 
 We're designing OOM2 with one aim in mind. To carry out the 3 DAW essentials, input,edit, and remove, with as few actions as possible. It's a common standard that a robust shortcut set aids the workflow more than any other means of doing so. Long time users of DAWs will know that there are long term potential health issues with using a mouse for every single task, and that using the mouse for large scale work is much slower.
@@ -276,16 +270,5 @@ This action is also useful when you want to record some midi notes live, but ste
 <br />
 **work in progress**
 <br />
-<br />
-<br />
-
-
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)   [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)   [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)  [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  Shortcuts  [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-
-
-
-
 
 
