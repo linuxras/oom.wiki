@@ -1,3 +1,6 @@
+**Quick Start Manual Index**
+________________________________
+
 [Home](https://github.com/ccherrett/oom/wiki)
 
 [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)                                                 
