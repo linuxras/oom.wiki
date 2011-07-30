@@ -58,11 +58,11 @@ The shortcuts for this feature are:
 
 ** \ ** insert a patch in the timeline at the PB cursor
 
-**CTRL + \ ** remove an existing patch at the PB cursor
+**CTRL + \** remove an existing patch at the PB cursor
 
-** CTRL + ENTER ** rotate the focus between the main PR canvas, the patch list, and the patch sequencer
+**CTRL + ENTE ** rotate the focus between the main PR canvas, the patch list, and the patch sequencer
 
-** I ** inserts a patch from the patch list into the patch sequencer
+**I** inserts a patch from the patch list into the patch sequencer
 <br />
 
 The Patch Sequencer is a powerful tool for the user, that with practise, will considerably reduce midi editing time, and let the user get on with more individual editing tasks.
