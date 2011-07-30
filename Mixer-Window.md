@@ -1,12 +1,3 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)   [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)   [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted) [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)    [Performer](https://github.com/ccherrett/oom/wiki/Performer)  Mixer Window  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-<br />
-**The Mixer Window**
-<br />
-<br />
-<br />
 The mixer is a detailed view of all the tracks and buss tracks in your project. The mixer can be more clearly defined by the user to show what he or she wishes, with an View menu in which the user can check on or off by track/buss type.
 <br />
 <br />
@@ -330,17 +321,11 @@ A little more explanation:
 **Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record-arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
 
 
-
-
 **Effects Automation**
 
 In addition to the default automation parameters in an Synth track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Input track header, those values will appear as well.
 <br />
 <br />
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)  [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)  [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted) [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)  [Performer](https://github.com/ccherrett/oom/wiki/Performer)  Mixer Window  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer) [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
 
 
