@@ -1,13 +1,26 @@
 [Home](https://github.com/ccherrett/oom/wiki)
 
-[Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)        ___                                                    [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
+[Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)                                                 
 
-[Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)                                                              [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
+[Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)                                                             
 
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)                                                       [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)                                                       
 
-[TrackView](https://github.com/ccherrett/oom/wiki/TrackView)                                                                            [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
-[Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)                                                                               [Automation](https://github.com/ccherrett/oom/wiki/Automation)
+[TrackView](https://github.com/ccherrett/oom/wiki/TrackView)                                                                            
+
+[Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
+
+ [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
+
+[Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+
+[Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+
+[Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)                                                                               
+
+
+[Automation](https://github.com/ccherrett/oom/wiki/Automation)
+
 
 [Windows](https://github.com/ccherrett/oom/wiki/Windows)
 
