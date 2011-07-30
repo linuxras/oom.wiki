@@ -317,15 +317,6 @@ The components are relatively self-explanatory, with file loading, an index list
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 The load mode functions are as follows:
 
 **Persistent** This is the state for loading a sample that is not a default, but is persistent in it's determination to stay loaded in the channel. 
