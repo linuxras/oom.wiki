@@ -1,10 +1,3 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)  [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)   [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted) [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)    [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  Patch Sequencer [Windows](https://github.com/ccherrett/oom/wiki/Windows) [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project) 
-<br />
-**Patch Sequencer**
-
 The OOM2 Patch Sequencer was designed and built by the OpenOctave team. It performs a very important function as part of the overall workflow, and that is the management and automation of bank and patch program changes. For experienced Midi writers and users, the handling of extremely large and complex sample libraries is always an important consideration in workflow. For an orchestral writer, who might insert several hundred, or thousands, of program changes in a project, often with repetitive sequences, i.e. Up and Down bows for strings, the workflow process is often extremely time consuming. The Patch Sequencer is built to take as much of the "donkey work" out of program change data input as possible.
 
 **So how does it work?**
@@ -77,12 +70,7 @@ The Patch Sequencer is a powerful tool for the user, that with practise, will co
 We hope you enjoy using it.
 <br />
 <br />
-<br />
 
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)  [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)   [Getting Started](https://github.com/ccherrett/oom/wiki/GettingStarted) [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)    [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)  Patch Sequencer  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project) 
 
 
 
