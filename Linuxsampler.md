@@ -312,9 +312,6 @@ The user creates a new midi map with a name in the top left section of Fantasia,
 <br />
 <br />
 <br />
-<br />
-<br />
-
 The components are relatively self-explanatory, with file loading, an index list for gig files that contain more than one instrument/articulation, the engine type, and the **Load Mode** . It's here in the load mode that we can see the 4 definitions of loaded sample behaviour.
 <br />
 <br />
@@ -329,8 +326,6 @@ The components are relatively self-explanatory, with file loading, an index list
 <br />
 <br />
 <br />
-
-
 The load mode functions are as follows:
 
 **Persistent** This is the state for loading a sample that is not a default, but is persistent in it's determination to stay loaded in the channel. 
