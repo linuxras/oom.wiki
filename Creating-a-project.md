@@ -8,7 +8,7 @@
 We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM. Creating a project in OOM is simple, and this guide to walk you through the stages involved.
 
 **Midi**
-!(/images/track-midi.png)
+![/images/track-midi.png]
 [[https://github.com/ccherrett/oom/wiki/images/track-midi.png ]]
 
 Midi in OOM is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, [LinuxSampler](http://www.linuxsampler.org/about.html)
