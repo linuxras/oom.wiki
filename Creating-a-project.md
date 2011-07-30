@@ -130,6 +130,7 @@ Repeat this process for additional midi tracks, and audio inputs, to your requir
 
 To record Midi in OOM, ensure the track is record armed, then press the Global Record button in the Transport Icons set. Start playback with the Space bar, and play your notes. When you have finished recording, press Space again, and playback stops, disabling the Global recording state. You will see a new rectangle in your track, called a **part**. This part contains your recorded midi data.
 <br />
+[Top](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 <br />
 <br />
 **Audio Tracks** 
