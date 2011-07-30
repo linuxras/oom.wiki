@@ -143,11 +143,6 @@ This is the LS devices section, where you create devices, in which you add the n
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
 
 [[https://github.com/ccherrett/oom/wiki/images/LSkeyboard.png]]
 <br />
