@@ -1,10 +1,3 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)   [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)  [Getting Started](https://github.com/ccherrett/oom/wiki/Getting-Started)   [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)   Performer [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)      [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)   [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-<br />
-**The Performer**
-
 If the Arranger Window is the panoramic view of your project, then the Performer is the workshop. It's in this pianoroll style canvas where dedicated midi users do much of their work, shaping and molding a midi performance with the primary tool of their trade.
 
 The Performer (PR) is, using the same analogy, a complete toolset. Any midi data can be inputted, edited, or removed, in the PR. The PR can hold several parts at a time, doing away with the need for multiple PR windows, one for each part. For example, in the picture below you can see in the controller lane for volume, with some faint lines running across the drawn volume swell. These are the current volume settings for inactive parts you've loaded into the PR. They serve as a guide when you're editing controller data across multiple parts, and make it easy to "match" data you're inputting across those parts. 
@@ -231,11 +224,5 @@ OOM, unlike many other programs, has a multi-part PR. Users can open multiple pa
 We've taken this a big step further, and built tools that enable the user to work entirely in the PR, without referring to the Composer at all. The pianoroll interface has been around for quite some time now, and many users "read" pianoroll as easily, for example, as they read notation. We've concentrated on making it as easy as possible to work this way.
 
 
- 
- 
-*Work in progress....*
+ *Work in progress....*
 <br />
-<br />
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)   [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)  [Getting Started](https://github.com/ccherrett/oom/wiki/Getting-Started)   [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)   PianoRoll Editor  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)      [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
