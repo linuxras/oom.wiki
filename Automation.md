@@ -37,9 +37,7 @@ When you've finished with your automation editing, press any other icon in the t
 <br />
 <br />
 <br />
-<br />
-<br />
-OOM2 automation is designed to be quick and easy to use, with simplicity in mind. With a lazy select system, large highlights on a selected node, and value indicators, the user can get a lot of work done in a short time.
+OOM automation is designed to be quick and easy to use, with simplicity in mind. With a lazy select system, large highlights on a selected node, and value indicators, the user can get a lot of work done in a short time.
 <br />
 <br />
 
