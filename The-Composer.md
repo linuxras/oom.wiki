@@ -1,12 +1,3 @@
-[Home](https://github.com/ccherrett/oom/wiki) [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)   [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)  [Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)  The Composer [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)   [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
-  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-<br />
-<br />
-<br />
-**The Composer**
-<br />
 The Composer is the user's overall picture of his project. Here, he can set global project settings, record music, data, automation, in a canvas that contains all the tracks he has in his project. The Composer is linear, and tracks are read and played from left to right. OOM differs a little from other sequencers, with the resource centre on the left, which is tabbed, and contains all information about a specified track, our unique designed and built OOM Patch Sequencer, with which the user can automate much of the work involved in handling large sample library banks and patches, and the global feature TrackViews, which has also been designed and built by our own team at the OpenOctaveProject.
 <br />
 
