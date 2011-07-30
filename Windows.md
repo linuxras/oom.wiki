@@ -1,9 +1,4 @@
-[Home](https://github.com/ccherrett/oom/wiki) [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)  [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)   [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer) [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   Windows [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-<br />
-In this page, and in order to keep the intent of a quick start guide for our users, this page contains other popup or menu windows outside of the main windows. 
+In this page, and in order to keep the intent of a quick start guide for our users, are other popup or menu windows outside of the main windows. 
 <br />
 <br />
 **Audio Connections Manager**
@@ -78,8 +73,3 @@ The Midi Routing Manager is your ports configuration component. It's here you se
 
 **State** *out of view* This describes the state of the port. when you've done it right, it will say OK!
 <br />
-<br />
-[Home](https://github.com/ccherrett/oom/wiki) [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)  [Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)   [Getting started](https://github.com/ccherrett/oom/wiki/GettingStarted)  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer) [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)  [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)  [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)   Windows  [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)   [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
