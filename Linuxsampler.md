@@ -228,7 +228,7 @@ _______________________________________________
 <br />
 LS serves a strong role as a simple sampler, where GIG, SFZ, and SF2 files are loaded directly into channels. If the user has the hardware capability, with sufficient RAM, fast hard drives, and multiple core CPU's, a simple sampler structure can be significant in size, and with multiple ports, and channel strips covering a wide range of usage. A typical setup, with a dual core AMD, 4GB of RAM, and 2 x 7,200 rpm HD dedicated to sample libs, with 64mb of cache each, can run a large template effortlessly. (As tested here at the OpenOctaveProject) More powerful, and faster hardware, will yield even better results in a decently tuned system, where the "bloat" of multiple GUI heavy apps and Window Managers, are reduced where possible, leaving the hardware resource to more efficiently run LS, and other audio related apps.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png]]
 <br />
 To create a new channel, press the power button, in the centre vertical column in Fantasia. A new channel strip will appear.
 <br />
