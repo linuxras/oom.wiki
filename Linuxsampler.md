@@ -106,17 +106,6 @@ Here in the centre of LS are your channel strip lanes. You have 8 to choose from
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSdevices.png|float]]
 <br />
 <br />
