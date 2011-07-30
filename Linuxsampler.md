@@ -182,11 +182,6 @@ Note that a new line has appeared, which is **JACK_BINDINGS**. For those who hav
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
 
 **New Audio Device**
 <br />
@@ -217,12 +212,6 @@ At any time you can change the channel name, in the **NAME** line to something y
 Next you'll see the **IS_MIX_CHANNEL** checkbox.
 
 Finally, we have the **JACK_BINDINGS** dropdown list, in which you'll see currently running inputs to which you can bind LS channel outputs, per channel, when you click on the box.
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 <br />
 <br />
 <br />
