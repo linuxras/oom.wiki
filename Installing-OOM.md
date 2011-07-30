@@ -1,12 +1,3 @@
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual) Installing OOM  [Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)   [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)   [Performer](https://github.com/ccherrett/oom/wiki/Performer)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Windows](https://github.com/ccherrett/oom/wiki/Windows)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)   [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-<br />
-<br />
-This quickstart manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
-
-
 # OOM Midi and Audio Sequencer #
 
 
@@ -73,8 +64,9 @@ Note that VST implementation is due to be removed from OOM. This code has remain
 
 - LASH Audio Session Handler - ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
 
-
-Compiling
+[Top](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+________________________________________
+**Compiling**
 
 - Download source from git://github.com/ccherrett/oom.git
 
@@ -110,8 +102,9 @@ Compile oom:
 
 **make install** (as root user, without the quotes)
 
-
-Running OOMidi
+[Top](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+_______________________________________________________
+**Running OOMidi**
 
 OOMidi is a realtime program which requires special rights to work properly.
 
@@ -163,6 +156,9 @@ inspect with:
 **/sbin/modprobe snd-seq**
 
 - start qjackctl - start JACK with qjackctl (JACK and all its clients (qjackctl & OOMidi) must run with the same user id)
+
+[Top](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+________________________________________
 
 Starting OOM
 
@@ -237,20 +233,6 @@ Let us know whether OOMidi works for you !!!
 Have a look at the webpage http://www.openoctave.org for details.
 
 Note: OOM does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM as indicated above.
-
-
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-[Home](https://github.com/ccherrett/oom/wiki)  [QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)  Installing OOM  [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)  [Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)   [Pianoroll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)  [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)   [TrackView](https://github.com/ccherrett/oom/wiki/TrackView)    [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)   [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)  [Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)  [Automation](https://github.com/ccherrett/oom/wiki/Automation)
-
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-
 
 
 
