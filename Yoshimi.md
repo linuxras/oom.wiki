@@ -6,3 +6,4 @@ Yoshimi, like many standalone synths, is driven by midi, in this case jackmidi, 
 
 At the OpenOctaveProject, we tend to use Yoshimi as a software sound module, much like a hardware equivalent, with the presets as our patches. There are many to choose from arranged in banks, with the default set comprising 27 banks of patches, arranged in sound "types", with the exception of the Will Godfrey Collection, and the Chip bank set, both of which are mixed sound sets.
 
+*Work in Progress..*
