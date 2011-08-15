@@ -14,7 +14,7 @@ ________________________________
 
 [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
 
-[PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
+[Performer](https://github.com/ccherrett/oom/wiki/Performer)
 
 [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 

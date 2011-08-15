@@ -9,7 +9,7 @@ ________________________________
 
 [Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)                                                       
 
-[TrackView](https://github.com/ccherrett/oom/wiki/TrackView)                                                                            
+[TrackView](https://github.com/ccherrett/oom/wiki/TrackView)                                                  
 
 [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 
@@ -38,7 +38,7 @@ ________________________________
 
 [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
 
-[PianoRoll Editor](https://github.com/ccherrett/oom/wiki/Performer)
+[Performer](https://github.com/ccherrett/oom/wiki/Performer)
 
 [Linuxsampler](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
