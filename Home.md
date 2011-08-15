@@ -24,6 +24,9 @@ We've also done a quick start guide to creating a Linuxsampler template:
 
 [Linuxsampler Guide](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 <br />
+Many thanks to Anton, who's converted the current LS page to pdf, as a service to other users.
+
+[Linuxsampler Guide pdf](https://github.com/ccherrett/oom/wiki/Linuxsampler_guide.pdf)
 <br />
 
 
