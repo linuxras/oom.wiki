@@ -143,7 +143,11 @@ It's here in the Conductor tab of the Orchestra Pit that we notice a similarity 
 <br />
 <br />
 <br />
-
+<br />
+<br />
+<br />
+<br />
+<br />
 **The Performer canvas**
 
 
