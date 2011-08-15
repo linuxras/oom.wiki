@@ -46,15 +46,6 @@ The TVM lives in the resource centre dock on the left of the window, and the tab
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 [[https://github.com/ccherrett/oom/wiki/images/trackview2.png|float]]
 
 
@@ -76,12 +67,7 @@ You can mix or match any of these to appear in your track list, but you cannot e
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-
 [[https://github.com/ccherrett/oom/wiki/images/trackview3.png|float]]
-
 <br />
 <br />
 Custom Track Views.
