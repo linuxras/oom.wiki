@@ -32,6 +32,8 @@ ________________________________
 
 [Linuxsampler](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
+[Yoshimi](https://github.com/ccherrett/oom/wiki/Yoshimi)
+
 ________________________________
 
 **Links**

@@ -13,7 +13,7 @@ ________________________________
 
 [Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 
- [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
+[Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
 
 [Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
 
@@ -28,19 +28,16 @@ ________________________________
 [Windows](https://github.com/ccherrett/oom/wiki/Windows)
 
 
-
-
-
-
-
-
-
-
 [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
+
 
 [Performer](https://github.com/ccherrett/oom/wiki/Performer)
 
+
 [Linuxsampler](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+
+
+[Yoshimi](https://github.com/ccherrett/oom/wiki/Yoshimi)
 
 ________________________________
 
