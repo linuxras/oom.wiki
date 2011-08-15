@@ -30,6 +30,8 @@ ________________________________
 
 [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 
+[Linuxsampler](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+
 ________________________________
 
 **Links**

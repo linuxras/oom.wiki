@@ -38,9 +38,9 @@ ________________________________
 
 [The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
 
-[PianoRoll Editor](https://github.com/ccherrett/oom/wiki/PianoRoll-Editor)
+[PianoRoll Editor](https://github.com/ccherrett/oom/wiki/Performer)
 
-
+[Linuxsampler](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
 ________________________________
 
