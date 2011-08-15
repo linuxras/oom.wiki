@@ -22,7 +22,7 @@ In that spirit, let's continue.....
 
 **Installation**
 
-Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM. We have our own overlay, which Gentoo users can install as root with the command:
+Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM ebuild will pull in the required dependencies to build OOM. We have our own overlay, which Gentoo users can install as root with the command:
 <br />
 layman -a oomidi
 <br />
@@ -86,9 +86,7 @@ is the location to install OOMidi, default /usr/local.
 
 Build type can be blank (to reset a previous cached type to 'empty'),
 
-debug, release, RelWithDebInfo and MinSizeRel. # If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous
-
-cached value, or else 'empty' (plain unoptimized). # ('Release' type is recommended, otherwise it builds a plain unoptimized program.) cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../
+debug, release, RelWithDebInfo and MinSizeRel. # If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous cached value, or else 'empty' (plain unoptimized). # ('Release' type is recommended, otherwise it builds a plain unoptimized program.) cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../
 
 Compile oom:
 
@@ -202,7 +200,7 @@ Instrument folder of instrument sets ~/.config/OOMidi/Instruments/
 
 OOM song file;
 
-internal OOM2 format **.oom** 
+internal OOM format **.oom** 
 
 midi file; can be imported
 
