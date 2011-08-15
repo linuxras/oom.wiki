@@ -1,6 +1,6 @@
 
 
-OOM2 has a powerful feature called instruments sets. This is a complete file you save for each instrument you choose to build, and although there are some default instrument set (IDF) files that come with OOM2 for many instrument brands, we'll concern ourselves here with building our own.
+OOM has a powerful feature called instruments sets. This is a complete file you save for each instrument you choose to build, and although there are some default instrument set (IDF) files that come with OOM for many instrument brands, we'll concern ourselves here with building our own.
 <br />
 To start the process, we go to the Midi menu, and select the **Edit Instrument** option. A popup window will open that looks like this:
 <br />
@@ -98,7 +98,7 @@ To create an instrument set, select New, then add a name of your choice. We've c
 [[https://github.com/ccherrett/oom/wiki/images/mie7.png]]
 <br />
 <br />
-In our patch window, we see a list window, and a set of options on the right. In OOM2 you can organise your patches into what's called groups, for easier management, regardless of bank and patch numbers. The group is more or less just a container to fill.
+In our patch window, we see a list window, and a set of options on the right. In OOM you can organise your patches into what's called groups, for easier management, regardless of bank and patch numbers. The group is more or less just a container to fill.
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/mie8.png|float]]
@@ -192,7 +192,7 @@ This is your entire list of instruments read from your LS server lscp file insta
 
 It's essential to note at this point, the use of ON_DEMAND_HOLD in LS when building your maps. The ON_DEMAND_HOLD function serves an important purpose for users who write, and add program changes to, sequencer based projects. User familiar with LS will know that as each patch is added to the project, LS loads that patch in a channel, and holds the pre-sample portion for it in RAM. This means we can use a series of patches in a channel and switch between them more or less instantly. It also means that LS RAM usage is steadily increased, the more patches we add, until we either have to restart LS, or run out of RAM, if the size of your library, and the pre-sample amounts for each gig file exceed the amount of RAM you have installed.
 
-The Import function in OOM "tells" LS to load gig files, which it then reads from, creating your .idf, and extracting the keyrange and keyswitch information. Users are advised to keep an eye on RAM usage if they intend to import big midi instrument maps, an instrument at a time. When you reach the safe limit for your currently installed RAM, then close the dialog in OOM, close OOM2 itself, restart LS, open OOM, and continue with your next set of instrument imports. When you do this is dependent on how much RAM you have installed, and how big your sample library is. Common sense should prevail, as the import function, once used for your entire sample library instruments, gives you a complete set for OOM, and the import function in the future may only be needed for minor adjustments, or modest additions to your library. 
+The Import function in OOM "tells" LS to load gig files, which it then reads from, creating your .idf, and extracting the keyrange and keyswitch information. Users are advised to keep an eye on RAM usage if they intend to import big midi instrument maps, an instrument at a time. When you reach the safe limit for your currently installed RAM, then close the dialog in OOM, close OOM itself, restart LS, open OOM, and continue with your next set of instrument imports. When you do this is dependent on how much RAM you have installed, and how big your sample library is. Common sense should prevail, as the import function, once used for your entire sample library instruments, gives you a complete set for OOM, and the import function in the future may only be needed for minor adjustments, or modest additions to your library. 
 <br />
 Once the .idf is created, you'll have not only a mirror of the instrument from your .lscp file midi instrument map, but in the PR, the keyrange and any keyswitches for the imported gig file info will appear in the vertical keyboard, next to the PR main canvas. These are updated in realtime as you switch program changes during playback, so if you have program changes with different ranges added to your timeline, you'll have an instant reminder of the range and keyswitch info for that loaded patch. Highly useful for those with large sample libs, who can't quite remember the information for a rarely used patch, or just as importantly, the ranges of, for example, percussion instruments in gig files that have multiple areas on the keyboard, that are mapped in collections.
 <br />
