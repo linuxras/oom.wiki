@@ -195,7 +195,7 @@ Scroll canvas horizontally -- **H/L**  (left/right).
 Note movement navigation -- **ALT + left/right/up/down arrows**
 <br />
 <br />
-** Working in the Performer (PR) **
+**Working in the Performer (PR)**
 <br />
 The PR will be familiar to experienced users as a matrix or pianoroll style editor. Notes are entered in the main canvas, and underneath that, the user can use and add controller lanes to edit CC data. The PR opens with the Volume, Velocity, and modulation CC lanes visible by default. To add additional lanes, press the ** CTRL ** icon at the bottom of the window, and a new lane will appear, which is Velocity by default. Press the ** S ** button in the header, and a list of possible CC lane types will appear. This list is initially populated with lane types you specified for the instrument set when you built the .idf file, but you can add any type you want from the sub menu. You can remove a lane at any time by pressing the ** X ** button.
 <br />
@@ -207,7 +207,7 @@ In the patch list above the PS, you can audition your patches first. We added th
 More about the Patch Sequencer, and it's powerful functions can be found on the Patch Sequencer page in this quick start manual.
 
 <br />
-** Step Inputting **
+**Step Inputting**
 <br />
 For any serious midi user's toolbox, Step Inputting is an essential addition. When confronted with a phrase you wish to write that is beyond effective or physical input from a midi keyboard when live recording, Step Inputting takes over, and enables you the chance to bring any phrase or complex set of notes to life. In OOM2 it's a simple process. Press the [[https://github.com/ccherrett/oom/wiki/images/stepinput.png]]     **Step Input**  toggle button (shortcut is **CTRL + F8** ) to enable it, and then set your grid size with the numerical keys, 1-7. When you enter a note, the playback cursor will advance to the end of the newly entered note, ready for the next entry. Simple. Using the grid size integers to determine the length of the note about to be inputted, the user can, with a little practise, enter notes at speed, and quickly build up a song, entirely within the PR, using step input note entry, live record right in the PR, and manipulation of CC data in the controller lanes to make that masterpiece sound more real.
 <br />
