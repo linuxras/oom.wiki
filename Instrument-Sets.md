@@ -155,7 +155,7 @@ We've now added more patches to our group, with each new patch getting the next 
 When you've added groups and patches to suit your needs for that instrument set, click on the **Controller tab** and it opens into the controller parameters for your set. The CC definitions you set here will appear in a quick list drop down menu in the PianoRoll Editor, when you create a controller lane for added events, so choose the types you will use most often. *Volume and Velocity controller lanes appear by default in the PR*.
 <br />
 <br />
-*Make sure you save your instrument set.** *You will be prompted to do this.*
+Make sure you save your instrument set. *You will be prompted to do this.*
 <br />
 You can now build more instrument sets to your requirements. In the **Midi Ports Manager**, in the menu **Global Settings**, you'll now find your instrument sets available to you to associate with a chosen port.
 <br />
