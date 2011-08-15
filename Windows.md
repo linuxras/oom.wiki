@@ -16,7 +16,7 @@ The routing manager is your window for audio inputs and outputs. It's organised 
 **Outputs** The window for outputs is the outputs available to the highlighted item in the track list. You can choose the output you want, press connect, and the new connection will appear in the **current routes** window. At any time you can highlight that connection in the **current routes** window, and press **remove**.
 
 
-**Current Routes window** The current routes window shows the connections currently made in OOM2. At any time you can remove a connection you've made, by pressing **remove**.
+**Current Routes window** The current routes window shows the connections currently made in OOM. At any time you can remove a connection you've made, by pressing **remove**.
 
 In the routing manager you may see double entries for some items, these are inputs and outputs facing outwards, that is, they connect to external ports. The internal routing system intelligently determines whether you're using a mono or stereo track, and makes the connections, mono, or stereo, as a single track list item.
 <br />
@@ -26,7 +26,7 @@ In the routing manager you may see double entries for some items, these are inpu
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/shortcutswindow1.png]]
 
-**Shortcuts Manager** The shortcuts manager displays by category, or all, the shortcut definitions in OOM2. You can change these to your own requirements, by double clicking on the listed item in the right hand window, and then press **Define**. A new popup will appear. Be aware we're going to increase this list regularly as part of redesigning a professional default key set for OOM2.
+**Shortcuts Manager** The shortcuts manager displays by category, or all, the shortcut definitions in OOM. You can change these to your own requirements, by double clicking on the listed item in the right hand window, and then press **Define**. A new popup will appear. Be aware we're going to increase this list regularly as part of redesigning a professional default key set for OOM.
 <br />
 **Shortcut define window**
 <br />
@@ -45,10 +45,10 @@ The Midi Routing Manager is your ports configuration component. It's here you se
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/midiport2.png]]
 <br />
-**Port Number** This is the number of your port. OOM2 currently has an arbitrary limit of 200 midi ports, but we are planning to remove this limit in the near future.
+**Port Number** This is the number of midi ports. OOM currently has an arbitrary limit of 1024 midi ports, which should be sufficient for every use case we can think of. We'll increase this if that changes.
 
 
-**GUI** Some midi devices or synths have a GUI function, it here that you will see a highlighted button to signify if this is the case.
+**GUI** Some midi devices or synths have a GUI function, it here that you will see a highlighted button to signify if this is the case. (Note that we've removed the synths on OOM for now, as they've proved problematic. This light may or may not stay.) 
 
 
 **I** This is an indicator the device is capable of receiving midi data. (In)
@@ -57,7 +57,7 @@ The Midi Routing Manager is your ports configuration component. It's here you se
 
 **Instr** It's here that you nominate which of your instruments sets you want to use.
 
-**D-name** This is the type of device you want to use. OOM2 can handle both JACK and ALSA midi. If you're using ALSA, the devices you can access that are connected or available on your computer will be listed by name. If you create a new JACK device, it will be created and you can name it as you want. It's this name that will appear in your track list as a port name.
+**D-name** This is the type of device you want to use. OOM can handle both JACK and ALSA midi. If you're using ALSA, the devices you can access that are connected or available on your computer will be listed by name. If you create a new JACK device, it will be created and you can name it as you want. It's this name that will appear in your track list as a port name.
 
 
 **In** The midi In port, if capable of accepting midi data in, will give you a list of ports that can be used as a supply of midi data.
