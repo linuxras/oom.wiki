@@ -48,8 +48,9 @@ Use the same process of creating a port, load an instrument set, and this time s
 
 Go to the Dname column and press the arrow. Select "create jack device", and a new jack device for the output port will be created. You can rename this device as you want, in our case, we've called it 1stviolins.
 
-As an output port/device, we'll require something to port to externally, so we go to the Outs column, and click on the arrow. A list of available jack ports will appear, and we choose one for our port/device.
-*work in progress....*
+As an output port/device, we'll require something to port to externally, so we go to the Outs column, and click on the arrow. A list of available jack ports will appear for any running instance of a standalone app, and we choose one for our port/device to output to.
+
+__________________________________________________________
 
 **Midi track**
 
