@@ -7,7 +7,13 @@ Once you have OOM installed, it's a good idea to have a look at our Windows sect
 
 The OOM project structure is fairly simple, but does require some pre-configuration from the user. 
 
-We'll start with the structure of a functioning
+**Creating Midi Ports**
+
+OOM has the capability to accept and transmit midi data for both ALSAmidi and JACKmidi.
+
+This is done by creating midi devices, or ports, in the midi connections manager.
+
+*work in progress....*
 
 **Midi track**
 
