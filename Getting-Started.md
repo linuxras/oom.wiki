@@ -55,11 +55,11 @@ In the blank Composer track column, right click, and a menu will appear, listing
 
  This picture has been condensed from a large menu for an orchestral template. But it shows the input port as an ALSA usb midi keyboard "MK-249 USB keyboard MIDI 1", and to the right of that the channel selected as input to the track in OOM, as channel 1.
 
-Note: OOM is a generic DAW with the capability of using both jack and alsa ports, in and out, and mixed if desired.
+In the right hand list, there is also an entry called " Set Global Channel 1". This entry is based on the assumption that the user will likely input to OOM for all tracks from a single keyboard, on channel 1, so when this entry is checked, it will set all midi tracks as input Midi Channel 1 for all the tracks that currently exist.
 
-Note that in the right hand list, there an entry called " Set Global Channel 1". This entry is based on the assumption that the user will likely input to OOM for all tracks from a single keyboard, on channel 1, so when this entry is checked, it will set all midi tracks as input Midi Channel 1.
+In the event that users have 2 midi keyboards, for example, 1 for inputting notes and recording midi, and the other to control CC parameters, or keyswitches to select patches, then each input device should be set to Global channel 1. The same is true for any combination or number of midi hardware or software devices that the user wants to use for input. Set each device in turn to input, and use the Global Channel 1 entry to have them transmit into OOM, all on channel 1. (for existing tracks.
 
-In the event that users have 2 midi keyboards, for example, 1 for inputting notes and recording midi, and the other to control CC parameters, or keyswitches to select patches, then each input device should be set to Global channel 1. The same is true for any combination or number of midi hardware or software devices that the user wants to use for input. Set each device in turn to input, and use the Global Channel 1 entry to have them transmit into OOM, all on channel 1.
+*User Tip. With the global set channel 1 entry, it may make more sense to build all your midi tracks first, with specific output ports for each, then when you've done this, select one track, and using the in button, select your midi keyboard, and use the global set channel 1 entry. This will set your midi keyboard as an active input for all tracks at once. This is one of our user timesaver features.*
 
 [[https://github.com/ccherrett/oom/wiki/images/advanced3.png]]
  
