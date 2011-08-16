@@ -13,6 +13,8 @@ __________________________________________
 
 Before creating a midi port, and if you intend to create and use your own instrument sets, then we suggest visiting the instrument set page of this quickstart manual first. 
 
+[Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+
 *Instrument sets can be changed for each port at any time*
 
 _____________________________________________
