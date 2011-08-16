@@ -15,13 +15,14 @@ This is done by creating midi devices, or ports, in the midi tab of the connecti
 
 [[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
 
-With instrument sets created, and ready for use, the next step is the Connections Manager, your OOM admin dialog. It can be opened from the menu "Settings", or with the hotkey F2. (ESC closes the window) 
 
 In the Midi Port tab of the Connection Manager, the user begins creating a port by adding an instrument set, then creating a device (Dname), either jack or alsa, and naming the device to suit.
 
 *Input*
 
 As most hardware input devices are ALSA based, it's reasonable to assume that creating an ALSA device is going to be an input, in most cases. We'll use this as our current example, so moving to the left of the instrument set named for this port, we find 3 dark or green buttons, or indicators. These represent Control device data, input and output, or N I and O. We'll select I for our input, and ensure the others are turned off. (Green represents active, and dark is inactive.)
+
+*It's worth noting here that most midi input devices operate on a GM (general midi) based bank and patch default, so leaving GM as the default INPUT instrument set should be fine. (You can also select from GS or XG default instrument sets if you wish).*
 
 Once the instrument set is added to our port, and the "I" button is active, we go to the column named **Dname**. Press the arrow, and a list of available ALSA ports will appear. (as well as the entry *create jack device*)
 
