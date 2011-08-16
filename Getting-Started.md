@@ -11,33 +11,44 @@ The OOM project structure is fairly simple, but does require some pre-configurat
 
 OOM has the capability to accept and transmit midi data for both ALSAmidi and JACKmidi.
 
-This is done by creating midi devices, or ports, in the midi connections manager.
+This is done by creating midi devices, or ports, in the midi tab of the connections manager. (press F2)
 
+(https://github.com/ccherrett/oom/wiki/images/midiport3.png)
+
+With instrument sets created, and ready for use, the next step is the Connections Manager, your OOM admin dialog. It can be opened from the menu "Settings", or with the hotkey F2. (ESC closes the window) 
+
+In the Midi Port tab of the Connection Manager, the user begins creating a port by adding an instrument set, then creating a device (Dname), either jack or alsa, and naming the device to suit.
+
+*Input*
+
+As most hardware input devices are ALSA based, it's reasonable to assume that creating an ALSA device is going to be an input, in most cases. We'll use this as our current example, so moving to the left of the instrument set named for this port, we find 3 dark or green buttons, or indicators. These represent Control device data, input and output, or N I and O. We'll select I for our input, and ensure the others are turned off. (Green represents active, and dark is inactive.)
+
+Once the instrument set is added to our port, and the "I" button is active, we go to the column named **Dname**. Press the arrow, and a list of available ALSA ports will appear. (as well as the entry *create jack device*)
+
+Select the ALSA device that represents your midi keyboard.
+
+This is our midi input port.
+
+*Output*
+
+We want to transmit midi out from OOM into an external sampler, in this case, Linuxsampler, so we'll need the first of what may be many output ports.
+
+Use the same process of creating a port, load an instrument set, and as this is an output port, only this time select O (out) as the active button, and render N and I inactive.  
+
+Go to the Dname column and press the arrow. Select "create jack device", and a new jack device for the output port will be created. You can rename this device as you want, in our case, we've called it 1stviolins.
+
+As an output port/device, we'll require something to port to externally, so we go to the Outs column, and click on the arrow. A list of available jack ports will appear, and we choose one for our port/device.
 *work in progress....*
 
 **Midi track**
 
 Each midi track requires an instrument set. OOM has a general midi (GM) set as default, but if you're using sample libraries in Linuxsampler, as our example here, and you've created a bank and patch based midi map in LinuxSampler, then you can import that LS map into OOM, and create a mirrored instrument set. Creating this type of Instrument set is explained here, in more detail.
 
-With instrument sets created, and ready for use, the next step is the Connections Manager, your OOM admin dialog. It can be opened from the menu "Settings", or with the hotkey F2. (ESC closes the window) 
 
-In the Midi Port tab of the Connection Manager, the user begins creating a port, adding an instrument set, then creating a device, either jack or alsa, and naming the device to suit.
 
-As most hardware devices are ALSA based, it's reasonable to assume that creating an ALSA device is going to be an input, in most cases. We'll use this as our current example, so moving to the left of the instrument set named for this port, we find 3 dark or green buttons, or indicators. These represent Control device data, input and output, or N I and O. We'll select I for our input, and ensure the others are turned off. (Green represents active, and dark is inactive.)
+So with an input port and and output port created, it's time to move onto creating a midi track.
 
-We will also assume here that the input device is a midi keyboard of some sort, with Midi Channel 1 as it's default transmit channel.
-
-This is our midi input port.
-
-We want to transmit midi out from OOM into an external sampler, in this case, Linuxsampler, so we'll need the first of what may be many output ports.
-
-Use the same process of creating a port, load an instrument set, and as this is an output port, select O (out) as the active button, and render N and I inactive.  Asn an example, our instrument set is called 1stviolins.
-
-Create a device, and in this case, we're going to create a jack midi device, and name it 1stviolins, the same as our instrument set. As an output port/device, we'll require something to port to externally, so we go to the Outs column, and click on the arrow. A list od available jack ports will appear, and we choose one for our port/device.
-
-With an input port, and and output port created, it's time to move onto creating a midi track.
-
-In the blank Composer track column, right click, and a menu will appear, listing a selection of track types. Choose midi, and a track will appear. (the hotkey is Shift + M) Go to the Orchestra Pit dock on the left of the window, and click on the Conductor tab, then tick the checkbox at the bottom, called "Advanced." It's here that you assign your created input and output ports to the track.
+In the blank Composer track column, right click, and a menu will appear, listing a selection of track types. Choose midi, and a track will appear. (Shift + M) Go to the Orchestra Pit dock on the left of the window, and click on the Conductor tab, then tick the checkbox at the bottom, called "Advanced." It's here that you assign your created input and output ports to the track.
 
 [[https://github.com/ccherrett/oom/wiki/images/advanced1.png]]
 
