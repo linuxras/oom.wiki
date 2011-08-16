@@ -13,7 +13,7 @@ We'll start with the structure of a functioning
 
 Each midi track requires an instrument set. OOM has a general midi (GM) set as default, but if you're using sample libraries in Linuxsampler, as our example here, and you've created a bank and patch based midi map in LinuxSampler, then you can import that LS map into OOM, and create a mirrored instrument set. Creating this type of Instrument set is explained here, in more detail.
 
-With instrument sets created, and ready for use, the next step is the Connections Manager, your OOM admin dialog. It can be opened from the menu "Settings", or with the hotkey F2. (ESC closes the window) A more detailed explanation of the Connections Manager can be found here.
+With instrument sets created, and ready for use, the next step is the Connections Manager, your OOM admin dialog. It can be opened from the menu "Settings", or with the hotkey F2. (ESC closes the window) 
 
 In the Midi Port tab of the Connection Manager, the user begins creating a port, adding an instrument set, then creating a device, either jack or alsa, and naming the device to suit.
 
