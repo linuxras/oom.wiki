@@ -112,7 +112,7 @@ One last task remains, and that is unmuting the input buss. Select the Inputs vi
 This is a walkthrough for the creation of a single audio signal path. When creating multiples of each audio object, it makes sense to do each type at a time, and considerably speed up the project creation process.
 
 
-
+[Top](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
  
 
