@@ -6,6 +6,9 @@ Once you have OOM installed, it's a good idea to have a look at our Windows sect
  
 
 The OOM project structure is fairly simple, but does require some pre-configuration from the user. 
+<br/>
+__________________________________________
+
 
 **Creating Midi Ports**
 
