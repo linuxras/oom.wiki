@@ -34,7 +34,7 @@ This is our midi input port.
 
 We want to transmit midi out from OOM into an external sampler, in this case, Linuxsampler, so we'll need the first of what may be many output ports.
 
-Use the same process of creating a port, load an instrument set, and as this is an output port, only this time select O (out) as the active button, and render N and I inactive.  
+Use the same process of creating a port, load an instrument set, and this time select O (out) as the active button, and make sure N and I are inactive.  
 
 Go to the Dname column and press the arrow. Select "create jack device", and a new jack device for the output port will be created. You can rename this device as you want, in our case, we've called it 1stviolins.
 
