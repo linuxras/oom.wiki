@@ -24,7 +24,7 @@ As most hardware input devices are ALSA based, it's reasonable to assume that cr
 
 *It's worth noting here that most midi input devices operate on a GM (general midi) based bank and patch default, so leaving GM as the default INPUT instrument set should be fine. (You can also select from GS or XG default instrument sets if you wish).*
 
-Once the instrument set is added to our port, and the "I" button is active, we go to the column named **Dname**. Press the arrow, and a list of available ALSA ports will appear. (as well as the entry *create jack device*)
+Once the instrument set is selected for our input port, and the "I" button is active, we go to the column named **Dname**. Press the arrow, and a list of available ALSA ports will appear. (as well as the entry *create jack device*)
 
 Select the ALSA device that represents your midi keyboard.
 
