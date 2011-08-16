@@ -9,6 +9,13 @@ The OOM project structure is fairly simple, but does require some pre-configurat
 <br/>
 __________________________________________
 
+**Instrument Sets**
+
+Before creating a midi port, and if you intend to create and use your own instrument sets, then we suggest visiting the instrument set page of this quickstart manual first. 
+
+*Instrument sets can be changed for each port at any time*
+
+_____________________________________________
 
 **Creating Midi Ports**
 
