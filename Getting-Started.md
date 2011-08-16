@@ -27,8 +27,39 @@ This is done by creating midi devices, or ports, in the midi tab of the connecti
 
 [[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
 
+Starting from the top left of the **Midi connections** window, the functions are:
+
+**Port** This is the number of the port you've created.
+
+
+**GUI** For those instruments like softsynths, which have a user interface.
+
+
+**I and O** These columns show an icon which represents the capability of the instrument or instrument set to display Ins and/or Outs. Some instruments will only show 1 icon here, and some 2.
+
+
+**Instrument** This is the column for your instrument set, and you'll see in empty ports the default instrument is GM. By clicking on the down arrow, a list appears of the instrument sets you have on your system, including the default sets within the app, and those you created yourself.
+
+
+**Device name**
+In this column is the device you create for the port. You can either create a new jack device, or choose from the Alsa devices on your system. OOM is capable of managing both.
+
+
+**In routes Out routes**
+These columns are the ins and outs for the port device you're creating. If you have created a jack device for the port, then you can set aliases in the Ins port. for the out port, press the arrow and a list of jack clients capable of receiving jackmidi will appear, and you choose which one you want. 
+
+
+**in ch, out ch** *partially out of view*  When these are set to none, the port/device will transmit on all channels for the device. You can change this to the channel of your choice.
+
+
+**State** *out of view* This describes the state of the port. when you've done it right, it will say OK!
+
 
 In the Midi Port tab of the Connection Manager, the user begins creating a port by adding an instrument set, then creating a device (Dname), either jack or alsa, and naming the device to suit.
+
+[Top](https://github.com/ccherrett/oom/wiki/Getting-Started)
+
+______________________________________________________
 
 *Input*
 
