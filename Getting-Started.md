@@ -50,7 +50,7 @@ Go to the Dname column and press the arrow. Select "create jack device", and a n
 
 As an output port/device, we'll require something to port to externally, so we go to the Outs column, and click on the arrow. A list of available jack ports will appear for any running instance of a standalone app, and we choose one for our port/device to output to.
 
-[Top](https://github.com/cherrett/oom/wiki/Getting-Started)
+[Top](https://github.com/ccherrett/oom/wiki/Getting-Started)
 _________________________________________________________
 
 **Midi track**
