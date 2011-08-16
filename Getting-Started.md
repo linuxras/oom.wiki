@@ -13,7 +13,7 @@ OOM has the capability to accept and transmit midi data for both ALSAmidi and JA
 
 This is done by creating midi devices, or ports, in the midi tab of the connections manager. (press F2)
 
-(https://github.com/ccherrett/oom/wiki/images/midiport3.png)
+[[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
 
 With instrument sets created, and ready for use, the next step is the Connections Manager, your OOM admin dialog. It can be opened from the menu "Settings", or with the hotkey F2. (ESC closes the window) 
 
