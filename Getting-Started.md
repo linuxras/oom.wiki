@@ -84,6 +84,7 @@ If you wish to add additional midi tracks then repeat the above process as many 
 
 _User Tip: At OpenOctave we use OOM to write music with, not just code the app,  and we saved time by adding all the midi tracks first, naming them, then opening the advanced tab and, highlighting each track in turn, set the output port for each track. When we'd done that, we went back into one track, and using the Global channel 1 entry, added the input device to all tracks at once. We're using large orchestral templates setup in a "master" template, so there's lots of tracks to add and configure. It may not come as a surprise to fellow users that we decided to add a global input feature for all those tracks at once, instead of tediously doing it one track at a time...._
 
+[Top](https://github.com/ccherrett/oom/wiki/Getting-Started)
 _______________________________________
 
 **Audio Track**
