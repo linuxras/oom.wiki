@@ -43,17 +43,13 @@ As an output port/device, we'll require something to port to externally, so we g
 
 **Midi track**
 
-Each midi track requires an instrument set. OOM has a general midi (GM) set as default, but if you're using sample libraries in Linuxsampler, as our example here, and you've created a bank and patch based midi map in LinuxSampler, then you can import that LS map into OOM, and create a mirrored instrument set. Creating this type of Instrument set is explained here, in more detail.
+With an input port and and output port created, it's time to move onto creating a midi track.
 
-
-
-So with an input port and and output port created, it's time to move onto creating a midi track.
-
-In the blank Composer track column, right click, and a menu will appear, listing a selection of track types. Choose midi, and a track will appear. (Shift + M) Go to the Orchestra Pit dock on the left of the window, and click on the Conductor tab, then tick the checkbox at the bottom, called "Advanced." It's here that you assign your created input and output ports to the track.
+In the blank Composer track column, right click, and a menu will appear, listing a selection of track types. Choose midi, and a track will appear. (Shift + M) Go to the Orchestra Pit dock on the left of the window, and click on the Conductor tab, then tick the checkbox at the bottom, called **Advanced** . It's here that you will assign your created input and output ports to the track.
 
 [[https://github.com/ccherrett/oom/wiki/images/advanced1.png]]
 
- In the picture above, the output port is shown as port 5:combined-1VL, and below that is the output midi channel you select for this track. In OOM, each track equals a single midi channel. Below that is the In button. When you press this, it shows a list of ports you can choose from to input into OOM. Select one, and in our case it will be the midi keyboard.
+ In the picture above, the output port is shown as port 5:combined-1VL, and below that is the output midi channel you select for this track. In OOM, each track equals a single midi channel. Below that is the In button. When you press this, it shows a list of ports you can choose from to input into OOM (usually your midi keyboard input). Select one, and in our case it will be the midi keyboard.
 
 [[https://github.com/ccherrett/oom/wiki/images/advanced2.png]] 
 
