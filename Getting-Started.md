@@ -59,8 +59,6 @@ In the right hand list, there is also an entry called **Set Global Channel 1** .
 
 In the event that users have 2 midi keyboards, for example, 1 for inputting notes and recording midi, and the other to control CC parameters, or keyswitches to select patches, then each input device should be set to Global channel 1. The same is true for any combination or number of midi hardware or software devices that the user wants to use for input. Set each device in turn to input, and use the Global Channel 1 entry to have them transmit into OOM, all on channel 1. (for existing tracks.)
 
-*User Tip. With the set global channel 1 entry, it may make more sense to build all your midi tracks first, with specific output ports for each, then when you've done this, select one track, and using the in button, select your midi keyboard, and use the set global channel 1 entry. This will set your midi keyboard as an active input for all tracks at once. This is one of our user timesaver features.*
-
 [[https://github.com/ccherrett/oom/wiki/images/advanced3.png]]
  
 
