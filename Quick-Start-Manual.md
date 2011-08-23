@@ -12,4 +12,3 @@ Thanks.
 
 
 
-<video src="http://youtu.be/FPRe0mWAKJc" width="320" height="200" controls preload></video>
