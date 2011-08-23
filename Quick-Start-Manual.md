@@ -11,6 +11,6 @@ Thanks.
 [[http://www.openoctave.org]]
 
 
-<embed src="https://github.com/ccherrett/oom/wiki/images/multipart.ogv" width="320" height="200"/>
+<video src="https://github.com/ccherrett/oom/wiki/images/multipart.ogv" width="320" height="200" controls preload></video>
 
 
