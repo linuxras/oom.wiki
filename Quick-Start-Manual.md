@@ -10,14 +10,5 @@ Thanks.
 
 [[http://www.openoctave.org]]
 
-<script type="text/javascript" src="http://s3.www.universalsubtitles.org/embed.js">
-  ({
-       video_url: "http://youtu.be/FPRe0mWAKJc",
-       video_config: {
-           color1: '0xFF0000',
-           width: 640,
-           height: 480
-       }
-  })
-</script>
+
 
