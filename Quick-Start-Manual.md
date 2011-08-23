@@ -12,8 +12,5 @@ Thanks.
 
 
 
-<embed src="http://youtu.be/FPRe0mWAKJc"
- autostart="false" />
 
-
-
+<embed width="560" height="345" src="http://www.youtube.com/embed/FPRe0mWAKJc" frameborder="0" allowfullscreen autostart="false"/>
