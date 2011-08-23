@@ -12,7 +12,7 @@ Thanks.
 
 <p>
     <object data="http://www.youtube.com/v/ZlpbprBeN5M&amp;hd=1" height="344" 
-        type="application/x-shockwave-flash" width="425">
+        type="application/mplayer2" width="425">
         <param name="movie"
             value="http://www.youtube.com/v/ZlpbprBeN5M&amp;hd=1" />
         <param name="allowFullScreen" value="true" />
