@@ -5,7 +5,7 @@
 **Creating a project.**
 <br />
 <br />
-We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM. Creating a project in OOM is simple, and this guide to walk you through the stages involved.
+We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM. Creating a project in OOM is fairly simple, and this guide is intended to walk you through the stages involved.
 
 **Midi**
 
