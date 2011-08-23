@@ -16,4 +16,4 @@ Thanks.
 
 
 
-<video width="560" height="345" src="http://www.youtube.com/embed/FPRe0mWAKJc" frameborder="0" allowfullscreen></video>
+<video src="http://www.youtube.com/embed/FPRe0mWAKJc" width="320" height="200" controls preload></video>
