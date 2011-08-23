@@ -10,4 +10,4 @@ Thanks.
 
 [[http://www.openoctave.org]]
 
-<p>&nbsp;</p> <h2><strong>OpenOctave Introduction Video</strong></h2><p><iframe title="YouTube video player" src="http://www.youtube.com/embed/FPRe0mWAKJc" allowfullscreen="0" frameborder="0" height="269" width="425"></iframe></p>
+<p>&nbsp;</p> <h2><strong>OpenOctave Introduction Video</strong></h2><p><iframe title="YouTube video player" src="http://www.youtube.com/embed/FPRe0mWAKJc" allowfullscreen frameborder="0" height="269" width="425"></iframe></p>
