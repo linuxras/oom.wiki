@@ -10,7 +10,7 @@ Thanks.
 
 [[http://www.openoctave.org]]
 
-<script type="text/javascript" src="http://s3.www.universalsubtitles.org/embed.js">
+<script type="text/javascript" src="http://s3.www.universalsubtitles.org/embed.js"
   ({
        video_url: "http://www.youtube.com/watch?v=I6Rg1i743o4",
        video_config: {
@@ -18,5 +18,5 @@ Thanks.
            width: 640,
            height: 480
        }
-  })
+  })>
 </script>
