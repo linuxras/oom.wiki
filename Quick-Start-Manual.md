@@ -10,4 +10,4 @@ Thanks.
 
 [[http://www.openoctave.org]]
 
-<a><video src="http://www.youtube.com/watch?v=WYmskoE1Iro" width="320" height="200" controls preload/></a>
+<obj><video src="http://www.youtube.com/watch?v=WYmskoE1Iro" width="320" height="200" controls preload/></obj>
