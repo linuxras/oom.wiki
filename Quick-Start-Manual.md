@@ -11,4 +11,4 @@ Thanks.
 [[http://www.openoctave.org]]
 
 
-<object><embed>http://youtu.be/WYmskoE1Iro</embed></object>
+<iframe>http://youtu.be/WYmskoE1Iro</iframe>
