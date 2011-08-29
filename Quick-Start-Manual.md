@@ -10,3 +10,6 @@ Thanks.
 
 [[http://www.openoctave.org]]
 
+<script src="http://api.html5media.info/1.1.4/html5media.min.js"></script>
+
+<video src="http://www.youtube.com/watch?v=TxR115p6hhQ" width="320" height="200" controls preload></video>
