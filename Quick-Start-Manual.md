@@ -10,4 +10,4 @@ Thanks.
 
 [[http://www.openoctave.org]]
 
-<iframe width="425" height="349" src="http://www.youtube.com/embed/1-B6ZX9YfZQ" frameborder="0" allowfullscreen></iframe>
+<iframe width="425" height="349" src="http://youtu.be/TxR115p6hhQ" frameborder="0" allowfullscreen></iframe>
