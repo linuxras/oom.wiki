@@ -326,7 +326,7 @@ In the event that users have 2 midi keyboards, for example, 1 for inputting note
 
 <h2>Comments Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-comments-tab.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/Conductor-1.png|float]]
 
 The Comments tab is for your project admin. It's split into 2 sections, Global at the top, and per track below that. You simply click in the panel you want and add text to your requirements. Global comments will show in every Comments Tab for every track. 
 
