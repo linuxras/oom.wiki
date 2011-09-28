@@ -50,7 +50,6 @@ ________________________________
 
 [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
-[ **Yoshimi** ](https://github.com/ccherrett/oom/wiki/Yoshimi)
 
 ________________________________
 
@@ -60,4 +59,3 @@ www.openoctave.org
 
 www.linuxsampler.org
 
-[Yoshimi](http://sourceforge.net/projects/yoshimi/)

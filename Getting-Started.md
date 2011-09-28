@@ -277,14 +277,5 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Case 2, The Complex Sampler 
 * Instrument Database
 
-<h2>Yoshimi</h2>
 
-[ **Yoshimi** ](https://github.com/ccherrett/oom/wiki/Yoshimi)
-
-* Main Window
-* Controller Edit Dialog
-* Banks and Patches
-* Yoshimi Mixer
-* Yoshimi and OOM Midi
-* Yoshimi and OOM Audio
 
