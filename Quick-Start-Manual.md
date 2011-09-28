@@ -14,4 +14,4 @@ OOM is built and developed by the OpenOctaveProject team, and is a big part of o
 
 Thanks.
 
-[[http://www.openoctave.org]]
+[ **OpenOctave** ](http://www.openoctave.org)
