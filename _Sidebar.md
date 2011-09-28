@@ -49,6 +49,8 @@ ________________________________
 
 [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
 
+[ **OOMidi Templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
+
 [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
 
