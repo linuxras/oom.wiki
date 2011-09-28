@@ -38,7 +38,7 @@ Instrument Sets have a wiki page of their own:
 
 To set Tempo and Key Signature values for your project, see the wiki page 
 
-[ **Tempo and Key Signature** ](https://github.com/ccherrett/oom/wiki/Tempo-and-Key-Signature)
+[ **Tempo and Key Signature** ](https://github.com/ccherrett/oom/wiki/Tempo-Key)
 
 
 
