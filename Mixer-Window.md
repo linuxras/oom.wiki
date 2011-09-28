@@ -41,9 +41,9 @@ On the left of each row is the tool section containing 2 icons.
 
 The double arrow icon will change the width of all strips in the row, so for example, your top row could be all narrow, and the second row all wide. 
 
-The style icon below that opens a menu, in which you'll find 4 options to change the "style colour" of the strips. More about style selection can be found on our Tracks wiki page, with an entry for each mixer strip type.
+The style icon below that opens a menu, in which you'll find 4 options to change the "style color" of the strips. More about style selection can be found on our Tracks wiki page, with an entry for each mixer strip type.
 
-At the bottom of the Mixer, on the left, is a dropdown menu called **Rows**. Use this to decide how many rows you want in view at any time. 
+At the bottom of the Mixer, on the left, under the Orchestra Pit window, is a drop-down menu called **Rows**. Use this to decide how many rows you want in view at any time. 
 
 Next to that is the Global double arrow icon, which will set all strips, in all rows, to narrow or wide. 
 
@@ -51,9 +51,9 @@ Next to that is the Global double arrow icon, which will set all strips, in all 
 <h2>Mixer Views</h2> 
 
 
-The mixer will accept the same views as the Composer, and using the Mixer Views dock on the left, you can switch between view quickly and effectively. 
+The mixer will accept the same views as the Composer, and using the Mixer Views dock on the left, you can switch between views quickly and effectively. 
 
-The views are global, and you can just as easily create specific views for the Mixer, displaying only those Inputs, Midi and Audio Tracks, Busses. Auxes, and Outputs that you want to see at a given moment in your workflow.
+Views are global, and you can just as easily create specific views for the Mixer, displaying only those Inputs, Midi and Audio Tracks, Busses. Auxes, and Outputs that you want to see at a given moment in your workflow.
 
 To create Mixer specific views, go to the Views tab in the Composer Orchestra Pit, and open the Views Manager dialog. 
 
@@ -61,7 +61,7 @@ To create Mixer specific views, go to the Views tab in the Composer Orchestra Pi
 
 <h2>Effects Plugins</h2>
 
-All Audio type Mixer strips will accept effects plugins, LV2, Ladspa, and DSSI.
+All Audio type Mixer strips will accept **effects** plugins, LV2, Ladspa, and DSSI.
 
 For a more detailed explanation about Plugins, go to the wiki page:
 
