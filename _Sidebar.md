@@ -25,7 +25,7 @@ ________________________________
 * [Metronome](https://github.com/ccherrett/oom/wiki/Metronome)
 * [Tempo and Keysignature](https://github.com/ccherrett/oom/wiki/Tempo-Key)
 * [Big Window](https://github.com/ccherrett/oom/wiki/Big-Window)
-* [Plugins](kttps://github.com/ccherrett/oom/wiki/Plugins)
+* [Plugins](https://github.com/ccherrett/oom/wiki/Plugins)
 
 [ **The Performer** ](https://github.com/ccherrett/oom/wiki/Performer)
 
