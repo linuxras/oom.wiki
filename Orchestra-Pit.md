@@ -15,7 +15,7 @@ There are multiple tabs, each one for a different function, set of functions, or
 
 <h2>Views Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-overview.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/orch-pit-new-views.png|float]]
 
 The Views tab is the face of our powerful in-house built Views engine. Views are split into two sections, System Views, and Custom Views. System Views are fixed, but users can build and shape their own views using the Custom Views panel. 
 
