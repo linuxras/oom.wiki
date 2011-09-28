@@ -47,7 +47,7 @@ Although Epic Recording is part of our powerful Midi workflow, and plays an big 
 
 The principles of creating an Epic audio view are similar to that of Midi. Create a new Epic view containing multiple Audio tracks, check the **Record** checkbox and apply. A new Epic view is created, and each time you select and load the view, those tracks will appear, all record armed, ready for recording. Once playback stops, recording will stop, and those Epic view tracks will be disarmed.
 
-* As always, common sense should prevail when recording multiple Audio tracks at the same time. Your computer hardware and soundcard capability will determine how many tracks you can record at once, so when building Audio Views, it may be more prudent to limit the number in each view, if your hardware setup is fairly modest.*
+*As always, common sense should prevail when recording multiple Audio tracks at the same time. Your computer hardware and soundcard capability will determine how many tracks you can record at once, so when building Audio Views, it may be more prudent to limit the number in each view, if your hardware setup is fairly modest.*
 
 <h2>Working with Audio parts</h2>
 
