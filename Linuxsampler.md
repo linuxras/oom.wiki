@@ -5,8 +5,26 @@ http://www.linuxsampler.org/
 and browse to documentation.
 <br />
 <br />
+
+**Overview**
+
+**New Midi Device**
+
+**New Audio Device**
+
+**Case 1, The Simple Sampler**
+
+**Case 2, The Complex Sampler**
+
+**Instrument Database**
+
+
 <br />
 <br />
+
+<h2>Overview</h2>
+
+
 [[https://github.com/ccherrett/oom/wiki/images/LSmain.png]]
 <br />
 <br />
@@ -34,12 +52,10 @@ This is the LS toolbar, containing menus and icons with which you can manage you
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
 This section is where you build your midi maps, or create an orchestra of your required gig files, or both.
+<br />
+<br />
+<br />
 <br />
 <br />
 <br />
@@ -77,9 +93,6 @@ This section is where you build your midi maps, or create an orchestra of your r
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
 Here in the centre of LS are your channel strip lanes. You have 8 to choose from, and can organise your created channels as you require.
 <br />
 <br />
@@ -101,21 +114,8 @@ Here in the centre of LS are your channel strip lanes. You have 8 to choose from
 <br />
 <br />
 <br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSdevices.png|float]]
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 <br />
 <br />
 <br />
@@ -143,20 +143,31 @@ This is the LS devices section, where you create devices, in which you add the n
 <br />
 <br />
 <br />
-
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSkeyboard.png]]
 <br />
 This is the keyboard, which can be shown or hidden from view. It's a useful tool for those who may not use a hardware midi keyboard, or simply wish to test gig files in channels, to give just 2 examples. Click on the keys with the mouse, or use your midi keyboard as an input device.
 <br />
 <br />
-__________________________________
-<br />
-<br />
-**New Configuration**
-<br />
+
+<h2>New Configuration</h2>
+
 Starting with a blank canvas, a configuration file, which is an *.lscp file in LS, can be created in Fantasia. The user begins with creating the required number of devices and ports he will require. These can be modified at any time, so a general idea of you want can be a good place to start.
-<br />
-**New Midi Device**
+
+
+
+<h2>New Midi Device</h2>
+
 <br />
 To create a midi device, press the "power" button icon [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1powericon.png]] in the top left of the midi section.
 <br />
@@ -176,14 +187,20 @@ And finally, two buttons, labelled **Create** and **Cancel**. Select create to c
 [[https://github.com/ccherrett/oom/wiki/images/LSmididevice2.png|float]]
 Here's our newly created device, showing the configuration of the new device, entitled "Linuxsampler". Should you required more ports, simply increase the number in the value box. The port we've created can be renamed to anything you like, by double clicking on the port name itself in the **NAME** line.
 <br />
-Note that a new line has appeared, which is **JACK_BINDINGS**. For those who have a static template.lscp of some sort, and are using the same devices all the time, but not neccessarily using OOM2, you can bind midi ports direct to any currently running midi device, a list of which you'll see when you click on the box. *Be aware that if you bind multiple ports to the same jackmidi input device, then any midi data you feed into LS will play on all those ports at once.*
+Note that a new line has appeared, which is **JACK_BINDINGS**. For those who have a static template.lscp of some sort, and are using the same devices all the time, but not necessarily using OOM, you can bind midi ports direct to any currently running midi device, a list of which you'll see when you click on the box. *Be aware that if you bind multiple ports to the same jackmidi input device, then any midi data you feed into LS will play on all those ports at once.*
 
 <br />
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<h2>New Audio Device</h2>
 
-**New Audio Device**
+
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice1.png|float]]
 The same procedure follows for creating an audio device. Press the power button, and a dialog will appear enabling the configuration of your audio device, and once again, you can create as many devices as your hardware will handle.
@@ -218,23 +235,29 @@ Finally, we have the **JACK_BINDINGS** dropdown list, in which you'll see curren
 <br />
 <br />
 <br />
-
+<br />
 At this point we diverge into two directions. The first is using LS as a simple sampler where GIG, SFZ, or SF2 files are loaded directly into channel strips, and the second is a more complex configuration using midi maps to create a bank and patch structure with which channels can load different files when triggered with bank and program change messages from OOM2. (or your midi keyboard, if it has this capability)
 <br />
 <br />
-_______________________________________________
-<br />
-**Case 1, The Simple Sampler**
+
+
+<h2>Case 1, The Simple Sampler</h2>
+
+
 <br />
 LS serves a strong role as a simple sampler, where GIG, SFZ, and SF2 files are loaded directly into channels. If the user has the hardware capability, with sufficient RAM, fast hard drives, and multiple core CPU's, a simple sampler structure can be significant in size, and with multiple ports, and channel strips covering a wide range of usage. A typical setup, with a dual core AMD, 4GB of RAM, and 2 x 7,200 rpm HD dedicated to sample libs, with 64mb of cache each, can run a large template effortlessly. (As tested here at the OpenOctaveProject) More powerful, and faster hardware, will yield even better results in a decently tuned system, where the "bloat" of multiple GUI heavy apps and Window Managers, are reduced where possible, leaving the hardware resource to more efficiently run LS, and other audio related apps.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png]]
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png|float]]
 <br />
 To create a new channel, press the power button, in the centre vertical column in Fantasia. A new channel strip will appear.
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2.png|float]]
 <br />
+<br />
+<br />
 The channel strip has been created, and the component parts are as follows:
+<br />
+<br />
 <br />
 <br />
 <br />
@@ -292,16 +315,15 @@ It's here that you'll assign audio outputs for the strip.
 **0** followed by an arrow. This is the audio device assigned to the track.
 
 **CR** Press this button and a dialog will appear in which you can define audio output for the channel strip. Note that the default is stereo, meaning you may see something like 0 and 1. If you want the strip to be mono, assign the same number to both outputs.
-<br />
 
 
 
-__________________________________
-<br />
 
-**Case 2, The Complex Sampler**
-<br />
-<br />
+
+<h2>Case 2, The Complex Sampler</h2>
+
+
+
 As well as the simple configuration described in Case 1, LS is more than capable of taking on a complex role, using bank and patch changes to switch out loaded gig files from channels and replacing them with new ones. In order to understand this further, it's important to note the following:
 <br />
 When creating a midi map, and laying out the instruments, their load state, and how they behave, can be one of 4 definitions.
@@ -317,15 +339,18 @@ The components are relatively self-explanatory, with file loading, an index list
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
 The load mode functions are as follows:
 
 **Persistent** This is the state for loading a sample that is not a default, but is persistent in it's determination to stay loaded in the channel. 
 
 **Default** This is the state for loading a default gig file/index that gets loaded by default when the LS *.lscp file is loaded (The * defines "some" file name)
 
-**ON_DEMAND** This is, in essence, a non-live state, where a sample will only be loaded when called upon. When another sample is requested for the same channel, the previous sample is unloaded, not only from the channel, but it's pre-sample portion is unloaded from RAM as well, freeing up resource. For sequencer based bank and patch changes sent to an ON_DEMAND gig file, there is an obviously delay while the old sample is unloaded, and the new sample is loaded, and this may prove unsuitable for accurate playback, where quick switching between bank and patch changes means the gig file doesn't have time to load before the next one is called. ON_DEMAND is ideal for those users who record from a sampler directly into an OOM audio track, using the midi keyboard input to switch banks and patches, but only recording audio, and not midi. The time it takes to load a gig file is fairly short, but with enough delay that the user can prepare himself for recording straight audio from his live playing.
+**ON_DEMAND** This is, in essence, a non-live state, where a sample will only be loaded when called upon. When another sample is requested for the same channel, the previous sample is unloaded, not only from the channel, but it's pre-sample portion is unloaded from RAM as well, freeing up resource. For sequencer based bank and patch changes sent to an ON_DEMAND gig file, there is an obviously delay while the old sample is unloaded, and the new sample is loaded, and this may prove unsuitable for accurate playback, where quick switching between bank and patch changes means the gig file doesn't have time to load before the next one is called. ON_DEMAND is ideal for those users who record from a sampler directly into an OOM2 audio track, using the midi keyboard input to switch banks and patches, but only recording audio, and not midi. The time it takes to load a gig file is fairly short, but with enough delay that the user can prepare himself for recording straight audio from his live playing.
 
-**ON_DEMAND_HOLD** This is, one could say, the *sequencer* mode, where samples are loaded, and stay loaded, that is, their pre-sample portion that is loaded in RAM stays there, so the user can make multiple bank and patch changes in the same channel once all the gigs have been loaded, and any bank and patch changes from there are instant, with no delay in file playback even when issued with closely stacked bank and program changes. So the user can operate many gig files from the same track in OOM, switching banks and patches, and the playback is accurate, with every event being played as it should. For big scores, and lots of tracks, the user should note that even if multiple articulations are called from a single gig file that's loaded, LS only concerns itself with loaded the pre-sample for the file, so does so as a single instance, no matter how many times that file is used, in multiple channels if requested. The user should also note that as ON_DEMAND_HOLD retains the pre-sample portion, if the user continues to load different gig files, then the RAM usage will increase accordingly, so it's worth keeping an eye on the RAM in something like Htop, just to make sure you keep within a reasonable usage amount. At the OpenOctaveProject, we've tested LS with some sizable configurations, using lots of gig files, and LS remains remarkably efficient. RAM resources are finite, and if you keep loading gig files, you will eventually run out.
+**ON_DEMAND_HOLD** This is, one could say, the *sequencer* mode, where samples are loaded, and stay loaded, that is, their pre-sample portion that is loaded in RAM stays there, so the user can make multiple bank and patch changes in the same channel once all the gigs have been loaded, and any bank and patch changes from there are instant, with no delay in file playback even when issued with closely stacked bank and program changes. So the user can operate many gig files from the same track in OOM2, switching banks and patches, and the playback is accurate, with every event being played as it should. For big scores, and lots of tracks, the user should note that even if multiple articulations are called from a single gig file that's loaded, LS only concerns itself with loaded the pre-sample for the file, so does so as a single instance, no matter how many times that file is used, in multiple channels if requested. The user should also note that as ON_DEMAND_HOLD retains the pre-sample portion, if the user continues to load different gig files, then the RAM usage will increase accordingly, so it's worth keeping an eye on the RAM in something like Htop, just to make sure you keep within a reasonable usage amount. At the OpenOctaveProject, we've tested LS with some sizable configurations, using lots of gig files, and LS remains remarkably efficient. RAM resources are finite, and if you keep loading gig files, you will eventually run out.
 
 <br />
 <br />
@@ -334,10 +359,10 @@ Now load mode has been explained, we'll continue with creating a new bank and pa
 
 [[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog2.png|float]]
 <br />
-<br />
-<br />
-<br />
 In the picture, we can see a flute gig file has been selected from our sample directory, and that gig file contains multiple indexes. We choose the one we want, check we have the right engine (gig in this case), check the load mode, and then go to the next window to define a bank and patch number for this instrument.
+<br />
+<br />
+<br />
 <br />
 <br />
 <br />
@@ -347,16 +372,11 @@ In the picture, we can see a flute gig file has been selected from our sample di
 In the final dialog for creating a new bank and patch, we can see the name of our selected instrument, the volume slider for that instrument, should we wish to adjust it, the name of the map we're assigning the patch to, the bank value box, and the program value box. when we're sure we have it right, we press the fnish button, and our new bank and patch is created. For subsequent patches which we want to add to the same bank, in the same running session of Fantasia, the patch numbers will increase incrementally for each new patch we add. Be aware that if you mess one up, and delete it, the incremental function will not automatically step back one patch number, so check this carefully when you continue on.
 <br />
 <br />
-It's usually tough enough building large bank and patch maps, without having to do it over and again. In LS, in the Actions menu at the top left of Fantasia, you'll see the export command, and a list appears to the right of that in which you'll see the item, **Midi Instrument maps** . Select it, and save your complete midi map as an \*.lscp file without the added devices. This is your backup, and it would make sense (it does here) to save this file in more than one location, so you don't have to build the complete map again. 
+It's usually tough enough building large bank and patch maps, without having to do it over and again. In LS, in the Actions menu at the top left of Fantasia, you'll see the export command, and a list appears to the right of that in which you'll see the item, **Midi Instrument maps**. Select it, and save your complete midi map as an .lscp file without the added devices. This is your backup, and it would make sense (it does here) to save this file in more than one location, so you don't have to build the complete map again. 
 <br />
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSmidimaps.png|float]]
-<br />
-<br />
-<br />
-<br />
-<br />
 <br />
 <br />
 <br />
@@ -389,7 +409,16 @@ You can now go on with creating the rest of your map, and as you can see in this
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog4.png]]
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog4.png|float]]
+<br />
+<br />
+<br />
 <br />
 In the above picture, in the Midi Instrument Map section, we've loaded a midi map called test. When OOM2 sends bank and patch change data to this channel, the patches listed in the map will respond, and change to a new patch. 
 <br />
@@ -425,5 +454,37 @@ cat /home/myname/templates/test.lscp | nc 127.0.0.10 8888
 <br />
 The linuxsampler backend can be run from anywhere as long as we can issue netcat commands to it, so LS can load the contents of the test.lscp file. This is particularly useful in a LAN where the user seeks to spread the load of running a DAW environment across his LAN, or to use a modern phrase, his "local cloud".
 
+
+
+<h2>Instrument Database</h2>
+
+Linuxsampler comes with an Instrument Database feature, enabling the user to manage his or collection of gig and SFZ files, in a structured framework that's easy to use, and from which complex and large bank and patch midimaps can be constructed.
+
+The DB is a compile time option from source, and the default is on, that is the DB will be built without any prompting by the user. You can add a switch to the configure phase that will exclude the DB from your build.There is a further switch to set the location of the db, but in this example we're following the default.
+
+When you've built LS, a file called **instruments.db** has been added in the directory /var/lib/linuxsampler. You'll need to change permissions for this file in some cases, but to make things easier, the LS team have included a runtime switch option that will start Linuxsampler with a user specified location for the db.
+
+To locate your instrument DB in the Home directory, as single user access:
+
+Go to the /var/lib/linuxsampler directory and copy **instruments.db**. Paste it in your Home directory, and set the permissions accordingly, so you the user can access and edit the DB.
+
+Start LinuxSampler with the following:
+
+$    linuxsampler --instruments-db-location=/path/to/the location/of/instruments.db
+
+In our setup, we use a directory in HOME called **oofactory** to store important OOM files, so the command would read:
+
+
+$ linuxsampler --instruments-db-location=/home/alex/oofactory/instruments.db
+
+When the linuxsampler backend has started, you can then open Fantasia, and have immediate and editable access to your database.
+
+<h3>Building Midimaps with the DB</h3>
+
+Once you've populated the DB with your GIG and SFZ collection, from your drive or drives, building midimaps becomes a lot easier than adding banks and patches one at a time. 
+
+Create a midimap, then go to the DB, and selected the instruments you want in that map, using the SHIFT and CTRL modifiers to make multiple selections. Once you've highlighted what you want, right click to select the midimap you want the patches to go into. A new dialog appears where you set the bank and patch number for the first patch you wish to add, and there's a checkbox that when enabled, will automatically add the remaining patches sequentially from that initial bank and patch setting. Check the box, and hit OK. The map is automatically populated. If you wish to add multiple banks with patches to the same maps, then simply follow the process again, setting the bank and patch number for the first selection, as, for example, the next bank number.
+
+The Linuxsampler Database feature is a powerful one, and saves a lot of time when creating large midimap collections for use in OOM.
 
 *work in progress......*

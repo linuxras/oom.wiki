@@ -2,37 +2,56 @@
 ________________________________
 
 
-[Home](https://github.com/ccherrett/oom/wiki)
+[ **Home**](https://github.com/ccherrett/oom/wiki)
 
-[Installing OOM](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
 
-[Getting started](https://github.com/ccherrett/oom/wiki/Getting-Started)
+[ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
-[Creating a project](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+* [Menu](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
-[Windows](https://github.com/ccherrett/oom/wiki/Windows)
+[ **Creating a project** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
-[The Composer](https://github.com/ccherrett/oom/wiki/The-Composer)
+[ **The Composer** ](https://github.com/ccherrett/oom/wiki/The-Composer)
 
-[Performer](https://github.com/ccherrett/oom/wiki/Performer)
+* [Composer Menus](https://github.com/ccherrett/oom/wiki/Composer-menus)
+* [Transport and Toolbars](https://github.com/ccherrett/oom/wiki/Transport-Toolbars)
+* [The Orchestra Pit](https://github.com/ccherrett/oom/wiki/Orchestra-Pit)
+* [Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
+* [Epic Views](https://github.com/ccherrett/oom/wiki/Epic-Views)
+* [Mixerdock](https://github.com/ccherrett/oom/wiki/Mixerdock)
+* [Midi Assign](https://github.com/ccherrett/oom/wiki/Midi-Assign)
+* [Punch Loop Marker](https://github.com/ccherrett/oom/wiki/Punch-Loop-Marker)
+* [Metronome](https://github.com/ccherrett/oom/wiki/Metronome)
+* [Tempo and Keysignature](https://github.com/ccherrett/oom/wiki/Tempo-Key)
+* [Big Window](https://github.com/ccherrett/oom/wiki/Big-Window)
+* [Plugins](kttps://github.com/ccherrett/oom/wiki/Plugins)
 
-[Mixer Window](https://github.com/ccherrett/oom/wiki/Mixer-Window)
+[ **The Performer** ](https://github.com/ccherrett/oom/wiki/Performer)
 
-[TrackView](https://github.com/ccherrett/oom/wiki/TrackView)
+* [Performer Menus](https://github.com/ccherrett/oom/wiki/Performer-menus)
+* [The Conductor](https://github.com/ccherrett/oom/wiki/The-Conductor)
+* [Tracklist](https://github.com/ccherrett/oom/wiki/Tracklist)
+* [Quantize](https://github.com/ccherrett/oom/wiki/Quantize)
 
-[Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
 
-[Patch Sequencer](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+[ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
 
-[Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+* [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
 
-[Shortcuts](https://github.com/ccherrett/oom/wiki/Shortcuts)
+[ **Working-with-Audio** ](https://github.com/ccherrett/oom/wiki/Working-with-Audio)
 
-[Automation](https://github.com/ccherrett/oom/wiki/Automation)
+* [Automation](https://github.com/ccherrett/oom/wiki/Automation)
 
-[Linuxsampler](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+[ **Mixer** ](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 
-[Yoshimi](https://github.com/ccherrett/oom/wiki/Yoshimi)
+[ **Shortcuts** ](https://github.com/ccherrett/oom/wiki/Shortcuts)
+
+[ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
+
+[ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+
+[ **Yoshimi** ](https://github.com/ccherrett/oom/wiki/Yoshimi)
 
 ________________________________
 
@@ -42,3 +61,4 @@ www.openoctave.org
 
 www.linuxsampler.org
 
+[Yoshimi](http://sourceforge.net/projects/yoshimi/)

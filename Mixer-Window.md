@@ -1,300 +1,71 @@
 The mixer is a detailed view of all the tracks and buss tracks in your project. The mixer can be more clearly defined by the user to show what he or she wishes, with an View menu in which the user can check on or off by track/buss type.
+
+As well as Views, our Mixer can show your Custom Views as well, and you can use the Mixer OrchestraPit dock on the left to select which view, or combination of views, you'd like to see visible.
+<br />
+
+**Mixer Strips**
+
+**The Mixer**
+
+**Rows**
+
+**Mixer Views**
+
+**Effects Plugins**
+
+<h2>Mixer Strips</h2>
+
+There are multiple Mixer strip types in OOM, so we've added a specific page for track and mixer strip types, which can be found here:
+
+[ **Tracks** ](https://github.com/ccherrett/oom/wiki/Tracks)
+
+
+<h2>The Mixer</h2>
 <br />
 <br />
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/mixer.png]]
-<br />
-<br />
-**Midi track mixer strip**
-
-
-[[https://github.com/ccherrett/oom/wiki/images/mixer-midi.png|float]]
-<br />
-<br />
-<br />
-The Midi mixer strip above has the following functions, reading from the top down:
-
-**Var** (Variable. Assignable to any midi CC value you designate for any instrument set that responds to that CC command)
-
-**Rev** (Reverb. For manipulating the Reverb of any midi instrument set that responds to this command)
-
-**Cho** (Chorus. For manipulating the Chorus of any midi instrument set that responds to this command)
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-**Slider and VU.** Midi VU events are calculated on the events that occur at points in the timeline. This is not a value driven VU display in the same sense as an Audio signal, but shows you the occurence of midi events. Useful for monitoring your midi playback, and input.
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-**Pan.** This is midi pan, and will send a CC pan message to any device you're sending midi to.
-<br  />
-
-
-the six buttons at the bottom of the Midi Mixer strip are as follows:
-
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the data signal is disabled.
-
-**Record** on/off (top right icon) Coupled with the record button in the midi track header, and can be toggled on and off.
-
-**Mute** on/off (middle left icon) Coupled with the mute button in the midi track header, and can be toggled on and off.
-
-**Solo** on/off (middle right icon) Coupled with the solo button in the midi track header, and can be toggled on and off.
-
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
-
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.       
-
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-**Wave track mixer strip**
-
-
-[[https://github.com/ccherrett/oom/wiki/images/mixer-wave.png|float]]
-<br  />
-The Wave track associated mixer strip has the following functions, reading from the top down:
-
-**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
-
-**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
-
-The two buttons under the EffectsRack are:
-
-**mono/stereo** (left button) This button changes your wave track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
-<br />
-**Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Wave Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Wave track, with the Wave track main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
-
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
-
-**Pan** (rotary fader, and value box) This is the pan control for the Wave mixer strip.
-
-the six buttons at the bottom of the Wave track Mixer strip are as follows:
-
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
-
-**Record** on/off (top right icon) Coupled with the record button in the Wave track header, and can be toggled on and off.
-
-**Mute** on/off (middle left icon) Coupled with the mute button in the Wave track header, and can be toggled on and off.
-
-**Solo** on/off (middle right icon) Coupled with the solo button in the Wave track header, and can be toggled on and off.
-
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
-
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
-
-
-Underneath the 6 buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
-A little more explanation:
-
-**Off.** Disables automation. No automation data written in the track will be read when playback is running.
-
-**Write.** When this state is active, and the Wave track is record-armed, the user can start playback, and move the fader in the Wave strip up and down, writing automation values. Stop playback and the write state is dormant.
-
-**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
-
-**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
+[[https://github.com/ccherrett/oom/wiki/images/mixer-window-types.gif]]
 
 
 
+<h2>Rows</h2>
 
-**Effects Automation**
+The OOM mixer is a tool of use not only mixing, but one of observation as a workflow enhancement. Working with a lot of tracks, whethere they're midi,audio, checking inputs or busses, or maybe setting aux levels across multiple busses and tracks can be just as....administrative as scrolling a lot of tracks up and down in the Composer. Using the same View driven design, where as little as possible is required of the user to get where they want, and see what they want to see, we added rows to the OOM mixer. There are 5 row settings, and dependent on your monitor height, you'll be able to observe,edit, and check a lot of Mixer strips, at once.
 
-In addition to the default automation parameters in a Wave track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Wave track header, those values will appear as well.
+In the example gif below, we show a brief walkthrough 1-3 rows, and even with the width of image restriction in this wiki, a lot of strips can be viewed at once, maintaining a more than usable "throw" on the gain sliders in each strip.
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-window-rows.gif]]
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-**Input track mixer strip**
 
+On the left of each row is the tool section containing 2 icons. 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-input.png|float]]
-<br  />
-The Input track associated mixer strip has the following functions, reading from the top down:
+The double arrow icon will change the width of all strips in the row, so for example, your top row could be all narrow, and the second row all wide. 
 
-**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
+The style icon below that opens a menu, in which you'll find 4 options to change the "style colour" of the strips. More about style selection can be found on our Tracks wiki page, with an entry for each mixer strip type.
 
-**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
+At the bottom of the Mixer, on the left, is a dropdown menu called **Rows**. Use this to decide how many rows you want in view at any time. 
 
-The two buttons under the EffectsRack are:
+Next to that is the Global double arrow icon, which will set all strips, in all rows, to narrow or wide. 
 
-**mono/stereo** (left button) This button changes your Input track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
 
+<h2>Mixer Views</h2> 
 
-**Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Input Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Input mixer strip, with the Input buss main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
 
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
+The mixer will accept the same views as the Composer, and using the Mixer Views dock on the left, you can switch between view quickly and effectively. 
 
-**Pan** (rotary fader, and value box) This is the pan control for the Input mixer strip.
+The views are global, and you can just as easily create specific views for the Mixer, displaying only those Inputs, Midi and Audio Tracks, Busses. Auxes, and Outputs that you want to see at a given moment in your workflow.
 
-the five buttons at the bottom of the Input track Mixer strip are as follows:
+To create Mixer specific views, go to the Views tab in the Composer Orchestra Pit, and open the Views Manager dialog. 
 
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
 
-**Mute** on/off (middle left icon) Coupled with the mute button in the Input track header, and can be toggled on and off.
 
-**Solo** on/off (middle right icon) Coupled with the solo button in the Input track header, and can be toggled on and off.
+<h2>Effects Plugins</h2>
 
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an external port as an input port for the track.
+All Audio type Mixer strips will accept effects plugins, LV2, Ladspa, and DSSI.
 
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
+For a more detailed explanation about Plugins, go to the wiki page:
 
-Underneath the five buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
-A little more explanation:
-<br />
-**Off.** Disables automation. No automation data written in the track will be read when playback is running.
-
-**Write.** When this state is active, and the Input track is record-armed, the user can start playback, and move the fader in the Input mixer strip up and down, writing automation values. Stop playback and the write state is dormant.
-
-**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
-
-**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record-arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
-
-
-
-
-**Effects Automation**
-
-In addition to the default automation parameters in an Input track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Input track header, those values will appear as well.
-
-
-
-<br  />
-**Output track mixer strip**
-
-
-[[https://github.com/ccherrett/oom/wiki/images/mixer-output.png|float]]
-
-
-
-The Output track associated mixer strip has the following functions, reading from the top down:
-
-**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
-
-**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
-
-The two buttons under the EffectsRack are:
-
-**mono/stereo** (left button) This button changes your Output track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
-
-
-
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
-
-**Pan** (rotary fader, and value box) This is the pan control for the Output mixer strip.
-
-the six buttons at the bottom of the Output track mixer strip are as follows:
-
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
-
-**Record** on/off (top right icon) Coupled with the record button in the Output track header, and can be toggled on and off.
-
-**Mute** on/off (middle left icon) Coupled with the mute button in the Output track header, and can be toggled on and off.
-
-**Solo** on/off (middle right icon) Coupled with the solo button in the Output track header, and can be toggled on and off.
-
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
-
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
-
-Underneath the 6 buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
-A little more explanation:
-
-**Off.** Disables automation. No automation data written in the track will be read when playback is running.
-
-**Write.** When this state is active, and the Output track is record-armed, the user can start playback, and move the fader in the Wave strip up and down, writing automation values. Stop playback and the write state is dormant.
-
-**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
-
-**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
-
-
-
-
-**Effects Automation**
-
-In addition to the default automation parameters in an Output track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Output track header, those values will appear as well.
-
-
-<br  />
-**Aux track mixer strip**
-
-
-[[https://github.com/ccherrett/oom/wiki/images/mixer-aux.png|float]]
-<br  />
-
-
-**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
-
-**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
-
-The two buttons under the EffectsRack are:
-
-**mono/stereo** (left button) This button changes your Aux track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
-
-
-
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
-
-**Pan** (rotary fader, and value box) This is the pan control for the Aux mixer strip.
-
-the four buttons at the bottom of the Aux track mixer strip are as follows:
-
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
-
-**Mute** on/off (middle left icon) Coupled with the mute button in the Aux track header, and can be toggled on and off.
-
-**Solo** on/off (middle right icon) Coupled with the solo button in the Aux track header, and can be toggled on and off.
-
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
-
-Underneath the 4 buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
-A little more explanation:
-
-**Off.** Disables automation. No automation data written in the track will be read when playback is running.
-
-**Write.** When this state is active, and the Output track is record-armed, the user can start playback, and move the fader in the Wave strip up and down, writing automation values. Stop playback and the write state is dormant.
-
-**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
-
-**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
-
-
-
-
-**Effects Automation**
-
-In addition to the default automation parameters in an Output track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Output track header, those values will appear as well.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 
 

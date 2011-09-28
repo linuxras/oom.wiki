@@ -1,131 +1,121 @@
+<br />
+**The Performer**
+
 If the Arranger Window is the panoramic view of your project, then the Performer is the workshop. It's in this pianoroll style canvas where dedicated midi users do much of their work, shaping and molding a midi performance with the primary tool of their trade.
 
-The Performer (PR) is, using the same analogy, a complete toolset. Any midi data can be inputted, edited, or removed, in the PR. The PR can hold several parts at a time, doing away with the need for multiple PR windows, one for each part. For example, in the picture below you can see in the controller lane for volume, with some faint lines running across the drawn volume swell. These are the current volume settings for inactive parts you've loaded into the PR. They serve as a guide when you're editing controller data across multiple parts, and make it easy to "match" data you're inputting across those parts. 
+The Performer is, using the same analogy, a complete toolset. Any midi data can be inputted, edited, or removed. The Performer can display several parts at a time, doing away with the need for multiple part windows. 
 
+Where possible in this page, we've tried to keep images a natural size, within the limitations of the wiki page dimensions. 
 
-[[https://github.com/ccherrett/oom/wiki/images/PR8.png]]
+This page describes static functions, toolsets, and functions in the Performer.
 
-The Performer contains 5 essential sections.
-<br />
-**The Menu section**
+For information about how to live and step input record and edit in the Performer, see the wiki page:
 
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/PR3.png]]
-<br />
-In the Menu region, there are the menus for PR related options and functions. On the right of this bar is a text box showing current patch loaded for the active part. When you have program change flags for the part, it will change accordingly.
-
-
-<br />
-**The Transport section**
-
-[[https://github.com/ccherrett/oom/wiki/images/PR7.png]]
-
-
-The transport section contains all the essentials for managing transport state, the midi panic button, and values for the part, or active note you're working with.
+[ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
 <br />
 <br />
+<br />
+**Performer Menus**
 
-*The Tool icons:*
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/pointertool.png|float]]
+**The Performer Canvas**
 
-**Pointer**  The pointer is your default to navigate and select with. 
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/drawingtool.png|float]]
+**The Performer Orchestra Pit**
 
-**Pencil** The pencil can be used to draw notes in the main canvas and draw events in the controller lanes. Hold the SHIFT key with the pencil, and draw any curve or shape you want. 
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/erasertool.png|float]]
+**Ruler**
 
-**Eraser** The Eraser tool removes events you click on.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/linetool.png|float]] 
+**Vertical Piano Keyboard**
 
-**Linetool**   The line tool, used in the controller lanes, is used as a click once, click again tool to create smooth sets of events. After selecting the line tool, you click where you want the line to start, and then move the mouse to where you want the line to end, and click again. This draws a line across events, and modifies them accordingly.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/stepinput.png|float]]
+**Controller Lanes**
 
-**step input** This toggle button (CTRL + F8) turns step inputting on and off.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/audio.png|float]]
+**Keyswitches**
 
-**Speaker** The speaker button turns on and off the ability to hear the currently active note.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/multiparttool.png|float]]
+**Toolbars**
 
-**Multipart** The multipart button shows or hides any ghosted parts or notes in the main canvas.
-<br />
-*The Transport icons:*
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Universal return** (Shortcut ** U ** ) This is the universal return tool. This function enables you to set a playback position with the cursor (PB), start playback, and when you press stop, the PB will return to the position you set automatically. A highly useful feature for tweaking and editing the same phrase until it's what you want. To turn it off, press CTRL + U, and the PB cursor will behave normally.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/looptool.png|float]] 
+**Useful Commands and Shortcuts**
 
-**Loop** This is the loop function tool. 
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/leftindicator.png|float]] 
+**Midi Plugins**
 
-**Left Indicator** This is the left indicator icon, used for positioning the left indicator in the ruler, and usually associated as one of a pair with the right indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/rightindicator.png|float]] 
 
-**Right Indicator** This is the natural partner of the Left Indicator.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/backtostart.png|float]] 
+<h2>Performer Menus</h2>
 
-**Home** (Shortcut **Home** ) This function is to return the playback cursor to the start of your project.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/reverse.png|float]] 
+The Performer Menus are modest in size, as we've moved many of the important functions into the Orchestra Pit, and removed actions that have little relevance to working in the Performer itself.
 
-**Reverse** (Shortcut **CTRL + Left Arrow**) This function moves the playback cursor back in the timeline, by grid, according the the snap value you have set.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/forwards.png|float]] 
+Detailed explanation of the actions remaining in the Performer Menus can be found here:
 
-**Forwards** (Shortcut **CTRL + Right Arrow**)  This function moves the playback cursor forward in the timeline, by grid, according the the snap value you have set.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/stop.png|float]] 
+[ **Performer Menus** ](https://github.com/ccherrett/oom/wiki/Performer-Menus)
 
-**Stop** (Shortcut **SPACE** as a toggle with the **play** function) This function stops playback.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/play.png|float]] 
 
-**Play** (Shortcut **SPACE** as a toggle with the **stop** function)  This function starts playback.
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/record.png|float]] 
+<h2>The Performer Canvas</h2>
 
-**Record** (Shortcut toggle **R** on/off ) This function arms and dis-arms the global record state, and arms a selected track as well, if the track is not armed already. 
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/solo.png|float]]
 
-**Solo Button** As the name says, this is the solo button for the track you're working in. (shortcut is **S** , the same as the solo function in the main Arranger window)
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/panic.png|float]] 
-
-**Panic**  (Shortcut **P** ) This function is Midi Panic, and it sends an all notes off message globally, immediately stopping any midi events playing at the time. Highly useful for cutting off hanging midi notes, if the sampler or synth fails to responds to normal note off events, or the event was lost, for some reason.
-<br />
+[[https://github.com/ccherrett/oom/wiki/images/performer-part-1.gif|float]]
 
 
 
-**The Orchestra Pit**
+The Performer is your artistic canvas, ready for your creative input. It's here that notes are entered,edited, and removed. Program changes can added and removed in the ruler, and you can add and edit any CC information in the controller lanes.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/PR4.png|float]]
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-It's here in the Conductor tab of the Orchestra Pit that we notice a similarity with the main arranger window resource centre tab "Patch Sequencer". This section, and that tab, are linked, and any changes made in the Performer (PR) Patch Sequence will reflect in the Resource Centre tab. In the above picture, you can see there are a set of tabs already loaded with some checked, ready to use the Patch Sequencer. (You can find our more about the Patch Sequencer and how it works, in the Patch Sequencer page of this manual)
+
+<h2>The Performer Orchestra Pit</h2>
+
+The Performer Orchestra Pit has 3 Tabs, The Conductor, Tracklist, and Note Info.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-001.png|float]] The Performer Conductor Tab contains the Patchlist, Patch Sequencer, Utilities, and the Advanced section. The components are as follows:
+
+* **Name and part selection** At the top of the Conductor Tab is the name of the track. Either side of the name are two arrows, and these can be use to go to the Previous or Next part.
+* **Patchlist And Patch Sequencer** The Patchlist and Patch Sequencer comprise our unique and specially built engine to automate the process of loading patches, and adding patches to the timeline ruler in OOM.
+
+A more detailed explanation of the Patch Engine, and its functions, can be found at the wiki page:
+
+[ **Patch Sequencer** ](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+
+* **Utilities** The Utilities panel contains **Quantize** and **Snap** settings for the canvas, and each one can set independent of the other, using the dropdown menus.
+The **To** dropdown menu contains 4 conditional selections that you can choose from to apply the Quantize and Snap settings to, being **All Events**,  **Selected Events**, **Looped Events**, and **Selected + Looped Events**. All Events is the default.
+
+Below that are some special functions. 
+
+**Transpose** The rising arrow icon when toggled applies transpose to all parts currently loaded in the Performer instance. This depends on the transpose settings next the icon, and whether the checkbox is active. (checked) So the user would set a transpose range in the textbox, check the box, then toggle the icon active to apply transpose. 
+
+*-12 is down 1 octave, and +12 is up 1 octave. 0, which is the default, represents no transposition.* 
+
+To the right of the textbox is a small lamp, and this is your midi input indicator, which will light up when you send midi input to the track.
+The **Comment** icon on the right toggles on and off text based comments and indications in the main canvas, the primary role being to show patchnames that have been assigned to keyswitches for the currently active track. See the **Keyswitch** Section of this page for more detailed information.
+
+
+Below these special functions is the **Advanced** checkbox, which when checked shows the port and midi information for the current tracks. 
+
+Once you've opened the advanced section, you'll see a set of midi controls and parameters for your selected track.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/advanced-new-1.png|float]] 
+
+These controls are as follows:
+
+* **ports** This is a drop down list of all the midi ports you created for your project. (The example shows 10:1st-violins)
+* **CH** the value box below that is the output midi channel for the track. You can set this to the channel you wish to send midi data on.
+* **in** This is your input for the track, and in here you select which input device or port you want to supply midi data to the track. Press the button, and a list will come up showing all the ports you created for your project.
+* **Record** This button when pressed records all midi settings to the track, from the current parameter values in the Advanced section.
+* **H-Bank** This is the high bank (MSB) value for the currently loaded bank and patch.
+* **L-bank** This is the low bank (LSB) value for the currently loaded bank and patch.
+* **Prog** this is the parameter for the Program Changes.
+* **Vol** this is the parameter for the midi track volume.
+* **Pan** this is the parameter for the midi track pan.
+* **transpos** this is the parameter for midi track transposition.
+* **delay** this is the parameter for midi track delay.
+* **length** this parameter sets the default length of an inputted midi note. Be aware that the note will still appear as full length in the Performer Canvas, if you have input the note by Step Input, for example. It will "sound" relative to the percentage you've set.
+* **compr.** this parameter sets the default midi compr of the midi track.
+* **Velocity** this parameter sets the default velocity for the midi track. 
 
 <br />
 <br />
 <br />
 <br />
+[[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-002.png|float]] 
+The Tracklist tab is a Performer specific tab that contains our powerful in house built Tracklist engine.
+For a more detailed explanation of Tracklist and the functions, go to the wiki page:
+
+[ **Tracklist** ](https://github.com/ccherrett/oom/wiki/Tracklist)
 <br />
 <br />
 <br />
@@ -150,89 +140,323 @@ It's here in the Conductor tab of the Orchestra Pit that we notice a similarity 
 <br />
 <br />
 <br />
-**The Performer canvas**
+[[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-003.png|float]] 
+The Note Info tab is a Performer specific tab that contains data for a currently selected note in the Performer canvas. 
+
+The parameters are as follows:
+
+* **Start** This indicates the start position of the note, in reference to the timeline.
+* **Len** Indicates the length of the note
+* **Pitch** indicates the pitch of the note
+* **Velo On** indicates the initial velocity of the note
+* **Velo Off** indicates the departure velocity of the note.
+* **BG Brightness** changes the transparency value for notes when they are non-active, and shaded in the background. Some users might prefer a more robust setting, where others will decide on a very faint setting. The choice is yours.
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
+<h2>Ruler</h2>
+
+The ruler in the Performer mirrors that in the Composer. It's a constant view of where you are in your project, and a vehicle for aligning Punch in and Out Indicators, as well as Markers. Instrument patches are added to the ruler top bar in the Performer, and above the ruler on the right is a textbox which displays the current patch. This will change as the Playback Cursor passes over patches, if the patches are different.
+
+* Patches are green flags at the top of the ruler bar
+* Markers are Oranges flags in the middle of the ruler bar. Note that you can add Markers from the Composer, but you can't add Markers in the Performer.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-ruler-1.png]]
+
+for more information on how to add patches to the ruler, see the wiki page:
+
+[ **Patch Sequencer** ](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+
+There is a separate wiki page for Punch in and out, Loop, and Markers which can be found here:
+
+[ **Punch Loop Marker** ](https://github.com/ccherrett/oom/wiki/Punch-Loop-Marker)
 
 
-[[https://github.com/ccherrett/oom/wiki/images/PR5.png]]
+<h2>Vertical Piano Keyboard</h2>
+
+The Vertical Piano Keyboard next to the main canvas on the left isn't just for show. As well as an essential pitch indicator for the main canvas, it's a tool of use for auditioning, and pitch based keyswitch management, as well as your instrument range identifier.
+
+<h3>Auditioning</h3>
+
+With the Sound icon activated in the Performer Toolbar, press a note on the keyboard with your mouse. You'll hear sound, and the keyboard is responsive to Velocity and duration. for a lower velocity, press the note nearer to the main canvas. For a greater velocity, press the note nearer to the Orchestra Pit.
+
+Note that when you press a note the key changes colour to Gold. As you move the cursor over the main canvas or the keyboard, the associated pitch will highlight as Gold in the keyboard, so you will always know where you are.
+
+<h3>Pitch based keyswitch management</h3>
+
+The keyboard also displays any keyswitches you've set, using the procedure in the section on this page, called **Keyswitches**.  As described below, if the instrument range of a patch is shown, and you have a greyed area which represents a non playable range, then this is where keyswitches can be safely added. Watch the .gif at the top of this page to see the changes that occur as different patches are displayed in the keyboard, and the difference in playable instrument range for each.
+
+<h3>Instrument Range Identification</h3>
+
+For any Instrument Set patch that represents an external sample format in which instrument range is coded or scripted (like a GIG or SFZ file for example), and was created using our unique **Import** function in the Instrument Set manager, the playable range of the patch will be represented in the keyboard. Black and White notes are playable, and will be sounded, and the non playable range will be greyed out. 
 
 
-The PR canvas is your canvas, ready for your creative input. It's here that notes are entered,edited, and removed, program changes are entered (in the ruler bar)and removed, and is a direct picture of where you are in the timeline.
+
+<h2>Controller Lanes</h2>
 
 
 **The controller lanes**
 
 
-[[https://github.com/ccherrett/oom/wiki/images/PR6.png]]
+[[https://github.com/ccherrett/oom/wiki/images/performer-controller-1.png]]
 
 
-The controller lanes are your window to expression. In the controller lanes, with the pencil tool (shortcut is ** D ** ) you can draw curves, lines, edit events of all types and any function that is CC editable. By default, the PR opens with Volume and Velocity lanes open, but with the **CTRL** button at the bottom of the controller lane section, you can popup a menu to add more lanes. Each lane has an S and a X in its header. S opens the menu to change the CC type, and X closes the lane.
+The controller lanes are your window to midi expression, and it's in the lanes where a mechanical representation written in midi can come to life.
+
+In the controller lanes, with the pencil tool (shortcut is **D** ) you can draw curves and edit events of all types and any function that is CC editable. 
+
+You can also edit lines of events, and draw in new ones with the line tool, for which the shortcut  is **F**. Position the mouse cursor at the point you want to start the line, and click, then position the cursor where you want the line to end, and click again. This works in all lanes.
+
+By default, the Performer opens with Volume, Velocity, and Modulation lanes open, but with the [[https://github.com/ccherrett/oom/wiki/images/performer-control-lane-icon.png]]   **CTRL** icon at the bottom of the controller lane section, you can popup a menu to add more lanes. Note that at the moment, additional lanes are not saved in view when the Performer instance is closed.
+
+Each lane has an + and a X in its header. + opens the menu to change the CC type, and X closes the lane.
+
+The value box under each knob in each controller lane will reflect the current values at the playback cursor position, and is editable.
 
 
+<h2>Keyswitches</h2>
 
+Keyswitches can be set in OOM for any patch you want, from the Instrument Set assigned to the port for the track.
+
+The process is as follows:
+
+In the Performer piano keyboard, on the left of the main canvas, pick a key that is out of the range of your instrument set for the track, in the grey areas above or below the playing range. The playing range can be defined as the black and white keys, and out of the instrument range as the grey.
+
+Right click on a key, and a dialog will open, showing the same instrument set you have for the track.
+Choose a patch, and in the textbox at the top of the dialog, confirm it's the one you want.
+
+[[https://github.com/ccherrett/oom/wiki/images/keyswitch-dialog-1.png|float]] The pic shows the following:
+
+* At the top of the dialog is **Default patch** and the key the patch is assigned to, in this case **Note:G7**.
+* Under this is a textbox with the name of the patch you've selected assigned to the key. If you wish to change this, remove the patch with the trash icon on the right, then select another patch.
+*  In the main panel, called **Select Patch** is our list of groups and patches we choose from, which is the instrument set .idf assigned to the port assigned to this track.
+* The next text box down is called **Key Comments**, and you can add extra information here of your own choosing.
+* the next text box down is called **Patch Key Comments** where you can add additional information as you choose.
+* Once you've complete all the details, confirming you have the patch you want, then the button at the bottom of the dialog, called **Save Settings**
+
+The dialog will close, and the patch you selected will be assigned to the key you've chosen. If you wish to add further patches, then follow the same process for each key. To change a patch assignment, rightclick on the key, remove the patch and select a new one.
+
+Our keyswitch system was designed for speed, and flexibility. It's an ideal way for the user to select their favourite patches from what might be a large selection, and have them accessible at the press of a key.
+
+*User Tip. Use a second midi keyboard, with the octave range set to bring your keyswitches into playable range. You can then just press a key on the second keyboard, and get on with creating. Midi tracks in OOM will accept multiple inputs.*
+
+
+[[https://github.com/ccherrett/oom/wiki/images/keyswitch-dialog-2.png|float]] 
 <br />
 <br />
-**Some useful commands**
+<br />
+<br />
+
+This pic shows a large selection of patches assigned to keys. note for the key G7, our demonstration key, there are 3 Text labels from left to right, being the patch, the key comment, and the patch key comment.
+
+The keyswitch canvas text can be shown or hidden by toggling the comments icon in the Utilities panel in the Performer Conductor tab. 
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-comments-icon.png]] 
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<h2> Performer Toolbars</h2>
+
+<h3>Cursor</h3>
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-tooolbar-cursor-position.png]]
+
+This indicator displays the current cursor position
+
+<h3>Performer Transport Toolbar</h3>
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-home.png]]
+
+**Start** (Shortcut **Home** ) This function is to return the playback cursor to the start of your project. 
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-return.png]]
+
+**Return** This icon turns on the return function, at the current playback cursor position. When active, the playback cursor will return to the same place in the timeline each time playback is stopped.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-rewind.png]]
+
+**Rewind** When pressed, this action rewinds the playback cursor along the timeline.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-forward.png]]
+
+**Forward** When pressed, this action moves the playback further along the timeline.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-toggles.png]]
+
+**Stop** This is the stop icon, and when pressed, stops playback.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-play.png]]
+
+**Play** This is the playback icon, and when pressed, initiates playback.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-metronome.png]]
+
+**Metronome** This toggle icon turns the metronome on and off.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-record.png]]
+
+**Record** This is the global record icon, and when active, records during playback. It turns off again, when playback is stopped.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-mute.png]]
+
+**Mute** The Mute icon, when pressed, mutes the current active part.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-solo.png]]
+
+**Solo** The Solo icon, when pressed, solos the current active part.
+
+
+<h3>Performer Edit Toolbar</h3>
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-pointer.png]]
+
+**Pointer** The pointer is your default to navigate and select with.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-pencil.png]]
+
+**Pencil** The pencil can be used to draw notes in the main canvas and draw events in the controller lanes. Hold the SHIFT key with the pencil, and draw any curve or shape you want.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-eraser.png]]
+
+**Eraser** The Eraser tool removes events you click on.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-line.png]]
+
+**Line** The line tool, used in the controller lanes, is used as a click once, click again tool to create smooth sets of events. After selecting the line tool, you click where you want the line to start, and then move the mouse to where you want the line to end, and click again. This draws a line across events, and modifies them accordingly.
+
+
+<h3>Epic Toolbar</h3>
+
+The Epic Toolbar contains 4 icons for Epic Pointer, Epic Pencil, Epic Record, and Multipart.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-pointer.png]]
+
+**Epic Pointer** The Epic pointer when active enables selecting, drawing, and editing events in the canvas across all visible parts with one action.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-pencil.png]]
+
+**Epic Pencil** The Epic pencil when active when active enables drawing events in all parts selected in the tracklist, and visible in the canvas.. Draw once, and all parts are affected.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-record.png]]
+
+**Epic Record** The Epic Record function enables Record Arm on all tracks currently selected in the tracklist.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-multipart.png]]
+
+**Epic Multipart** The Epic Multipart icon is a toggle that makes all parts checked in the tracklist visible, or shows only the last selected part.
+
+
+<h3>Performer Step Toolbar</h3>
+
+This tool bar contains 3 icons for Step Input, Sound, and Panic.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-step-toolbar-step.png]]
+
+**Step Input** This toggle on/off icon enables Step Input into the canvas from the input device set as input in the track. 
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-step-toolbar-sound.png]]
+
+**Sound** This toggle on/off icon turns the sound on and off for step input. When turned on, you can hear the notes you're entering.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-step-toolbar-panic.png]]
+
+**PANIC** This valuable icon when pressed sends a All-notes-off message globally, to all midi output ports. Useful when a synth or sampler misses a note off message, and keeps sounding after playback has stopped.
+
+
+
+<h3>Punch Toolbar</h3>
+
+This tool bar contains 3 icons, for Loop, Punch In, and Punch Out.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-punch-toolbar-loop.png]]
+
+**Loop** This is the loop function tool.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-punch-toolbar-left.png]]
+
+**Punch In** This is the Punch In icon, used for positioning the punch in indicator in the ruler, and usually associated as one of a pair with the punch out indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording and loop boundaries.
+
+[[https://github.com/ccherrett/oom/wiki/images/performer-punch-toolbar-right.png]]
+
+**Punch Out** This is the natural partner of the Punch In Indicator.
+
+
+For more information about Loop, Punch In, and Punch Out, and their functions, go to the wiki page:
+
+[ **Punch Loop Marker** ](https://github.com/ccherrett/oom/wiki/Punch-Loop-Marker)
+
+
+<h2>Useful Commands and Shortcuts</h2>
+
+
 <br />
 There are some shortcuts in the PR that will help speed up your workflow, and enhance your midi editing experience. Here's a few:
-<br />
-[[https://github.com/ccherrett/oom/wiki/images/PR9.png|float]] **Universal return** (Shortcut is **U** )This shortcut gives you the opportunity to start the playback cursor from the same spot in the timeline, when turned on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on and select a new universal position, simply press **U** again, and move the PB to a new location, repeating the process again, if desired. you can reset the position at any time, even during playback.
 
-To turn the Universal Position function off, press **CTRL + U** .
-<br />
-**CTRL + RETURN** The ctrl + return action performs a specific task in the PR, and that is move the focus around what we consider to be the working trio of panels, being the patch list, patch sequencer, and main canvas. From inside either the patch sequencer, or main canvas, you can insert patches in the timeline where the PB cursor is located. It is more than reasonable to assume that when inserting patch changes in, for example, a song length part, you need never leave the patch sequencer when inserting patches in the timeline, for the entire length of the part. CTRL + return will enable you to rotate from panel to panel quickly, without using the mouse, if so desired. And this function proves highly useful when adding patches to the PS from the patch list. Add the patches you want, with the **I** key, then press ctrl + return to move the focus to the PS, and start adding patche to your masterpiece. Both the patch list, and the patch sequencer can be navigated with the up and down arrows. *Note that pressing left or right arrows moves the focus back to the main canvas automatically.*
-<br />
-<br />
-**Zoom and Scroll** The zoom and scroll features in the PR are excellent, and easy to use with few shortcuts to learn. In summary:
-<br />
-Vertical Zoom --  **CTRL + SHIFT + PgUp/Pgdown** .
+[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-return.png]] 
 
-Horizontal zoom -- **CTRL + PgUp/PgDown** .
+**Universal return** (Shortcut is **U** )This shortcut gives you the opportunity to start the playback cursor from the same spot in the timeline, when turned on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on and select a new universal position, simply press **CTRL +U** again, and move the PB to a new location, repeating the process again, if desired. You can reset the position at any time, even during playback.
 
-Scroll canvas up and down -- **SHIFT + PgUp/PgDown** .
 
-Scroll canvas horizontally -- **H/L**  (left/right).  
 <br />
+**CTRL + RETURN** This action performs a specific task in the Performer, and that is return the focus to the Performer main canvas. 
+<br />
+**Zoom and Scroll** The zoom and scroll features in the Performer are excellent, and easy to use with few shortcuts to learn. In summary:
+
+* Vertical Zoom --  **CTRL + SHIFT + PgUp/Pgdown** .
+* Horizontal zoom -- **CTRL + PgUp/PgDown** .
+* Scroll canvas up and down -- **SHIFT + PgUp/PgDown** .
+* Scroll canvas horizontally -- **H/L**  (left/right).  
+
+
 Note movement navigation -- **ALT + left/right/up/down arrows**
-<br />
-<br />
-**Working in the Performer (PR)**
-<br />
-The PR will be familiar to experienced users as a matrix or pianoroll style editor. Notes are entered in the main canvas, and underneath that, the user can use and add controller lanes to edit CC data. The PR opens with the Volume, Velocity, and modulation CC lanes visible by default. To add additional lanes, press the ** CTRL ** icon at the bottom of the window, and a new lane will appear, which is Velocity by default. Press the ** S ** button in the header, and a list of possible CC lane types will appear. This list is initially populated with lane types you specified for the instrument set when you built the .idf file, but you can add any type you want from the sub menu. You can remove a lane at any time by pressing the ** X ** button.
-<br />
-<br />
-On the left of the window, in the Orchestra Pit, is your bank and program change (patch) menu tab, called the **Conductor** . This is laid out in 2 panels vertically, which are firstly the group and patch lists you built in your .idf file in a tree format, and under that the patch sequencer. To add a patch to your patch sequencer (PS), simply select the required patch, and either doubleclick it, or press the ** I ** button. You can quickly build up sets of your favourite patches in the PS, as well as organising them in any order you like with the up and down arrows, or deleting them from the PS altogether. This system of bank and patch management has proved to be highly efficient here at the OpenOctaveProject, and puts your entire sample lib collection at your fingertips. Inputting many bank and patch changes across many tracks is a time consuming task, and our unique system, designed and built by the OpenOctaveProject team, seeks to reduce that workload as much as possible.
-
-In the patch list above the PS, you can audition your patches first. We added this particularly for users of large sample libraries, who may be used to a familiar set of patches, and don't always remember the sound or effect of those patches they only use occasionally. Simply single click the patch and it will load, then try it out. Remember you will hear the last patch loaded, so if you want to go back to a patch, for comparison, as an example, you single click on it.
-
-More about the Patch Sequencer, and it's powerful functions can be found on the Patch Sequencer page in this quick start manual.
-
-<br />
-**Step Inputting**
-<br />
-For any serious midi user's toolbox, Step Inputting is an essential addition. When confronted with a phrase you wish to write that is beyond effective or physical input from a midi keyboard when live recording, Step Inputting takes over, and enables you the chance to bring any phrase or complex set of notes to life. In OOM2 it's a simple process. Press the [[https://github.com/ccherrett/oom/wiki/images/stepinput.png]]     **Step Input**  toggle button (shortcut is **CTRL + F8** ) to enable it, and then set your grid size with the numerical keys, 1-7. When you enter a note, the playback cursor will advance to the end of the newly entered note, ready for the next entry. Simple. Using the grid size integers to determine the length of the note about to be inputted, the user can, with a little practise, enter notes at speed, and quickly build up a song, entirely within the PR, using step input note entry, live record right in the PR, and manipulation of CC data in the controller lanes to make that masterpiece sound more real.
-<br />
-
-**Adding program changes**
-<br />
-If there's a workflow function that can be done badly, or as an afterthought, it's adding program changes to a timeline. We put a great deal of thought into ours, and as a result, have a highly efficient system that takes much of the manual work out of adding, editing, and removing program changes, or as they are more commonly known, patches.
-
-The process, like so much of OpenOctaveMidi's structure is simple, and user friendly, and this can be done with the mouse, or using qwerty shortcuts. In the case of simply adding a patch, using the mouse, select the patch in the PS, and then click in the timeline where you want the patch to be added. For shortcut users, click on the patch in the PS, then press ** \ ** (backslash). This will add the patch at the PB cursor.
-
-Any patch that's added appears in the top strip of the timeline, as a flag.
-
-(Picture of patch flags in the timeline)
-
-Now we've added the patch, we may want to remove it. Click on it with the mouse, and press delete, and for shortcut users, position the PB cursor directly under the flag, and use the shortcut CTRL + \ . If you want to move the patch along the timeline, for example after you've moved the corresponding note, then select it with the mouse left button, and holding the button, drag it left or right. *Note: We are currently working to provide a shortcut set to carry out these functions, but they're not ready yet.*
-<br />
-A simply, efficient, and fast way of managing your program changes, as you edit, resulting in much less manual work.
-<br />
-<br />
-**Multiple Parts in the Performer**
-<br />
-<br />
-OOM, unlike many other programs, has a multi-part PR. Users can open multiple parts in one instance of the PR, compared to many commercial and opensource DAWs that require you to open a separate PianoRoll or matrix style instance for each part, or equivalent of a part.
-We've taken this a big step further, and built tools that enable the user to work entirely in the PR, without referring to the Composer at all. The pianoroll interface has been around for quite some time now, and many users "read" pianoroll as easily, for example, as they read notation. We've concentrated on making it as easy as possible to work this way.
 
 
- *Work in progress....*
+
+<h2>Midi Plugins</h2>
+
+In the Performer Functions menu, there are 2 plugins you can use in the canvas to directly affect selected notes in different ways. The plugins, and a brief explanation of each are as follows:
+
+**Gate** The gate value for selected events can be applied at a specified value in the Gate dialog, which opens when the Gate menu entry is clicked. Note that OOM midi does not directly gate any internal audio track, but sends midi data externally through the designated output midi port for the current track to the external device the port is connected to. A quick example of this is the midi port going out to a synth or sound device, where the device responds to note on and off messages, which is the format for the OOM midigate plugin.
+
+[[https://github.com/ccherrett/oom/wiki/images/window-modify-gate-time-1.png]]
+
+**Velocity** The velocity value for a note, or selection of notes, can be applied when the Velocity menu entry is clicked, and the Velocity dialog appears. Note that the Rate value is applied as a percentage of the current velocity value for the note, or notes, not as a percentage of the entire Velocity range between 0-127.
+
+[[https://github.com/ccherrett/oom/wiki/images/window-modify-velocity-1.png]]
+
+
+
+
+
+ 
+ 
+*Work in progress....*
 <br />

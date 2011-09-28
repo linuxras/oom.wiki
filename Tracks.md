@@ -1,409 +1,806 @@
-**OOM Tracks**
-<br  />
-<br  />
-The OOM design structure is by track type. The user can select a track type to perform a particular task,and this is not limited to just Midi or Wave, as "Buss" type tracks can be created right in the arranger window. All tracks in OOM2 are common, in they can be all be viewed not just in the Arranger Window but in the mixers as well, as mixer tracks, or Strips.
+The OOM design structure is by track type. In addition to this, track types can be viewed as mixer strips, not only in the Mixer and MixerDock, but in the Orchestra Pit as well, by clicking on the Mixer tab..
 
-Midi and Audio, or Wave tracks have common functions, of Record (Red), Mute (Yellow), and Solo (Green). And they function in the same way. A track must be record-armed to hear anything. Multiple tracks can be record-armed, or muted, or soloed. In OOM we have a navigation function with a pair of shortcut actions, CTRL+ Up and Down arrows. When a track is record-armed, and in Global settings the option "Move single armed track with selection" is checked, the user can use these shortcuts to navigate quickly up and down the track list, with each highlighted track in turn record-armed, and unhighlighted tracks record dis-armed.
+Tracks are colour coded for easy identification, so the user will quickly identify what type of track they're looking at. The Track header colour matches the track's associated mixer strip, so retaining a continuity of visual recognition. 
 
-Tracks are colour coded for easy identification, so the user will quickly identify what type of track they're looking at. The colour is the same for the track's associated mixer strip, so retaining a continuity of visual recognition.
+In addition the above, Midi and Audio track parts can be organised visually using OOM colour scheme by setting the default part colour in the track header rightclick menu. Part colours can be changed at anytime, and you can have more than one part colour in the same track.
 
+See the section at the bottom of this page for the OOM track and part colour scheme selections.
 
-**Tracks**
 
-<br  />
-<br  />
-<br  />
-The track types are as follows:
-<br  />
-<br  />
+*Please note this is the longest page in the wiki, as there are many images, and although some information is repeated, we've endeavored to keep track specifics as independent as possible per track type.*
 
-**Midi Track Header**
+**Midi Track**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-midi.png]]
+**Audio Track**
 
+**Input Buss**
 
+**Audio Buss**
 
-A midi track contains common functions associated with using midi. In the track picture above:
+**Output Buss**
 
-**A** (button) is disabled in a midi track, as it relates to Audio automation.
+**MASTER Buss**
 
-**P** (toggle button) is the ports button.
+**Aux Buss**
 
-The three pressable indicators are, in order:
+**Midi Mixer Strip**
 
-**Record** (Red)
+**Audio Mixer Strip**
 
-**Mute**   (Yellow)
+**Input Buss Mixer Strip**
 
-**Solo**   (Green)
+**Audio Buss Mixer Strip**
 
-Track name. This is where you name your track. OOM is designed to allow you to make the names as long as you want. Simply slide the main canvas across, if you need more space.
+**Output Buss Mixer Strip**
 
-A midi track will not transmit midi data if it not record-armed.
-<br  />
-<br  />
-<br  />
-<br  />
-**Midi track mixer strip**
+**MASTER Buss Mixer Strip**
 
+**Aux Buss Mixer Strip**
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-midi.png|float]]
-<br  />
-<br  />
-<br  />
-<br  />
+**Track and Part Colours**
 
-The Midi track associated mixer strip above has the following functions, reading from the top down:
 
-**Var** (Variable. Assignable to any midi CC value you designate for any instrument set that responds to that CC command)
 
-**Rev** (Reverb. For manipulating the Reverb of any midi instrument set that responds to this command)
+<h2>Midi Track</h2>
 
-**Cho** (Chorus. For manipulating the Chorus of any midi instrument set that responds to this command)
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-**Slider and VU.** Midi VU events are calculated on the events that occur at points in the timeline. This is not a value driven VU display in the same sense as an Audio signal, but shows you the occurence of midi events. Useful for monitoring your midi playback, and input.
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-**Pan.** This is midi pan, and will send a CC pan message to any device you're sending midi to.
-<br  />
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-midi-active.png]]
 
+An OOM Midi track header has the following elements:
 
-the six buttons at the bottom of the Midi Mixer strip are as follows:
+**Name** Change the name of the track by rightclicking on the track header, and selecting **Rename Track**.
 
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the data signal is disabled.
+On the left of the Header is the **Pan** knob.
 
-**Record** on/off (top right icon) Coupled with the record button in the midi track header, and can be toggled on and off.
+In the center of the header is the functions bar, the functions for which are as follows:
 
-**Mute** on/off (middle left icon) Coupled with the mute button in the midi track header, and can be toggled on and off.
+ 
 
-**Solo** on/off (middle right icon) Coupled with the solo button in the midi track header, and can be toggled on and off.
+ An OOM midi track is single midi channel, and inputs and outputs are set in the Advanced section of the Conductor tab in the Orchestra Pit. See this wiki page for setting up the input and output for a midi track:
 
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
+[ **Creating a project/Creating Midi Ports** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.       
+A midi track has a rightclick menu which is as follows:
 
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-<br  />
-**Audio**
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-1.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/track-wave.png]]
+The first entry leads to a directory list with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
+**Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
+The sub-menu for Add Track is:
 
+[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
 
-An Audio track contains functions common with recording audio. In the track picture above:
+**Rename Track** This action enables the track name to be changed.
 
-**A** (toggle button) is track automation. Audio track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
+**Delete Track** This action deletes the track.
 
+**Select All Tracks** This action selects all tracks in the current view. The shortcut is **Meta + A** (We assume the Meta key is the windows key on your qwerty by default)
 
-**P** (toggle button) This is the midi ports button and is disabled in Audio tracks.
+**Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
+The sub-menu for track height is:
 
-The three pressable indicators are, in order:
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
 
-**Record** (Red)
+**Show GUI** This entry does nothing at this moment in time.
 
-**Mute**   (Yellow)
 
-**Solo**   (Green)
+<h3>Midi Track Routing</h3>
 
-**Track name.** Choose the one you want, but remember track names in OOM are unique, and no 2 will be allowed to be the same.
-<br  />
-**Audio track mixer strip**
+A midi track is single midi channel, can have multiple inputs, and routes out through a single port, on a single channel.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-wave.png|float]]
-<br  />
-The Audio track associated mixer strip has the following functions, reading from the top down:
 
-**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
 
-**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
+<h2>Audio Track</h2>
 
-The two buttons under the EffectsRack are:
 
-**mono/stereo** (left button) This button changes your wave track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-audio-active.png]]
 
+An OOM Audio Track when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
 
-**Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Audio Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Audio track, with the Audio track main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
+**Stereo**
 
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM2, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-1.png]]
 
-**Pan** (rotary fader, and value box) This is the pan control for the Wave mixer strip.
+**Mono**
 
-the six buttons at the bottom of the Audio track Mixer strip are as follows:
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-2.png]]
 
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
 
-**Record** on/off (top right icon) Coupled with the record button in the Audio track header, and can be toggled on and off.
+An Audio track has a rightclick menu which is as follows:
 
-**Mute** on/off (middle left icon) Coupled with the mute button in the Audio track header, and can be toggled on and off.
+[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-1.png]]
 
-**Solo** on/off (middle right icon) Coupled with the solo button in the Audio track header, and can be toggled on and off.
+The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
+**Import Audiofile** when selected this action will open a browser, from which you can select an audiofile for import into OOM. The file will be imported to the current playback cursor position in the track.
 
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
+**Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
+The sub-menu for Add Track is:
 
-Underneath the 6 buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
-A little more explanation:
+[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
 
-**Off.** Disables automation. No automation data written in the track will be read when playback is running.
+**Rename Track** This action enables the track name to be changed.
 
-**Write.** When this state is active, and the Wave track is record-armed, the user can start playback, and move the fader in the Wave strip up and down, writing automation values. Stop playback and the write state is dormant.
+**Delete Track** This action deletes the track.
 
-**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
+**Select All Tracks** This action selects all tracks in the current view. The shortcut is **Meta + A** (We assume the Meta key is the windows key on your qwerty by default)
 
-**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
+**Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
+The sub-menu for track height is:
 
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
 
 
 
-**Effects Automation**
 
-In addition to the default automation parameters in an Audio track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Audio track header, those values will appear as well.
 
+<h3>Audio Track Routing</h3>
 
-<br  />
-**Audio Input**
+An Audio track will accept inputs from Input Busses, and can output to Audio Busses, and Output Busses. Audio Tracks are routed to MASTER by default.
 
-[[https://github.com/ccherrett/oom/wiki/images/track-input.png|float]]
+ For more on OOM Audio routing, see the wiki page:
 
-An Input Buss/track is one half of your connections to the world outside OOM. It's function is simple, to present external ports to OOM internal Wave tracks and Busses, and if required, OOM Outputs. 
+[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
-In the Input Track header above are:
 
-**A** (toggle button) track automation. Input track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Audio Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
 
+<h2>Input Buss</h2>
 
-**P** (toggle button) This is the midi ports button and is disabled in Input tracks.
 
-The 2 pressable indicators in an Input track are, in order:
+[[https://github.com/ccherrett/oom/wiki/images/track-header-input-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-input-active.png]]
 
-**Mute**   (Yellow)
 
-**Solo**   (Green)
+An OOM Input Buss when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
 
-**Track name.** Choose the one you want, but remember track names in OOM are unique, and no 2 will be allowed to be the same.
-<br  />
-**Input track mixer strip**
+**Stereo**
 
+[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-1.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-input.png|float]]
-<br  />
-The Input track associated mixer strip has the following functions, reading from the top down:
+**Mono**
 
-**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-2.png]]
 
-**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
 
-The two buttons under the EffectsRack are:
+An Input Buss has a rightclick menu which is as follows:
 
-**mono/stereo** (left button) This button changes your Input track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
+[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-buss.png]]
 
+The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
-**Aux** (rotary fader and value box) This function is present if there is an Aux send buss in your project. (and you add as many as you want) The Aux send performs an important function in that it captures the signal feed coming into the track (without cutting off the main audio signal going through the buss) and sends it to the Aux mixer strip. The user can add, for example, an effect plugin to the Aux mixer strip, and adjust the Aux value from the Input Mixer strip, routing the aux signal through the effect. The most common example of this is using a reverb effect plugin in the Aux mixer strip. The user can "blend" the aux signal from the Input mixer strip, with the Input buss main signal, and regulate the Wet (aux)/Dry (main) blend of signals.
+**Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
+The sub-menu for Add Track is:
 
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
+[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
 
-**Pan** (rotary fader, and value box) This is the pan control for the Input mixer strip.
+**Rename Track** This action enables the track name to be changed.
 
-the five buttons at the bottom of the Input track Mixer strip are as follows:
+**Delete Track** This action deletes the track.
 
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
+**Select All Tracks** This action selects all tracks in the current view. The shortcut is **Meta + A** (We assume the Meta key is the windows key on your qwerty by default)
 
-**Mute** on/off (middle left icon) Coupled with the mute button in the Input track header, and can be toggled on and off.
+**Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
+The sub-menu for track height is:
 
-**Solo** on/off (middle right icon) Coupled with the solo button in the Input track header, and can be toggled on and off.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
 
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an external port as an input port for the track.
 
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
+<h3>Input Buss Routing</h3>
 
-Underneath the five buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
-A little more explanation:
+An Input Buss can accept external JACK ports as inputs if JACK is running, or external ALSA ports as inputs if ALSA is running, and can route to Audio Tracks, Audio Busses, and Output Busses, including MASTER.
 
-**Off.** Disables automation. No automation data written in the track will be read when playback is running.
+ For more on OOM Audio routing, see the wiki page:
 
-**Write.** When this state is active, and the Input track is record-armed, the user can start playback, and move the fader in the Input mixer strip up and down, writing automation values. Stop playback and the write state is dormant.
+[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
-**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
 
-**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record-arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
 
 
 
+<h2>Audio Buss</h2>
 
-**Effects Automation**
 
-In addition to the default automation parameters in an Input track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Input track header, those values will appear as well.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-buss-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-buss-active.png]]
 
 
+An OOM Audio Buss when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
 
-<br  />
+**Stereo**
 
-**Audio Output**
+[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-1.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/track-output.png|float]]
+**Mono**
 
+[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-2.png]]
 
-An audio Output track/Buss is the other half of your connection with the world outside OOM. It presents outputs externally, and in our use case at the OpenOctaveProject, does so using JACK client outputs. In the Output track picture above:
 
-**A** (toggle button) is track automation. Output track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Output Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
+An Audio Buss has a rightclick menu which is as follows:
 
+[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-buss.png]]
 
-**P** (toggle button) This is the midi ports button and is disabled in Output tracks.
+The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
-The three pressable indicators are, in order:
 
-**Record** (Red)
+**Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
+The sub-menu for Add Track is:
 
-**Mute**   (Yellow)
+[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
 
-**Solo**   (Green)
+**Rename Track** This action enables the track name to be changed.
 
-**Track name.** Choose the one you want, but remember track names in OOM are unique, and no 2 will be allowed to be the same.
-<br  />
-**Output track mixer strip**
+**Delete Track** This action deletes the track.
 
+**Select All Tracks** This action selects all tracks in the current view. The shortcut is **Meta + A** (We assume the Meta key is the windows key on your qwerty by default)
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-output.png|float]]
+**Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
+The sub-menu for track height is:
 
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
 
 
-The Output track associated mixer strip has the following functions, reading from the top down:
+<h3>Audio Buss Routing</h3>
 
-**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
+An Audio Buss will accept input from Input Busses and Audio Tracks, and can output to Output Busses, including MASTER.
 
-**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
 
-The two buttons under the EffectsRack are:
+ For more on OOM Audio routing, see the wiki page:
 
-**mono/stereo** (left button) This button changes your Output track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
+[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
 
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
 
-**Pan** (rotary fader, and value box) This is the pan control for the Output mixer strip.
+<h2>Output Buss</h2>
 
-the six buttons at the bottom of the Output track mixer strip are as follows:
 
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
+**Stereo**
 
-**Record** on/off (top right icon) Coupled with the record button in the Output track header, and can be toggled on and off.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-1.png]]
 
-**Mute** on/off (middle left icon) Coupled with the mute button in the Output track header, and can be toggled on and off.
+**Mono**
 
-**Solo** on/off (middle right icon) Coupled with the solo button in the Output track header, and can be toggled on and off.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-2.png]]
 
-**Input ports** (bottom left icon) Pressing this button opens the input ports list, and enables you to select an input port for the track.
 
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
+An Output Buss has a rightclick menu which is as follows:
 
-Underneath the 6 buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
-A little more explanation:
+[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-buss.png]]
 
-**Off.** Disables automation. No automation data written in the track will be read when playback is running.
+The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
-**Write.** When this state is active, and the Output track is record-armed, the user can start playback, and move the fader in the Wave strip up and down, writing automation values. Stop playback and the write state is dormant.
+**Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
+The sub-menu for Add Track is:
 
-**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
+[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
 
-**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
+**Rename Track** This action enables the track name to be changed.
 
+**Delete Track** This action deletes the track.
 
+**Select All Tracks** This action selects all tracks in the current view. The shortcut is **Meta + A** (We assume the Meta key is the windows key on your qwerty by default)
 
+**Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
+The sub-menu for track height is:
 
-**Effects Automation**
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
 
-In addition to the default automation parameters in an Output track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Output track header, those values will appear as well.
 
+<h3>Output Buss Routing</h3>
 
-<br  />
-**Aux**
+An Output Buss can accept input from Input Busses, Audio Tracks, and Audio Busses, and can output to external JACK ports if JACK is running, and external ALSA ports if ALSA is running.
 
-[[https://github.com/ccherrett/oom/wiki/images/track-aux.png|float]]
-The Aux track is a unique type of track that serves a single purpose, to accept signals from other tracks, and route them to an output. The Aux buss creates a single fader and value on all other Audio tracks and Busses, except Outputs, and each track that sends a signal to an Aux can be controlled with the Aux fader on its track, regulating how much signal the Aux gets. As the user adds another Aux, so another Aux value fader and value box appear. The user can add as many as he wants. (Common sense dictates 4 Aux sends would be sufficent for most projects, but there is no arbitrary limit built in.)
+ For more on OOM Audio routing, see the wiki page:
 
-In the track view above:
+[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
-**A** (toggle button) is track automation. Output track automation can be be written while the track in a record state, by moving the mixer strip up and down in the Resource Centre Output Track mixer strip. You can also use a mousewheel to perform the same function. When you press this key you will see a small popup that gives you the automation options for the track. You can choose any combination to make them visible over the track.
 
 
-**P** (toggle button) This is the midi ports button and is disabled in Aux tracks.
+<h2>MASTER Buss</h2>
 
-The three pressable indicators are, in order:
 
+**Stereo**
 
-**Mute**   (Yellow)
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-1.png]]
 
-**Solo**   (Green)
+**Mono**
 
-**Track name.** Choose the one you want, but remember track names in OOM are unique, and no 2 will be allowed to be the same.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-2.png]]
 
-<br  />
-**Aux track mixer strip**
 
+Although the MASTER Buss is actually an Output Buss, we've treated it a little differently, and given it some conditions. 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-aux.png|float]]
-<br  />
+* It's fixed in a project, and cannot be removed or deleted.
+* It appears at the top of the main view in the Composer by default, and cannot be moved.
+* The associated mixer strip, in both the MixerDock, and the Mixer, is always visible.
 
+The MASTER Buss has a rightclick menu which is as follows:
 
-**EffectsRack.** This section is where you load your plugins for the track. Press on the initial entry marked **Empty** and a menu will popup, with a list of options to choose from. Choose new, and you will get a further window that details the LADSPA plugins you currently have installed on your system. Choose one, and it will appear by name in the EffectsRack in the position you highlighted.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-output.png]]
 
-**NOTE.** *You must load a plugin with the same number of inputs and outputs you have for your track. If your track is mono, choose a plugin with 1 in and 1 out, if it's stereo, choose a plugin with 2 ins and 2 outs.*
+The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
-The two buttons under the EffectsRack are:
+**Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
+The sub-menu for Add Track is:
 
-**mono/stereo** (left button) This button changes your Aux track from stereo to mono, or vice versa. The state of the track can be quickly identified by the number of circles on the button. (1 circle is mono, 2 is stereo)
+[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
 
+**Select All Tracks** This action selects all tracks in the current view. The shortcut is **Meta + A** (We assume the Meta key is the windows key on your qwerty by default)
 
-**Slider and VU.** The main components in a mixer strip are the slider and VU meter. In OOM, you can not only see the signal going up and down in the VU, but peak indicators too, to indicate the loudest value in your signal.
+**Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
+The sub-menu for track height is:
 
-**Pan** (rotary fader, and value box) This is the pan control for the Aux mixer strip.
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
 
-the four buttons at the bottom of the Aux track mixer strip are as follows:
 
-**Power** on/off (top left icon) This turns the mixer and track on and off. In the off state, the signal is disabled.
+<h3>MASTER Buss Routing</h3>
 
-**Mute** on/off (middle left icon) Coupled with the mute button in the Aux track header, and can be toggled on and off.
+The MASTER Buss can accept input from Input Busses, Audio Tracks, and Audio Busses, and can output to external JACK ports if JACK is running, and external ALSA ports if ALSA is running.
 
-**Solo** on/off (middle right icon) Coupled with the solo button in the Aux track header, and can be toggled on and off.
 
-**Output ports** (bottom right icon) Pressing this button opens the output ports list, and enables you to select an output port for the track.
+ For more on OOM Audio routing, see the wiki page:
 
-Underneath the 4 buttons is a small text area. This is your automation state. In the picture above it's set to off. Right click on the text and an option menu will appear with automation function options. These are Off, Write, Read, and Touch, representing the main Automation states. 
-A little more explanation:
+[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
-**Off.** Disables automation. No automation data written in the track will be read when playback is running.
 
-**Write.** When this state is active, and the Output track is record-armed, the user can start playback, and move the fader in the Wave strip up and down, writing automation values. Stop playback and the write state is dormant.
 
-**Read.** When this state is active, and playback is commenced, the track will read and obey any automation values recorded.
+<h2>Aux Buss</h2>
 
-**Touch.** When this state is active, the user can edit or adjust a previously written automation line. As for Write, record arm the track, and commence playback. when playback reaches the section you wish to edit, move the fader to the values you want.
 
+[[https://github.com/ccherrett/oom/wiki/images/track-header-aux-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-aux-active.png]]
 
 
+An OOM Aux Buss when created is Stereo (default), or Mono. When you first create the AUX track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
 
-**Effects Automation**
 
-In addition to the default automation parameters in an Output track, Volume and Pan, effect automation can be viewed, and edited, if a loaded plugin, or plugins, allows this. If, for example, you use a plugin that has 4 automatable values, when you press the automation button in the Output track header, those values will appear as well.
+**Stereo**
 
-<br  />
+[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-1.png]]
 
+**Mono**
 
+[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-2.png]]
 
+
+An Aux Buss has a rightclick menu which is as follows:
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-buss.png]]
+
+The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
+
+**Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
+The sub-menu for Add Track is:
+
+[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
+
+**Rename Track** This action enables the track name to be changed.
+
+**Delete Track** This action deletes the track.
+
+**Select All Tracks** This action selects all tracks in the current view. The shortcut is **Meta + A** (We assume the Meta key is the windows key on your qwerty by default)
+
+**Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
+The sub-menu for track height is:
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
+
+<h3>Aux Buss Routing</h3>
+
+An Aux Buss accepts no inputs, and can route to Output Busses, including the MASTER.
+
+
+Note that although the Aux buss accepts no routing from other busses, in the conventional sense, when an Aux Buss is created, an Aux "Send" is created in every OOM Audio Track Type, with the exception of Output Busses, and the MASTER. The sends are all routed to the Aux Buss.
+
+You can create as many Aux Busses as you want, and a corresponding send will be created in Audio Track Types, so each Audio Buss, for example, could have 5 or 10 aux sends in it, if that's what you want.
+
+
+<h2>Midi Track Mixer Strip</h2>
+
+The Midi Track Mixer Strip controls are as follows:
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-midi-short-1.png|float]]
+
+**Name** At the top of the strip is the name.
+
+**Gain** On the left of the strip is the gain slider. Below that is the slider DB value, which is an editable textbox.
+
+**VU** In the middle of the strip is the VU meter. 
+
+Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
+
+* **double arrow icon** This icon opens and closes the strip
+* **I** This is the midi input icon, and when selected, opens the connections manager.
+* **Power** The next icon turns the strip on and off.
+* **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+
+Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
+
+<br /><br /><br />
+
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-midi-short-2.png|float]]
+
+The midi Aux tab contains simple controls for:
+
+* **Variation** A generic control for modulation.
+* **Reverb** A generic control for Reverb.
+* **Chorus** A generic control for Churs.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+<h2>Audio Track Mixer Strip</h2>
+
+The Audio Track Mixer Strip controls are as follows:
+
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-audio-short-1.png|float]]
+
+**Name** At the top of the strip is the name.
+
+**Gain** On the left of the strip is the gain slider. Below that is the slider DB value, which is an editable textbox.
+
+**VU** In the middle of the strip is the VU meter. 
+
+Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
+
+* **double arrow icon** This icon opens and closes the strip
+* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+* **I and O** These icons, representing Input and Output, open the connections manager.
+* **Power** The next icon turns the strip on and off.
+* **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+
+Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
+At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-open-audio.gif|float]]
+
+This gif shows the audio mixer strip in an open state. There are 2 tabs **Aux**, and **FX**. 
+
+* **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
+* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+
+
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+
+
+
+<br /><br /><br />
+
+
+
+[[https://github.com/ccherrett/oom/wiki/images/audio-buss-style.gif|float]]
+
+The 4 colour styles you can choose from for the mixer strip are:
+
+* Track
+* Gradient
+* Blue
+* Grey
+
+Note that style changes for mixer strips are global.
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+
+<h2>Input Buss Mixer Strip</h2>
+
+
+The Input Buss Mixer Strip controls are as follows:
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-input-short-1.png|float]]
+
+**Name** At the top of the strip is the name.
+
+**Gain** On the left of the strip is the gain slider. Below that is the slider DB value, which is an editable textbox.
+
+**VU** In the middle of the strip is the VU meter. 
+
+Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
+
+* **double arrow icon** This icon opens and closes the strip
+* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+* **I and O** These icons, representing Input and Output, open the connections manager.
+* **Power** The next icon turns the strip on and off.
+* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+
+Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
+At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-open-input.gif|float]]
+
+* **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
+* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+
+
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+
+<br /><br /><br /><br /><br />
+
+[[https://github.com/ccherrett/oom/wiki/images/input-buss-style.gif|float]]
+
+The 4 colour styles you can choose from for the mixer strip are:
+
+* Track
+* Gradient
+* Blue
+* Grey
+
+Note that style changes for mixer strips are global.
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+<h2>Audio Buss Mixer Strip</h2>
+
+
+The Audio Buss Mixer Strip controls are as follows:
+
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-buss-short-1.png|float]]
+
+**Name** At the top of the strip is the name.
+
+**Gain** On the left of the strip is the gain slider. Below that is the slider DB value, which is an editable textbox.
+
+**VU** In the middle of the strip is the VU meter. 
+
+Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
+
+* **double arrow icon** This icon opens and closes the strip
+* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+* **I and O** These icons, representing Input and Output, open the connections manager.
+* **Power** The next icon turns the strip on and off.
+* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+
+Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
+At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-open-buss.gif|float]]
+
+* **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
+* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+
+
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+
+
+<br /><br /><br /><br /><br />
+
+
+[[https://github.com/ccherrett/oom/wiki/images/buss-buss-style.gif|float]]
+
+The 4 colour styles you can choose from for the mixer strip are:
+
+* Track
+* Gradient
+* Blue
+* Grey
+
+Note that style changes for mixer strips are global.
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+
+
+<h2>Output Buss Mixer Strip</h2>
+
+
+The Output Buss Mixer Strip controls are as follows:
+
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-output-short-1.png|float]]
+
+
+**Name** At the top of the strip is the name.
+
+**Gain** On the left of the strip is the gain slider. Below that is the slider DB value, which is an editable textbox.
+
+**VU** In the middle of the strip is the VU meter. 
+
+Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
+
+* **double arrow icon** This icon opens and closes the strip
+* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+* **I and O** These icons, representing Input and Output, open the connections manager.
+* **Power** The next icon turns the strip on and off.
+* **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+
+Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
+At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-output-short-fx.png|float]]
+
+* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+
+
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+
+[[https://github.com/ccherrett/oom/wiki/images/output-buss-style.gif|float]]
+
+The 4 colour styles you can choose from for the mixer strip are:
+
+* Track
+* Gradient
+* Blue
+* Grey
+
+Note that style changes for mixer strips are global.
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+<h2>MASTER Buss Mixer Strip</h2>
+
+The MASTER Buss Mixer Strip is effectively an Output Buss. In OOM, the MASTER is always in view in the Mixer, Mixerdock, and the associated track header in the Composer. It doesn't work within our View Engine, and cannot be hidden from view.
+
+
+The MASTER Buss Mixer Strip controls are as follows:
+
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-master-short-1.png|float]]
+
+
+**Name** At the top of the strip is the name.
+
+**Gain** On the left of the strip is the gain slider. Below that is the slider DB value, which is an editable textbox.
+
+**VU** In the middle of the strip is the VU meter. 
+
+Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
+
+* **double arrow icon** This icon opens and closes the strip
+* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+* **I and O** These icons, representing Input and Output, open the connections manager.
+* **Power** The next icon turns the strip on and off.
+* **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+
+Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
+At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-master-short-fx.png|float]]
+
+* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+
+
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+
+[[https://github.com/ccherrett/oom/wiki/images/master-buss-style.gif|float]]
+
+The 4 colour styles you can choose from for the mixer strip are:
+
+* Track
+* Gradient
+* Blue
+* Grey
+
+Note that style changes for mixer strips are global.
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+<h2>Aux Buss Mixer Strip</h2>
+
+
+The Aux Buss Mixer Strip controls are as follows:
+
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-aux-short-1.png|float]]
+
+
+**Name** At the top of the strip is the name.
+
+**Gain** On the left of the strip is the gain slider. Below that is the slider DB value, which is an editable textbox.
+
+**VU** In the middle of the strip is the VU meter. 
+
+Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
+
+* **double arrow icon** This icon opens and closes the strip
+* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+* **O** This icon is output, and when clicked opens the connections manager.
+* **Power** The next icon turns the strip on and off.
+* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+
+Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
+At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-aux-short-fx.png|float]]
+
+* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+
+
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+
+
+<br /><br /><br /><br /><br /><br /><br /><br />
+
+[[https://github.com/ccherrett/oom/wiki/images/aux-buss-style.gif|float]]
+
+The 4 colour styles you can choose from for the mixer strip are:
+
+* Track
+* Gradient
+* Blue
+* Grey
+
+Note that style changes for mixer strips are global.
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+
+
+
+<h2>Track and Part Colours</h2>
   
+OOM has a defined Track and Part colour scheme, with a considerable selection, so we're fairly confident that users will find something to their particular taste.
+
+Importantly, this variety enables the user, through colour recognition, to create templates and projects that visual work for them.
+
+Selected colours can be used per track and per part. The user may create a default for a particular track in a template, but in a project may decide to change some part colours in a track to emphasize a particular phrase, or indicate a Verse, or Chorus. The choice is yours.
+
+Here's the right click menu selections for colours in OOM, and their names. We've put these in themed directories, and hope we've come up with unforgettable names, that users will be quick to identify as preferred, or favourites.
+
+**Splash**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-splash.png]]
+
+**Frostings**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-frostings.png]]
+
+**Day Off**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-dayoff.png]]
+
+**Drinks**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-drinks.png]]
+
+**Designer**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-designer.png]]
+
+**Glow Sticks**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-glowsticks.png]]
+
+**Spring**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-spring.png]]
+
+**Summer**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-summer.png]]
+
+**Autumn**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-autumn.png]]
+
+**Winter**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-winter.png]]
+
+**Naturals**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-naturals.png]]
+
+**OOM Colours**
+
+[[https://github.com/ccherrett/oom/wiki/images/colour-menu-oom.png]]
+

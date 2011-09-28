@@ -2,23 +2,53 @@
 *Please note, this page is constantly updated, so information and pictures will change regularly, as we fix bugs, enhance existing features, and build new ones, that will enhance the getting started process.....*
 <br />
 <br />
-**Creating a project.**
-<br />
-<br />
-We hope you've had a look at our quick start pages, and familiarised yourself with the components in OOM. Creating a project in OOM is fairly simple, and this guide is intended to walk you through the stages involved.
+We hope you've had a bit of a browse through our quick start pages, and familiarized yourself with at least some of the components in OOM. Creating a project in OOM is fairly simple, and hopefully this guide will help foster a rewarding OOM user experience. 
 
 **Midi**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-midi.png ]]
+**Creating Midi Ports**
+
+**Setting up Audio**
+
+**Create a Midi Track**
+
+**Create an Audio Track**
+
+**Recording Midi**
+
+**Recording Audio**
+
+**Global Settings**
+
+
+When you first open a new project, the Metronome window will appear by default, in which you can set the type (Audio or Midi), and volume of the sound you want to hear. For a more detailed explanation of the Metronome, and its functions, go to the wiki page:
+
+[ **Metronome** ](https://github.com/ccherrett/oom/Metronome)
+
+
+<h2>Midi</h2>
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png ]]
 
 Midi in OOM is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, [LinuxSampler](http://www.linuxsampler.org/about.html)
 
-An OOM midi track needs the following additional component, which is a midi instrument set (*.idf). By default, a midi track in OOM opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognize the patches.
 
-There is a separate section on creating a midi instrument set, and we recommend you read that first, then come back here. [Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
-When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Connections manager**.
-This will open a popup window, and you'll see a tabbed selection of options, being Audio Routing Manager, Midi Port Manager, Midi Sync/Presets, and Midi Assign.
-Select the tab, **Midi Port Manager** .
+*An OOM midi track needs the following additional component, which is a midi instrument set (*.idf). *By default, a midi track in OOM opens with a default GM bank and patch instrument set. Those familiar with the GM standard will quickly recognize the patches.*
+
+*There is a separate section on creating a midi instrument set, and we recommend you read that first, then come back here.* 
+
+[ **Instrument Sets** ](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+
+
+<h2>Creating Midi Ports</h2>
+
+When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Connections Manager**. Shortcut is **F2**
+
+This will open a dialog, and you'll see a tabbed selection of options, being Audio Routing Manager, Midi Port Manager, Midi Sync/Presets, and Midi Assign.
+
+Select the tab, **Midi Port Manager** 
+
+
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
 <br />
@@ -41,40 +71,124 @@ In this column is the device you create for the port. You can either create a ne
 
 
 **In routes Out routes**
-These columns are the ins and outs for the port device you're creating. If you have created a jack device for the port, then you can set aliases in the Ins port. for the out port, press the arrow and a list of jack clients capable of receiving jackmidi will appear, and you choose which one you want. 
+These columns are the external in and out lists for the port device you're creating. If you have created a jack device as an input port, then you can set aliases for example in the Ins port. If you've created a jack device as an output port,  then press the outs arrow for the port and a list of **currently running** jack clients capable of receiving jackmidi will appear, and you choose which one you want to associate with that port.
 
+*IMPORTANT: We highlight **currently running** deliberately. If you use external samples, instruments, input devices, etc, they MUST be active and running before you start OOM.*
 
-**in ch, out ch** *partially out of view*  When these are set to none, the port/device will transmit on all channels for the device. You can change this to the channel of your choice.
+**in ch, out ch** *partially out of view*  When these are set to none, the port/device will transmit on all channels for the device. You can change this to the channel of your choice by double clicking on "none", and entering the value for the channel you want. 
 
 
 **State** *out of view* This describes the state of the port. when you've done it right, it will say OK!
 
+At the bottom of the Window are 2 buttons, **Reset**, and **Close**. Reset will return all the ports to a default state. Close will close the window.
 
-It's a good idea to sort out all your midi porting first, as these port/devices will appear in a list to select from when creating midi tracks. Whatever you initially set in the track for the port, and channel number, these can be changed at anytime in the advanced section of the Patch Sequencer tab. 
+
+*User Tip. It's a good idea to sort out all your midi porting first, as these port/devices will appear in a list to select from when creating midi tracks. Whatever you initially set in the track for the port, and channel number, these can be changed at anytime in the advanced section of the Patch Sequencer tab.* 
 <br />
 <br />
-**New Midi Track**
 
-Once you've created your ports, it's time to create a midi track, and set the in and out parameters for it. On the midi track header is a button marked **P**. This is your ports out button, and you can choose which port you want associated with that track from the list you created. Select a port, and then go to the Patch Sequencer tab in the Resources Centre, and check the box marked **Advanced**.
+
+Close that window.
+
+
+Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM, so you can hear what you're playing. 
+
+
+<h2>Setting up Audio</h2>
+
+
+As previously explained we use OOM for orchestral and fim scoring. Like most Daws, OOM can be used for many type of recording and creating, and in OOM, the audio structure is linear, from input busses, to the Master output, as it is for Midi, from input port to output port.
+
+The first step is creating input buss/tracks to accept audio into OOM.
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-input-active.png]]
+
+The Input buss accepts JACK or ALSA audio ports, and can be routed inside of OOM to Audio Tracks, Audio Busses, or Output Busses. 
+
+To create an Input buss, you have the following options:
+
+* Go to the Edit Menu, and select Add Track, which will open a sub-menu listing OOM's track types. Choose Input. Note that when you add an Input to OOM, the View will change to the Input View.
+* Hover your mouse in the track header column, and right click. This will bring up a list of OOM track types, and you select Input.
+* Add an Input buss to the track list using the shortcut **SHIFT + I** 
+
+Add as many Inputs as you want, and ensure that no two inputs have the same name. You'll be prompted if you try to do this, and OOM will refuse to accept Inputs of the same name.
+
+Once you've created your Inputs, save the project, then open the Connections Manager again (F2), and click on the Audio Connections tab. 
+
+[[https://github.com/ccherrett/oom/wiki/images/audioport1.png]]
 <br />
-Once you've opened the advanced section, you'll see a set of midi controls and parameters for your track.
+<br />
+Your inputs will be listed in the centre panel. Any audio output channels from currently running external apps, like LinuxSampler, will appear in the left hand panel as potential inputs into OOM. Select your Input Buss in the middle panel, then select the port you wish to capture coming into OOM, in the left hand panel. If the connection is valid, then you'll see the button marked connect, highlight Green. Click on it, and a new port connection will appear in the bottom panel, showing you have made a successful connection. (The ESC key closes the connections manager). If you've built Mono Input Busses, then only one entry will appear for the Input Buss. If you've built your Input Busses as Stereo, which is the default, then you'll see two entries for the Input Buss. 
 
-[[https://github.com/ccherrett/oom/wiki/images/trackinfo2.png|float]]
+An input connection into OOM is now created, and can be routed to Audio Tracks, Audio Busses, the MASTER track or any other Output Buss type, or a combination of these.
+
+*For the purpose of example at this point, we assume that Input Busses will be routed to Audio Busses, then to the MASTER output buss, for the purpose of monitoring audio generated from midi data being sent.*
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-buss-active.png]]
+
+To create an Audio Buss, you have the following options:
+
+* Go to the Edit Menu, and select Add Track, which will open a sub-menu listing OOM's track types. Choose Audio Buss. Note that when you add a Audio Buss to OOM, the View will change to the Buss View.
+* Hover your mouse in the track header column, and right click. This will bring up a list of OOM track types, and you select Audio Buss.
+* Add an Audio buss to the track list using the shortcut **SHIFT + G** 
+
+Open the Connections Manager again ( **F2** ). In the audio connections tab, a new entry has appeared in the middle panel which is your newly created Audio Buss. Highlight it, and then look in the left hand panel for your Input Buss. Select that, and press the Green connect button. You'll see a new connection appear in the bottom panel.
+
+While you have the Audio Buss selected in the middle panel, go to the panel on the right, and select MASTER. Press connect to connect your Audio Buss output, to the MASTER Input. Again, you'll see a new connection appear in the bottom panel, which shows your Audio Buss routed out to the MASTER.
+
+Select MASTER in the middle panel, and a list of possible playback ports, or audio inputs for external apps, will appear in the right hand panel. The MASTER output is stereo by default, so ensure you make both connections to your external audio input ports. For the purpose of example, route your MASTER outputs to JACK playback ports, usually called something like system playback 1, system playback 2, and so on.
+<br />
+
+You now have an audio signal chain going from Linuxsampler to the Input Buss, the Audio buss, the MASTER Output Buss,  and then out to your jack playback ports. 
+
+
+<h2>Create a Midi Track</h2>
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png ]]
+
+Once you've created your ports, it's time to create a midi track, and set the in and out ports for it. To create a midi track, you have more than one option.
+ 
+* Go to the Edit menu, and select the entry **Add Track**, which will open a sub-menu listing the track types available in OOM. Select Midi.
+* You can also hover your mouse in the track header column, and right click. This will bring up a list of track types, and you select Midi.
+* Finally, you can simply add a Midi track to the project by using the shortcut **Shift + M**.
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-active.png]]
+
+A brief explanation of the functions in a midi track header:
+
+At the top of the header is the name of the track. Hover the mouse over the header and rightclick. Select the menu item Rename Track, to assign a name of your choice.
+
+The knob on the left of the track is the Pan knob.
+
+In the middle of the track is a bar. The three dots on the left of the bar are, from left to right:
+
+The Blue, Pink, and Purple lights are toggle on/off. They don't perform a code base function, but are added as project indicators, that users decide the role for. An example is Blue=Recorded, Pink=Recorded, and partially edited, and Purple=Recorded and edited. We call these Project Indicators, and they provide, for the example given, a quick overview of the state of a track. They are particularly useful in large complex projects.
+
+Between the 2 sets of 3 dots in the Bar is a blank space. This changes to a cream coloured light when midi activity is detected.
+The dots on the right of the bar, from left to right, are:
+
+Record, which shows Red when selected, and means the track is is a record armed state.
+Mute, which shows Yellow when selected, and means the track is in a muted state.
+Solo, which shows Green when selected, which means the track is soloed.
+
+Under that bar is the Gain slider for the track, and under that at the bottom of the header, is the VU meter, giving the user a track based view of levels.
+
+
+Highlight the midi track so it changes to a darker colour, and then go to the **Patch Sequencer** tab in the Orchestra Pit, and check the box marked **Advanced**.
+<br />
+Once you've opened the advanced section, you'll see a set of midi controls and parameters for your selected track.
+
+[[https://github.com/ccherrett/oom/wiki/images/advanced-new-1.png|float]]
 
 These controls are as follows:
 
-**Snap and Quantize panel** This is the values for snap and quantize you set for your grid size. It also determines the jump size the playback cursor takes, when you move it forwards and backwards with shortcut keys.
-
-
-**ports** This drop down list is your output ports. 
+**ports** This is a drop down list of all the midi ports you created for your project. (The example shows 10:1st-violins)
 
 **CH** the value box below that is the **output** midi channel for the track. You can set this to the channel you wish to send midi data on.
 
-**in** This is your **input** for the track, and in here you select which input device or port you want to supply midi data to the track. Press the button, and a list will come up.
+**in** This is your **input** for the track, and in here you select which input device or port you want to supply midi data to the track. Press the button, and a list will come up showing all the ports you created for your project.
 
-Next to the **in** button is a small red light, which will glow when you input midi. (Play your keyboard, for example) To the right of that is the icon for turning midi input on and off.
-
-Next is the button called **Record** This button by default records all midi input to the track.
+Next is the button called **Record** This button when pressed records all midi settings to the track, from the current parameter values in the Advanced section.
 
 **H-Bank** This is the high bank (MSB) value for the currently loaded bank and patch.
 
@@ -94,148 +208,118 @@ Next is the button called **Record** This button by default records all midi inp
 
 **compr.** this parameter sets the default midi compr of the midi track.
 
-**Velocity** this paramater sets the default velocity for the midi track. 
+**Velocity** this parameter sets the default velocity for the midi track. 
 <br />
+
+
+
+*Setting your input port or ports*.
 <br />
-Select the **in** button, and choose your input device. Play a little on your keyboard and check the input is working. The light next to the button should glow while you play. Your midi track is ready.
-<br />
-**For any midi or audio track to be heard in OOM, it must be record-armed.**
+[[https://github.com/ccherrett/oom/wiki/images/advanced2.png]] 
+
+This picture has been condensed from a large menu for an orchestral template. But it shows the input port as an ALSA usb midi keyboard "MK-249 USB keyboard MIDI 1", and to the right of that the channel selected as input to the track in OOM, as channel 1.
+
+Note: OOM is a generic DAW with the capability of using both jack and alsa ports, in and out, and mixed if desired.
+
+Note that in the right hand list, there an entry called " Set Global Channel 1". This entry is based on the assumption that the user will likely input to OOM for all tracks from a single keyboard, on channel 1, so when this entry is checked, it will set all midi tracks as input Midi Channel 1.
+
+In the event that users have 2 midi keyboards, for example, 1 for inputting notes and recording midi, and the other to control CC parameters, or keyswitches to select patches, then each input device should be set to Global channel 1. The same is true for any combination or number of midi hardware or software devices that the user wants to use for input. Set each device in turn to input, and use the Global Channel 1 entry to have them transmit into OOM, all on channel 1.
+
+Midi Track names in OOM cannot be the same for tracks or busses (OOM will not accept any attempt to do so), so ensure the track name for any track is unique. 
+
+Remember:
+
+**For any midi or audio track to accept input in OOM, it must be record-armed.**
+
+*User Tip: At OpenOctave we use OOM to write music with, not just code the app, and we saved time by adding all the midi tracks first, naming them, then opening the advanced tab and, highlighting each track in turn, set the output port for each track. When we'd done that, we went back into one track, and using the Global channel 1 entry, added the input device to all tracks at once. We're using large orchestral templates setup in a "master" template, so there's lots of tracks to add and configure. It may not come as a surprise to fellow users that we decided to add a global input feature for all those tracks at once, instead of tediously doing it one track at a time....*
 
 
-Let's assume you're using an external synth or sampler, like Linuxsampler. You've set it up correctly and you're going to connect it to OOM. It's a good idea to start LS or any external sound generator first, before starting OOM2, as a normal procedure.
-Go to the  **Midiports/softsynth** window, and for the track/port you've selected, go to the **outs** button, and press it. You'll see LinuxSampler midi inputs in the list. Pick one to use as the chosen port output. 
+<h2>Create an Audio Track</h2>
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-new.png ]]
+
+Creating an Audio Track is a similar process to creating a midi track. Once the track is created we route input and outputs. An audio track input comes from Input Busses, and can be routed out to Audio Busses, and the MASTER Output Buss. By default, when an Audio Track is created, it's already routed to MASTER.
+
+To create an Audio Track, you have the following options:
+
+* Go to the Edit menu, and select the entry **Add Track**, which will open a sub-menu listing the track types available in OOM. Select Audio.
+* You can also hover your mouse in the track header column, and right click. This will bring up a list of track types, and you select Audio.
+* Finally, you can simply add an Audio track to the project by using the shortcut **Shift + W**.
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-active.png]]
+
+At the top of the header is the name of the track. Hover the mouse over the header and rightclick. Select the menu item Rename Track, to assign a name of your choice.
+
+The knob on the left of the track is the Pan knob.
+
+In the middle of the track is a bar. The three dots on the left of the bar are, from left to right:
+
+The Blue, Pink, and Purple lights are toggle on/off. They don't perform a code base function, but are added as project indicators, that users decide the role for. An example is Blue=Recorded, Pink=Recorded, and partially edited, and Purple=Recorded and edited. We call these Project Indicators, and they provide, for the example given, a quick overview of the state of a track. They are particularly useful in large complex projects.
+
+Between the 2 sets of 3 dots in the middle of the bar is the letter **A**. When clicked, this opens a menu with possible Automation lanes for the track. Defaults are Volume and Pan.
+
+The dots on the right of the bar, from left to right, are:
+
+**Record**, which shows **Red** when selected, and means the track is is a record armed state.
+
+**Mute**, which shows **Yellow** when selected, and means the track is in a muted state.
+
+**Solo**, which shows **Green** when selected, which means the track is soloed.
+
+Under that bar is the Gain slider for the track, and under that at the bottom of the header, is the VU meter, giving the user a track based view of levels.
 
 
-Close that window.
+When you've added an Audio Track, open the Connections Manager (**F2** ), and select your track in the middle panel. On the left you'll see a list of Input Busses you've already created, so select one, and connect it. While you have the audio track selected, go to the panel on the right, and select which Audio or Output Buss you want to connect your Audio Track outputs to. The MASTER will already be connected by default, so if you want to route the Audio Track to an Audio Buss instead, select the connection to MASTER in the bottom panel, and remove it.
+
+Audio Track names in OOM cannot be the same for tracks or busses (OOM will not accept any attempt to do so), so ensure the track name for any track is unique. 
 
 
-Now the midi is set, we'll need to connect Linuxsampler's audio outputs into OOM2, so you can hear what you're playing. 
+Remember:
+
+**For any midi or audio track to accept input in OOM, it must be record-armed**. 
 
 
-You now have an audio signal chain going from Linuxsampler, to the input buss, to the buss, to the master and out to your jack audio inputs. By default, the input buss is muted, so after making sure you have your input buss mixer slider turned down, unmute the input buss. Raise the slider a little.
+<h2>Recording Midi</h2>
 
-We're now ready to test your project setup.
-Go to the Arranger window, and highlight your midi track, and make sure the midi track is record armed.
+Recording Midi in OOM can be carried out in both the Composer and Performer. In the Composer, a midi track is record armed, Global record arm is enabled in the Transport bar, or the transport toolbar (shortcut is **R** ), and recording begins when playback is commenced, either by pressing the play icon the Transport Toolbar, or by pressing **SPACE**.  When **SPACE** is pressed again, playback is halted, and recording stops, with Global record automatically dis-armed, with a new part appearing in the track.
 
+*We've also developed a special engine for recording OOM Midi (and Audio) Called Epic Recording. This enables multiple track recording from one input record, with additional settingsw for designated patch, and transpose for specified tracks. To find out more about Epic Recording, go to the wiki page:*
 
-Start playing your midi keyboard, and you should hear the sound.
-<br />
-Repeat this process for additional midi tracks, and audio inputs, to your requirements. You can route multiple input busses into busses, as you want, or route input busses straight to Master for a particular use case.
-<br />
-**Recording Midi**
+[ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
 
 
-[[https://github.com/ccherrett/oom/wiki/images/midi-header-armed.png]]
+For Recording in the Performer, please see the wiki page:
+
+[ **The Performer** ](https://github.com/ccherrett/oom/wiki/Performer.md)
 
 
-To record Midi in OOM, ensure the track is record armed, then press the Global Record button in the Transport Icons set. Start playback with the Space bar, and play your notes. When you have finished recording, press Space again, and playback stops, disabling the Global recording state. You will see a new rectangle in your track, called a **part**. This part contains your recorded midi data.
-<br />
-[Top](https://github.com/ccherrett/oom/wiki/Creating-a-project)
-
-_____
-<br />
-<br />
-**Audio Tracks** 
-
-As previously explained we use OOM for orchestral and fim scoring. Like most Daws, OOM can be used for many type of recording and creating, and in OOM, the audio structure is linear, from input busses, to the Master output, as it is for Midi, from input port to output port.
-
-The first step is creating input buss/tracks to accept audio into OOM.
-
-We go to the Views tab in the Orchestra Pit dock, and in the top window, called Views, click on the entry called Inputs view. The track view will now change, and you'll have an empty track column. right click in the column and select Input track from the list. (shortcut is Shift + I) An input track will appear, and it will do so in a muted state. Name the track, save the project, then open the Connections Manager again (F2), and click on the Audio Connections tab. 
-
-[[https://github.com/ccherrett/oom/wiki/images/audioport1.png]]
-<br />
-<br />
-Your input will be listed in the centre panel. Any audio output channels from currently running external apps, like LinuxSampler, will appear in the left hand panel. Select your input port in the middle, then select the port you wish to capture coming into OOM, in the left hand panel. If the connection is valid, then you'll see the button marked connect, highlight Green. Click on it, and a new port connection will appear in the bottom panel, showing you have made a successful connection. (The ESC key closes the connections manager)
-
-An input connection into OOM is now created, and can be routed to audio track, audio busses, the master track, or a combination of these.
-
-Now we have an input, we click OFF the input view in the Orchestra Pit tab, and in the track column, we add an audio track, using right click. (Shortcut for an audio track is Shift + W) Name the track as you want, and save the project.
-
-Open the Connection Manager again ( **F2** ). In the audio connections tab, a new entry has appeared in the middle panel which is your newly created Audio track. Highlight it, and then look in the left hand panel for your input track. Select that, and press the Green connect button. You'll see a new connection appear in the bottom panel.
-<br />
-**Recording Audio**
+<h2>Recording Audio</h2>
 
 
 [[https://github.com/ccherrett/oom/wiki/images/audio-header-armed.png]]
 
+Audio Track
 
- Ensure the track is record armed, then press the global record button. Start playback with the Space bar, record your work, then hit Space again, and playback will stop, disabling the global recording state. You'll see a new part with a wave displayed in the part.
-<br />
-Recording and editing midi and audio will be covered in detail as this manual is developed further.
-<br />
-<br />
-
-**Restoring connections automatically**
-
-[[https://github.com/ccherrett/oom/wiki/images/portconnecttab.png|float]]
-
-The 4th panel in the Orchestra Pit is a brand new feature just added to OOM. Called the **Port Connector**, this feature performs an important function in managing ports into and out of OOM, as templates. 
-
-Here's a possible scenario:
-
-You've got 500 ports, both midi and audio. You've also got multiple clients plugged into OOM, and you've spent hours, days, weeks, and possibly months, manually creating and connecting your working template, ports, and connections. Finally, after a LOT of work (based on personal experience), you've got your big orchestral template set up, at least before the fine tuning starts. You take a deep breath, and start all your clients, with OOM last. You've got the creative rush, and start recording. Without noticing, because you've got most of your clients in another desktop, and possibly multiple terminals, you fail to notice a client has zombified because it's in the middle of a complex part of your project with lots going on, you didn't quite hear it, and now you've lost those port connections. 
-
-Then you save.
-
-Now you have a project saved with ports missing. You finally notice they're gone, and set about restarting the mischievous client, and manually re-connecting the ports. However, if the client is a big sampler, into which you're routing 100 or 200 or more ports, then you've got all those ports to connect again, and, well, there's another sizable period of time gone, not creating music, but administering your system. Get it all running again, and a little while later.......
-
-Add the time up, and you've quite probably spent more time administering, than creating. 
-
-This is a real and frustrating scenario that is just as valid in the commercial world, and we decided to do something about it.
-
-The port connector is your safe haven for restoring your port session. It's this window that not only gives you an automated escape from dying clients, and consequent manual port connecting, by simply restoring a port map, but much more than that, it's a place where you can create multiple port maps for many purposes. You can create as many port maps as you require, and from our experience, if you have more than one .oom file that you use as templates, to "save as" from, then it's a good idea to create a port map for each of these.
-
-All port maps are global, and can be applied to any project.
-
-**So, how does it work?**
-
-You create a desired setup, with your OOM project, and all connected external clients. Make sure everything is up and running properly.
-
-Then you go to the port connector window in the Resource centre, and click the green plus button at the bottom. A popup window appears, and you name your portmap to anything you want, and add comments if you wish. Click save, and your portmap is created and appears as a new entry in the window.
-
-You begin to write music, and that naughty zombified client does it's thing. Restart the client, highlight the port map that you want to invoke, and click the rotating arrow button at the bottom left of the window. It will stay darker until the port connection restoration is complete. Your portmap has now restored the "good" set of connections you saved. 
+Recording in an Audio Track is the same as recording in Midi. The Audio track is record armed, then Global record armed is enabled. Playback is commenced by pressing **SPACE**, and recording begins. Pressing **SPACE** again stops playback, and recording stops, with Global record arm automatically dis-armed. When recording is stopped, a new part will be displayed in the track.
 <br />
 <br />
-<br />
-<br />
-**NOTE. Stop playback before running any map changes.**
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-[Top](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+<h2>Global Settings</h2>
 
-_____
+In the Settings Menu there is an entry called **Global Settings**. you can set overall parameters for running OOM in these pages, and they apply universally, outside of Project specific settings.
 
-<br />
-**Association**
+[[https://github.com/ccherrett/oom/wiki/images/window-global-settings-1.png]]
 
-If you have a project with a defined portmap, that is you're not going to change it, then you can associate the map with the project.
-At the bottom of the route connector window is a set of icons. In the upper row to the right, there are two icons, represented by a pair of scissors, and a set of plugs. These are your association icons, to assign a portmap to a project, and un-assign.
+[[https://github.com/ccherrett/oom/wiki/images/window-global-settings-2.png]]
 
-When your project is up and running, and you've created a portmap for the project, press the assign icon, and the portmap is assigned.
-You now have a specific portmap/project association, and when you use the rotating arrow icon on the left, to run a map, it will use the project associated portmap to rebuild your connections automatically. You can un-assign a portmap from a project using the scissors icon.
-<br />
-<br />
-<br />
-<br /> 
-**Bounce to file or track**
+[[https://github.com/ccherrett/oom/wiki/images/window-global-settings-3.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/window-global-settings-4.png]]
 
 
-OOM is equipped with 2 options for you the user, to finalise your masterpiece, and produce a wav of selected, or all, recorded audio.
 
 
-The **Bounce** function is capable of two requirements, bounce a Master to file or track, and bounce an audio part or parts to a new audio track, quite possibly as part of a mixdown for like instruments, i.e. all 1st violins to one stereo track, or orchestra percussion to the same. Bounce is simple to use. For a Master bounce, simply press the record button in the master out track, and a dialog will appear, asking you to set the range of bounce with the left/right indicators, if you have not already done so. Once you've done this, a new dialog will appear when you press the Master record button, with options to record the file to your desired location, and the format of the wav file you want, being Stereo, Mono, or 5.1, and Wav 16bit, 24bit, or 32bit float. Once you've selected your options, and click ok in the dialog, the bounce process will begin.
 
 
-To bounce to an audio track is even simpler. 
-
-Go to the Audio Menu, and select "bounce to track". You will be asked to set a source audio track or tracks, and a destination track, be it an existing audio track, or one that the bounce to track function will create for you. Hit ok, and the bounce process will begin.
-<br />
-<br />
 <br />
 *Work in progress.....*
 <br />

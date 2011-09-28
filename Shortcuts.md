@@ -4,9 +4,23 @@ We're designing OOM2 with one aim in mind. To carry out the 3 DAW essentials, in
 
 In OOM2, nearly every action, and navigation action, can be carried out with a qwerty, at speed.
 Here's a list of the default shortcuts, and their explained action, currently available in OOM2. We plan to add more  and further tune and refine these in the near future.
-<br />
-**Arranger Window**
-<br />
+
+**Composer**
+
+**Performer**
+
+**List Editor**
+
+**List Mastertrack**
+
+**Transport**
+
+**Shortcuts Manager**
+
+
+<h2>Composer</h2>
+
+
 **SHIFT + M** Add midi track.
 
 **SHIFT + D** Add drum track.
@@ -88,7 +102,7 @@ Here's a list of the default shortcuts, and their explained action, currently av
 <br />
 <br />
 
-**PianoRoll Window**
+<h2>Performer</h2>
 <br />
 <br />
 **CTRL + SPACE** Move PB (playback cursor) to active note. *This action is designed to keep you moving forward, by having the PB in close proximity to the phrase you're working on. A typical use case is: You've recorded a phrase of notes live, that is you've played them in, recording them while playback is running. The PB has stopped a little way past the phrase. You open the PR with **CTRL + E**, and you have the notes in front of you, with the PB out of view. Tap the **RIGHT or LEFT arrrow keys**, and one note will turn yellow. This is your active note. Now hit the **CTRL + SPACE** shortcut, and the PB will appear next to the active note.
@@ -180,9 +194,9 @@ This action is also useful when you want to record some midi notes live, but ste
 
 **DOWN arrow** Decrease velocity for selection.This action enables you to decrease the velocity of the active note, or active notes, in real time
 
-** \ ** Insert program change. This action enables you to insert a program change at the PB cursor. Simply position the PB cursor at the required point in the ruler, and press ** \ ** , and the PC will appear as a small green flag in the uppermost bar of the ruler.
+**Backslash** Insert program change. This action enables you to insert a program change at the PB cursor. Simply position the PB cursor at the required point in the ruler, and press **Backslash** , and the PC will appear as a small green flag in the uppermost bar of the ruler.
 
-** CTRL + \ ** Delete program change. This action is the natural partner of **\**, and will delete a PC at the PB cursor position.
+**CTRL + Backslash** Delete program change. This action is the natural partner of **\**, and will delete a PC at the PB cursor position.
 
 **I** Select Instrument. This shortcut is used in the patch sequencer to open the drop down list of all the patches for the instrument set in that track.
 
@@ -193,55 +207,11 @@ This action is also useful when you want to record some midi notes live, but ste
 **B** Eraser. This tool shortcut changes the mouse cursor to an eraser.
 
 **F** Line. This tool shortcut changes the mouse cursor to a line tool.
-<br />
-<br />
-**Drum Editor**
-<br />
-<br />
-**CTRL + A** Select all.
-
-**CTRL + SHIFT + A** Select none.
-
-**CTRL + I** Invert Selection. This action will reverse a group of notes in order.
-
-**ALT + Y** Select events/parts inside locators. This action will highlight all notes inside the locators. You can perform group edit functions on these notes, like raising or lowering velocities with the **UP arrow** and **Down arrow** keys.
-
-**ALT + U** Select events/parts outside locators. This action will highlight all notes outside locators. Useful for editing groups of notes, but leaving those inside the locators untouched.
 
 
-**LEFT** Select nearest part/event to the left. This is a quick navigation action to make notes active in turn going backwards, or left on your screen.
+<h2>List Editor</h2>
 
-**RIGHT** Select nearest part/event to the right. This is a quick navigation action, and the natural partner of **LEFT**, to make notes active in turn going forwards, or right.
 
-**SHIFT + LEFT arrow** Add nearest part/event on the left to selection. This action adds the next note to the left to the currently active note.
-
-**SHIFT + RIGHT arrow** Add nearest part/event on the right to selection. This action adds the next note to the right to the currently active note.
-
-**CTRL + UP arrow** Increase pitch. This action moves the currently active note up by 1 semitone in pitch at a time.
-
-**CTRL + DOWN arrow** Decrease pitch. This action moves the currently active note down by 1 semitone in pitch at a time.
-
-**CTRL + RIGHT arrow** Increase event position. This action moves the active note to the right by the currently selected grid designation.
-
-**CTRL + LEFT arrow** Decrease event position. This action moves the active note to the left by the currently selected grid designation.
-
-**ALT + P** Set locators to selection. This action move the indicators to either side of the active note, or set of active notes.
-
-**CTRL + PgUp** Zoom in. 
-
-**CTRL + PgUp** Zoom out.
-
-**CTRL + J** Go to current position.
-
-**H** Scroll left. This action scrolls the view left.
-
-**L** Scroll right. This action scrolls the view right.
-
-**ALT + L** Set fixed length on midi notes. This action sets a pre-determined length on selected midi notes.
-<br />
-<br />
-**List Editor**
-<br />
 <br />
 **CTRL + N** Insert note.
 
@@ -252,23 +222,72 @@ This action is also useful when you want to record some midi notes live, but ste
 **CTRL + A** Insert Channel Aftertouch.
 
 **CTRL + P** Insert Key Aftertouch.
-<br />
-<br />
-**List Mastertrack**
-<br />
-<br />
+
+
+<h2>List Mastertrack</h2>
+
+
 **ALT + T** Insert tempo.
 
 **ALT + R** Insert signature.
 
 **ALT + SHIFT + E** Change event position.
 
-**ALT + E ** Edit event value.
+**ALT + E** Edit event value.
+
+
+<h2>Transport</h2>
+
+The Transport shortcuts are as follows:
+
+**Home** Go to Beginning
+
+**End** Go to end of current Bar count limit
+
+**U** Automatic return for playback cursor
+
+**CTRL + U** Turn off automatic return
+
+**SPACE** Stop (Toggle with Play)
+
+**SPACE**Play (Toggle with Stop)
+
+**C** Activate/Deactivate Metronome
+
+**R** Record
+
+**P** Midi Panic. Sends Global All Notes Off
+
+
+<h2>Shortcuts Manager</h2> 
+
+
+The shortcuts manager displays by category, or all, the shortcut definitions in OOM. You can change these to your own requirements, by double clicking on the listed item in the right hand window, and then press **Define**. A new popup will appear. Be aware we're going to increase this list regularly as part of redesigning a professional default key set for OOM.
+<br />
+**Shortcut define window**
+
+
+[[https://github.com/ccherrett/oom/wiki/images/window-shortcuts.png]]
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/window-shortcut-dialog.png]]
+<br />
+Press the key or Modifier + Key you want, and click **OK**. If you change your mind, press **Cancel**.
+<br />
+<br />
+
+
+
+
+<br />
+<br />
+*work in progress.....*
 <br />
 <br />
 <br />
-<br />
-**work in progress**
-<br />
+
+
+
+
+
 
 

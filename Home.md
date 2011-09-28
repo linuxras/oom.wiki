@@ -1,8 +1,10 @@
-Welcome to the OOM wiki!
+<h3>Welcome to the OOM wiki!</h3>
 
-This is the new home for the openoctave code, as part of the OpenOctave Project, a collaboration to build a professional workflow pipeline in Linux, for orchestral and film based projects.
+[[https://github.com/ccherrett/oom/wiki/images/ooflute_banner.jpg]]
 
-OOM is a linux-based classic midi/audio sequencer with a look and feel users will find in commercial equivalents. The midi tools are powerful, and available in a user friendly format favourable to a fast and efficient workflow. With alsa and jack midi, and jack audio, as well as comprehensive instrument sets the user can build templates to his or her specific needs, OOM gets the admin out of the way where possible, leaving the user more time to write music, and bring their creativity to life.
+This is the new home for OpenOctaveMidi, as part of the OpenOctave Project, a collaboration to build a professional workflow pipeline in Linux, for orchestral and film based projects.
+
+OpenOctaveMidi (OOM) is a linux-based classic midi/audio sequencer with a look and feel users will find in commercial equivalents. The midi tools are powerful, and available in a user friendly format favourable to a fast and efficient workflow. With alsa and jack midi, and JACK and ALSA audio capability, as well as comprehensive instrument sets the user can build templates to his or her specific needs, OOM gets the admin out of the way where possible, leaving the user more time to write music, and bring their creativity to life.
 
 We're continuing to improve OOM, including a better, more intelligent, qwerty based workflow, in addition to the usual mouse use, and refining the tools further to reduce the number of unnecessary actions the user needs to carry out. 
 
@@ -11,86 +13,71 @@ Stay tuned!
 
 
 <br /><br />
-We're still building our manual, but we have some quick start pages you can access now:
+We're still building our manual, but we have some quick start pages you can access now. You can get started in OOM, with the wiki page:
 <br />
 <br />
-[QuickStart Manual](https://github.com/ccherrett/oom/wiki/Quick-Start-Manual)
+[ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 <br />
-<br />
-<br />
+________________________________________
 
 <br />
 We've also done a quick start guide to creating a Linuxsampler template:
 
-[Linuxsampler Guide](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+[ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 <br />
-Many thanks to Anton, who's converted the current LS page to pdf, as a service to other users.
-
-[Linuxsampler Guide pdf](https://github.com/ccherrett/oom/wiki/Linuxsampler_guide.pdf)
 <br />
 
+And a quick overview of Yoshimi
 
-[News](https://github.com/ccherrett/oom/wiki/News)
+[ **Yoshimi** ](https:/github.com/ccherrett/oom/wiki/Yoshimi)
 
-OOM is developed from the base code of MusE (Muse Sequencer) written by Werner Schweer, 
-and maintained and modified to the present day, by the current Muse2 maintainer Robert Jonsson and his team.
+__________________________________________________________
 
-05.07.2011
-
-A quick update for users that we're working hard in the background, finetuning OOM, to improve the stability, and daily useability of OOM.
-
-29.01.2011
-
-We've been updating steadily, but we'd like to mention one in particular.
-
-Nedko Arnaudov has supplied a patch to enable Ladish Level 1 in OOM2.
-
-Many Thanks Nedko.
-
-for more information about the LADI session handler, pay a visit to:
-<br />
-[Ladish](http://ladish.org/)
-<br />
+For occasional updates of where we're at, visit our News page. Please note we don't publish weekly.......
 
 
-_________________________________
-<br />
+
+[ **News** ](https://github.com/ccherrett/oom/wiki/News)
+
+_____________________________________________________
+
+
 OOM uses icons from the SILK icon set developed by Mark James. We duly attribute Mark 
 with credit for these icons which are licensed under the CC attribution license 3.0.
 
 Legal confirmation done, we'd like to thank Mark personally from the OOP team for this amazing set, 
 and the work that has gone into it. Great stuff Mark, and thanks.
 
-http://www.famfamfam.com/lab/icons/silk/
-<br />
-<br />
+[ **Silk** ](http://www.famfamfam.com/lab/icons/silk/)
+
+
 ___________________________
 
-<br />
+
 We're always keen to promote the importance of LinuxSampler to the OpenOctaveProject pipeline. It's our professional sampler of choice, and is the powerful engine that drives our substantial sample libs effortlessly.
 
 
 To find out more, go to:
 
-[LinuxSampler](http://www.linuxsampler.org/)
-<br />
-_________________________________
-<br />
-<br />
-Mailing lists are up and running, and you can subscribe by sending a blank email with the relevent email address as follows:
-<br />
-midi-subscribe@openoctave.org
+[ **LinuxSampler** ](http://www.linuxsampler.org/)
 
-development-subscribe@openoctave.org
-<br />
-<br />
+_________________________________
+
+
+Mailing lists are up and running, and you can subscribe by sending a blank email with the relevent email address as follows:
+
+**midi-subscribe@openoctave.org**
+
+**development-subscribe@openoctave.org**
+
+
 For posting to these mailing lists, once subscribed, please use:
 
 
-midi@openoctave.org
+**midi@openoctave.org**
 
 
-development@openoctave.org
+**development@openoctave.org**
 
 <br />
 
@@ -134,9 +121,10 @@ Remon Sijrier
 
 Wendy Cherrett
 
-Alex Stone.
+Alex Stone
 
-We'd also like to extend a warm welcome our newest team member, Goran Mekic.
+Goran Mekic
+
 
 If you'd like to join the team, as a contributor, be it coding, or additional important contribution (all tasks are treated with equal importance at OOM, however big or small), then please contact us at:
 
@@ -149,8 +137,3 @@ _______________________________
 
 
 
-
-<br />
-We've also done a quick start guide to creating a Linuxsampler template:
-
-[Linuxsampler Guide](https://github.com/ccherrett/oom/wiki/Linuxsampler)
