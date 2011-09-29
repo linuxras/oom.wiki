@@ -58,11 +58,6 @@ The right hand panel of the Midi Assign tab contains all midi assignments for a 
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
 Each CC assignment has a set of controls that can be viewed by clicking on the assignment.
 <br/>
 [[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-CC-strip.png]]
