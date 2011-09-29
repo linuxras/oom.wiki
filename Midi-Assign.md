@@ -101,7 +101,6 @@ This is one way of "learning" midi assignments. The user can also set assignment
 
 
 
-
 <h2>Presets</h2>
 
 OOM Presets for midi assign are set in the MidiSync/Presets tab in the Connections Manager. (F2)
