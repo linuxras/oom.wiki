@@ -563,7 +563,7 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br />
 
 
 [[https://github.com/ccherrett/oom/wiki/images/buss-buss-style.gif|float]]
