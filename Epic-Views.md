@@ -98,27 +98,11 @@ At the bottom of the Custom Views panel are a set of icons. These are:
 * **Cross** This icon removes a selected custom Track View.
 
 To create a Custom View, go to the bottom of the Custom View panel, and press the **Add** icon to open the Custom Views dialog.
-
-
-
 <br />
 <br />
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-
-
-
-
 [[https://github.com/ccherrett/oom/wiki/images/custom-view-main.png|float]]
 
 The Custom View dialog has the following functions:
