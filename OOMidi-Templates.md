@@ -83,39 +83,7 @@ This is the OOM default directory for .idfs.
 
 <h2>Install oomidi-template.lscp and oomidi-template.oom</h2>
 
-There are 2 templates to install next, and the location of these is dependent on where you wish to store your OOM templates. We suggest a new folder in your HOME directory, called OOStudio, and you can create this from within your home directory, by issuing the command:
-
-**mkdir OOStudio**
-
-If you're using a file browser, then add the folder using the browser defined method. (Usually rightclick, and "Create Folder"....)
-
-Copy the oomidi-template.lscp, and oomidi-template.oom files to this folder.
-
-
-You're now setup with the **OOMidi-template Set**, and the next step is to run Linuxsampler and load the oomidi-template.lscp file into it.
-
-
-<h2>Run Linuxsampler and open OOM</h2>
-
-
-The first step is to get Linuxsampler up and running, and you do so by issuing the following command:
-
-**linuxsampler**
-
-We load it with the oomidi-template.lscp file by opening a new terminal and typing:
-
-**cat ~/OOStudio/oomidi-template.lscp | nc localhost 8888**
-
-*This assumes you have put the oomidi-template.lscp file in your home directory in a folder called **OOStudio**\*
-
-Once Linuxsampler and the oomidi-template.lscp are up and running, then it's time to open OOM with the oomidi-template.oom file.
-
-Open a new terminal, and type:
-
-**oomidi ~/OOStudio/oomidi-template.oom**
-
-
-This will open OOM with the oomidi-template.oom file automatically.
+There are 2 additional files to install as part of the oomidi-template set. These are **oomidi-template.oom**, and **oomidi-template.lscp**. As part of of our OOStudio session manager, we stringly suggest you add them to a folder in your home directory, which you'll have to create, called **oomidi-template**. 
 
 
 
