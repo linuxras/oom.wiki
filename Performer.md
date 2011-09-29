@@ -277,6 +277,9 @@ This pic shows a large selection of patches assigned to keys. note for the key G
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
 
 [[https://github.com/ccherrett/oom/wiki/images/performer-comments-icon.png|float]] The keyswitch canvas text can be shown or hidden by toggling the comments icon in the Utilities panel in the Performer Conductor tab. 
 <br />
