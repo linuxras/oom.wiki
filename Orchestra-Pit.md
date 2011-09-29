@@ -393,21 +393,6 @@ We've also built a Comments view for you in the System View panel, which you can
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-
-
-
 <h2>Routes Tab</h2>
 
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-routemaps-tab.png|float]]
