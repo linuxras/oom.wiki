@@ -70,7 +70,7 @@ An important part of any workflow is the creation of Templates, those default wo
 Creating a Template is the same procedure as creating a session, but the location of your Template should change to a dedicated Templates directory.
 
 
-<h2>Open a session or session Template</h2>
+<h2>Open a Session or Session Template</h2>
 
 To run a session, go to the Open tab, and select you session you want to run, then press the **Open Session** button.
 To open a Template, select the Template panel, and choose the template you want.
