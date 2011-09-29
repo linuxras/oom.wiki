@@ -170,9 +170,6 @@ The parameters are as follows:
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
 
 <h2>Ruler</h2>
 
