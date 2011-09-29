@@ -3,6 +3,8 @@ OOStudio is our in-house OOM session manager, and has been built to reduce the a
 
 **Features**
 
+**Open Tab**
+
 **Create a new session**
 
 **Create a template**
