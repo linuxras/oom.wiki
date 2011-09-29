@@ -1,4 +1,4 @@
-OOM2 has a powerful feature called instruments sets. This is a complete file you save for each instrument you choose to build. 
+OOM has a powerful feature called instruments sets. This is a complete file you save for each instrument you choose to build. 
 
 By default, OOM has 3 .idfs in the instruments directory. These are GM, GS, and XG.
 
@@ -112,7 +112,7 @@ We want to name our patch, but importantly we also want to assign MSB bank, LSB 
 
 Our new patch is created and named. If you're building a bank of multiple patches, then as you add a new patch and name it, OOM will automatically give the new patch the next number in sequence. The MSB and LSB banks will remain the same. This will save you time, as it has done for us, when building large patch sets.
 
-You can add new groops to the same instrument set as you want, and add patches to any group. Bank and patch number are fixed to patches, not groups, so you can mix them up if you wish. 
+You can add new groups to the same instrument set as you want, and add patches to any group. Bank and patch number are fixed to patches, not groups, so you can mix them up if you wish. 
 
 *User Tip. Our experience has been that a little forethought in laying out groups and patches, and keeping the creation and number consistent within a group makes for a better end result, and if necessary, easier to debug.*
 <br />
@@ -132,7 +132,7 @@ By default, Instrument Sets are stored in ~/.config/OOMidi/Instruments. It's rec
 One of the more thankless tasks in setting up a big template is creating midi instrument maps, across more than one application. This is not only time consuming, but prone to error, as users have to replicate maps across apps, and the debugging process can often take as long as the map building itself. In OOM, we've built a much more robust framework for using, and sending and receiving LSCP messages, using LinuxSampler's own .lscp format, to reduce the work involved.
 
 The process works as follows:
-The user creates a .lscp file, consisting of midi instrument maps for all their sample libraries, in both gig and SFZ formats if that's what they have, adds midi and audio devices, with the required numbers of ports for each, and channels, in which gig files are loaded and unloaded. This is a normal LS operation, and the user should end with the .lscp of their choice, complete with all the neccessary elements and functions.
+The user creates a .lscp file, consisting of midi instrument maps for all their sample libraries, in both gig and SFZ formats if that's what they have, adds midi and audio devices, with the required numbers of ports for each, and channels, in which gig files are loaded and unloaded. This is a normal LS operation, and the user should end with the .lscp of their choice, complete with all the necessary elements and functions.
 
 We then open OOM, and in the Midi menu, select **Edit Instrument** . The following dialog pops up.
 
@@ -152,11 +152,11 @@ The elements in the window, and their functions, are:
 
 [[https://github.com/ccherrett/oom/wiki/images/instrument-editor-import-1.png]] 
 
-These controls are the netcat and list functions to directly communicate with the LS server. As for any client that communicates with LS, the hostname and port number are required, and we've used the LS defaults in this example, as this will be the case for most users. On the right is the **list instruments button**, which will display the entire list of instruments OOM has found, from reading the midi instrument maps loaded in the LS server. (Your loaded .lscp file)
+These controls are the netcat and list functions to directly communicate with the LS server. As for any client that communicates with LS, the host name and port number are required, and we've used the LS defaults in this example, as this will be the case for most users. On the right is the **list instruments button**, which will display the entire list of instruments OOM has found, from reading the midi instrument maps loaded in the LS server. (Your loaded .lscp file)
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/instrument-editor-import-2.png]] 
 
-These 2 value boxes are to regulate the import process, and can be set by the user to control how quickly, and how many times, the import function will search for, and attempt to extract the neccessary information from the gig file related to the instrument map. 
+These 2 value boxes are to regulate the import process, and can be set by the user to control how quickly, and how many times, the import function will search for, and attempt to extract the necessary information from the gig file related to the instrument map. 
 
 The first box, **Wait Timeout** , sets the number of seconds between each retry. 
 
@@ -183,7 +183,7 @@ The Import function in OOM "tells" LS to load gig files, which it then reads fro
 <br />
 Once the .idf is created, you'll have not only a mirror of the instrument from your .lscp file midi instrument map, but in the Performer, the keyrange and any keyswitches for the imported gig file info will appear in the vertical keyboard, next to the Performer main canvas. 
 
-These are updated in realtime as you switch program changes during playback, so if you have program changes with different ranges added to your timeline, you'll have an instant reminder of the range and keyswitch info for that loaded patch. Highly useful for those with large sample libs, who can't quite remember the information for a rarely used patch, or just as importantly, the ranges of, for example, percussion instruments in gig files that have multiple areas on the keyboard, that are mapped in collections.
+These are updated in real-time as you switch program changes during playback, so if you have program changes with different ranges added to your timeline, you'll have an instant reminder of the range and key-switch info for that loaded patch. Highly useful for those with large sample libs, who can't quite remember the information for a rarely used patch, or just as importantly, the ranges of, for example, percussion instruments in gig files that have multiple areas on the keyboard, that are mapped in collections.
 
 
 <h2>Controller selection per Instrument Set</h2>
