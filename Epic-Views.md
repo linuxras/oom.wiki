@@ -64,8 +64,7 @@ Epic Views live in the Orchestra Pit on the left of the window, and the tab is m
 
 The **Views** list is non-configurable system views for your project. 
 
-* **Working** view, which is explained in more detail further down this page,
- 
+   * **Working** view, which is explained in more detail further down this page,
    * **Inputs** view, which shows all your input busses,
    * **Outputs** view, which shows all your output busses,
    * **Buss** view, which shows all your project busses, and
