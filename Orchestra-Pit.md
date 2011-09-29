@@ -161,6 +161,10 @@ Here's the track mixer strip in an open or wide view, showing the FX tab for the
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-audio-tab-openaux.png|float]] 
 
 This is the track mixer strip in an open state, with the Aux tab in view
