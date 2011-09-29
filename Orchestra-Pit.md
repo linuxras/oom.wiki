@@ -268,8 +268,12 @@ This is the track mixer strip for a midi track
 <br/>
 <br/>
 <br/>
-
-
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 <h2>Conductor Tab</h2>
 
 
