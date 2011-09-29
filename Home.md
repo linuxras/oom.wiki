@@ -90,7 +90,7 @@ _______________________________
 **System Requirements**
 <br />
 
-OOM is built to run on reasonably solid computers, when combined with LinuxSampler, Jconvolver, Composite, Jack, and a number of other utility apps.
+OOM is built to run on reasonably solid computers, when combined with LinuxSampler, Jack, and a number of other utility apps.
 
 As tested in the OpenOctaveProject basement/dungeon, we recommend the following as a reasonable hardware and software minimum for professional use:
 
@@ -102,7 +102,7 @@ A solid graphics card, but run as 2D, minimizing the cycles involved to run grap
 
 Our window manager is Fluxbox, which is more than suitable in terms of efficiency. We run no desktop icons, or any other functions that may reduce cycles we want dedicated to audio performance. Shortcuts are your friends.
 
-Where possible, we run associated apps, outside of OOM, from the terminal, negating the need to use a dedicated GUI. This is not as disconcerting as it sounds for new users, as, for example, you can build configuration files for Linuxsampler from a GUI, then run the config file from the terminal, saving a lot of CPU cycles and RAM in the process. The same is true for setting up a configuration file to define IRs for jconvolver.
+Where possible, we run associated apps, outside of OOM, from the terminal, negating the need to use a dedicated GUI. This is not as disconcerting as it sounds for new users, as, for example, you can build configuration files for Linuxsampler from a GUI, then run the config file from the terminal, saving a lot of CPU cycles and RAM in the process. 
 
 With a little effort on the part of the user, and a personal reality check on just how many GUI based apps you want open at once, the above system requirements should yield solid performance results.
 
