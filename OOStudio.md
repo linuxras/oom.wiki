@@ -26,15 +26,17 @@ The OOStudio user interface comprises 3 tabs, **Open**, **Create New**, and **St
 
 (The Create New tab)
 
-The Create New tab is your session construction site, where you put together a complete session comprised of all the apps, and their initial settings that you want. Here at the OpenOctaveProject we've build sessions based on extremely large, but fairly static session maps, as they don't change much from one session to another. Other users may have more dynamic requirements where sessions differ more markedly, and OOStudio is built to accommodate this as well. 
+The Create New tab is your session build tab, where you put together a complete session comprised of all the apps, and their initial settings that you want. Here at the OpenOctaveProject we've build sessions based on extremely large, but fairly static session maps, as they don't change much from one session to another. Other users may have more dynamic requirements where sessions differ more markedly, and OOStudio is built to accommodate this as well. 
 
 
 
 **Name** This is the name of the session you are creating.
 
+**Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another. Again, you can browse a Templates directory, using the browse button on the right. From our experience, we feel it may be useful for users to create a directory called something like **OOStudio**, or **OOFactory**, to define a session Template storage location.
+
 **Location** This is the location of the directory where you want to store the session file, and you browse for a directory using the Browse button on the right. 
 
-**Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another. Again, you can browse a Templates directory, using the browse button on the right. From our experience, we feel it may be useful for users to create a directory called something like **OOStudio**, or **OOFactory**, to define a session Template storage location.
+**OOM** This is the location of the directory where you select the .oom file you wish to use in the session, and you browse for the file using the browse button on the right.
 
 **LSCP File** This is the Linuxsampler lscp file location, and you can, using the browse button on the right, choose where you normally store your .lscp files.
 
@@ -44,6 +46,8 @@ The Create New tab is your session construction site, where you put together a c
 
 In OOStudio, whatever the mode for program change midimaps may be set to in the .lscp file, this can be overridden for the session, using the **LSCP Mode** dropdown mode menu. Select the mode you want, and each time the session is started, the mode specified for the session will be applied.
 
+The **Default** setting will use the lscp mode already present in the .lscp file.
+
 <h3>Recommended Commands</h3>
 
 Both Jackd and Linuxsampler are core apps in our OOM studio setups, and as such, we've given them dedicated text boxes, in which users can add their specific command line options for their own studio setup. Each has a checkbox, to run the command or not, as some users may want to, for example, keep Jackd running, outside of a session, all the time, and others not. 
@@ -52,9 +56,11 @@ The same is true for Linuxsampler, and the checkbox gives you the choice whether
 <h3>Custom Commands</h3>
 
 This is the section where additional apps can be added to the session if you wish. As you add an app, so the **Add** function will add another line, so you can set multiple extra apps with the session. 
-The panel below the Custom Commands textbox shows the apps you've chosen, so you always have a big picture of what the session will run when started up.
+The panel below the Custom Commands textbox shows the apps you've chosen, so you always have a big picture of what the session will run when started up. Use the **Delete** button to clear the text.
 
 Once you've added all the apps and commands to the session, and you're happy with it, press the **Create New** button at the bottom of the tab, or if you don't wish to save the session as new, press **Cancel**
+
+You can save the New Session as a template by selecting the **Save as Template** checkbox.
 
 
 <h2>Create a Template</h2>
@@ -65,6 +71,10 @@ Creating a Template is the same procedure as creating a session, but the locatio
 
 
 <h2>Open a session or session Template</h2>
+
+To run a session, go to the Open tab, and select you session you want to run, then press the **Open Session** button.
+
+To Delete an existing session, press the **Delete Session** button. 
 
 
 (The Open Tab with 2 pics, for session and template)
