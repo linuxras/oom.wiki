@@ -119,9 +119,6 @@ This is the standard or default state of the track mixer strip.
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-mixer-tab-open.png|float]]
 
 Here's the track mixer strip in an open or wide view, showing the FX tab for the strip.
