@@ -20,9 +20,16 @@ The functions and layout of OOStudio is as follows:
 The OOStudio user interface comprises 3 tabs, **Open**, **Create New**, and **Status**.
 
 
+<h2>Open</h2/>
+
+The Open tab contains 2 panels, called **Sessions**, and **Templates**, and as common sense implies, one is for Sessions, and the other for session Templates. To start a session, go to the session panel, select an entry, and press **Open Session**.
+
+To open a Template, go to the Templates panel, and select an entry to open a Template.
+
+*Note. If you're going to open a Template with the intent of saving it as a new Session, there's a dropdown list in the Create New tab, called Templates. Use that instead, as it's safer, and preserves the integrity of your Template session.
 
 
-<h2>Create Session</h2>
+<h2>Create a new Session</h2>
 
 (The Create New tab)
 
@@ -32,7 +39,7 @@ The Create New tab is your session build tab, where you put together a complete 
 
 **Name** This is the name of the session you are creating.
 
-**Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another. Again, you can browse a Templates directory, using the browse button on the right. From our experience, we feel it may be useful for users to create a directory called something like **OOStudio**, or **OOFactory**, to define a session Template storage location.
+**Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another.
 
 **Location** This is the location of the directory where you want to store the session file, and you browse for a directory using the Browse button on the right. 
 
