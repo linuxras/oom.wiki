@@ -29,7 +29,7 @@ The Open tab contains 2 panels, called **Sessions** , and **Templates** , and as
 
 To open a Template, go to the Templates panel, and select an entry to open a Template.
 
-*Note. If you're going to open a Template with the intent of saving it as a new Session, there's a dropdown list in the Create New tab, called Templates. Use that instead, as it's safer, and preserves the integrity of your Template session.
+*Note. If you're going to open a Template with the intent of saving it as a new Session, there's a dropdown list in the Create New tab, called Templates. Use that instead, as it's safer, and preserves the integrity of your Template session.*
 
 
 <h2>Create a new Session</h2>
