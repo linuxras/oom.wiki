@@ -274,12 +274,6 @@ The keyswitch canvas text can be shown or hidden by toggling the comments icon i
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-
 
 <h2> Performer Toolbars</h2>
 
