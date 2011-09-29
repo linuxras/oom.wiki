@@ -4,6 +4,7 @@ By default, OOM has 3 .idfs in the instruments directory. These are GM, GS, and 
 
 This wiki page describes the function of the instrument set, and how to create your own. Our working environments here at the OpenOctaveProject involve almost exclusive use of  LinuxSampler, with large sample libraries, so we've added a section, detailing the use of our LS automated Import Engine. 
 
+
 **Instrument Set Manager**
 
 **Create an Instrument**
@@ -12,8 +13,9 @@ This wiki page describes the function of the instrument set, and how to create y
 
 **Controller selection per Instrument Set**
 
-
-
+<br />
+<br />
+<br />
 
 <h2>Instrument Set Manager</h2>
 
@@ -24,11 +26,15 @@ There are default instrument sets in OOM, but the Instrument Sets Manager enable
  In the picture below, as an example, and as well as the default sets, there are 3 complete orchestral groups of instrument sets, 28, 40, and 128, so the number of sets you can create is, well, unlimited. 
 
 OOM uses the *.idf format for instrument sets, and you can set the default directory to store your sets in the Global Settings menu.
-<br />
+
+<br /><br />
+
 When you create ports in the Midi Port Manager, you'll use one of these instrument sets as part of the port, and in the track, the groups and patches sets you've built will appear in the track's Patch List drop down list. Be sure to save your instrument set after building it, and using common sense when naming your set. No 2 sets can have the same name, and OOM will attempt to add an integer if you do so.
 <br />
 To start the process, we go to the Midi menu, and select the **Edit Instrument** option. A popup window will open that looks like this:
-<br />
+
+<br /><br />
+
 [[https://github.com/ccherrett/oom/wiki/images/instrument-editor-main.png|float]]
 <br />
 The sections of the Instrument Set manager are as follows:
