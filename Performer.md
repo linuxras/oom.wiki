@@ -143,6 +143,9 @@ For a more detailed explanation of Tracklist and the functions, go to the wiki p
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-003.png|float]] 
 The Note Info tab is a Performer specific tab that contains data for a currently selected note in the Performer canvas. 
 
