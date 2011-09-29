@@ -19,6 +19,9 @@ OOStudio is a one action session manager, that automatically starts applications
 
 In addition to the above, users can switch sessions whenever they wish by bringing up the OOStudio GUI from the icon in the dock, selecting a new session, and opening it. The previous sessions will be closed, and the new one will commence. Right click the icon and select **Restore**.
 
+When a new session is created, and run, OOM opens with a project of the same name. Each session is saved as a folder, and all the files associated with that project are stored in the same folder, so an OOStudio session is completely independent of other sessions.
+
+
 The functions and layout of OOStudio is as follows:
 
 The OOStudio user interface comprises 3 tabs, **Open**, **Create New**, and **Status**.
