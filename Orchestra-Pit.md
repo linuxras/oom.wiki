@@ -375,6 +375,11 @@ We've also built a Comments view for you in the System View panel, which you can
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 *User Tip...*
 
 *In the track headers, we've including 3 buttons of different colours, that don't do anything but show or hide. These are for project admin, and we envisaged this feature as a means of visually identifying what state a track is in. Examples are, recorded, but not edited yet, Recorded, and partially edited, Needs more work, Editing completed, and so on. (If you're working in a large project, sometimes it's a little easy to get lost, and forget where you are with the state of a particular track, or you've done a good days editing, but you've only got halfway, and will need to continue the next day.)*
