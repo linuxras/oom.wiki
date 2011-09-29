@@ -9,15 +9,19 @@ http://sso.mattiaswestlund.net/
 
 **Install Sonatina**
 
-**Install .idfs**
-
-**Install oomidi-template.lscp and oomidi-template.lscp**
-
 **Run Linuxsampler and open OOM**
+
+
 
 <h2>Template Set</h2>
 
-The oomidi-template set requires a correct installation of Linuxsampler  with the SFZ engine compiled in the app. 
+
+
+The oomidi-templates are installed globally when OOM is installed, and will appear as a default template in OOStudio.
+
+
+
+To function properly, the oomidi-template requires a correct installation of Linuxsampler  with the SFZ engine compiled in the app. 
 
 Ensure that you download and install the latest version of Liblscp, which can be downloaded with:
 
@@ -43,14 +47,6 @@ Once you've built Linuxsampler and the libs, and got everything correctly up and
 *Note that if you install the 3 Linuxsampler builds from a repo, the builds MUST be the latest svn builds. In Gentoo, we can do this with the "9999" ebuild. If your distro based versions are too old, then you'll need to build from svn, as described above.*
 
 
-The OOMidi-template set comprises:
-
-A set of Sonatina .idfs.
-
-oomidi-template.lscp
-
-oomidi-template.oom
-
 
 <h2>Install Sonatina</h2>
 
@@ -72,21 +68,11 @@ Copy the unarchived SSO, as a complete folder, and as root, to:
 Make sure the permissions for the SSO are set to allow you as the user to read the lib, and it's contents.
 
 
-<h2>Install .idfs</h2>
+<h2>Starting the session</h2>
 
-.idf stands for **Instrument Definition File** and any midi port you create in OOM must have one. The default .idf is GM, but we want to change this, and oomidi-template.oom is already configured with SSO .idfs  for each output port, so go ahead, and put the SSO .idf's in:
+To start the default oomidi-template session, open OOStudio, select oomidi-template, and run the session.
 
-**~/.config/OOMidi/instruments**
-
-This is the OOM default directory for .idfs.
-
-
-<h2>Install oomidi-template.lscp and oomidi-template.oom</h2>
-
-There are 2 additional files to install as part of the oomidi-template set. These are **oomidi-template.oom**, and **oomidi-template.lscp**. 
-
-As part of of our OOStudio session management system, we suggest you add the 2 files to a folder in your home directory, which you'll have to create, called **oomidi-template**. 
-
+OOM will open after Jack and Linuxsampler, and you'll see the default oomidi-template OOM project.
 
 
 There are three more steps to take before you get sound, and they are:
@@ -120,7 +106,7 @@ Remember:
 
 **OOM tracks will only accept input if the track is Record Armed.**
 
-Go to the track header you slected and press the Record button. It will show red.
+Go to the track header you selected and press the Record button. It will show red.
 
 Play your keyboard, and you should have sound.
 

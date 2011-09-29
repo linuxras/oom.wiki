@@ -3,6 +3,8 @@ OOStudio is our in-house OOM session manager, and has been built to reduce the a
 
 **Features**
 
+**Open Tab**
+
 **Create a new session**
 
 **Create a template**
@@ -16,6 +18,9 @@ OOStudio is our in-house OOM session manager, and has been built to reduce the a
 OOStudio is a one action session manager, that automatically starts applications in a specified order, bringing up an entire OOM project session. From initializing Jackd to starting OOM with a designated project, OOStudio goes through your session profile step by step. Once up and running, OOStudio sits in your toolbar or dock, and you can access it at any time to check the status of your session.
 
 In addition to the above, users can switch sessions whenever they wish by bringing up the OOStudio GUI from the icon in the dock, selecting a new session, and opening it. The previous sessions will be closed, and the new one will commence. Right click the icon and select **Restore**.
+
+When a new session is created, and run, OOM opens with a project of the same name. Each session is saved as a folder, and all the files associated with that project are stored in the same folder, so an OOStudio session is completely independent of other sessions.
+
 
 The functions and layout of OOStudio is as follows:
 
@@ -42,10 +47,10 @@ To open a Template, go to the Templates panel, and select an entry to open a Tem
 The Create New tab is your session build tab, where you put together a complete session comprised of all the apps, and their initial settings that you want. Here at the OpenOctaveProject we've build sessions based on extremely large, but fairly static session maps, as they don't change much from one session to another. Other users may have more dynamic requirements where sessions differ more markedly, and OOStudio is built to accommodate this as well. 
 
 
+**Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another.
 
 **Name** This is the name of the session you are creating.
 
-**Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another.
 
 **Location** This is the location of the directory where you want to store the session file, and you browse for a directory using the Browse button on the right. 
 

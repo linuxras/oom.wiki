@@ -259,11 +259,21 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
 
+* Features
+* Open Tab
+* Create a new session
+* Create a template
+* Open a session or session Template
+* Status
+
+
+<h2>OOMidi-templates</h2>
+
+[ **OOMidi-templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
+
 * Template Set
 * Install Sonatina
-* Install .idfs
-* Install oomidi-template.lscp and oomidi-template.lscp
-* Run Linuxsampler and open OOM 
+* Run Linuxsampler and open OOM
 
 
 <h2>LinuxSampler</h2>
