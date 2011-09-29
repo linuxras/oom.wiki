@@ -67,8 +67,7 @@ You can save the New Session as a template by selecting the **Save as Template**
 
 An important part of any workflow is the creation of Templates, those default working files that take much time and effort to build and tweak. OOStudio enables you to save sessions as Templates, so you have a Default to work from when creating new sessions, which can then be modified further if so desired.
 
-Creating a Template is the same procedure as creating a session, but the location of your Template should change to a dedicated Templates directory.
-
+Creating a Template is the same procedure as creating a session, but when you've completed the session as you want, check the Save as Template box, then press Create New. A new Template will be created, and a new entry for that Template will appear in the Open Tab, in the panel **Templates**.
 
 <h2>Open a Session or Session Template</h2>
 
