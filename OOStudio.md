@@ -1,7 +1,7 @@
 OOStudio is our in-house OOM session manager, and has been built to reduce the administration of starting an OOM project session which incorporates multiple applications.
 
 
-**Functions**
+**Features**
 
 **Create a new session**
 
@@ -14,6 +14,8 @@ OOStudio is our in-house OOM session manager, and has been built to reduce the a
 <h2>Features</h2>
 
 OOStudio is a one action session manager, that automatically starts applications in a specified order, bringing up an entire OOM project session. From initializing Jackd to starting OOM with a designated project, OOStudio goes through your session profile step by step. Once up and running, OOStudio sits in your toolbar or dock, and you can access it at any time to check the status of your session.
+
+In addition to the above, users can switch sessions whenever they wish by bringing up the OOStudio GUI from the icon in the dock, selecting a new session, and opening it. The previous sessions will be closed, and the new one will commence.
 
 The functions and layout of OOStudio is as follows:
 
@@ -92,3 +94,5 @@ To Delete an existing session, press the **Delete Session** button.
 <h2>Status</h2>
 
 The Status Tab is a running log of the session startup process, and documents process and errors. An entry that has a clear or white background in the command column is a process, and one that has a red background is an error, so you can see at a glance if there's a problem with your session.
+
+
