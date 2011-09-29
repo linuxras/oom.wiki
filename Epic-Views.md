@@ -89,7 +89,7 @@ When adding new track types, the View will automatically change to the related V
 It's here where the user can build a simple or complex sets of views to suit his project, or as a part of a template. Custom Views are, erm, customizable by the user, and you can create any combination of view you want. With possibly hundreds of midi tracks to manage in large projects, the Custom View feature reduces the musical downtime in project creation, and gives you a quick and efficient method of managing all those tracks, in small view sections of the overall project. We've had a great deal of success creating views to limit the number of midi tracks to a single window in nearly every case, so almost no scrolling needed, and one click changes to another view means you can switch back and forth between views at speed.
 
 *User Tip. If you're not sure which tracks you've got in which view, rightclick the view and a dialog will appear showing all the tracks in the selected view.*
-
+<br /><br /><br /><br /><br /><br /><br /><br />
 At the bottom of the Custom Views panel are a set of icons. These are:
 
 * **Arrow Up**. This icon moves a selected Custom View entry up in the list order.
