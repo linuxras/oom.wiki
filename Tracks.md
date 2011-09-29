@@ -464,7 +464,7 @@ This gif shows the audio mixer strip in an open state. There are 2 tabs **Aux**,
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br />
 
 [[https://github.com/ccherrett/oom/wiki/images/audio-buss-style.gif|float]]
 
