@@ -284,6 +284,9 @@ This pic shows a large selection of patches assigned to keys. note for the key G
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
 
 <h2> Performer Toolbars</h2>
 
