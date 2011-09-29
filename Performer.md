@@ -58,7 +58,7 @@ The Performer is your artistic canvas, ready for your creative input. It's here 
 <h2>The Performer Orchestra Pit</h2>
 <br />
 The Performer Orchestra Pit has 3 Tabs, The Conductor, Tracklist, and Note Info.
-
+<br />
 
 [[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-001.png|float]] The Performer Conductor Tab contains the Patchlist, Patch Sequencer, Utilities, and the Advanced section. The components are as follows:
 
@@ -68,8 +68,9 @@ The Performer Orchestra Pit has 3 Tabs, The Conductor, Tracklist, and Note Info.
 A more detailed explanation of the Patch Engine, and its functions, can be found at the wiki page:
 
 [ **Patch Sequencer** ](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+<br /><br /><br /><br /><br /><br /><br /><br />
 
-* **Utilities** The Utilities panel contains **Quantize** and **Snap** settings for the canvas, and each one can set independent of the other, using the dropdown menus.
+**Utilities** The Utilities panel contains **Quantize** and **Snap** settings for the canvas, and each one can set independent of the other, using the dropdown menus.
 The **To** dropdown menu contains 4 conditional selections that you can choose from to apply the Quantize and Snap settings to, being **All Events**,  **Selected Events**, **Looped Events**, and **Selected + Looped Events**. All Events is the default.
 
 Below that are some special functions. 
