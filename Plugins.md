@@ -8,6 +8,8 @@ Note: The **LV2** plugin format is going forward at a rapid pace. SLV2 has been 
 
 **Plugin Manager**
 
+**IR LV2 Plugin**
+
 **Notes**
 
 
@@ -51,6 +53,23 @@ You can narrow your search further with the 4 radio buttons on the left of the d
 
 
 When you've chosen your plugin, and added it to your track, you can choose the GUI type you want from the FX rightclick menu.
+
+
+<h2>IR LV2 Plugin</h2>
+
+At the OpenOctaveProject, we worked hard to build an LV2 framework that would host as many LV2 effects plugins as possible, despite differences in plugin construction, and GUI toolkit developer preferences.
+
+For the OOP pipeline, we chose the IR LV2 plugin as part of our setup, as our convolution plugin of choice.
+
+The IR LV2 was built by Tom Szilagyi as an LV2 host and "player" for convolution samples, and it does the job well, with a decent set of convolution tools in its interface.
+
+We use the IR LV2 in an Aux Buss, which opens it to all Audio tracks and Busses in an OOM project, and with some tweaking and experimentation from the user, can do a decent job with different styles of music. The controls have proved precise, and features like Stereo Width, and Pre-Delay, help make what might be a challenging task during mixing a lot more accessible to users. The layout is easy to understand, doesn't use excessive resources when running.
+
+Convolution Samples can loaded from bookmarked directories, which the user can assemble from their own collection of IRs, and samples will appear in a visual representation in the top panel.
+
+More about the IR LV2 Plugin can be found here:
+
+[ **IR LV2 Plugin** ](http://factorial.hu/plugins/lv2/ir)
 
 
 <h2>Notes</h2>
