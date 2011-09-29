@@ -59,7 +59,7 @@ Epic Views live in the Orchestra Pit on the left of the window, and the tab is m
 <h2>Views</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/trackview-2.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/trackview-2.png]]
 
 
 The **Views** list is non-configurable system views for your project. 
