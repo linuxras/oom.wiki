@@ -265,13 +265,10 @@ Our keyswitch system was designed for speed, and flexibility. It's an ideal way 
 
 This pic shows a large selection of patches assigned to keys. note for the key G7, our demonstration key, there are 3 Text labels from left to right, being the patch, the key comment, and the patch key comment.
 
-The keyswitch canvas text can be shown or hidden by toggling the comments icon in the Utilities panel in the Performer Conductor tab. 
+<br />
+<br />
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-comments-icon.png]] 
-<br />
-<br />
-<br />
-<br />
+[[https://github.com/ccherrett/oom/wiki/images/performer-comments-icon.png|float]] The keyswitch canvas text can be shown or hidden by toggling the comments icon in the Utilities panel in the Performer Conductor tab. 
 <br />
 <br />
 
