@@ -30,6 +30,7 @@ This is the menu bar at the top of the midi assign tab, and the elements are:
 <br/>
 <br/>
 [[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-tracks.png]]
+
 The tracks panel shows all tracks unless the user specifies a track type. The columns shown are, from left to right:
 
 **En** Enable track. When checked, this track is active for any midi assignments.
