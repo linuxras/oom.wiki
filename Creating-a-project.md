@@ -296,8 +296,6 @@ For Recording in the Performer, please see the wiki page:
 <h2>Recording Audio</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/audio-header-armed.png]]
-
 Audio Track
 
 Recording in an Audio Track is the same as recording in Midi. The Audio track is record armed, then Global record armed is enabled. Playback is commenced by pressing **SPACE**, and recording begins. Pressing **SPACE** again stops playback, and recording stops, with Global record arm automatically dis-armed. When recording is stopped, a new part will be displayed in the track.
