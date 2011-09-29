@@ -269,6 +269,8 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 <h2>OOMidi-templates</h2>
 
+[ **OOMidi-templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
+
 * Template Set
 * Install Sonatina
 * Run Linuxsampler and open OOM
