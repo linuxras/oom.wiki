@@ -406,27 +406,27 @@ The Midi Track Mixer Strip controls are as follows:
 
 Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
 
-* **double arrow icon** This icon opens and closes the strip
-* **I** This is the midi input icon, and when selected, opens the connections manager.
-* **Power** The next icon turns the strip on and off.
-* **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
-* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
-* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+ * **double arrow icon** This icon opens and closes the strip
+ * **I** This is the midi input icon, and when selected, opens the connections manager.
+ * **Power** The next icon turns the strip on and off.
+ * **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+ * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+ * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 
-<br /><br /><br />
+<br /><br /><br /><br />
 
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-strip-midi-short-2.png|float]]
 
 The midi Aux tab contains simple controls for:
 
-* **Variation** A generic control for modulation.
-* **Reverb** A generic control for Reverb.
-* **Chorus** A generic control for Churs.
+ * **Variation** A generic control for modulation.
+ * **Reverb** A generic control for Reverb.
+ * **Chorus** A generic control for Churs.
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 <h2>Audio Track Mixer Strip</h2>
@@ -444,13 +444,13 @@ The Audio Track Mixer Strip controls are as follows:
 
 Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
 
-* **double arrow icon** This icon opens and closes the strip
-* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
-* **I and O** These icons, representing Input and Output, open the connections manager.
-* **Power** The next icon turns the strip on and off.
-* **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
-* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
-* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+ * **double arrow icon** This icon opens and closes the strip
+ * **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+ * **I and O** These icons, representing Input and Output, open the connections manager.
+ * **Power** The next icon turns the strip on and off.
+ * **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+ * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+ * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
@@ -459,29 +459,24 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 
 This gif shows the audio mixer strip in an open state. There are 2 tabs **Aux**, and **FX**. 
 
-* **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
-* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+ * **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
+ * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
-
-
-
-<br /><br /><br />
-
-
+<br /><br />
 
 [[https://github.com/ccherrett/oom/wiki/images/audio-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
-* Track
-* Gradient
-* Blue
-* Grey
+ * Track
+ * Gradient
+ * Blue
+ * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
@@ -500,37 +495,37 @@ The Input Buss Mixer Strip controls are as follows:
 
 Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
 
-* **double arrow icon** This icon opens and closes the strip
-* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
-* **I and O** These icons, representing Input and Output, open the connections manager.
-* **Power** The next icon turns the strip on and off.
-* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
-* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+ * **double arrow icon** This icon opens and closes the strip
+ * **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+ * **I and O** These icons, representing Input and Output, open the connections manager.
+ * **Power** The next icon turns the strip on and off.
+ * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+ * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-strip-open-input.gif|float]]
 
-* **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
-* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+ * **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
+ * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
-<br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br />
 
 [[https://github.com/ccherrett/oom/wiki/images/input-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
-* Track
-* Gradient
-* Blue
-* Grey
+ * Track
+ * Gradient
+ * Blue
+ * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 <h2>Audio Buss Mixer Strip</h2>
@@ -549,39 +544,39 @@ The Audio Buss Mixer Strip controls are as follows:
 
 Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
 
-* **double arrow icon** This icon opens and closes the strip
-* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
-* **I and O** These icons, representing Input and Output, open the connections manager.
-* **Power** The next icon turns the strip on and off.
-* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
-* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+ * **double arrow icon** This icon opens and closes the strip
+ * **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+ * **I and O** These icons, representing Input and Output, open the connections manager.
+ * **Power** The next icon turns the strip on and off.
+ * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+ * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-strip-open-buss.gif|float]]
 
-* **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
-* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+ * **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
+ * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 
-<br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br />
 
 
 [[https://github.com/ccherrett/oom/wiki/images/buss-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
-* Track
-* Gradient
-* Blue
-* Grey
+ * Track
+ * Gradient
+ * Blue
+ * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
@@ -603,26 +598,26 @@ The Output Buss Mixer Strip controls are as follows:
 
 Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
 
-* **double arrow icon** This icon opens and closes the strip
-* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
-* **I and O** These icons, representing Input and Output, open the connections manager.
-* **Power** The next icon turns the strip on and off.
-* **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
-* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
-* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+ * **double arrow icon** This icon opens and closes the strip
+ * **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+ * **I and O** These icons, representing Input and Output, open the connections manager.
+ * **Power** The next icon turns the strip on and off.
+ * **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+ * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+ * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-strip-output-short-fx.png|float]]
 
-* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+ * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
@@ -630,13 +625,13 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 
 The 4 colour styles you can choose from for the mixer strip are:
 
-* Track
-* Gradient
-* Blue
-* Grey
+  * Track
+  * Gradient
+  * Blue
+  * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 <h2>MASTER Buss Mixer Strip</h2>
@@ -658,25 +653,25 @@ The MASTER Buss Mixer Strip controls are as follows:
 
 Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
 
-* **double arrow icon** This icon opens and closes the strip
-* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
-* **I and O** These icons, representing Input and Output, open the connections manager.
-* **Power** The next icon turns the strip on and off.
-* **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
-* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
-* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+  * **double arrow icon** This icon opens and closes the strip
+  * **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+  * **I and O** These icons, representing Input and Output, open the connections manager.
+  * **Power** The next icon turns the strip on and off.
+  * **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+  * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+  * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-strip-master-short-fx.png|float]]
 
-* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+ * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
@@ -684,13 +679,13 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 
 The 4 colour styles you can choose from for the mixer strip are:
 
-* Track
-* Gradient
-* Blue
-* Grey
+ * Track
+ * Gradient
+ * Blue
+ * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 <h2>Aux Buss Mixer Strip</h2>
@@ -710,12 +705,12 @@ The Aux Buss Mixer Strip controls are as follows:
 
 Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
 
-* **double arrow icon** This icon opens and closes the strip
-* **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
-* **O** This icon is output, and when clicked opens the connections manager.
-* **Power** The next icon turns the strip on and off.
-* **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
-* **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+ * **double arrow icon** This icon opens and closes the strip
+ * **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+ * **O** This icon is output, and when clicked opens the connections manager.
+ * **Power** The next icon turns the strip on and off.
+ * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+ * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
@@ -723,25 +718,27 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-strip-aux-short-fx.png|float]]
 
-* **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
+ * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 
-<br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
 
 [[https://github.com/ccherrett/oom/wiki/images/aux-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
-* Track
-* Gradient
-* Blue
-* Grey
+ * Track
+ * Gradient
+ * Blue
+ * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 

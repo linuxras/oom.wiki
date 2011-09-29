@@ -29,7 +29,8 @@ This is the menu bar at the top of the midi assign tab, and the elements are:
 <br/>
 <br/>
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-tracks.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-tracks.png]]
+
 The tracks panel shows all tracks unless the user specifies a track type. The columns shown are, from left to right:
 
 **En** Enable track. When checked, this track is active for any midi assignments.
@@ -45,18 +46,8 @@ The tracks panel shows all tracks unless the user specifies a track type. The co
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
 [[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-CC.png|float]]
 The right hand panel of the Midi Assign tab contains all midi assignments for a track that is enabled in the track panel, and selected (click on the track to highlight it). At the top of the panel is a dropdown menu, a green "add" button, and a delete button. The user can open the menu, select the CC controller they want, and press the add button to add it to the CC assignments for the track. (If you select an assignment that already exists, nothing will happen.)
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
 <br/>
 <br/>
 <br/>
@@ -97,7 +88,6 @@ This is one way of "learning" midi assignments. The user can also set assignment
 **NRPN** checkbox. When checked, the strip automatically "learns" from a controller that sends NRPN7 data. The strip display will change to show 3 spinboxes, channel, bank MSB, and bank LSB, all 3 in which the user can set values as he or she wants. 
 
 **Midi Channel and CC controller dropdown menu** . The user can also set midi assignments manually, using the Midi Channel value box, and the the CC dropdown menu alongside it. Simply set the values and any data received from the control surface that is set to the same values will affect the strip assignment.
-
 
 
 

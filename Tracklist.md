@@ -43,6 +43,8 @@ Next to the Working View checkbox is another checkbox called **Snap to Part**. W
 <br /><br />
 **Refresh** Next to Snap to Part is a small loop icon. This action can be used when you add a track to the project, but want to keep the Performance instance open. Once the track is added to the project, press the Refresh icon and the Tracklist will update to include the new track.
 
+<br /><br />
+
 **Search** In the tracklist, you can click on the track you want, and navigate the list with up and down arrows. There's a search function as well. With the focus in the tracklist type in the first letter of the name of a track you might be looking for, the first track with that name will be selected. Type in more letters to refine your search further. This also works for Tracks beginning with a number.
 <br />
 <br /><br />

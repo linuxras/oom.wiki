@@ -59,17 +59,17 @@ Epic Views live in the Orchestra Pit on the left of the window, and the tab is m
 <h2>Views</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/trackview-2.png|float]]
+[[https://github.com/ccherrett/oom/wiki/images/trackview-2.png]]
 
 
 The **Views** list is non-configurable system views for your project. 
 
-* **Working** view, which is explained in more detail further down this page,
-* **Inputs** view, which shows all your input busses,
-* **Outputs** view, which shows all your output busses,
-* **Buss** view, which shows all your project busses, and
-* **Aux** view, which shows all your Aux busses.
-* **Comments** view, which shows all tracks that have track comments added.
+   * **Working** view, which is explained in more detail further down this page,
+   * **Inputs** view, which shows all your input busses,
+   * **Outputs** view, which shows all your output busses,
+   * **Buss** view, which shows all your project busses, and
+   * **Aux** view, which shows all your Aux busses.
+   * **Comments** view, which shows all tracks that have track comments added.
 
 You can check any combination of these to appear in your track list, but you cannot edit or change these views. Uncheck all of them to return to your complete project track list of all midi and audio tracks in view.
 
@@ -89,7 +89,7 @@ When adding new track types, the View will automatically change to the related V
 It's here where the user can build a simple or complex sets of views to suit his project, or as a part of a template. Custom Views are, erm, customizable by the user, and you can create any combination of view you want. With possibly hundreds of midi tracks to manage in large projects, the Custom View feature reduces the musical downtime in project creation, and gives you a quick and efficient method of managing all those tracks, in small view sections of the overall project. We've had a great deal of success creating views to limit the number of midi tracks to a single window in nearly every case, so almost no scrolling needed, and one click changes to another view means you can switch back and forth between views at speed.
 
 *User Tip. If you're not sure which tracks you've got in which view, rightclick the view and a dialog will appear showing all the tracks in the selected view.*
-
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 At the bottom of the Custom Views panel are a set of icons. These are:
 
 * **Arrow Up**. This icon moves a selected Custom View entry up in the list order.
@@ -98,27 +98,11 @@ At the bottom of the Custom Views panel are a set of icons. These are:
 * **Cross** This icon removes a selected custom Track View.
 
 To create a Custom View, go to the bottom of the Custom View panel, and press the **Add** icon to open the Custom Views dialog.
-
-
-
 <br />
 <br />
 <br />
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-
-
-
-
 [[https://github.com/ccherrett/oom/wiki/images/custom-view-main.png|float]]
 
 The Custom View dialog has the following functions:

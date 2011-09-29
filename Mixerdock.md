@@ -46,12 +46,6 @@ The double arrow icon opens and closes MixerDock Strips (wide and narrow). This 
 <br />
 Like the Main Mixer, tracks can be also resized individually, by using the double arrow icon in the strip itself.
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 
 <h2>MixerDock Colour Schemes</h2>
 

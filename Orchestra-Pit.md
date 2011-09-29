@@ -59,7 +59,9 @@ As the Views Tab deserves a more thorough explanation, it has its own wiki page:
 <br/>
 <br/>
 <br/>
-
+<br/>
+<br/>
+<br/>
 <h2>Mixer Tab</h2>
 
 The mixer tab shows a mixer style strip for a highlighted track. You can edit mixer settings for the strip the same as you can in the dedicated mixer, or the mixer dock, and for those who want to write automation in an audio track, it's in this tab, at the bottom of the strip, where you can set your automation state.
@@ -69,6 +71,8 @@ The mixer tab shows a mixer style strip for a highlighted track. You can edit mi
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-mixer-tab-closed.png|float]]
 
 This is the standard or default state of the track mixer strip.
+<br/>
+<br/>
 <br/>
 <br/>
 <br/>
@@ -161,9 +165,17 @@ Here's the track mixer strip in an open or wide view, showing the FX tab for the
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-audio-tab-openaux.png|float]] 
 
 This is the track mixer strip in an open state, with the Aux tab in view
+<br/>
+<br/>
+<br/>
+<br/>
 <br/>
 <br/>
 <br/>
@@ -255,13 +267,21 @@ This is the track mixer strip for a midi track
 <br/>
 <br/>
 <br/>
-
-
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 <h2>Conductor Tab</h2>
 
 
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-conductor.png|float]] 
 The Conductor Tab is active when you've selected a midi track. This Tab shows the patch list and patch sequencer, giving you an instant view of which patches you've loaded for the selected track. 
+<br/>
+<br/>
+<br/>
+<br/>
 <br/>
 <br/>
 <br/>
@@ -333,7 +353,32 @@ The Comments tab is for your project admin. It's split into 2 sections, Global a
 The addition of this tab is the direct result of long experience working with large projects, where during the creation of the project, the user makes notes to remind him or herself of particular things to note, like for example, "Mirror Viola harmony in the clarinets", and "Don't forget to further edit this track for volume", etc.
 
 We've also built a Comments view for you in the System View panel, which you can check to only view tracks that have comments attached.
-
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 *User Tip...*
 
 *In the track headers, we've including 3 buttons of different colours, that don't do anything but show or hide. These are for project admin, and we envisaged this feature as a means of visually identifying what state a track is in. Examples are, recorded, but not edited yet, Recorded, and partially edited, Needs more work, Editing completed, and so on. (If you're working in a large project, sometimes it's a little easy to get lost, and forget where you are with the state of a particular track, or you've done a good days editing, but you've only got halfway, and will need to continue the next day.)*
@@ -347,27 +392,35 @@ We've also built a Comments view for you in the System View panel, which you can
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-
-
-
 <h2>Routes Tab</h2>
 
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-routemaps-tab.png|float]]
 
-The Routes Tab could be considered as a backup feature, and it's one we built as a result of working with very large projects. Linux and JACK users will know that when something quits unexpectedly, in particular a project you've spent a lot of time setting up ports for, then if you have no recovery mechanism, you may have to do it again. The user can build a Route map for his project, and save it in the Routes Tab, as a snapshot of his current port connections, both Audio and Midi, giving it a name to suit. Assuming for a moment we have a project called Sonatina that we use as a template from which we create projects. When the Sonatina template is complete, and we've assigned all our ports and connections, we save Sonatina as a route map. We can then re-instigate all those connections using our saved Route map. As a further refinement of this feature, the user can also link a Route map to a project, so if you've created a new project from your Sonatina template, and something goes wrong with JACK, you can activate the linked map, and connections will be restored.
-
+The Routes Tab could be considered as a backup feature, and it's one we built as a result of working with very large projects. Linux and JACK users will know that when something quits unexpectedly, in particular a project you've spent a lot of time setting up ports for, then if you have no recovery mechanism, you may have to do it again. The user can build a Route map for his project, and save it in the Routes Tab, as a snapshot of his current port connections, both Audio and Midi, giving it a name to suit. Assuming for a moment we have a project called Sonatina that we use as a template from which we create projects. When the Sonatina template is complete, and we've assigned all our ports and connections, we save Sonatina as a route map. We can then re-instigate all those connections using our saved Route map. As a further refinement of this feature, the user can also link a Route map to a project, so if you've created a new project from your oomidi-template using Sonatina, and something goes wrong with JACK, you can activate the linked map, and connections will be restored.
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 **Building a Route map.**
 
 At the very bottom of the Routes Tab are 4 icons.
@@ -380,9 +433,9 @@ From left to right:
 
 *Note: For common sense project admin, and in our experience, naming the map the same as the project will help you more easily identify and manage maps if you have quite a few.*
 
-**Clone** the double note, or clone icon when pressed will clone the current route map and the user then gives the newly created a clone a neame and it's then added to the routs list, as a new map.
+**Clone** the double note, or clone icon when pressed will clone the current route map and the user then gives the newly created a clone a name and it's then added to the routs list, as a new map.
 
-**Cross* The cross icon on the right deletes the currently selected Route map.
+**Cross** The cross icon on the right deletes the currently selected Route map.
 
 Above these icons is a panel called **Song Actions** .
 

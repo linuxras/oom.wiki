@@ -1,4 +1,4 @@
-As an easy start option for new users, we've built some templates for OOM and Linuxsampler, and done so with a CC Licensed Sample Library called the **Sonatina Symphone Orchestra** (SSO). This sample lib set was built by Mattias Westlund, and is licensed under the **Creative Commons Sampling Plus 1.0 license**.
+As an easy start option for new users, we've built some templates for OOM and Linuxsampler, and done so with a CC Licensed Sample Library called the **Sonatina Symphone Orchestra** (SSO). This SFZ format sample lib set was built by Mattias Westlund, and is licensed under the **Creative Commons Sampling Plus 1.0 license**.
 More about Mattias and the SSO can be found at:
 
 http://sso.mattiaswestlund.net/
@@ -17,7 +17,7 @@ http://sso.mattiaswestlund.net/
 
 <h2>Template Set</h2>
 
-The oomidi-template set requires a correct installation of Linuxsampler  with SFZ engine compiled in the app. 
+The oomidi-template set requires a correct installation of Linuxsampler  with the SFZ engine compiled in the app. 
 
 Ensure that you download and install the latest version of Liblscp, which can be downloaded with:
 
@@ -83,39 +83,9 @@ This is the OOM default directory for .idfs.
 
 <h2>Install oomidi-template.lscp and oomidi-template.oom</h2>
 
-There are 2 templates to install next, and the location of these is dependent on where you wish to store your OOM templates. We suggest a new folder in your HOME directory, called OOStudio, and you can create this from within your home directory, by issuing the command:
+There are 2 additional files to install as part of the oomidi-template set. These are **oomidi-template.oom**, and **oomidi-template.lscp**. 
 
-**mkdir OOStudio**
-
-If you're using a file browser, then add the folder using the browser defined method. (Usually rightclick, and "Create Folder"....)
-
-Copy the oomidi-template.lscp, and oomidi-template.oom files to this folder.
-
-
-You're now setup with the **OOMidi-template Set**, and the next step is to run Linuxsampler and load the oomidi-template.lscp file into it.
-
-
-<h2>Run Linuxsampler and open OOM</h2>
-
-
-The first step is to get Linuxsampler up and running, and you do so by issuing the following command:
-
-**linuxsampler**
-
-We load it with the oomidi-template.lscp file by opening a new terminal and typing:
-
-**cat ~/OOStudio/oomidi-template.lscp | nc localhost 8888**
-
-*This assumes you have put the oomidi-template.lscp file in your home directory in a folder called **OOStudio**\*
-
-Once Linuxsampler and the oomidi-template.lscp are up and running, then it's time to open OOM with the oomidi-template.oom file.
-
-Open a new terminal, and type:
-
-**oomidi ~/OOStudio/oomidi-template.oom**
-
-
-This will open OOM with the oomidi-template.oom file automatically.
+As part of of our OOStudio session management system, we suggest you add the 2 files to a folder in your home directory, which you'll have to create, called **oomidi-template**. 
 
 
 

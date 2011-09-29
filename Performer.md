@@ -46,20 +46,19 @@ Detailed explanation of the actions remaining in the Performer Menus can be foun
 
 
 <h2>The Performer Canvas</h2>
+<br />
+<br />
 
-
-[[https://github.com/ccherrett/oom/wiki/images/performer-part-1.gif|float]]
-
-
+[[https://github.com/ccherrett/oom/wiki/images/performer-part-1.gif]]
+<br />
 
 The Performer is your artistic canvas, ready for your creative input. It's here that notes are entered,edited, and removed. Program changes can added and removed in the ruler, and you can add and edit any CC information in the controller lanes.
-
-
+<br />
 
 <h2>The Performer Orchestra Pit</h2>
-
+<br />
 The Performer Orchestra Pit has 3 Tabs, The Conductor, Tracklist, and Note Info.
-
+<br />
 
 [[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-001.png|float]] The Performer Conductor Tab contains the Patchlist, Patch Sequencer, Utilities, and the Advanced section. The components are as follows:
 
@@ -69,15 +68,19 @@ The Performer Orchestra Pit has 3 Tabs, The Conductor, Tracklist, and Note Info.
 A more detailed explanation of the Patch Engine, and its functions, can be found at the wiki page:
 
 [ **Patch Sequencer** ](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
-* **Utilities** The Utilities panel contains **Quantize** and **Snap** settings for the canvas, and each one can set independent of the other, using the dropdown menus.
+**Utilities** The Utilities panel contains **Quantize** and **Snap** settings for the canvas, and each one can set independent of the other, using the dropdown menus.
 The **To** dropdown menu contains 4 conditional selections that you can choose from to apply the Quantize and Snap settings to, being **All Events**,  **Selected Events**, **Looped Events**, and **Selected + Looped Events**. All Events is the default.
+<br />
 
 Below that are some special functions. 
 
 **Transpose** The rising arrow icon when toggled applies transpose to all parts currently loaded in the Performer instance. This depends on the transpose settings next the icon, and whether the checkbox is active. (checked) So the user would set a transpose range in the textbox, check the box, then toggle the icon active to apply transpose. 
 
+
 *-12 is down 1 octave, and +12 is up 1 octave. 0, which is the default, represents no transposition.* 
+
 
 To the right of the textbox is a small lamp, and this is your midi input indicator, which will light up when you send midi input to the track.
 The **Comment** icon on the right toggles on and off text based comments and indications in the main canvas, the primary role being to show patchnames that have been assigned to keyswitches for the currently active track. See the **Keyswitch** Section of this page for more detailed information.
@@ -140,6 +143,9 @@ For a more detailed explanation of Tracklist and the functions, go to the wiki p
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-003.png|float]] 
 The Note Info tab is a Performer specific tab that contains data for a currently selected note in the Performer canvas. 
 
@@ -151,12 +157,6 @@ The parameters are as follows:
 * **Velo On** indicates the initial velocity of the note
 * **Velo Off** indicates the departure velocity of the note.
 * **BG Brightness** changes the transparency value for notes when they are non-active, and shaded in the background. Some users might prefer a more robust setting, where others will decide on a very faint setting. The choice is yours.
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 <br />
 <br />
 <br />
@@ -254,8 +254,14 @@ Our keyswitch system was designed for speed, and flexibility. It's an ideal way 
 
 *User Tip. Use a second midi keyboard, with the octave range set to bring your keyswitches into playable range. You can then just press a key on the second keyboard, and get on with creating. Midi tracks in OOM will accept multiple inputs.*
 
-
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/keyswitch-dialog-2.png|float]] 
+<br />
+<br />
+<br />
+<br />
 <br />
 <br />
 <br />
@@ -263,9 +269,25 @@ Our keyswitch system was designed for speed, and flexibility. It's an ideal way 
 
 This pic shows a large selection of patches assigned to keys. note for the key G7, our demonstration key, there are 3 Text labels from left to right, being the patch, the key comment, and the patch key comment.
 
-The keyswitch canvas text can be shown or hidden by toggling the comments icon in the Utilities panel in the Performer Conductor tab. 
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-comments-icon.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/performer-comments-icon.png|float]] The keyswitch canvas text can be shown or hidden by toggling the comments icon in the Utilities panel in the Performer Conductor tab. 
 <br />
 <br />
 <br />
@@ -274,7 +296,7 @@ The keyswitch canvas text can be shown or hidden by toggling the comments icon i
 <br />
 <br />
 <br />
-<br />
+
 <h2> Performer Toolbars</h2>
 
 <h3>Cursor</h3>
