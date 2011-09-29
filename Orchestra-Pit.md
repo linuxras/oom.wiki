@@ -217,6 +217,10 @@ This is the track mixer strip in an open state, with the Aux tab in view
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-mixer-tab-midi.png|float]] 
 
 This is the track mixer strip for a midi track
