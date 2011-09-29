@@ -262,6 +262,10 @@ Our keyswitch system was designed for speed, and flexibility. It's an ideal way 
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
 
 This pic shows a large selection of patches assigned to keys. note for the key G7, our demonstration key, there are 3 Text labels from left to right, being the patch, the key comment, and the patch key comment.
 
