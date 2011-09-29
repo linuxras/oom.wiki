@@ -397,7 +397,21 @@ We've also built a Comments view for you in the System View panel, which you can
 [[https://github.com/ccherrett/oom/wiki/images/orch-pit-routemaps-tab.png|float]]
 
 The Routes Tab could be considered as a backup feature, and it's one we built as a result of working with very large projects. Linux and JACK users will know that when something quits unexpectedly, in particular a project you've spent a lot of time setting up ports for, then if you have no recovery mechanism, you may have to do it again. The user can build a Route map for his project, and save it in the Routes Tab, as a snapshot of his current port connections, both Audio and Midi, giving it a name to suit. Assuming for a moment we have a project called Sonatina that we use as a template from which we create projects. When the Sonatina template is complete, and we've assigned all our ports and connections, we save Sonatina as a route map. We can then re-instigate all those connections using our saved Route map. As a further refinement of this feature, the user can also link a Route map to a project, so if you've created a new project from your oomidi-template using Sonatina, and something goes wrong with JACK, you can activate the linked map, and connections will be restored.
-
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 **Building a Route map.**
 
 At the very bottom of the Routes Tab are 4 icons.
