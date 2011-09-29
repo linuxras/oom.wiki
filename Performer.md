@@ -46,7 +46,8 @@ Detailed explanation of the actions remaining in the Performer Menus can be foun
 
 
 <h2>The Performer Canvas</h2>
-
+<br />
+<br />
 
 [[https://github.com/ccherrett/oom/wiki/images/performer-part-1.gif|float]]
 
