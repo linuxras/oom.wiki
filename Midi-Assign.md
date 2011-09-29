@@ -46,11 +46,6 @@ The tracks panel shows all tracks unless the user specifies a track type. The co
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
 [[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-CC.png|float]]
 The right hand panel of the Midi Assign tab contains all midi assignments for a track that is enabled in the track panel, and selected (click on the track to highlight it). At the top of the panel is a dropdown menu, a green "add" button, and a delete button. The user can open the menu, select the CC controller they want, and press the add button to add it to the CC assignments for the track. (If you select an assignment that already exists, nothing will happen.)
 <br/>
