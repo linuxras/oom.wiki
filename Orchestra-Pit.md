@@ -323,6 +323,10 @@ The Conductor Tab is active when you've selected a midi track. This Tab shows th
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
 At the bottom of the tab is a checkbox, called Advanced. When the box is checked and the Advanced section opens into view, you'll see a set of controls, values, and setting options for the selected track.  
 [[https://github.com/ccherrett/oom/wiki/images/advanced1.png]]
 
