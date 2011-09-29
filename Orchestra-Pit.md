@@ -354,7 +354,27 @@ The Comments tab is for your project admin. It's split into 2 sections, Global a
 The addition of this tab is the direct result of long experience working with large projects, where during the creation of the project, the user makes notes to remind him or herself of particular things to note, like for example, "Mirror Viola harmony in the clarinets", and "Don't forget to further edit this track for volume", etc.
 
 We've also built a Comments view for you in the System View panel, which you can check to only view tracks that have comments attached.
-
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 *User Tip...*
 
 *In the track headers, we've including 3 buttons of different colours, that don't do anything but show or hide. These are for project admin, and we envisaged this feature as a means of visually identifying what state a track is in. Examples are, recorded, but not edited yet, Recorded, and partially edited, Needs more work, Editing completed, and so on. (If you're working in a large project, sometimes it's a little easy to get lost, and forget where you are with the state of a particular track, or you've done a good days editing, but you've only got halfway, and will need to continue the next day.)*
