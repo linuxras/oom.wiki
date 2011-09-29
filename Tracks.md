@@ -415,7 +415,7 @@ Next to the VU is the vertical Strip functions toolbar. From the top down, the i
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 
-<br /><br /><br />
+<br /><br /><br /><br />
 
 
 [[https://github.com/ccherrett/oom/wiki/images/mixer-strip-midi-short-2.png|float]]
@@ -464,7 +464,7 @@ This gif shows the audio mixer strip in an open state. There are 2 tabs **Aux**,
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
-<br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 [[https://github.com/ccherrett/oom/wiki/images/audio-buss-style.gif|float]]
 
@@ -513,7 +513,7 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 [[https://github.com/ccherrett/oom/wiki/images/input-buss-style.gif|float]]
 
@@ -563,7 +563,7 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 
-<br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 [[https://github.com/ccherrett/oom/wiki/images/buss-buss-style.gif|float]]
@@ -617,7 +617,7 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
@@ -671,7 +671,7 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
@@ -724,7 +724,8 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 
-<br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
 
 [[https://github.com/ccherrett/oom/wiki/images/aux-buss-style.gif|float]]
 
