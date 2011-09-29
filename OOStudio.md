@@ -60,7 +60,7 @@ The panel below the Custom Commands textbox shows the apps you've chosen, so you
 
 Once you've added all the apps and commands to the session, and you're happy with it, press the **Create New** button at the bottom of the tab, or if you don't wish to save the session as new, press **Cancel**
 
-You can save the New Session as a template by selecting the **Save as Template** checkbox.
+You can save the New Session as a template by selecting the **Save as Template** checkbox. When you do this a popup window will appear, asking you if you want to run the session immediately, or not.
 
 
 <h2>Create a Template</h2>
@@ -73,10 +73,16 @@ Creating a Template is the same procedure as creating a session, but the locatio
 <h2>Open a session or session Template</h2>
 
 To run a session, go to the Open tab, and select you session you want to run, then press the **Open Session** button.
+To open a Template, select the Template panel, and choose the template you want.
+
+*Note. If you've spent time and effort building a template, it makes little sense to run a template session. A much better option from our experience, and it's the reason OOStudio is built this way, is to go to the Create New tab, and create a new session using a template as the base for the session. Spoiling a Template is frustrating enough, more so if contains hundreds of midi and audio port connections, and with OOStudio, there's no need to jeopardize your hard work.*
 
 To Delete an existing session, press the **Delete Session** button. 
 
 
 (The Open Tab with 2 pics, for session and template)
 
-(The Status tab)
+
+<h2>Status</h2>
+
+The Status Tab is a running log of the session startup process, and documents process and errors. An entry that has a clear or white background in the command column is a process, and one that has a red background is an error, so you can see at a glance if there's a problem with your session.
