@@ -68,16 +68,19 @@ The Performer Orchestra Pit has 3 Tabs, The Conductor, Tracklist, and Note Info.
 A more detailed explanation of the Patch Engine, and its functions, can be found at the wiki page:
 
 [ **Patch Sequencer** ](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
-<br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 **Utilities** The Utilities panel contains **Quantize** and **Snap** settings for the canvas, and each one can set independent of the other, using the dropdown menus.
 The **To** dropdown menu contains 4 conditional selections that you can choose from to apply the Quantize and Snap settings to, being **All Events**,  **Selected Events**, **Looped Events**, and **Selected + Looped Events**. All Events is the default.
+<br />
 
 Below that are some special functions. 
 
 **Transpose** The rising arrow icon when toggled applies transpose to all parts currently loaded in the Performer instance. This depends on the transpose settings next the icon, and whether the checkbox is active. (checked) So the user would set a transpose range in the textbox, check the box, then toggle the icon active to apply transpose. 
 
+
 *-12 is down 1 octave, and +12 is up 1 octave. 0, which is the default, represents no transposition.* 
+
 
 To the right of the textbox is a small lamp, and this is your midi input indicator, which will light up when you send midi input to the track.
 The **Comment** icon on the right toggles on and off text based comments and indications in the main canvas, the primary role being to show patchnames that have been assigned to keyswitches for the currently active track. See the **Keyswitch** Section of this page for more detailed information.
