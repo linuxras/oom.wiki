@@ -625,10 +625,10 @@ At the bottom of the strip is the word **Off**. This is your Automation state me
 
 The 4 colour styles you can choose from for the mixer strip are:
 
- * Track
- * Gradient
- * Blue
- * Grey
+  * Track
+  * Gradient
+  * Blue
+  * Grey
 
 Note that style changes for mixer strips are global.
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
@@ -653,13 +653,13 @@ The MASTER Buss Mixer Strip controls are as follows:
 
 Next to the VU is the vertical Strip functions toolbar. From the top down, the icons represent:
 
- * **double arrow icon** This icon opens and closes the strip
- * **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
- * **I and O** These icons, representing Input and Output, open the connections manager.
- * **Power** The next icon turns the strip on and off.
- * **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
- * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
- * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
+  * **double arrow icon** This icon opens and closes the strip
+  * **Interlocking rings** This icon is a toggle to switch between Stereo (2 rings) and Mono. (1 ring)
+  * **I and O** These icons, representing Input and Output, open the connections manager.
+  * **Power** The next icon turns the strip on and off.
+  * **Red** The red button shows the track is record armed. This is a toggle, and can be clicked on and off. (Shortcut **R** )
+  * **Yellow** The Yellow button is Mute.  This is a toggle, and can be clicked on and off. (Shortcut **M** )
+  * **Green** The Green button is Solo. This is a toggle, and can be clicked on and off. (Shortcut **S** )
 
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
