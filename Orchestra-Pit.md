@@ -59,7 +59,9 @@ As the Views Tab deserves a more thorough explanation, it has its own wiki page:
 <br/>
 <br/>
 <br/>
-
+<br/>
+<br/>
+<br/>
 <h2>Mixer Tab</h2>
 
 The mixer tab shows a mixer style strip for a highlighted track. You can edit mixer settings for the strip the same as you can in the dedicated mixer, or the mixer dock, and for those who want to write automation in an audio track, it's in this tab, at the bottom of the strip, where you can set your automation state.
