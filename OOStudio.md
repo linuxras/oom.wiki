@@ -24,7 +24,7 @@ The OOStudio user interface comprises 3 tabs, **Open**, **Create New**, and **St
 
 <h2>Open Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/oostudio-open.png]]
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-open.png]]
 
 
 The Open tab contains 2 panels, called **Sessions** , and **Templates** , and as common sense implies, one is for Sessions, and the other for session Templates. To start a session, go to the session panel, select an entry, and press **Open Session** .
@@ -37,7 +37,7 @@ To open a Template, go to the Templates panel, and select an entry to open a Tem
 <h2>Create a new Session</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/oostudio-create-new.png]]
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new.png]]
 
 The Create New tab is your session build tab, where you put together a complete session comprised of all the apps, and their initial settings that you want. Here at the OpenOctaveProject we've build sessions based on extremely large, but fairly static session maps, as they don't change much from one session to another. Other users may have more dynamic requirements where sessions differ more markedly, and OOStudio is built to accommodate this as well. 
 
@@ -97,7 +97,7 @@ To Delete an existing session, press the **Delete Session** button.
 
 <h2>Status</h2>
 
-[[https://github.com/ccherrett/oom/wiki/oostudio-status.png]]
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-status.png]]
 
 The Status Tab is a running log of the session startup process, and documents process and errors. An entry that has a clear or white background in the command column is a process, and one that has a red background is an error, so you can see at a glance if there's a problem with your session.
 
