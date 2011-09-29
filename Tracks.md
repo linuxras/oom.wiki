@@ -426,7 +426,7 @@ The midi Aux tab contains simple controls for:
 * **Reverb** A generic control for Reverb.
 * **Chorus** A generic control for Churs.
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 <h2>Audio Track Mixer Strip</h2>
@@ -464,12 +464,7 @@ This gif shows the audio mixer strip in an open state. There are 2 tabs **Aux**,
 
 
 [ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
-
-
-
 <br /><br /><br />
-
-
 
 [[https://github.com/ccherrett/oom/wiki/images/audio-buss-style.gif|float]]
 
@@ -481,7 +476,7 @@ The 4 colour styles you can choose from for the mixer strip are:
 * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
@@ -530,7 +525,7 @@ The 4 colour styles you can choose from for the mixer strip are:
 * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 <h2>Audio Buss Mixer Strip</h2>
@@ -581,7 +576,7 @@ The 4 colour styles you can choose from for the mixer strip are:
 * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
@@ -636,7 +631,7 @@ The 4 colour styles you can choose from for the mixer strip are:
 * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 <h2>MASTER Buss Mixer Strip</h2>
@@ -690,7 +685,7 @@ The 4 colour styles you can choose from for the mixer strip are:
 * Grey
 
 Note that style changes for mixer strips are global.
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 <h2>Aux Buss Mixer Strip</h2>
@@ -742,7 +737,7 @@ The 4 colour styles you can choose from for the mixer strip are:
 
 Note that style changes for mixer strips are global.
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
