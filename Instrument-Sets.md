@@ -4,6 +4,8 @@ By default, OOM has 3 .idfs in the instruments directory. These are GM, GS, and 
 
 This wiki page describes the function of the instrument set, and how to create your own. Our working environments here at the OpenOctaveProject involve almost exclusive use of  LinuxSampler, with large sample libraries, so we've added a section, detailing the use of our LS automated Import Engine. 
 
+<br />
+
 
 **Instrument Set Manager**
 
