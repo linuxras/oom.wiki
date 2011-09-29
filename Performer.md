@@ -50,12 +50,9 @@ Detailed explanation of the actions remaining in the Performer Menus can be foun
 <br />
 
 [[https://github.com/ccherrett/oom/wiki/images/performer-part-1.gif|float]]
-
-
-
+<br />
 The Performer is your artistic canvas, ready for your creative input. It's here that notes are entered,edited, and removed. Program changes can added and removed in the ruler, and you can add and edit any CC information in the controller lanes.
-
-
+<br />
 
 <h2>The Performer Orchestra Pit</h2>
 
