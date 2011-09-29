@@ -17,7 +17,15 @@ This wiki page describes the function of the instrument set, and how to create y
 
 <h2>Instrument Set Manager</h2>
 
+OOM has an fundamental midi structure that relies on a instrument set. 
 
+There are default instrument sets in OOM, but the Instrument Sets Manager enables the user to build their own instruments sets, according to requirements. This window is a list of current instrument sets built by the user.
+
+ In the picture below, as an example, and as well as the default sets, there are 3 complete orchestral groups of instrument sets, 28, 40, and 128, so the number of sets you can create is, well, unlimited. 
+
+OOM uses the *.idf format for instrument sets, and you can set the default directory to store your sets in the Global Settings menu.
+<br />
+When you create ports in the Midi Port Manager, you'll use one of these instrument sets as part of the port, and in the track, the groups and patches sets you've built will appear in the track's Patch List drop down list. Be sure to save your instrument set after building it, and using common sense when naming your set. No 2 sets can have the same name, and OOM will attempt to add an integer if you do so.
 <br />
 To start the process, we go to the Midi menu, and select the **Edit Instrument** option. A popup window will open that looks like this:
 <br />
@@ -25,14 +33,6 @@ To start the process, we go to the Midi menu, and select the **Edit Instrument**
 <br />
 The sections of the Instrument Set manager are as follows:
 <br />
-
-
-<h2>Instrument Sets Manager</h2>
-
-
-OOM has an fundamental midi structure that relies on a instrument set. There are default instrument sets in OOM, but the Instrument Sets Manager enables the user to build their own instruments sets, according to requirements. This window is a list of current instrument sets built by the user. In the window pictured, as an example, and as well as the default sets, there are 3 complete orchestral groups of instrument sets, 28, 40, and 128, so the number of sets you can create is, well, unlimited. OOM uses the *.idf format for instrument sets, and you can set the default directory to store your sets in the Global Settings menu.
-<br />
-When you create ports in the Midi Port Manager, you'll use one of these instrument sets as part of the port, and in the track, the groups and patches sets you've built will appear in the track's Patch List drop down list. Be sure to save your instrument set after building it, and using common sense when naming your set. No 2 sets can have the same name, and OOM will attempt to add an integer if you do so.
 
 <h3> Instrument List</h3>
 
