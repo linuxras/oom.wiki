@@ -83,7 +83,9 @@ This is the OOM default directory for .idfs.
 
 <h2>Install oomidi-template.lscp and oomidi-template.oom</h2>
 
-There are 2 additional files to install as part of the oomidi-template set. These are **oomidi-template.oom**, and **oomidi-template.lscp**. As part of of our OOStudio session manager, we stringly suggest you add them to a folder in your home directory, which you'll have to create, called **oomidi-template**. 
+There are 2 additional files to install as part of the oomidi-template set. These are **oomidi-template.oom**, and **oomidi-template.lscp**. 
+
+As part of of our OOStudio session management system, we suggest you add the 2 files to a folder in your home directory, which you'll have to create, called **oomidi-template**. 
 
 
 
