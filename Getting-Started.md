@@ -266,6 +266,14 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Open a session or session Template
 * Status
 
+
+<h2>OOMidi-templates</h2>
+
+* Template Set
+* Install Sonatina
+* Run Linuxsampler and open OOM
+
+
 <h2>LinuxSampler</h2>
 
 [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
