@@ -1,4 +1,4 @@
-As an easy start option for new users, we've built some templates for OOM and Linuxsampler, and done so with a CC Licensed Sample Library called the **Sonatina Symphone Orchestra** (SSO). This sample lib set was built by Mattias Westlund, and is licensed under the **Creative Commons Sampling Plus 1.0 license**.
+As an easy start option for new users, we've built some templates for OOM and Linuxsampler, and done so with a CC Licensed Sample Library called the **Sonatina Symphone Orchestra** (SSO). This SFZ format sample lib set was built by Mattias Westlund, and is licensed under the **Creative Commons Sampling Plus 1.0 license**.
 More about Mattias and the SSO can be found at:
 
 http://sso.mattiaswestlund.net/
@@ -17,7 +17,7 @@ http://sso.mattiaswestlund.net/
 
 <h2>Template Set</h2>
 
-The oomidi-template set requires a correct installation of Linuxsampler  with SFZ engine compiled in the app. 
+The oomidi-template set requires a correct installation of Linuxsampler  with the SFZ engine compiled in the app. 
 
 Ensure that you download and install the latest version of Liblscp, which can be downloaded with:
 
