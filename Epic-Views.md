@@ -64,12 +64,12 @@ Epic Views live in the Orchestra Pit on the left of the window, and the tab is m
 
 The **Views** list is non-configurable system views for your project. 
 
-* **Working** view, which is explained in more detail further down this page,
-* **Inputs** view, which shows all your input busses,
-* **Outputs** view, which shows all your output busses,
-* **Buss** view, which shows all your project busses, and
-* **Aux** view, which shows all your Aux busses.
-* **Comments** view, which shows all tracks that have track comments added.
+ **Working** view, which is explained in more detail further down this page,
+ **Inputs** view, which shows all your input busses,
+ **Outputs** view, which shows all your output busses,
+ **Buss** view, which shows all your project busses, and
+ **Aux** view, which shows all your Aux busses.
+ **Comments** view, which shows all tracks that have track comments added.
 
 You can check any combination of these to appear in your track list, but you cannot edit or change these views. Uncheck all of them to return to your complete project track list of all midi and audio tracks in view.
 
