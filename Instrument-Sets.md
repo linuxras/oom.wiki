@@ -53,9 +53,9 @@ The Instrument list is a complete view of all the instrument sets (.idf) you hav
 
 **~/.config/OOMidi/instruments**
 
-
 <br />
 <br />
+<br /><br />
 <br />
 <br />
 <br />
