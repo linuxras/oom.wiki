@@ -254,7 +254,9 @@ Our keyswitch system was designed for speed, and flexibility. It's an ideal way 
 
 *User Tip. Use a second midi keyboard, with the octave range set to bring your keyswitches into playable range. You can then just press a key on the second keyboard, and get on with creating. Midi tracks in OOM will accept multiple inputs.*
 
-
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/keyswitch-dialog-2.png|float]] 
 <br />
 <br />
@@ -275,6 +277,10 @@ The keyswitch canvas text can be shown or hidden by toggling the comments icon i
 <br />
 <br />
 <br />
+<br />
+<br />
+
+
 <h2> Performer Toolbars</h2>
 
 <h3>Cursor</h3>
