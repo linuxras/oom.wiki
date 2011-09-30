@@ -144,51 +144,51 @@ Recommended setup:
 
 - make sure you can access the realtime clock (RTC)
 
-**chmod 660 /dev/rtc**
+        chmod 660 /dev/rtc
 
-**chgrp audio /dev/rtc**
+        chgrp audio /dev/rtc
 
 Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
 For newer kernels with the portable rtc interface
             
-**chmod 660 /dev/rtc0**
+        chmod 660 /dev/rtc0
             
-**chgrp audio /dev/rtc0**
+        chgrp audio /dev/rtc0
 
 _______________________________________________________
 	
  * create a udev rule for the permissions in this file: /etc/udev/rules.d/85-hwclock.rules, and add:
 
-   **KERNEL=="rtc0", GROUP:="audio"**
+   **KERNEL=="rtc0", GROUP:="audio"
 
 ________________________________________________________
 
 Make sure OOMidi can set the rtc clock: 
 
-**echo 8192 > /proc/sys/dev/rtc/max-user-freq**
+        echo 8192 > /proc/sys/dev/rtc/max-user-freq
 
 and check it with: 
 
-**cat /proc/sys/dev/rtc/max-user-freq**
+        cat /proc/sys/dev/rtc/max-user-freq
 
 For newer kernels there is a new portable rtc interface that is configured
         via the /sys filesystem.
             
-**echo 2048 >/sys/class/rtc/rtc0/max_user_freq**
+        echo 2048 >/sys/class/rtc/rtc0/max_user_freq
             
-**echo 2048 >/proc/sys/dev/hpet/max-user-freq**
+        echo 2048 >/proc/sys/dev/hpet/max-user-freq
 			
 check with:
 			
-**cat /sys/class/rtc/rtc0/max_user_freq**
+        cat /sys/class/rtc/rtc0/max_user_freq
 			
-**cat /proc/sys/dev/hpet/max-user-freq**
+        cat /proc/sys/dev/hpet/max-user-freq
 
 ______________________________________________________
 
 - some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module, as root, with:
 
-**/sbin/modprobe snd-seq**
+        /sbin/modprobe snd-seq
 
 
 
@@ -197,7 +197,7 @@ ______________________________________________________
 
 OOM can be started by typing
 
-**oomidi**
+        oomidi
 
 at the command line.
 
