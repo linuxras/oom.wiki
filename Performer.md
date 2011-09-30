@@ -14,7 +14,7 @@ For information about how to live and step input record and edit in the Performe
 [ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
 <br />
 <br />
-<br />]
+<br />
 
 
 *This page contains the following sections:*
