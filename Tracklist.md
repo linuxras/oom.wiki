@@ -2,11 +2,11 @@ The TrackList is a powerful part management system unique to OOM, and integral t
 
 *We've compressed and reduced the window size of these images to fit in the wiki, as we're presenting function. If you have a widescreen monitor, for example, you'll have plenty of canvas to work in, and as the saying goes, it's a joy to behold.....*
 
-**Tracklist**
+*This page contains the following sections:*
 
-**Adding and Removing Parts**
-
-**Special Mention Epic Toolbar**
+* **Tracklist**
+* **Adding and Removing Parts**
+* **Special Mention Epic Toolbar**
 
 
 <h2>Tracklist</h2>
