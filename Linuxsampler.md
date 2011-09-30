@@ -206,12 +206,6 @@ Here's our newly created device, showing the configuration of the new device, en
 Note that a new line has appeared, which is **JACK_BINDINGS**. For those who have a static template.lscp of some sort, and are using the same devices all the time, but not necessarily using OOM, you can bind midi ports direct to any currently running midi device, a list of which you'll see when you click on the box. *Be aware that if you bind multiple ports to the same jackmidi input device, then any midi data you feed into LS will play on all those ports at once.*
 
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 
 <h2>New Audio Device</h2>
 
