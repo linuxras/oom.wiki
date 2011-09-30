@@ -48,9 +48,8 @@ Once you've built Linuxsampler and the libs, and got everything correctly up and
 
 We're still trying to find a more permanent home for the SSO, but for the time being, you can download it from:
 
-[ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/)
+[ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/)(:target="_blank")
 
-<a href="http://www.zshare.net/download/928804050b47c140/" title="Sonatina-Linux" target="blank">
 
 Once you've unarchived Sonatina, open a terminal as root, and issue the following command:
 
