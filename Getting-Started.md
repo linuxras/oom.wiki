@@ -27,6 +27,12 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
+[ **OOMidi-templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
+
+* Template Set
+* Install Sonatina
+* Run Linuxsampler and open OOM
+
 
 <h2>Creating a Project</h2>
 
@@ -266,15 +272,6 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Create a template
 * Open a session or session Template
 * Status
-
-
-<h2>OOMidi-templates</h2>
-
-[ **OOMidi-templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
-
-* Template Set
-* Install Sonatina
-* Run Linuxsampler and open OOM
 
 
 <h2>LinuxSampler</h2>
