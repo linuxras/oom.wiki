@@ -1,5 +1,6 @@
 As an easy start option for new users, we've built some templates for OOM and Linuxsampler, and done so with a CC Licensed Sample Library called the **Sonatina Symphone Orchestra** (SSO). This SFZ format sample lib set was built by Mattias Westlund, and is licensed under the **Creative Commons Sampling Plus 1.0 license**.
 
+*This page contains the following steps:*
 
 **Template Set**
 
