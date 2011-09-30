@@ -183,8 +183,10 @@ Starting with a blank canvas, a configuration file, which is an *.lscp file in L
 <br />
 To create a midi device, press the "power" button icon [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1powericon.png]] in the top left of the midi section.
 <br />
+
 The window will open into a dialog, in which you can set your parameters for the new midi device.
 <br />
+
 [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1.png|float]]
 From the top, we can see the **DRIVER** dropdown list, and in this example, we've chosen Jack as the midi format. Depending on how you compiled LS in Linux, you can also choose from Alsa and Arts.
 
@@ -196,7 +198,9 @@ Under the name, is the **PORTS** configuration. In keeping with LS's design of n
 
 And finally, two buttons, labelled **Create** and **Cancel**. Select create to create the device you've built, or Cancel to quit the device configuration.
 <br />
+
 [[https://github.com/ccherrett/oom/wiki/images/LSmididevice2.png|float]]
+
 Here's our newly created device, showing the configuration of the new device, entitled "Linuxsampler". Should you required more ports, simply increase the number in the value box. The port we've created can be renamed to anything you like, by double clicking on the port name itself in the **NAME** line.
 <br />
 Note that a new line has appeared, which is **JACK_BINDINGS**. For those who have a static template.lscp of some sort, and are using the same devices all the time, but not necessarily using OOM, you can bind midi ports direct to any currently running midi device, a list of which you'll see when you click on the box. *Be aware that if you bind multiple ports to the same jackmidi input device, then any midi data you feed into LS will play on all those ports at once.*
@@ -208,8 +212,7 @@ Note that a new line has appeared, which is **JACK_BINDINGS**. For those who hav
 <br />
 <br />
 <br />
-<br />
-<br />
+
 <h2>New Audio Device</h2>
 
 
