@@ -117,7 +117,7 @@ Your inputs will be listed in the centre panel. Any audio output channels from c
 
 An input connection into OOM is now created, and can be routed to Audio Tracks, Audio Busses, the MASTER track or any other Output Buss type, or a combination of these.
 
-*For the purpose of example at this point, we assume that Input Busses will be routed to Audio Busses, then to the MASTER output buss, for the purpose of monitoring audio generated from midi data being sent.*
+*For the purpose of example at this point, we assume that Input Busses will be routed to Audio Busses, then to the MASTER output buss, to monitor audio generated from midi data being sent.*
 
 [[https://github.com/ccherrett/oom/wiki/images/track-header-buss-active.png]]
 
