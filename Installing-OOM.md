@@ -48,15 +48,15 @@ NOTICE Some parts of OOMidi code are EXPERIMENTAL, and may well result in a CRAS
 
 RUN THIS SOFTWARE AT YOUR OWN RISK.
 
-Requirements
+<h3>Requirements</h3>
 
 - CMake >= 2.4 http:/www.cmake.org/HTML/Download.html
-- QT: Qt >= 4.2.0 ftp://ftp.trolltech.com/qt/source OOMidi does _not_ compile with older versions
+- QT: Qt >= 4.5.0 ftp://ftp.trolltech.com/qt/source OOMidi does _not_ compile with older versions
 - gcc >= 4.x.x
 - libsndfile >= 1.0.1 http://www.mega-nerd.com/libsndfile/
 - libsamplerate - JACK >= 0.103 http://jackit.sourceforge.net/download/
 
-Optional:
+**Optional:**
 
 - fluidsynth >= 1.0.3 (formerly known as iiwusynth) from http://savannah.nongnu.org/download/fluid
 - OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
@@ -64,11 +64,18 @@ Optional:
 - LASH Audio Session Handler - ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
 
 
-Compiling
+**Compiling from source**
 
-- Download source from git://github.com/ccherrett/oom.git
-- Command line to unpack source: tar xvofz oom-x.y.z.tar.gz where x.y.z is the version number. Or just use a graphical de-compressor to unpack it somewhere.
-- To compile OOMidi, run the following commands from the top level directory where the source code was unpacked (the directory where the README file is):
+* Download source from git://github.com/ccherrett/oom.git
+* Command line to unpack source: 
+
+**tar xvofz oom-2011.tar.gz** 
+
+
+or just use a graphical de-compressor to unpack it somewhere.
+
+
+To compile OOMidi, run the following commands from the top level directory where the source code was unpacked (the directory where the README file is):
 
 Create build directory. Choose any name like 'build'.
 
@@ -81,14 +88,17 @@ Enter build directory.
 
 Create make system in the build directory.
 
-Optional
-is the location to install OOMidi, default /usr/local.
 
-Build type can be blank (to reset a previous cached type to 'empty'),
+OOM is installed by default into **/usr/local.**
 
-debug, release, RelWithDebInfo and MinSizeRel. # If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous
 
-cached value, or else 'empty' (plain unoptimized). # ('Release' type is recommended, otherwise it builds a plain unoptimized program.) cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../
+Build type can be blank (to reset a previous cached type to 'empty'),debug, release, RelWithDebInfo and MinSizeRel. 
+
+If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous cached value, or else 'empty' (plain unoptimized). 
+
+('Release' type is recommended, otherwise it builds a plain unoptimized program.) 
+
+**cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../**
 
 
 *Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from it's directory, by typing:*
