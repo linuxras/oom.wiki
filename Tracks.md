@@ -31,7 +31,9 @@ See the section at the bottom of this page for the OOM track and part colour sch
 
 <h2>Midi Track</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-midi-active.png]]
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-active.png]]
 
 An OOM Midi track header has the following elements:
 
