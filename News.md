@@ -35,7 +35,7 @@ OpenOctaveMidi, brought to you by the OpenOctaveProject team, dedicated to creat
 
 __________________________________________________
 
-Had a test this week of Gabriel Benningfield's Composite LV2 plugin, and it went pretty well. For those users who struggle sometimes with the timing in Hydrogen, Gabriel has used the backend, added jackmidi (woohoo), and built the LV2. 
+Had a test this week of Gabriel Benningfield's Composite LV2 plugin, and it went pretty well. For those users who struggle sometimes with the timing in Hydrogen, Gabriel has used the backend, added jackmidi and built the LV2. 
 
 I tested using both Zynjacku, and lv2_jack_host, as hosts for the plugin, and both performed ok, with no dropouts or segfaults.
 Composite reads Hydrogen drumkits, and the user can add them to a preset file, giving each a patch number in turn.
