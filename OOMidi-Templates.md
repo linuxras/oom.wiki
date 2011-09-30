@@ -63,7 +63,6 @@ The sequence to install Sonatina in the correct directory is as follows:
 
 This will create a directory in /usr/share/sounds, called **sonatina**. This is the new home for the SSO, and our templates require this path to be accurate. Note the lower case **s** in sonatina.
 
-
 3. Copy the unarchived SSO, as a complete folder, to /usr/share/sounds/sonatina, with the command:
 
 
