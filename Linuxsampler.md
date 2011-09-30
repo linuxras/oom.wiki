@@ -218,6 +218,7 @@ Note that a new line has appeared, which is **JACK_BINDINGS**. For those who hav
 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice1.png|float]]
+
 The same procedure follows for creating an audio device. Press the power button, and a dialog will appear enabling the configuration of your audio device, and once again, you can create as many devices as your hardware will handle.
 
 At the top of the dialog is the **DRIVER** dropdown list, and here we've chosen Jack.
@@ -235,6 +236,7 @@ Now you're ready to create your audio device, or cancel it. Click on **create** 
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice2.png|float]]
+
 Your device is created, and you can see what you've chosen as the configuration.
 
 The Name of the device and the samplerate were set during creation, and can't be changed unless you destroy the device and build another one, but the number of channels at the top of the device dialog can be changed at will. 
