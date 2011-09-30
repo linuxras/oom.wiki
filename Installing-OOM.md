@@ -128,16 +128,20 @@ For newer kernels with the portable rtc interface
 **chmod 660 /dev/rtc0**
             
 **chgrp audio /dev/rtc0**
+
+_______________________________________________________
 	
-	  - create a udev rule for the permissions in this file: /etc/udev/rules.d/85-hwclock.rules
-	  		KERNEL=="rtc0", GROUP:="audio"
+ * create a udev rule for the permissions in this file: /etc/udev/rules.d/85-hwclock.rules, and add:
 
+   **KERNEL=="rtc0", GROUP:="audio"**
 
-- make sure OOMidi can set the rtc clock: 
+________________________________________________________
+
+Make sure OOMidi can set the rtc clock: 
 
 **echo 8192 > /proc/sys/dev/rtc/max-user-freq**
 
-inspect with: 
+and check it with: 
 
 **cat /proc/sys/dev/rtc/max-user-freq**
 
@@ -148,18 +152,18 @@ For newer kernels there is a new portable rtc interface that is configured
             
 **echo 2048 >/proc/sys/dev/hpet/max-user-freq**
 			
-inspect with:
+check with:
 			
 **cat /sys/class/rtc/rtc0/max_user_freq**
 			
 **cat /proc/sys/dev/hpet/max-user-freq**
 
+______________________________________________________
 
-- some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module with:
+- some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module, as root, with:
 
 **/sbin/modprobe snd-seq**
 
-- start qjackctl - start JACK with qjackctl (JACK and all its clients (qjackctl & OOMidi) must run with the same user id)
 
 
 <h2>Starting OOM</h2>
@@ -173,7 +177,7 @@ at the command line.
 
 You can also start OOM with options and an existing project file, or midi file. Example: oomidi -P ~/audio-projects/myfile.oom
 
-The following is a list of options oom2 will take:
+The following is a list of options OOM will take:
 
 -a start in midi-only mode
 
