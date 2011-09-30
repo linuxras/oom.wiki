@@ -64,9 +64,13 @@ RUN THIS SOFTWARE AT YOUR OWN RISK.
 * OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
 * LASH Audio Session Handler
 * ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
+* For LV2. The latest *Lilv*, *sord*, and *serd* libraries. 
+
+Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 3 libs from **www.drobilla.net**.
 
 
 <h3>Compiling from source</h3>
+
 
 * Download source from git://github.com/ccherrett/oom.git
 * Command line to unpack source: 
