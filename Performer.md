@@ -14,26 +14,21 @@ For information about how to live and step input record and edit in the Performe
 [ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
 <br />
 <br />
-<br />
-**Performer Menus**
+<br />]
 
-**The Performer Canvas**
 
-**The Performer Orchestra Pit**
+*This page contains the following sections:*
 
-**Ruler**
-
-**Vertical Piano Keyboard**
-
-**Controller Lanes**
-
-**Keyswitches**
-
-**Toolbars**
-
-**Useful Commands and Shortcuts**
-
-**Midi Plugins**
+* **Performer Menus**
+* **The Performer Canvas**
+* **The Performer Orchestra Pit**
+* **Ruler**
+* **Vertical Piano Keyboard**
+* **Controller Lanes**
+* **Keyswitches**
+* **Toolbars**
+* **Useful Commands and Shortcuts**
+* **Midi Plugins**
 
 
 <h2>Performer Menus</h2>
