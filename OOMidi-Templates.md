@@ -50,6 +50,8 @@ We're still trying to find a more permanent home for the SSO, but for the time b
 
 [ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/ :target="_blank" )
 
+(Right-click this link and select *open in new tab*, to open as a new tab in your browser)
+
 
 The sequence to install Sonatina in the correct directory is as follows, and we assume you've downloaded the archive to a folder called Downloads in your home directory:
 
