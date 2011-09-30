@@ -61,11 +61,15 @@ Autocrossfading in OOM is entirely automatic, giving the user more time to get o
 
 **Overwrite**
 
+[[https://github.com/ccherrett/oom/wiki/images/crossfades-2.png]]
+
 Overwrite is a special crossfade that works when adding a part directly over another. This is useful for adding a small part directly on the top of an existing part, as a replacement for a small section in what would otherwise be a decent take. 
 
 As an example, a part is recorded for a duration of 4 bars. At the beginning of bar 3 in that part is a one bar section the user intends to record again, then substitute over the original. He creates the new 1 bar section, then "slides" it over the existing part. Overwrite kicks in, and automatically replaces the existing section with the new one, with no clicks, or dirty transition noise. OOM fades of all types are sample accurate.
 
 **Crossfade**
+
+[[https://github.com/ccherrett/oom/wiki/images/crossfades-1.png]]
 
 OOM crossfade is the second automatic type, and works for partially overlapping parts, where the end of one is crossfaded with the next. When the second of the parts is slid backwards over the first, the overlapping zone is automatically crossfaded, and the fade out and in for both parts automatically change to the end of one part and the beginning of the other, with visual fades applied across the duration of the overlap. Again, this a sample accurate process, with no clicks.
 
