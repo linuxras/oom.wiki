@@ -7,7 +7,7 @@ ________________________________
 
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
-* [Menu](https://github.com/ccherrett/oom/wiki/Getting-Started)
+* [ **Menu** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 [ **Creating a project** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
