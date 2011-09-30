@@ -9,35 +9,23 @@ See the section at the bottom of this page for the OOM track and part colour sch
 
 *Please note this is the longest page in the wiki, as there are many images, and although some information is repeated, we've endeavored to keep track specifics as independent as possible per track type.*
 
-**Midi Track**
+*This page contains the following sections:*
 
-**Audio Track**
-
-**Input Buss**
-
-**Audio Buss**
-
-**Output Buss**
-
-**MASTER Buss**
-
-**Aux Buss**
-
-**Midi Mixer Strip**
-
-**Audio Mixer Strip**
-
-**Input Buss Mixer Strip**
-
-**Audio Buss Mixer Strip**
-
-**Output Buss Mixer Strip**
-
-**MASTER Buss Mixer Strip**
-
-**Aux Buss Mixer Strip**
-
-**Track and Part Colours**
+* **Midi Track**
+* **Audio Track**
+* **Input Buss**
+* **Audio Buss**
+* **Output Buss**
+* **MASTER Buss**
+* **Aux Buss**
+* **Midi Mixer Strip**
+* **Audio Mixer Strip**
+* **Input Buss Mixer Strip**
+* **Audio Buss Mixer Strip**
+* **Output Buss Mixer Strip**
+* **MASTER Buss Mixer Strip**
+* **Aux Buss Mixer Strip**
+* **Track and Part Colours**
 
 
 
