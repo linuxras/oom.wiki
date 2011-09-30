@@ -159,7 +159,7 @@ _______________________________________________________
 	
  * create a udev rule for the permissions in this file: /etc/udev/rules.d/85-hwclock.rules, and add:
 
-   **KERNEL=="rtc0", GROUP:="audio"
+      KERNEL=="rtc0", GROUP:="audio"
 
 ________________________________________________________
 
