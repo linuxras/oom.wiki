@@ -1,10 +1,11 @@
 OOM gives you 2 ways to record tempo changes that are read by the sequencer. 
 
-**Graphical Mastertrack Editor**
 
-**List Mastertrack Editor**
+*This page contains the following sections:*
 
-**Key Signatures**
+* **Graphical Mastertrack Editor**
+* **List Mastertrack Editor**
+* **Key Signatures**
 
 
 <h2>Graphical Tempo Editor</h2> 
