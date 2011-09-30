@@ -2,13 +2,12 @@ Why have one mixer when you can have two?
 
 OOM, in addition to the main mixer has a unique docked view in the Composer, called the MixerDock. It opens at the bottom of your screen, and can be detached should you wish to put it somewhere else, common with generic dock behaviour.
 
-**MixerDock**
+*This page contains the following sections:*
 
-**MixerDock Strips**
-
-**MixerDock Sizing**
-
-**MixerDock Colour Schemes**
+* **MixerDock**
+* **MixerDock Strips**
+* **MixerDock Sizing**
+* **MixerDock Colour Schemes**
 
 
 <h2>MixerDock</h2>
