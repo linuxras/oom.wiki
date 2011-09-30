@@ -1,7 +1,9 @@
 Here at the OpenOctaveProject, an important part of of our professional workflow pipeline is Linuxsampler (LS), an opensource engine for Gig, SFZ, SF2 format files. Because we value LS so highly, and it's importance, we've created this quick guide to using LS. It's by no means complete or comprehensive, but may help new users to get on their way, using this excellent software. For a more detailed guide go to the LS website at:
 <br />
-http://www.linuxsampler.org/
+
+**http://www.linuxsampler.org/**
 <br />
+
 and browse to documentation.
 <br />
 <br />
