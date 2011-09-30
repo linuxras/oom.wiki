@@ -60,13 +60,13 @@ RUN THIS SOFTWARE AT YOUR OWN RISK.
 
 **Optional:**
 
-- fluidsynth >= 1.0.3 (formerly known as iiwusynth) from http://savannah.nongnu.org/download/fluid
-- OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
+* fluidsynth  from http://savannah.nongnu.org/download/fluid
+* OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
+* LASH Audio Session Handler
+* ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
 
-- LASH Audio Session Handler - ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
 
-
-**Compiling from source**
+<h3>Compiling from source</h3>
 
 * Download source from git://github.com/ccherrett/oom.git
 * Command line to unpack source: 
