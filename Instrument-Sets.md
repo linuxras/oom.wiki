@@ -6,17 +6,12 @@ This wiki page describes the function of the instrument set, and how to create y
 
 <br />
 
+*This page contains the following sections:*
 
-**Instrument Set Manager**
-
-
-**Create an Instrument**
-
-
-**LinuxSampler and OOM**
-
-
-**Controller selection per Instrument Set**
+* **Instrument Set Manager**
+* **Create an Instrument**
+* **LinuxSampler and OOM**
+* **Controller selection per Instrument Set**
 
 <br />
 <br />
