@@ -84,6 +84,7 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 * Download source from git://github.com/ccherrett/oom.git
 * Command line to unpack source: 
 
+       
         tar xvofz oom-2011.tar.gz
 
 
