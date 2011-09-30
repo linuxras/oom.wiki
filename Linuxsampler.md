@@ -36,6 +36,7 @@ The base UI components of Fantasia are:
 [[https://github.com/ccherrett/oom/wiki/images/LStoolbar.png]]
 
 This is the LS toolbar, containing menus and icons with which you can manage your LS configuration, load .lscp files, save midi-instrument maps, and many other functions.
+
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSmidimaps.png|float]]
 <br />
