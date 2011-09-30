@@ -81,7 +81,7 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 <h3>Compiling from source</h3>
 
 
-* Download source from git://github.com/ccherrett/oom.git
+* Download source from [ **OOMidi-2011** ](https://github.com/ccherrett/oom/wiki/din-1.7.3.tar.gz)
 * Command line to unpack source: 
 
        
