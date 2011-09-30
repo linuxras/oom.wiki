@@ -119,6 +119,8 @@ The reverse is also true. If the first part in the timeline is a lower priority 
 
 To change the priority of a part, right click on the part and select the layer priority you want from the Part Layer sub-menu.
 
+*Note. When Overwrite and automatic Crossfade fade in and outs are applied, the index for part layer priority is automatically set.*
+
 
 <h2>Automation</h2>
 
