@@ -3,15 +3,13 @@ The mixer is a detailed view of all the tracks and buss tracks in your project. 
 As well as Views, our Mixer can show your Custom Views as well, and you can use the Mixer OrchestraPit dock on the left to select which view, or combination of views, you'd like to see visible.
 <br />
 
-**Mixer Strips**
+*This page contains the following sections:*
 
-**The Mixer**
-
-**Rows**
-
-**Mixer Views**
-
-**Effects Plugins**
+* **Mixer Strips**
+* **The Mixer**
+* **Rows**
+* **Mixer Views**
+* **Effects Plugins**
 
 <h2>Mixer Strips</h2>
 

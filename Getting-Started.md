@@ -144,6 +144,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Add a plugin
 * Plugin Menu
 * Plugin Manager
+* IR LV2 plugin
 * Notes
 
 <h2>The Performer</h2>

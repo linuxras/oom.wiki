@@ -5,17 +5,14 @@ We're designing OOM2 with one aim in mind. To carry out the 3 DAW essentials, in
 In OOM2, nearly every action, and navigation action, can be carried out with a qwerty, at speed.
 Here's a list of the default shortcuts, and their explained action, currently available in OOM2. We plan to add more  and further tune and refine these in the near future.
 
-**Composer**
+*This page contains the following sections:*
 
-**Performer**
-
-**List Editor**
-
-**List Mastertrack**
-
-**Transport**
-
-**Shortcuts Manager**
+* **Composer**
+* **Performer**
+* **List Editor**
+* **List Mastertrack**
+* **Transport**
+* **Shortcuts Manager**
 
 
 <h2>Composer</h2>

@@ -9,41 +9,31 @@ See the section at the bottom of this page for the OOM track and part colour sch
 
 *Please note this is the longest page in the wiki, as there are many images, and although some information is repeated, we've endeavored to keep track specifics as independent as possible per track type.*
 
-**Midi Track**
+*This page contains the following sections:*
 
-**Audio Track**
-
-**Input Buss**
-
-**Audio Buss**
-
-**Output Buss**
-
-**MASTER Buss**
-
-**Aux Buss**
-
-**Midi Mixer Strip**
-
-**Audio Mixer Strip**
-
-**Input Buss Mixer Strip**
-
-**Audio Buss Mixer Strip**
-
-**Output Buss Mixer Strip**
-
-**MASTER Buss Mixer Strip**
-
-**Aux Buss Mixer Strip**
-
-**Track and Part Colours**
+* **Midi Track**
+* **Audio Track**
+* **Input Buss**
+* **Audio Buss**
+* **Output Buss**
+* **MASTER Buss**
+* **Aux Buss**
+* **Midi Mixer Strip**
+* **Audio Mixer Strip**
+* **Input Buss Mixer Strip**
+* **Audio Buss Mixer Strip**
+* **Output Buss Mixer Strip**
+* **MASTER Buss Mixer Strip**
+* **Aux Buss Mixer Strip**
+* **Track and Part Colours**
 
 
 
 <h2>Midi Track</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-midi-active.png]]
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-active.png]]
 
 An OOM Midi track header has the following elements:
 
@@ -94,7 +84,9 @@ A midi track is single midi channel, can have multiple inputs, and routes out th
 <h2>Audio Track</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-audio-active.png]]
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-new.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-active.png]]
 
 An OOM Audio Track when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
 
@@ -148,7 +140,9 @@ An Audio track will accept inputs from Input Busses, and can output to Audio Bus
 <h2>Input Buss</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-input-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-input-active.png]]
+[[https://github.com/ccherrett/oom/wiki/images/track-header-input-new.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-input-active.png]]
 
 
 An OOM Input Buss when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
@@ -200,7 +194,9 @@ An Input Buss can accept external JACK ports as inputs if JACK is running, or ex
 <h2>Audio Buss</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-buss-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-buss-active.png]]
+[[https://github.com/ccherrett/oom/wiki/images/track-header-buss-new.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-buss-active.png]]
 
 
 An OOM Audio Buss when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
@@ -345,7 +341,9 @@ The MASTER Buss can accept input from Input Busses, Audio Tracks, and Audio Buss
 <h2>Aux Buss</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-aux-new.png]][[https://github.com/ccherrett/oom/wiki/images/track-header-aux-active.png]]
+[[https://github.com/ccherrett/oom/wiki/images/track-header-aux-new.png]]
+
+[[https://github.com/ccherrett/oom/wiki/images/track-header-aux-active.png]]
 
 
 An OOM Aux Buss when created is Stereo (default), or Mono. When you first create the AUX track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.

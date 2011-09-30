@@ -4,21 +4,16 @@
 <br />
 We hope you've had a bit of a browse through our quick start pages, and familiarized yourself with at least some of the components in OOM. Creating a project in OOM is fairly simple, and hopefully this guide will help foster a rewarding OOM user experience. 
 
-**Midi**
+*This page contains the following sections:*
 
-**Creating Midi Ports**
-
-**Setting up Audio**
-
-**Create a Midi Track**
-
-**Create an Audio Track**
-
-**Recording Midi**
-
-**Recording Audio**
-
-**Global Settings**
+* **Midi**
+* **Creating Midi Ports**
+* **Setting up Audio**
+* **Create a Midi Track**
+* **Create an Audio Track**
+* **Recording Midi**
+* **Recording Audio**
+* **Global Settings**
 
 
 When you first open a new project, the Metronome window will appear by default, in which you can set the type (Audio or Midi), and volume of the sound you want to hear. For a more detailed explanation of the Metronome, and its functions, go to the wiki page:
@@ -122,7 +117,7 @@ Your inputs will be listed in the centre panel. Any audio output channels from c
 
 An input connection into OOM is now created, and can be routed to Audio Tracks, Audio Busses, the MASTER track or any other Output Buss type, or a combination of these.
 
-*For the purpose of example at this point, we assume that Input Busses will be routed to Audio Busses, then to the MASTER output buss, for the purpose of monitoring audio generated from midi data being sent.*
+*For the purpose of example at this point, we assume that Input Busses will be routed to Audio Busses, then to the MASTER output buss, to monitor audio generated from midi data being sent.*
 
 [[https://github.com/ccherrett/oom/wiki/images/track-header-buss-active.png]]
 
@@ -248,13 +243,13 @@ To create an Audio Track, you have the following options:
 
 [[https://github.com/ccherrett/oom/wiki/images/track-header-audio-active.png]]
 
-At the top of the header is the name of the track. Hover the mouse over the header and rightclick. Select the menu item Rename Track, to assign a name of your choice.
+At the top of the header is the name of the track. Hover the mouse over the header and rightclick. Select the menu item **Rename Track**, to assign a name of your choice.
 
-The knob on the left of the track is the Pan knob.
+The knob on the left of the track is the **Pan knob**.
 
 In the middle of the track is a bar. The three dots on the left of the bar are, from left to right:
 
-The Blue, Pink, and Purple lights are toggle on/off. They don't perform a code base function, but are added as project indicators, that users decide the role for. An example is Blue=Recorded, Pink=Recorded, and partially edited, and Purple=Recorded and edited. We call these Project Indicators, and they provide, for the example given, a quick overview of the state of a track. They are particularly useful in large complex projects.
+The Blue, Pink, and Purple lights are toggle on/off. They don't perform a code base function, but are added as project indicators, that users decide the role for. An example is Blue=Recorded, Pink=Recorded and partially edited, and Purple=Recorded and edited. We call these Project Indicators, and they provide, for the example given, a quick overview of the state of a track. They are particularly useful in large complex projects.
 
 Between the 2 sets of 3 dots in the middle of the bar is the letter **A**. When clicked, this opens a menu with possible Automation lanes for the track. Defaults are Volume and Pan.
 
@@ -283,7 +278,7 @@ Remember:
 
 Recording Midi in OOM can be carried out in both the Composer and Performer. In the Composer, a midi track is record armed, Global record arm is enabled in the Transport bar, or the transport toolbar (shortcut is **R** ), and recording begins when playback is commenced, either by pressing the play icon the Transport Toolbar, or by pressing **SPACE**.  When **SPACE** is pressed again, playback is halted, and recording stops, with Global record automatically dis-armed, with a new part appearing in the track.
 
-*We've also developed a special engine for recording OOM Midi (and Audio) Called Epic Recording. This enables multiple track recording from one input record, with additional settingsw for designated patch, and transpose for specified tracks. To find out more about Epic Recording, go to the wiki page:*
+*We've also developed a special engine for recording OOM Midi (and Audio) Called Epic Recording. This enables multiple track recording from one input record, with additional settings for designated program changes, and transpose for specified tracks. To find out more about Epic Recording, go to the wiki page:*
 
 [ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
 

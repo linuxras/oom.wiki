@@ -1,12 +1,11 @@
 OOM Transport and Toolbars are fairly typical of Daw based transport functions with some unique OOM functions.
 
-**Transport Bar**
+*This section contains the following sections:*
 
-**Editor Toolbar**
-
-**Transport Toolbar**
-
-**Extra Functions**
+* **Transport Bar**
+* **Editor Toolbar**
+* **Transport Toolbar**
+* **Extra Functions**
 
 
 <h2>The Transport Bar</h2>

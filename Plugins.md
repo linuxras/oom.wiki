@@ -2,15 +2,14 @@ OOM supports **LV2** (effects), **Ladspa**, and some **DSSI** effect plugins.
 
 Note: The **LV2** plugin format is going forward at a rapid pace. SLV2 has been replaced with Lilv. We run OOM with SLV2 NOT installed, and use the new Lilv lib instead with success. If you have SLV2 installed, OOM will use it, but your mileage may vary, and as SLV2 will no longer be developed, we won't support any SLV2 oddities that may occur. 
 
-**Add a Plugin**
+*This page contains the following sections:*
 
-**Plugin Menu**
 
-**Plugin Manager**
-
-**IR LV2 Plugin**
-
-**Notes**
+* **Add a Plugin**
+* **Plugin Menu**
+* **Plugin Manager**
+* **IR LV2 Plugin**
+* **Notes**
 
 
 <h2>Add a Plugin</h2>
@@ -73,6 +72,7 @@ More about the IR LV2 Plugin can be found here:
 
 
 <h2>Notes</h2>
+
 
 Plugins added to Audio track types are also added to your Automation list in the corresponding track header. The parameters you can automate in a track depends on the plugin, and your mileage may, and probably will, vary. Some plugins expose all their parameters, regardless of the potential state of those parameters for automation. 
 

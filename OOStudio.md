@@ -1,17 +1,13 @@
 OOStudio is our in-house OOM session manager, and has been built to reduce the administration of starting an OOM project session which incorporates multiple applications.
 
+*This page contains the following sections:*
 
-**Features**
-
-**Open Tab**
-
-**Create a new session**
-
-**Create a template**
-
-**Open a session or session Template**
-
-**Status**
+* **Features**
+* **Open Tab**
+* **Create a new session**
+* **Create a template**
+* **Open a session or session Template**
+* **Status**
 
 <h2>Features</h2>
 

@@ -2,11 +2,14 @@ Punch in and out and Loop, in OOM, are simple and easy to use, and those who are
 
 Punch in and out can be adjusted in the Composer, and the Performer.
 
-**Punch In and Out**
+*This page contains the following sections:*
 
-**Loop**
+* **Punch In and Out**
+* **Loop**
+* **Markers**
 
-**Markers**
+
+
 
 [[https://github.com/ccherrett/oom/wiki/images/ruler-punch-marker.png]]
 

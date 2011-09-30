@@ -1,8 +1,9 @@
 The midi assign feature in OOM is unique, in that it is truly generic. Users can build midi assign presets for any control surface, and project templates. As well as midi learn applied to any midi control type, including Record, Mute, and Solo toggle functions, users can transmit data sets from their control surface to OOM via the nrpn checkbox in each control strip, and Midi Assign will also accept sysex data transmitted from their control surface. (We've tested this with a couple of different midi keyboards with multiple knobs and buttons, as well as the popular Behringer BCF2000 control surface.)
 
-**Midi Assign**
+*This page contains the following sections*
 
-**Presets**
+* **Midi Assign**
+* **Presets**
 
 
 <h2>Midi Assign</h2>

@@ -1,14 +1,12 @@
 Epic Views are a powerful engine in the OOM feature set, and form a significant component in OOM's excellent workflow. 
 
-**Epic View Manager**
+*This page contains the following sections:*
 
-**Views**
-
-**Custom Views**
-
-**Working View**
-
-**Epic View**
+* **Epic View Manager**
+* **Views**
+* **Custom Views**
+* **Working View**
+* **Epic View**
 
 
 

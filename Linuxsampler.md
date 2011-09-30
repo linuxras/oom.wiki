@@ -1,22 +1,21 @@
 Here at the OpenOctaveProject, an important part of of our professional workflow pipeline is Linuxsampler (LS), an opensource engine for Gig, SFZ, SF2 format files. Because we value LS so highly, and it's importance, we've created this quick guide to using LS. It's by no means complete or comprehensive, but may help new users to get on their way, using this excellent software. For a more detailed guide go to the LS website at:
 <br />
-http://www.linuxsampler.org/
+
+**http://www.linuxsampler.org/**
 <br />
+
 and browse to documentation.
 <br />
 <br />
 
-**Overview**
+*This page contains the following sections:*
 
-**New Midi Device**
-
-**New Audio Device**
-
-**Case 1, The Simple Sampler**
-
-**Case 2, The Complex Sampler**
-
-**Instrument Database**
+* **Overview**
+* **New Midi Device**
+* **New Audio Device**
+* **Case 1, The Simple Sampler**
+* **Case 2, The Complex Sampler**
+* **Instrument Database**
 
 
 <br />
@@ -29,7 +28,7 @@ and browse to documentation.
 <br />
 <br />
 
-If OOM2 is the musician's pallette, on which he paints his musical ideas, and creates his masterpieces, then Linuxsampler is the powerful engine, driving and managing large sample libs, or small ensembles equally well. There are a number of use cases and workflow preferences we could describe here, so we'll give a couple that may present the intent of a wide range of users. LS comes in 2 parts, the backend, which runs in the background on your computer, and the frontend, or user interface, that gives the user access to the backend, and enables him or her to edit LS parameters.
+If OOM is the musician's pallette, on which he paints his musical ideas, and creates his masterpieces, then Linuxsampler is the powerful engine, driving and managing large sample libs, or small ensembles equally well. There are a number of use cases and workflow preferences we could describe here, so we'll give a couple that may present the intent of a wide range of users. LS comes in 2 parts, the backend, which runs in the background on your computer, and the frontend, or user interface, that gives the user access to the backend, and enables him or her to edit LS parameters.
 For an example of a user interface, and there are more than 1, we're using Fantasia, an excellent java interface for LS, written by Grigor Iliev.
 
 The base UI components of Fantasia are:
@@ -37,6 +36,7 @@ The base UI components of Fantasia are:
 [[https://github.com/ccherrett/oom/wiki/images/LStoolbar.png]]
 
 This is the LS toolbar, containing menus and icons with which you can manage your LS configuration, load .lscp files, save midi-instrument maps, and many other functions.
+
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSmidimaps.png|float]]
 <br />
@@ -53,6 +53,9 @@ This is the LS toolbar, containing menus and icons with which you can manage you
 <br />
 <br />
 This section is where you build your midi maps, or create an orchestra of your required gig files, or both.
+<br />
+<br />
+<br />
 <br />
 <br />
 <br />
@@ -115,7 +118,13 @@ Here in the centre of LS are your channel strip lanes. You have 8 to choose from
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSdevices.png|float]]
+<br />
+<br />
+<br />
 <br />
 <br />
 <br />
@@ -154,13 +163,16 @@ This is the LS devices section, where you create devices, in which you add the n
 <br />
 <br />
 <br />
+
 [[https://github.com/ccherrett/oom/wiki/images/LSkeyboard.png]]
 <br />
+
 This is the keyboard, which can be shown or hidden from view. It's a useful tool for those who may not use a hardware midi keyboard, or simply wish to test gig files in channels, to give just 2 examples. Click on the keys with the mouse, or use your midi keyboard as an input device.
 <br />
 <br />
-
+<br />
 <h2>New Configuration</h2>
+
 
 Starting with a blank canvas, a configuration file, which is an *.lscp file in LS, can be created in Fantasia. The user begins with creating the required number of devices and ports he will require. These can be modified at any time, so a general idea of you want can be a good place to start.
 
@@ -171,8 +183,10 @@ Starting with a blank canvas, a configuration file, which is an *.lscp file in L
 <br />
 To create a midi device, press the "power" button icon [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1powericon.png]] in the top left of the midi section.
 <br />
+
 The window will open into a dialog, in which you can set your parameters for the new midi device.
 <br />
+
 [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1.png|float]]
 From the top, we can see the **DRIVER** dropdown list, and in this example, we've chosen Jack as the midi format. Depending on how you compiled LS in Linux, you can also choose from Alsa and Arts.
 
@@ -184,25 +198,21 @@ Under the name, is the **PORTS** configuration. In keeping with LS's design of n
 
 And finally, two buttons, labelled **Create** and **Cancel**. Select create to create the device you've built, or Cancel to quit the device configuration.
 <br />
+
 [[https://github.com/ccherrett/oom/wiki/images/LSmididevice2.png|float]]
+
 Here's our newly created device, showing the configuration of the new device, entitled "Linuxsampler". Should you required more ports, simply increase the number in the value box. The port we've created can be renamed to anything you like, by double clicking on the port name itself in the **NAME** line.
 <br />
 Note that a new line has appeared, which is **JACK_BINDINGS**. For those who have a static template.lscp of some sort, and are using the same devices all the time, but not necessarily using OOM, you can bind midi ports direct to any currently running midi device, a list of which you'll see when you click on the box. *Be aware that if you bind multiple ports to the same jackmidi input device, then any midi data you feed into LS will play on all those ports at once.*
 
 <br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
+
 <h2>New Audio Device</h2>
 
 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice1.png|float]]
+
 The same procedure follows for creating an audio device. Press the power button, and a dialog will appear enabling the configuration of your audio device, and once again, you can create as many devices as your hardware will handle.
 
 At the top of the dialog is the **DRIVER** dropdown list, and here we've chosen Jack.
@@ -220,11 +230,12 @@ Now you're ready to create your audio device, or cancel it. Click on **create** 
 <br />
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice2.png|float]]
+
 Your device is created, and you can see what you've chosen as the configuration.
 
 The Name of the device and the samplerate were set during creation, and can't be changed unless you destroy the device and build another one, but the number of channels at the top of the device dialog can be changed at will. 
 
-At any time you can change the channel name, in the **NAME** line to something you'll recognise easily. This is more than useful when you have a lot of channels.
+At any time you can change the channel name, in the **NAME** line to something you'll recognize easily. This is more than useful when you have a lot of channels.
 
 Next you'll see the **IS_MIX_CHANNEL** checkbox.
 
@@ -247,13 +258,12 @@ At this point we diverge into two directions. The first is using LS as a simple 
 <br />
 LS serves a strong role as a simple sampler, where GIG, SFZ, and SF2 files are loaded directly into channels. If the user has the hardware capability, with sufficient RAM, fast hard drives, and multiple core CPU's, a simple sampler structure can be significant in size, and with multiple ports, and channel strips covering a wide range of usage. A typical setup, with a dual core AMD, 4GB of RAM, and 2 x 7,200 rpm HD dedicated to sample libs, with 64mb of cache each, can run a large template effortlessly. (As tested here at the OpenOctaveProject) More powerful, and faster hardware, will yield even better results in a decently tuned system, where the "bloat" of multiple GUI heavy apps and Window Managers, are reduced where possible, leaving the hardware resource to more efficiently run LS, and other audio related apps.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png|float]]
 <br />
+[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png]]
 To create a new channel, press the power button, in the centre vertical column in Fantasia. A new channel strip will appear.
 <br />
+
 [[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2.png|float]]
-<br />
-<br />
 <br />
 The channel strip has been created, and the component parts are as follows:
 <br />
@@ -447,13 +457,13 @@ Now open the 2nd terminal, and using test.lsp as our example, we use the cat com
 My test.lscp is in my home directory, in a folder called templates, so the cat command in the terminal will look like this:
 <br />
 <br />
-cat /home/myname/templates/test.lscp | nc localhost 8888
+**cat /home/myname/templates/test.lscp | nc localhost 8888**
 <br />
 <br />
 The nc stands for netcat, and localhost represents the computer/ip linuxsampler is installed on. If i had linuxsampler installed on another machine inside my LAN, with an ip, for example, of 127.0.0.10, then my command would look like this:
 <br />
 <br />
-cat /home/myname/templates/test.lscp | nc 127.0.0.10 8888
+**cat /home/myname/templates/test.lscp | nc 127.0.0.10 8888**
 <br />
 <br />
 The linuxsampler backend can be run from anywhere as long as we can issue netcat commands to it, so LS can load the contents of the test.lscp file. This is particularly useful in a LAN where the user seeks to spread the load of running a DAW environment across his LAN, or to use a modern phrase, his "local cloud".
@@ -474,12 +484,12 @@ Go to the /var/lib/linuxsampler directory and copy **instruments.db**. Paste it 
 
 Start LinuxSampler with the following:
 
-$    linuxsampler --instruments-db-location=/path/to/the location/of/instruments.db
+**linuxsampler --instruments-db-location=/path/to/the location/of/instruments.db**
 
 In our setup, we use a directory in HOME called **oofactory** to store important OOM files, so the command would read:
 
 
-$ linuxsampler --instruments-db-location=/home/alex/oofactory/instruments.db
+**linuxsampler --instruments-db-location=/home/alex/oofactory/instruments.db**
 
 When the linuxsampler backend has started, you can then open Fantasia, and have immediate and editable access to your database.
 

@@ -1,12 +1,11 @@
 The Performer menus are modest in size, as we've moved some of what would normally be considered menu items into a more interactive environment in the Orchestra Pit.
 
-**Edit Menu**
+*This page contains the following sections:*
 
-**Config Menu**
-
-**Function Menu**
-
-**Plugins Menu**
+* **Edit Menu**
+* **Config Menu**
+* **Function Menu**
+* **Plugins Menu**
 
 
 <h2>Edit Menu</h2>

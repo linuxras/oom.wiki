@@ -3,9 +3,10 @@ The metronome icon is part of the transport toolbar, which means you can click t
 
 The shortcut to bring up the metronome dialog is **CTRL + M** (Press ESC to close the window)
 
-**Metronome**
+*This page contains the following sections:*
 
-**Precount**
+* **Metronome**
+* **Precount**
 
 
 
