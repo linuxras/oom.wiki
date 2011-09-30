@@ -27,10 +27,6 @@ We've also done a quick start guide to creating a Linuxsampler template:
 <br />
 <br />
 
-And a quick overview of Yoshimi
-
-[ **Yoshimi** ](https:/github.com/ccherrett/oom/wiki/Yoshimi)
-
 __________________________________________________________
 
 For occasional updates of where we're at, visit our News page. Please note we don't publish weekly.......
