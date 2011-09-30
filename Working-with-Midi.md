@@ -5,25 +5,18 @@ The Performer has, in harmony with the powerful patch sequencer, an essential to
 
 For more detailed information, where appropriate, links are provided to specific wiki pages.
 
-**Instrument Sets**
+*This page contains the following sections:*
 
-**Tempo and Key Signature**
-
-**Recording and editing Midi in the Composer**
-
-**Recording and editing Midi in the Performer**
-
-**Grid and Snap Values**
-
-**Controller Lanes**
-
-**Punch Loop Marker**
-
-**Epic Recording and Editing**
-
-**Midi Import and Export**
-
-**List Editor**
+* **Instrument Sets**
+* **Tempo and Key Signature**
+* **Recording and editing Midi in the Composer**
+* **Recording and editing Midi in the Performer**
+* **Grid and Snap Values**
+* **Controller Lanes**
+* **Punch Loop Marker**
+* **Epic Recording and Editing**
+* **Midi Import and Export**
+* **List Editor**
 
 <h2>Instrument Sets</h2>
 
