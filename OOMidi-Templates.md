@@ -2,11 +2,9 @@ As an easy start option for new users, we've built some templates for OOM and Li
 
 *This page contains the following steps:*
 
-**Template Set**
-
-**Install Sonatina**
-
-**Run Linuxsampler and open OOM**
+* **Template Set**
+* **Install Sonatina**
+* **Run Linuxsampler and open OOM**
 
 
 
