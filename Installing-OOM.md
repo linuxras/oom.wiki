@@ -52,9 +52,6 @@ For those who want to build from source, ensure you have the following installed
 
 OOMidi is distributed under the GNU General Public License (GPL).
 
-NOTICE Some parts of OOMidi code are EXPERIMENTAL, and may well result in a CRASH, and who knows what other ill effects.
-
-RUN THIS SOFTWARE AT YOUR OWN RISK.
 
 <h3>Requirements</h3>
 
