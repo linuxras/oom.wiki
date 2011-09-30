@@ -6,25 +6,18 @@ The Composer is the user's overall picture of his project. Here, he can set glob
 
 In addition to these general headings, there are additional pages for various features in the sidebar and footer. 
 
-**Main Canvas**
+*This page contains the following sections:*
 
-**Composer Menus**
-
-**The Orchestra Pit**
-
-**General Navigation**
-
-**Parts**
-
-**Ruler**
-
-**Playback**
-
-**Mixer Dock**
-
-**Transport and Toolbars**
-
-**Track and Part Colours**
+* **Main Canvas**
+* **Composer Menus**
+* **The Orchestra Pit**
+* **General Navigation**
+* **Parts**
+* **Ruler**
+* **Playback**
+* **Mixer Dock**
+* **Transport and Toolbars**
+* **Track and Part Colours**
 
 
 <h2>Main Canvas</h2>
