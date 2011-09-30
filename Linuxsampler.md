@@ -6,17 +6,14 @@ and browse to documentation.
 <br />
 <br />
 
-**Overview**
+*This page contains the following sections:*
 
-**New Midi Device**
-
-**New Audio Device**
-
-**Case 1, The Simple Sampler**
-
-**Case 2, The Complex Sampler**
-
-**Instrument Database**
+* **Overview**
+* **New Midi Device**
+* **New Audio Device**
+* **Case 1, The Simple Sampler**
+* **Case 2, The Complex Sampler**
+* **Instrument Database**
 
 
 <br />
