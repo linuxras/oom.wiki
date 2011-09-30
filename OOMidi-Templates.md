@@ -64,9 +64,9 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
      sudo tar xjf sonatina1.tar.bz2 -C /usr/share/sounds/
 
 
-**3** You should now have the Sonatina library installed on your system, in /usr/share/sounds/sonatina, and you can check this with the command:
+**3** You should now have the Sonatina library installed on your system, in /usr/share/sounds, and you can check this with the command:
 
-     ls -lah /usr/share/sounds/sonatina/
+     ls -lah /usr/share/sounds/
 
 
 
