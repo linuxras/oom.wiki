@@ -9,6 +9,7 @@ ________________________________
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 * [Menu](https://github.com/ccherrett/oom/wiki/Getting-Started)
+* [ **OOMidi Templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
 
 [ **Creating a project** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
@@ -49,7 +50,7 @@ ________________________________
 
 [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
 
-[ **OOMidi Templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
+
 
 [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
