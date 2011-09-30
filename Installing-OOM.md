@@ -33,7 +33,8 @@ In that spirit, let's continue.....
 
 Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM. We have our own overlay, which Gentoo users can install as root with the command:
 <br />
-layman -a oomidi
+
+**layman -a oomidi**
 <br />
 
 
