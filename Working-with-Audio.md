@@ -1,16 +1,13 @@
-**Recording Audio**
 
-**Epic Recording**
+*This page contains the following sections:*
 
-**Working with Audio parts**
-
-**Automation**
-
-**Bounce**
-
-**Audio Import and Export**
-
-**Clip Editor**
+* **Recording Audio**
+* **Epic Recording**
+* **Working with Audio parts**
+* **Automation**
+* **Bounce**
+* **Audio Import and Export**
+* **Clip Editor**
 
 
 <h2>Recording Audio</h2>
