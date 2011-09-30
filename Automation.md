@@ -2,16 +2,13 @@ Automation has had varying degrees of success in many apps, more often than not,
 <br />
 We've opted for a simple approach in OOM that's clear and easy to use, and decided the user should have the choice where and how they want to manipulate automation data, without the often remarked comments about bezier curves, in that they can distort the data either side of the edited node. Either way suits some users and not others, and both are valid for particular use cases, but for editing artifacts out of waves, a set of straight lines is a definitive function, and so, in OOM, that's what we considered important enough when building the automation. At some stage in the future, we'd like to have both formats in OOM, so all users have a choice, but this won't make it into the next release of OOM.
 
+*This page contains the following sections:*
 
 
-
-**Writing Automation into a track manually**
-
-**Recording Automation during playback**
-
-**Copy/Paste Automation from one location to another**
-
-**Notes**
+* **Writing Automation into a track manually**
+* **Recording Automation during playback**
+* **Copy/Paste Automation from one location to another**
+* **Notes**
 
 
 <h2>Writing Automation into a track manually</h2>
