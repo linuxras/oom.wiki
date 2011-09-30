@@ -2,15 +2,20 @@
 <br />
 This quickstart manual is defined as ongoing, and as a result, we offer no responsibility for errors or omissions, as we build it.
 
+Once you've successfully installed OOM, and you wish to start your OOM journey, go to the Getting Started wiki page here:
 
-# OOM Midi and Audio Sequencer #
+[ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
+
+
+
+<h2>OpenOctave Midi and Audio Sequencer (OOM)</h2>
 
 
 
 OOM is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commercial applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
 
 
-This manual is intended as a guide for users to get them started and running using OOM.
+The Quick-Start manual is intended as a guide for users to get them started and running using OOM.
 
 
  **Introduction** 
@@ -18,7 +23,7 @@ This manual is intended as a guide for users to get them started and running usi
 Using a DAW, like OOM, to record and compose music isn't a new idea. Since computers first used a monitor, the concept of producing music of some sort or other has had a prominent place in the exploration of possibilities using a computer to perform tasks.
 And in this context, and that of a DAW, the computer continues that role, as a tool of use. The same was true of the software, with a significant evolution of music based applications from DOS, and command line applications, to the complex graphically based interfaces we've come to assume is normal today. As hardware gets faster and more powerful, so software is written to exploit these attributes, and hardware and software regularly swap places in the priority with hardware more powerful, then software attempting to exceed hardware capability.
 
-In the OOM build philosophy lies a common truth. The user experience is paramount. OOM may not be replete with iridescent, heavily saturated colours, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM is 2D, functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unnecessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
+In the OOM build philosophy lies a common truth. The user experience is paramount. OOM may not be replete with iridescent, heavily saturated colors, or buttons that sing and dance when you press them with the mouse. That's not our goal, nor will it be in the future. OOM is 2D, functional, and the user workflow is powerful and user configurable. We seek to put the tools in the user's hands in the most efficient manner possible, and as we use OOM on a daily basis at the OpenOctaveProject, we're just as enthusiastic to reduce the number of unnecessary actions the user needs to use to perform a function, navigate, and perform the 3 essentials of DAW use, Input, Edit, Remove.
 
 So you won't find endless menus, sub-menus, sub-sub-menus in OOM, or a small army of popup windows to deal with. OOM does what it says on the tin.
 
@@ -29,7 +34,8 @@ In that spirit, let's continue.....
 
 
 
-**Installation**
+<h2>Installation</h2>
+
 
 Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM. We have our own overlay, which Gentoo users can install as root with the command:
 <br />
