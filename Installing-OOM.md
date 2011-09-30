@@ -85,7 +85,7 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 * Command line to unpack source: 
 
        
-        tar xvofz oom-2011.tar.gz
+       tar xvofz oom-2011.tar.gz
 
 
 or just use a graphical de-compressor to unpack it somewhere.
