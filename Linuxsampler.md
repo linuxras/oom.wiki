@@ -76,6 +76,9 @@ This section is where you build your midi maps, or create an orchestra of your r
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSchannels.png|float]]
 <br />
 <br />
@@ -115,7 +118,13 @@ Here in the centre of LS are your channel strip lanes. You have 8 to choose from
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
 [[https://github.com/ccherrett/oom/wiki/images/LSdevices.png|float]]
+<br />
+<br />
+<br />
 <br />
 <br />
 <br />
@@ -154,13 +163,16 @@ This is the LS devices section, where you create devices, in which you add the n
 <br />
 <br />
 <br />
+
 [[https://github.com/ccherrett/oom/wiki/images/LSkeyboard.png]]
 <br />
+
 This is the keyboard, which can be shown or hidden from view. It's a useful tool for those who may not use a hardware midi keyboard, or simply wish to test gig files in channels, to give just 2 examples. Click on the keys with the mouse, or use your midi keyboard as an input device.
 <br />
 <br />
-
+<br />
 <h2>New Configuration</h2>
+
 
 Starting with a blank canvas, a configuration file, which is an *.lscp file in LS, can be created in Fantasia. The user begins with creating the required number of devices and ports he will require. These can be modified at any time, so a general idea of you want can be a good place to start.
 
