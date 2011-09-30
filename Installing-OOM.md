@@ -84,7 +84,7 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 * Download source from git://github.com/ccherrett/oom.git
 * Command line to unpack source: 
 
-**tar xvofz oom-2011.tar.gz** 
+        tar xvofz oom-2011.tar.gz
 
 
 or just use a graphical de-compressor to unpack it somewhere.
@@ -95,11 +95,11 @@ To compile OOMidi, run the following commands from the top level directory where
 Create build directory. Choose any name like 'build'.
 
 
-**mkdir build**
+        mkdir build
 
 Enter build directory.
 
-**cd build**
+        cd build
 
 Create make system in the build directory.
 
@@ -118,18 +118,18 @@ If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous cached va
 
 *Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from it's directory, by typing:*
 
-**./install.sh** 
+        ./install.sh
 
 Then cd to the build directory. and compile oom following the instructions below.
 
 
 Compile oom:
 
-**make**
+        make
 
 -To install OOMidi, run: 
 
-**make install** (as root user)
+        make install (as root user)
 
 
 <h2>Running OOMidi</h2>
