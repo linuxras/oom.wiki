@@ -4,21 +4,16 @@
 <br />
 We hope you've had a bit of a browse through our quick start pages, and familiarized yourself with at least some of the components in OOM. Creating a project in OOM is fairly simple, and hopefully this guide will help foster a rewarding OOM user experience. 
 
-**Midi**
+*This page contains the following sections:*
 
-**Creating Midi Ports**
-
-**Setting up Audio**
-
-**Create a Midi Track**
-
-**Create an Audio Track**
-
-**Recording Midi**
-
-**Recording Audio**
-
-**Global Settings**
+* **Midi**
+* **Creating Midi Ports**
+* **Setting up Audio**
+* **Create a Midi Track**
+* **Create an Audio Track**
+* **Recording Midi**
+* **Recording Audio**
+* **Global Settings**
 
 
 When you first open a new project, the Metronome window will appear by default, in which you can set the type (Audio or Midi), and volume of the sound you want to hear. For a more detailed explanation of the Metronome, and its functions, go to the wiki page:
