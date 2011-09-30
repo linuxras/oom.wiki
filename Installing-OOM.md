@@ -84,7 +84,8 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 * Download source from git://github.com/ccherrett/oom.git
 * Command line to unpack source: 
 
-**tar xvofz oom-2011.tar.gz** 
+       
+         tar xvofz oom-2011.tar.gz
 
 
 or just use a graphical de-compressor to unpack it somewhere.
@@ -95,11 +96,11 @@ To compile OOMidi, run the following commands from the top level directory where
 Create build directory. Choose any name like 'build'.
 
 
-**mkdir build**
+        mkdir build
 
 Enter build directory.
 
-**cd build**
+        cd build
 
 Create make system in the build directory.
 
@@ -118,18 +119,18 @@ If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous cached va
 
 *Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from it's directory, by typing:*
 
-**./install.sh** 
+        ./install.sh
 
 Then cd to the build directory. and compile oom following the instructions below.
 
 
 Compile oom:
 
-**make**
+        make
 
 -To install OOMidi, run: 
 
-**make install** (as root user)
+        make install (as root user)
 
 
 <h2>Running OOMidi</h2>
@@ -143,51 +144,51 @@ Recommended setup:
 
 - make sure you can access the realtime clock (RTC)
 
-**chmod 660 /dev/rtc**
+        chmod 660 /dev/rtc
 
-**chgrp audio /dev/rtc**
+        chgrp audio /dev/rtc
 
 Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
 For newer kernels with the portable rtc interface
             
-**chmod 660 /dev/rtc0**
+        chmod 660 /dev/rtc0
             
-**chgrp audio /dev/rtc0**
+        chgrp audio /dev/rtc0
 
 _______________________________________________________
 	
  * create a udev rule for the permissions in this file: /etc/udev/rules.d/85-hwclock.rules, and add:
 
-   **KERNEL=="rtc0", GROUP:="audio"**
+      KERNEL=="rtc0", GROUP:="audio"
 
 ________________________________________________________
 
 Make sure OOMidi can set the rtc clock: 
 
-**echo 8192 > /proc/sys/dev/rtc/max-user-freq**
+        echo 8192 > /proc/sys/dev/rtc/max-user-freq
 
 and check it with: 
 
-**cat /proc/sys/dev/rtc/max-user-freq**
+        cat /proc/sys/dev/rtc/max-user-freq
 
 For newer kernels there is a new portable rtc interface that is configured
         via the /sys filesystem.
             
-**echo 2048 >/sys/class/rtc/rtc0/max_user_freq**
+        echo 2048 >/sys/class/rtc/rtc0/max_user_freq
             
-**echo 2048 >/proc/sys/dev/hpet/max-user-freq**
+        echo 2048 >/proc/sys/dev/hpet/max-user-freq
 			
 check with:
 			
-**cat /sys/class/rtc/rtc0/max_user_freq**
+        cat /sys/class/rtc/rtc0/max_user_freq
 			
-**cat /proc/sys/dev/hpet/max-user-freq**
+        cat /proc/sys/dev/hpet/max-user-freq
 
 ______________________________________________________
 
 - some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module, as root, with:
 
-**/sbin/modprobe snd-seq**
+        /sbin/modprobe snd-seq
 
 
 
@@ -196,7 +197,7 @@ ______________________________________________________
 
 OOM can be started by typing
 
-**oomidi**
+        oomidi
 
 at the command line.
 

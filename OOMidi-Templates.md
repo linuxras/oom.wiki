@@ -48,19 +48,37 @@ Once you've built Linuxsampler and the libs, and got everything correctly up and
 
 We're still trying to find a more permanent home for the SSO, but for the time being, you can download it from:
 
-[ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/)
+[ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/ :target="_blank" )
 
-Once you've unarchived Sonatina, open a terminal as root, and issue the following command:
+(Right-click this link and select *open link in new tab*, to open as a new tab in your browser)
 
-**mkdir /usr/share/sounds/sonatina**
+
+The sequence to install Sonatina in the correct directory is as follows, and we assume you've downloaded the archive to a folder called Downloads in your home directory:
+
+**1** Open a terminal, and type:
+     
+     cd ~/Downloads
+
+**2** Unarchive the sonatina1.tar.bz2 file, with the following command:
+
+     tar jxf sonatina1.tar.bz2
+
+**3** Once you've unarchived Sonatina, open a terminal as root, and issue the following command:
+
+     mkdir /usr/share/sounds/sonatina
 
 This will create a directory in /usr/share/sounds, called **sonatina**. This is the new home for the SSO, and our templates require this path to be accurate. Note the lower case **s** in sonatina.
 
-Copy the unarchived SSO, as a complete folder, and as root, to:
+**4** Copy the unarchived SSO, as a complete folder, to /usr/share/sounds/sonatina, with the command:
 
-**/usr/share/sounds/sonatina**
 
-Make sure the permissions for the SSO are set to allow you as the user to read the lib, and it's contents.
+     cp -Rf sonatina /usr/share/sounds/sonatina
+
+
+**5** You should now have the Sonatina library installed on your system, in /usr/share/sounds/sonatina, and you can check this with the command:
+
+     ls -lah /usr/share/sounds/sonatina/
+
 
 
 <h2>Starting the session</h2>
