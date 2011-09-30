@@ -31,6 +31,8 @@ These are common functions, plus the import and export options for midi and audi
 <h2>Edit Menu</h2>
 
 [[https://github.com/ccherrett/oom/wiki/images/edit-menu.png]]
+
+
 The Edit menu list is as follows:
 
 * **Undo** This will undo the last action you performed. If you press it again, it will undo the next previous and so on.
