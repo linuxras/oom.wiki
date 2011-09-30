@@ -161,7 +161,9 @@ inspect with:
 
 - start qjackctl - start JACK with qjackctl (JACK and all its clients (qjackctl & OOMidi) must run with the same user id)
 
-Starting OOM
+
+<h2>Starting OOM</h2>
+
 
 OOM can be started by typing
 
