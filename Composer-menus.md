@@ -1,18 +1,13 @@
 Where possible, we've moved OOM functions where they're needed to maximize user workflow, so our menus are, where possible, small, and don't extend to any more than one sub-menu, with many previous menu functions prioritized and moved out the Orchestral Pit, and Toolbars. The Composer menus are as follows:
 
+*This page contains the following sections:*
 
-
-**File Menu**
-
-**Edit Menu**
-
-**Views Menu**
-
-**Midi Menu**
-
-**Audio Menu**
-
-**Settings Menu**
+* **File Menu**
+* **Edit Menu**
+* **Views Menu**
+* **Midi Menu**
+* **Audio Menu**
+* **Settings Menu**
 
 
 <h2>File Menu</h2>
