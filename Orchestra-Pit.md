@@ -1,16 +1,13 @@
 The Orchestra Pit is the docked panel on the left of the Composer window.
 There are multiple tabs, each one for a different function, set of functions, or OOM feature.
 
+*This page contains the following sections:*
 
-**Views Tab**
-
-**Mixer Tab**
-
-**Conductor Tab**
-
-**Comments Tab**
-
-**Routes Tab**
+* **Views Tab**
+* **Mixer Tab**
+* **Conductor Tab**
+* **Comments Tab**
+* **Routes Tab**
 
 
 <h2>Views Tab</h2>
