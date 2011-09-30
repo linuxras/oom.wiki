@@ -68,7 +68,7 @@ Compiling
 
 - Download source from git://github.com/ccherrett/oom.git
 - Command line to unpack source: tar xvofz oom-x.y.z.tar.gz where x.y.z is the version number. Or just use a graphical de-compressor to unpack it somewhere.
-- To compile OOMidi, run the following commands from the top level directory where the source code was unpacked (the directory where THIS README FILE is):
+- To compile OOMidi, run the following commands from the top level directory where the source code was unpacked (the directory where the README file is):
 
 Create build directory. Choose any name like 'build'.
 
@@ -90,16 +90,25 @@ debug, release, RelWithDebInfo and MinSizeRel. # If no CMAKE_BUILD_TYPE is given
 
 cached value, or else 'empty' (plain unoptimized). # ('Release' type is recommended, otherwise it builds a plain unoptimized program.) cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../
 
+
+*Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from it's directory, by typing:*
+
+**./install.sh** 
+
+Then cd to the build directory. and compile oom following the instructions below.
+
+
 Compile oom:
 
 **make**
 
 -To install OOMidi, run: 
 
-**make install** (as root user, without the quotes)
+**make install** (as root user)
 
 
-Running OOMidi
+<h2>Running OOMidi</h2>
+
 
 OOMidi is a realtime program which requires special rights to work properly.
 
