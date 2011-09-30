@@ -457,13 +457,13 @@ Now open the 2nd terminal, and using test.lsp as our example, we use the cat com
 My test.lscp is in my home directory, in a folder called templates, so the cat command in the terminal will look like this:
 <br />
 <br />
-cat /home/myname/templates/test.lscp | nc localhost 8888
+**cat /home/myname/templates/test.lscp | nc localhost 8888**
 <br />
 <br />
 The nc stands for netcat, and localhost represents the computer/ip linuxsampler is installed on. If i had linuxsampler installed on another machine inside my LAN, with an ip, for example, of 127.0.0.10, then my command would look like this:
 <br />
 <br />
-cat /home/myname/templates/test.lscp | nc 127.0.0.10 8888
+**cat /home/myname/templates/test.lscp | nc 127.0.0.10 8888**
 <br />
 <br />
 The linuxsampler backend can be run from anywhere as long as we can issue netcat commands to it, so LS can load the contents of the test.lscp file. This is particularly useful in a LAN where the user seeks to spread the load of running a DAW environment across his LAN, or to use a modern phrase, his "local cloud".
@@ -484,12 +484,12 @@ Go to the /var/lib/linuxsampler directory and copy **instruments.db**. Paste it 
 
 Start LinuxSampler with the following:
 
-$    linuxsampler --instruments-db-location=/path/to/the location/of/instruments.db
+**linuxsampler --instruments-db-location=/path/to/the location/of/instruments.db**
 
 In our setup, we use a directory in HOME called **oofactory** to store important OOM files, so the command would read:
 
 
-$ linuxsampler --instruments-db-location=/home/alex/oofactory/instruments.db
+**linuxsampler --instruments-db-location=/home/alex/oofactory/instruments.db**
 
 When the linuxsampler backend has started, you can then open Fantasia, and have immediate and editable access to your database.
 
