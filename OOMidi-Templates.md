@@ -59,7 +59,7 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
      
      cd ~/Downloads
 
-**2** Unarchive the Sonatina1.tar.bz2 file, with the following command:
+**2** Unarchive the sonatina1.tar.bz2 file, with the following command:
 
      tar jxf sonatina1.tar.bz2
 
