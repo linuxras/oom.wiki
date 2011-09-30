@@ -73,7 +73,6 @@ More about the IR LV2 Plugin can be found here:
 
 <h2>Notes</h2>
 
-*OOM LV2 hosting has been tested and works with the LILV, SORD, and SERD, LV2 libs. These replace the older SLV2 library. Either disable SLV2 support in OOM, or uninstall SLAV2 on your system to ensure OOM builds with the later libs.*
 
 Plugins added to Audio track types are also added to your Automation list in the corresponding track header. The parameters you can automate in a track depends on the plugin, and your mileage may, and probably will, vary. Some plugins expose all their parameters, regardless of the potential state of those parameters for automation. 
 
