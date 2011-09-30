@@ -64,10 +64,13 @@ RUN THIS SOFTWARE AT YOUR OWN RISK.
 * OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
 * LASH Audio Session Handler
 * ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
-* For LV2. The latest *Lilv*, *sord*, and *serd* libraries. 
+* For LV2. The latest **Lilv**, **sord**, and **serd** libraries. 
+
+*Note. LV2 has changed to these libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
 
 Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 3 libs from **www.drobilla.net**.
 
+ 
 
 <h3>Compiling from source</h3>
 
