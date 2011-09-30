@@ -69,7 +69,7 @@ As an example, a part is recorded for a duration of 4 bars. At the beginning of 
 
 **Crossfade**
 
-[[https://github.com/ccherrett/oom/wiki/images/crossfades-1.png]]
+[[https://github.com/ccherrett/oom/wiki/images/crossfade-1.png]]
 
 OOM crossfade is the second automatic type, and works for partially overlapping parts, where the end of one is crossfaded with the next. When the second of the parts is slid backwards over the first, the overlapping zone is automatically crossfaded, and the fade out and in for both parts automatically change to the end of one part and the beginning of the other, with visual fades applied across the duration of the overlap. Again, this a sample accurate process, with no clicks.
 
