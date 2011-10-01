@@ -114,19 +114,10 @@ or just use a graphical de-compressor to unpack it somewhere.
 
 To compile OOMidi, run the following command from the top level directory where the source code was unpacked (the directory where the README file is):
 
-**./compile_oom.sh**
+        ./compile_oom.sh
 
 
 OOM is installed by default into /usr/local.
-
-
-Build type can be blank (to reset a previous cached type to 'empty'),debug, release, RelWithDebInfo and MinSizeRel. 
-
-If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous cached value, or else 'empty' (plain unoptimized). 
-
-('Release' type is recommended, otherwise it builds a plain unoptimized program.) 
-
-**cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../**
 
 
 *Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from the top level directory, by typing:*
