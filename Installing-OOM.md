@@ -164,7 +164,7 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
 
  
 
-<h3>Compiling OOMidi-2011 from source</h3>
+<h2>Compiling OOMidi-2011 from source</h2>
 
 
 * Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/oom-2011.1.tar.gz)
