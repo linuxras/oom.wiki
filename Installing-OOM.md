@@ -168,7 +168,7 @@ check with:
 
 OOM can be started by typing
 
-        oomidi
+       oostudio
 
 at the command line.
 
