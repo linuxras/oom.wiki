@@ -223,9 +223,9 @@ The following is a list of options OOM will take:
 
 For most users, the majority of these options will be unnecessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
 
-* OOM Configuration File ("~" refers to your home directory aka "/home/tux") ~/.config/OOMidi/OOMidi.cfg
-* Hidden Project File; stores list of last projects ~/.config/OOMidi/projects
-* Instrument folder of instrument sets ~/.config/OOMidi/Instruments/
+* OOM Configuration File  /home/user/.config/OOMidi/OOMidi.cfg
+* Hidden Project File; stores list of last projects /home/user/.config/OOMidi/projects
+* Instrument folder of instrument sets /home/user/.config/OOMidi/Instruments/
 
 OOM recognizes the following file types:
 
