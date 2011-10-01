@@ -112,21 +112,12 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 or just use a graphical de-compressor to unpack it somewhere.
 
 
-To compile OOMidi, run the following commands from the top level directory where the source code was unpacked (the directory where the README file is):
+To compile OOMidi, run the following command from the top level directory where the source code was unpacked (the directory where the README file is):
 
-Create build directory. Choose any name like 'build'.
-
-
-        mkdir build
-
-Enter build directory.
-
-        cd build
-
-Create make system in the build directory.
+**./compile_oom.sh**
 
 
-OOM is installed by default into **/usr/local.**
+OOM is installed by default into /usr/local.
 
 
 Build type can be blank (to reset a previous cached type to 'empty'),debug, release, RelWithDebInfo and MinSizeRel. 
@@ -140,7 +131,7 @@ If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous cached va
 
 *Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from the top level directory, by typing:*
 
-        ./install.sh
+        
 
 Then cd to the build directory. and compile oom following the instructions below.
 
