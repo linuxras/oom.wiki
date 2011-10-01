@@ -59,33 +59,22 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
      
      cd ~/Downloads
 
-**2** Unarchive the sonatina1.tar.bz2 file, with the following command:
+**2** Install the SSO with the following command:
 
-     tar jxf sonatina1.tar.bz2
-
-**3** Once you've unarchived Sonatina, open a terminal as root, and issue the following command:
-
-     mkdir /usr/share/sounds/sonatina
-
-This will create a directory in /usr/share/sounds, called **sonatina**. This is the new home for the SSO, and our templates require this path to be accurate. Note the lower case **s** in sonatina.
-
-**4** Copy the unarchived SSO, as a complete folder, to /usr/share/sounds/sonatina, with the command:
+     sudo tar xjf sonatina1.tar.bz2 -C /usr/share/sounds/
 
 
-     cp -Rf sonatina /usr/share/sounds/sonatina
+**3** You should now have the Sonatina library installed on your system, in /usr/share/sounds, and you can check this with the command:
 
-
-**5** You should now have the Sonatina library installed on your system, in /usr/share/sounds/sonatina, and you can check this with the command:
-
-     ls -lah /usr/share/sounds/sonatina/
+     ls -lah /usr/share/sounds/
 
 
 
 <h2>Starting the session</h2>
 
-To start the default oomidi-template session, open OOStudio, select oomidi-template, and run the session.
+To start the default oomidi-template session, open OOStudio, select oomidi-template, name the session, and give it a location. Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session. Press OK.
 
-OOM will open after Jack and Linuxsampler, and you'll see the default oomidi-template OOM project.
+OOM will open after Jack and Linuxsampler, and you'll see OOM open with the name of the project session you just created.
 
 
 There are three more steps to take before you get sound, and they are:
@@ -96,9 +85,9 @@ There are three more steps to take before you get sound, and they are:
 
 Open the Connections Manager from the Settings menu, or by using the shortcut **F2**
 
-Select the Midi Ports Tab. you'll see existing ports for ouptuts to Linuxsampler, and you'll need to create a new port for your midi input.
+Select the Midi Ports Tab. You'll see existing midi output ports to Linuxsampler, and you'll need to create a new port for your midi input.
 
-Go to the first undefined midi port in the list, which will be line <number> in oomidi-template.oom.
+Go to the first undefined midi port in the list, which will be line 32.
 
 In the column **D-name**, press the little arrow, and a list will come up of your ALSA input devices, and any JACK midi devices if you're running -Xraw in Jack. Select the entry that is your midi keyboard, or midi input device. Go to the row of buttons on the left, and press the button in the column **I** (This denotes input) Make sure the **O** button is not green, but dark. (off)
 
@@ -126,5 +115,5 @@ Play your keyboard, and you should have sound.
 If there's a problem then go through the steps again, and make sure you built your midi input port,  and connected the audio output ports, correctly.
 
 
-
+The team and fellow users can be found on IRC, at #openoctave (freenode)
 

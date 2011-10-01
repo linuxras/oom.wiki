@@ -7,12 +7,28 @@ Once you've successfully installed OOM, and you wish to start your OOM journey, 
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 
+Download the OpenOctaveMidi-2011 source code from here: 
+<br />
+<br />
+[ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oom-2011.1.tar.gz)
+<br />
+<br />
+
+*This page contains the following sections:*
+
+* **OpenOctave Midi and Audio Sequencer**
+* **Installation**
+* **Requirements**
+* **Compiling from Source**
+* **Running OOMidi**
+
+
 
 <h2>OpenOctave Midi and Audio Sequencer (OOM)</h2>
 
 
 
-OOM is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commercial applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
+OOM is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit, licensed under the GPL-V2. Although some comparison could be made with commercial applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
 
 
 The Quick-Start manual is intended as a guide for users to get them started and running using OOM.
@@ -37,7 +53,7 @@ In that spirit, let's continue.....
 <h2>Installation</h2>
 
 
-Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM2 ebuild will pull in the required dependencies to build OOM. We have our own overlay, which Gentoo users can install as root with the command:
+Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and source based. The OOM ebuild will pull in the required dependencies to build OOM. We have our own overlay, which Gentoo users can install as root with the command:
 <br />
 
 **layman -a oomidi**
@@ -52,27 +68,29 @@ For those who want to build from source, ensure you have the following installed
 
 OOMidi is distributed under the GNU General Public License (GPL).
 
-NOTICE Some parts of OOMidi code are EXPERIMENTAL, and may well result in a CRASH, and who knows what other ill effects.
-
-RUN THIS SOFTWARE AT YOUR OWN RISK.
 
 <h3>Requirements</h3>
 
 - CMake >= 2.4 http:/www.cmake.org/HTML/Download.html
 - QT: Qt >= 4.5.0 ftp://ftp.trolltech.com/qt/source OOMidi does _not_ compile with older versions
-- gcc >= 4.x.x
-- libsndfile >= 1.0.1 http://www.mega-nerd.com/libsndfile/
-- libsamplerate - JACK >= 0.103 http://jackit.sourceforge.net/download/
+- gcc >= 4.4.x
+- libsndfile >= 1.0.23 http://www.mega-nerd.com/libsndfile/
+- libsamplerate >= 0.1.7  http://www.mega-nerd.com/SRC/
+- JACK >= 0.121.0 http://jackaudio.org/download
+- Liblscp >=0.5.6 http://www.linuxsampler.org/
+* For LV2. The latest **Lilv**, **sord**, and **serd** libraries. **http://www.drobilla.net/**
+
+
+*Note. LV2 has changed its libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
+
 
 **Optional:**
 
-* fluidsynth  from http://savannah.nongnu.org/download/fluid
 * OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
 * LASH Audio Session Handler
 * ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
-* For LV2. The latest **Lilv**, **sord**, and **serd** libraries. 
 
-*Note. LV2 has changed to these libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
+
 
 Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 3 libs from **www.drobilla.net**.
 
@@ -81,74 +99,41 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 <h3>Compiling from source</h3>
 
 
-* Download source from git://github.com/ccherrett/oom.git
+* Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/din-1.7.3.tar.gz)
 * Command line to unpack source: 
 
        
-         tar xvofz oom-2011.tar.gz
+         tar zxvf oom-2011.1.tar.gz
 
 
 or just use a graphical de-compressor to unpack it somewhere.
 
 
-To compile OOMidi, run the following commands from the top level directory where the source code was unpacked (the directory where the README file is):
+To compile OOMidi, run the following command from the top level directory where the source code was unpacked (the directory where the README file is):
 
-Create build directory. Choose any name like 'build'.
-
-
-        mkdir build
-
-Enter build directory.
-
-        cd build
-
-Create make system in the build directory.
+        ./compile_oom.sh
 
 
-OOM is installed by default into **/usr/local.**
+OOM is installed by default into /usr/local.
 
 
-Build type can be blank (to reset a previous cached type to 'empty'),debug, release, RelWithDebInfo and MinSizeRel. 
+Then cd into the build directory with:
 
-If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous cached value, or else 'empty' (plain unoptimized). 
-
-('Release' type is recommended, otherwise it builds a plain unoptimized program.) 
-
-**cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../**
+       
+         cd build
 
 
-*Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from it's directory, by typing:*
-
-        ./install.sh
-
-Then cd to the build directory. and compile oom following the instructions below.
+Compile OOM with the following command:
 
 
-Compile oom:
-
-        make
-
--To install OOMidi, run: 
-
-        make install (as root user)
+      sudo make install 
 
 
 <h2>Running OOMidi</h2>
 
-
-OOMidi is a realtime program which requires special rights to work properly.
-
-Recommended setup:
-
-- check if you are running a sufficiently new linux kernel > 2.6.x - create an "audio" group if it does not already exists and put yourself into this group
-
-- make sure you can access the realtime clock (RTC)
-
-        chmod 660 /dev/rtc
-
-        chgrp audio /dev/rtc
-
-Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
+Recommended:
+ 
+Modern versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
 For newer kernels with the portable rtc interface
             
         chmod 660 /dev/rtc0
@@ -163,15 +148,8 @@ _______________________________________________________
 
 ________________________________________________________
 
-Make sure OOMidi can set the rtc clock: 
 
-        echo 8192 > /proc/sys/dev/rtc/max-user-freq
-
-and check it with: 
-
-        cat /proc/sys/dev/rtc/max-user-freq
-
-For newer kernels there is a new portable rtc interface that is configured
+For modern kernels there is a portable rtc interface that is configured
         via the /sys filesystem.
             
         echo 2048 >/sys/class/rtc/rtc0/max_user_freq
@@ -184,13 +162,6 @@ check with:
 			
         cat /proc/sys/dev/hpet/max-user-freq
 
-______________________________________________________
-
-- some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module, as root, with:
-
-        /sbin/modprobe snd-seq
-
-
 
 <h2>Starting OOM</h2>
 
@@ -201,7 +172,9 @@ OOM can be started by typing
 
 at the command line.
 
-You can also start OOM with options and an existing project file, or midi file. Example: oomidi -P ~/audio-projects/myfile.oom
+You can also start OOM with options and an existing project file, or midi file. Example: 
+
+       oomidi -P ~/audio-projects/myfile.oom
 
 The following is a list of options OOM will take:
 
@@ -227,9 +200,9 @@ The following is a list of options OOM will take:
 
 For most users, the majority of these options will be unnecessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
 
-* OOM Configuration File ("~" refers to your home directory aka "/home/tux") ~/.config/OOMidi/OOMidi.cfg
-* Hidden Project File; stores list of last projects ~/.config/OOMidi/projects
-* Instrument folder of instrument sets ~/.config/OOMidi/Instruments/
+* OOM Configuration File  /home/user/.config/OOMidi/OOMidi.cfg
+* Hidden Project File; stores list of last projects /home/user/.config/OOMidi/projects
+* Instrument folder of instrument sets /home/user/.config/OOMidi/Instruments/
 
 OOM recognizes the following file types:
 

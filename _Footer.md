@@ -8,6 +8,8 @@ ________________________________
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 * [ **Menu** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
+* [ **OOMidi-templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
+* [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
 
 [ **Creating a project** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
@@ -45,10 +47,6 @@ ________________________________
 [ **Mixer** ](https://github.com/ccherrett/oom/wiki/Mixer-Window)
 
 [ **Shortcuts** ](https://github.com/ccherrett/oom/wiki/Shortcuts)
-
-[ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
-
-[ **OOMidi-templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
 
 [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
