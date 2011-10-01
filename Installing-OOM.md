@@ -80,7 +80,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - libsndfile >= 1.0.23 http://www.mega-nerd.com/libsndfile/
 - libsamplerate >= 0.1.7  http://www.mega-nerd.com/SRC/
 - JACK >= 0.121.0 http://jackaudio.org/download
-
+- Liblscp >=0.5.6 http://www.linuxsampler.org/
 **Optional:**
 
 * fluidsynth  from http://savannah.nongnu.org/download/fluid
