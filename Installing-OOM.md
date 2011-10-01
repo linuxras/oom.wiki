@@ -7,7 +7,7 @@ Once you've successfully installed OOM, and you wish to start your OOM journey, 
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 
-Download the OpenOctaveMidi-2011 source code from here 
+Download the OpenOctaveMidi-2011 source code from here: 
 
 
 
