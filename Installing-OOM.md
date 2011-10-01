@@ -11,11 +11,7 @@ Download the OpenOctaveMidi-2011 source code from here:
 <br />
 <br />
 <br />
-<br />
-<br />
 [ <h3>oomidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oomidi-2011.1.tar.gz)
-<br />
-<br />
 <br />
 <br />
 <br />
