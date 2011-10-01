@@ -89,7 +89,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 * OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
 * LASH Audio Session Handler
 * ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
-* For LV2. The latest **Lilv**, **sord**, and **serd** libraries. http://www.drobilla.net/
+* For LV2. The latest **Lilv**, **sord**, and **serd** libraries. **http://www.drobilla.net/**
 
 *Note. LV2 has changed to these libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
 
