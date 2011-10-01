@@ -170,7 +170,7 @@ OOM can be started by typing
 
        oostudio
 
-at the command line.
+at the command line. 
 
 You can also start OOM with options and an existing project file, or midi file. Example: 
 
