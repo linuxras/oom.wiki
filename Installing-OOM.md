@@ -14,13 +14,13 @@ Download the OpenOctaveMidi-2011 source code from here:
 <br />
 <br />
 <br />
-**OpenOctave Midi and Audio Sequencer**
 
-**Installation**
+*This page contains the following sections:*
 
-**Requirements**
-
-**Compiling from Source**
+* **OpenOctave Midi and Audio Sequencer**
+* **Installation**
+* **Requirements**
+* **Compiling from Source**
 
 **Running OOMidi**
 
