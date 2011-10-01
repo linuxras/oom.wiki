@@ -120,11 +120,8 @@ To compile OOMidi, run the following command from the top level directory where 
 OOM is installed by default into /usr/local.
 
 
-*Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from the top level directory, by typing:*
 
-        
-
-Then cd to the build directory. and compile oom following the instructions below.
+Then cd to the build directory. and compile OOM following the instructions below.
 
 
 Compile oom:
