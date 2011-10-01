@@ -10,6 +10,17 @@ Once you've successfully installed OOM, and you wish to start your OOM journey, 
 Download the OpenOctaveMidi-2011 source code from here [ **oomidi-2011** ](https://github.com/ccherrett/oom/wiki/oomidi-2011.tar.gz)
 
 
+**OpenOctave Midi and Audio Sequencer**
+
+**Installation**
+
+**Requirements**
+
+**Compiling from Source**
+
+**Running OOMidi**
+
+
 <h2>OpenOctave Midi and Audio Sequencer (OOM)</h2>
 
 
@@ -137,7 +148,7 @@ Compile oom:
 
 Recommended:
  
-Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
+Modern versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
 For newer kernels with the portable rtc interface
             
         chmod 660 /dev/rtc0
