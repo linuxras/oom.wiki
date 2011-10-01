@@ -28,8 +28,11 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * OpenOctave Midi and Audio Sequencer
 * Installation
 * Requirements
+* Template Set
+* Install Sonatina
 * Compiling from Source
 * Starting OOM
+
 
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
