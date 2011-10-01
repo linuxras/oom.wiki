@@ -19,6 +19,8 @@ Download the OpenOctaveMidi-2011 source code from here:
 * **OpenOctave Midi and Audio Sequencer**
 * **Installation**
 * **Requirements**
+* **Template Set**
+* **Install Sonatina**
 * **Compiling from Source**
 * **Running OOMidi**
 
@@ -90,7 +92,71 @@ Gentoo users will find 9999 ebuilds for the LV2 libs in the **pro-audio** overla
 
 * OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
 * LASH Audio Session Handler
-* ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
+
+
+
+<h2>Template Set</h2>
+
+
+
+The oomidi-templates are installed globally when OOM is installed, and will appear as a default template in OOStudio.
+
+
+
+To function properly, the oomidi-template requires a correct installation of Linuxsampler  with the SFZ engine compiled in the app. 
+
+Ensure that you download and install the latest version of Liblscp, which can be downloaded with:
+
+**svn co https://svn.linuxsampler.org/svn/liblscp/trunk liblscp**
+
+Ensure that you download and install the latest version of Libgig, which can be downloaded with:
+
+**svn co https://svn.linuxsampler.org/svn/libgig/trunk libgig**
+
+*Note that libgig must be installed before linuxsampler.*
+
+The latest build of Linuxsampler can be found in their Subversion repository, and can be downloaded with:
+
+**svn co https://svn.linuxsampler.org/svn/linuxsampler/trunk linuxsampler**
+
+cd to each directory in turn, and build the apps from there.
+
+Follow the instructions in the included INSTALL files for each download. Note that the following command will need to be issued first, in each case, in order to create configuration files from svn downloads:
+
+**make -f Makefile.cvs**
+
+
+Once you've built Linuxsampler and the libs, and got everything correctly up and running with GIG and SFZ support, then you're ready for the next part of the process.
+
+*Note that if you install the 3 Linuxsampler builds from a repo, the builds MUST be the latest svn builds. In Gentoo, we can do this with the "9999" ebuild. If your distro based versions are too old, then you'll need to build from svn, as described above.*
+
+
+
+<h2>Install Sonatina</h2>
+
+
+We're still trying to find a more permanent home for the SSO, but for the time being, you can download it from:
+
+[ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/ :target="_blank" )
+
+(Right-click this link and select *open link in new tab*, to open as a new tab in your browser)
+
+
+The sequence to install Sonatina in the correct directory is as follows, and we assume you've downloaded the archive to a folder called Downloads in your home directory:
+
+**1** Open a terminal, and type:
+     
+     cd ~/Downloads
+
+**2** Install the SSO with the following command:
+
+     sudo tar xjf sonatina1.tar.bz2 -C /usr/share/sounds/
+
+
+**3** You should now have the Sonatina library installed on your system, in /usr/share/sounds, and you can check this with the command:
+
+     ls -lah /usr/share/sounds/
+
 
 
 
@@ -98,7 +164,7 @@ Gentoo users will find 9999 ebuilds for the LV2 libs in the **pro-audio** overla
 
  
 
-<h3>Compiling from source</h3>
+<h3>Compiling OOMidi-2011 from source</h3>
 
 
 * Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/oom-2011.1.tar.gz)

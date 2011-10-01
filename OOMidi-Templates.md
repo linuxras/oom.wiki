@@ -26,6 +26,8 @@ Ensure that you download and install the latest version of Libgig, which can be 
 
 **svn co https://svn.linuxsampler.org/svn/libgig/trunk libgig**
 
+*Note that libgig must be installed before linuxsampler.*
+
 The latest build of Linuxsampler can be found in their Subversion repository, and can be downloaded with:
 
 **svn co https://svn.linuxsampler.org/svn/linuxsampler/trunk linuxsampler**
