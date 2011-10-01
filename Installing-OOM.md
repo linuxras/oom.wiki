@@ -22,7 +22,7 @@ Download the OpenOctaveMidi-2011 source code from here:
 * **Template Set**
 * **Install Sonatina**
 * **Compiling from Source**
-* **Running OOMidi**
+* **Starting OOM**
 
 
 
@@ -195,40 +195,6 @@ Compile OOM with the following command:
 
 
       sudo make install 
-
-
-<h2>Running OOMidi</h2>
-
-Recommended:
- 
-Modern versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
-For newer kernels with the portable rtc interface
-            
-        chmod 660 /dev/rtc0
-            
-        chgrp audio /dev/rtc0
-
-_______________________________________________________
-	
- * create a udev rule for the permissions in this file: /etc/udev/rules.d/85-hwclock.rules, and add:
-
-      KERNEL=="rtc0", GROUP:="audio"
-
-________________________________________________________
-
-
-For modern kernels there is a portable rtc interface that is configured
-        via the /sys filesystem.
-            
-        echo 2048 >/sys/class/rtc/rtc0/max_user_freq
-            
-        echo 2048 >/proc/sys/dev/hpet/max-user-freq
-			
-check with:
-			
-        cat /sys/class/rtc/rtc0/max_user_freq
-			
-        cat /proc/sys/dev/hpet/max-user-freq
 
 
 <h2>Starting OOM</h2>

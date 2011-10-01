@@ -4,7 +4,7 @@ As an easy start option for new users, we've built some templates for OOM and Li
 
 * **Template Set**
 * **Install Sonatina**
-* **Run Linuxsampler and open OOM**
+* **Starting a Session**
 
 
 
@@ -73,6 +73,8 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
 
 
 <h2>Starting the session</h2>
+
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new-1.png]]
 
 To start the default oomidi-template session, open OOStudio, select **OOMidi_Orchestral_Template**, name the session, and give it a location. Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session. Press OK.
 
