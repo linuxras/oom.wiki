@@ -197,7 +197,7 @@ at the command line.
 
 You can also start OOM with options and an existing project file, or midi file. Example: 
 
-oomidi -P ~/audio-projects/myfile.oom
+       oomidi -P ~/audio-projects/myfile.oom
 
 The following is a list of options OOM will take:
 
