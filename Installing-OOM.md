@@ -170,7 +170,10 @@ OOM can be started by typing
 
        oostudio
 
-at the command line. 
+to create an OpenOctave session, or start OOM directly by typing:
+
+       oomidi
+
 
 You can also start OOM with options and an existing project file, or midi file. Example: 
 
