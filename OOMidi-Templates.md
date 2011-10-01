@@ -72,7 +72,7 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
 
 <h2>Starting the session</h2>
 
-To start the default oomidi-template session, open OOStudio, select oomidi-template, name the session, and give it a location. Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session. Press OK.
+To start the default oomidi-template session, open OOStudio, select **OOMidi_Orchestral_Template**, name the session, and give it a location. Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session. Press OK.
 
 OOM will open after Jack and Linuxsampler, and you'll see OOM open with the name of the project session you just created.
 
