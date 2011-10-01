@@ -79,7 +79,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - CMake >= 2.4 http:/www.cmake.org/HTML/Download.html
 - QT: Qt >= 4.5.0 ftp://ftp.trolltech.com/qt/source OOMidi does _not_ compile with older versions
 - gcc >= 4.4.x
-- libsndfile >= 1.0.1 http://www.mega-nerd.com/libsndfile/
+- libsndfile >= 1.0.23 http://www.mega-nerd.com/libsndfile/
 - libsamplerate >= 0.1.7  http://www.mega-nerd.com/SRC/
 - JACK >= 0.121.0 http://jackaudio.org/download
 
