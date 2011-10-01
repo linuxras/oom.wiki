@@ -21,8 +21,7 @@ Download the OpenOctaveMidi-2011 source code from here:
 * **Installation**
 * **Requirements**
 * **Compiling from Source**
-
-**Running OOMidi**
+* **Running OOMidi**
 
 
 
