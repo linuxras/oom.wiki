@@ -26,7 +26,7 @@ Download the OpenOctaveMidi-2011 source code from here [ **oomidi-2011** ](https
 
 
 
-OOM is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit. Although some comparison could be made with commercial applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
+OOM is a linear midi and audio sequencer for Linux operating systems, both 32 and 64bit, licensed under the GPL-V2. Although some comparison could be made with commercial applications, like *Cubase* and *Logic* (Not to be construed as an endorsement of these applications), OOM was, and continues to be, built as a tool of use for composing, writing and recording midi and audio, and this defines it's role most clearly.
 
 
 The Quick-Start manual is intended as a guide for users to get them started and running using OOM.
