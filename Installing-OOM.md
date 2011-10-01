@@ -117,7 +117,7 @@ If no CMAKE_BUILD_TYPE is given at all, cmake uses either the previous cached va
 **cmake -DCMAKE_BUILD_TYPE=release [-DCMAKE_INSTALL_PREFIX=] ../**
 
 
-*Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from it's directory, by typing:*
+*Note. There is an autoinstall script in the top level directory, called **install.sh**. This script will automatically build OOM, so if you're not sure of what to do, then run the script from the top level directory, by typing:*
 
         ./install.sh
 
@@ -135,20 +135,9 @@ Compile oom:
 
 <h2>Running OOMidi</h2>
 
-
-OOMidi is a realtime program which requires special rights to work properly.
-
-Recommended setup:
-
-- check if you are running a sufficiently new linux kernel > 2.6.x - create an "audio" group if it does not already exists and put yourself into this group
-
-- make sure you can access the realtime clock (RTC)
-
-        chmod 660 /dev/rtc
-
-        chgrp audio /dev/rtc
-
-Note: Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
+Recommended:
+ 
+Later versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
 For newer kernels with the portable rtc interface
             
         chmod 660 /dev/rtc0
@@ -163,15 +152,8 @@ _______________________________________________________
 
 ________________________________________________________
 
-Make sure OOMidi can set the rtc clock: 
 
-        echo 8192 > /proc/sys/dev/rtc/max-user-freq
-
-and check it with: 
-
-        cat /proc/sys/dev/rtc/max-user-freq
-
-For newer kernels there is a new portable rtc interface that is configured
+For modern kernels there is a portable rtc interface that is configured
         via the /sys filesystem.
             
         echo 2048 >/sys/class/rtc/rtc0/max_user_freq
@@ -183,13 +165,6 @@ check with:
         cat /sys/class/rtc/rtc0/max_user_freq
 			
         cat /proc/sys/dev/hpet/max-user-freq
-
-______________________________________________________
-
-- some distros do not load the alsa sequencer module by default. if necessary, load the alsa sequencer module, as root, with:
-
-        /sbin/modprobe snd-seq
-
 
 
 <h2>Starting OOM</h2>
