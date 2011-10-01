@@ -120,7 +120,13 @@ To compile OOMidi, run the following command from the top level directory where 
 OOM is installed by default into /usr/local.
 
 
-Then cd into the build directory. and compile OOM with the following command:
+Then cd into the build directory with:
+
+       
+         cd build
+
+
+Compile OOM with the following command:
 
 
       sudo make install 
