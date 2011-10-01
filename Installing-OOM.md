@@ -106,7 +106,7 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 * Command line to unpack source: 
 
        
-         tar xvofz oom-2011.1.tar.gz
+         tar zxvf oom-2011.1.tar.gz
 
 
 or just use a graphical de-compressor to unpack it somewhere.
@@ -123,7 +123,7 @@ OOM is installed by default into /usr/local.
 Then cd into the build directory. and compile OOM with the following command:
 
 
-       make install (as root user)
+      sudo make install 
 
 
 <h2>Running OOMidi</h2>
