@@ -62,7 +62,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - gcc >= 4.4.x
 - libsndfile >= 1.0.1 http://www.mega-nerd.com/libsndfile/
 - libsamplerate >= 0.1.7  http://www.mega-nerd.com/SRC/
-- JACK >= 0.121.0 http://jackit.sourceforge.net/download/
+- JACK >= 0.121.0 http://jackaudio.org/download
 
 **Optional:**
 
