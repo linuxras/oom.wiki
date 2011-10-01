@@ -7,7 +7,7 @@ Once you've successfully installed OOM, and you wish to start your OOM journey, 
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 
-Download the OpenOctaveMidi-2011 source code from here [ **oomidi-2011** ](https://github.com/ccherrett/oom/wiki/oomidi-2011.tar.gz)
+Download the OpenOctaveMidi-2011 source code from here [ **oomidi-2011** ](https://github.com/ccherrett/oom/wiki/oomidi-2011.1.tar.gz)
 
 
 **OpenOctave Midi and Audio Sequencer**
@@ -19,6 +19,7 @@ Download the OpenOctaveMidi-2011 source code from here [ **oomidi-2011** ](https
 **Compiling from Source**
 
 **Running OOMidi**
+
 
 
 <h2>OpenOctave Midi and Audio Sequencer (OOM)</h2>
@@ -96,7 +97,7 @@ Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay.
 * Command line to unpack source: 
 
        
-         tar xvofz oom-2011.tar.gz
+         tar xvofz oom-2011.1.tar.gz
 
 
 or just use a graphical de-compressor to unpack it somewhere.
