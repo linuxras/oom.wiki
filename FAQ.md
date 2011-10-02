@@ -1,5 +1,4 @@
 
-
 *We'll update this FAQ as questions come up from users, but we ask if it's to do with the operation of OOM, please refer to the wiki Manual pages.*
 
 _______________________________________________
@@ -16,7 +15,7 @@ ________________________________________________
 
 Install our oomidi-templates, and the SSO sample lib, then run oostudio following the instructions here:
 
-Installing OOM
+[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
 
 We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
 
