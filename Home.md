@@ -140,6 +140,8 @@ alexstone@openoctave.org
 
 This messages comes up in our Cmake file, as a check for jack. We're aware of this, but it won't affect your install. It's on our list.
 
+____________________________________
+
 
 **Help, i can't get sound!**
 
