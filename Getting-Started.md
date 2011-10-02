@@ -24,7 +24,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 [ **Home**](https://github.com/ccherrett/oom/wiki)
 
 
-[ **FAQ**](https://github.com/ccherrett/oom/FAQ)
+[ **FAQ**](https://github.com/ccherrett/oom/wiki/FAQ)
 
 
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
