@@ -21,3 +21,18 @@ Installing OOM
 We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
 
 ________________________________________________
+
+**How can i reopen the Orchestra Pit and other docks, if i've closed them?**
+
+Rightclick in a blank area in OOM, and a menu will come up, with show/hide state of the docks. Select the one you want.
+
+
+_________________________________________________
+
+**Why don't you do Synths in OOM?**
+
+We use Linuxsampler as part of our project pipeline, and any additional synths, like Yoshimi for instance are run externally. 
+
+We are considering adding support for LV2 based synths in the future, like the calf organ, but there's no time set when this may or may not happen.
+__________________________________________________
+
