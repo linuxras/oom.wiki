@@ -31,7 +31,7 @@ _________________________________________________
 
 **Why don't you do Synths in OOM?**
 
-We use Linuxsampler as part of our project pipeline, and any additional synths, like Yoshimi for instance are run externally. 
+We use Linuxsampler as part of our project pipeline, and any additional synths, like Yoshimi for instance, are run externally. 
 
 We are considering adding support for LV2 based synths in the future, like the calf organ, but there's no time set when this may or may not happen.
 __________________________________________________
