@@ -11,6 +11,9 @@ We're continuing to improve OOM, including a better, more intelligent, qwerty ba
 Stay tuned!
 
 
+**See the FAQ at the bottom of this page for some response to popular questions.**
+
+
 
 <br /><br />
 We're still building our manual, but we have some quick start pages you can access now. You can get started in OOM, with the wiki page:
@@ -129,7 +132,26 @@ ccherrett@openoctave.org
 alexstone@openoctave.org
 
 
-_______________________________
+<h2>FAQ</h2>
+
+
+**-- checking for module 'jack>=1.95'
+--   package 'jack>=1.95' not found**
+
+This messages comes up in our Cmake file, as a check for jack. We're aware of this, but it won't affect your install. It's on our list.
+
+
+**Help, i can't get sound!**
+
+
+Install our oomidi-templates, and the SSO sample lib, then run oostudio and follow the instructions here:
+
+
+[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+
+
+We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
+
 
 
 
