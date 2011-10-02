@@ -101,13 +101,6 @@ OOMidi is distributed under the GNU General Public License (GPL).
 Gentoo users will find 9999 ebuilds for the LV2 libs in the **pro-audio** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 4 libs from **www.drobilla.net**.
 
 
-**Optional:**
-
-* OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
-* LASH Audio Session Handler
-
-
-
 <h2>Template Set</h2>
 
 
