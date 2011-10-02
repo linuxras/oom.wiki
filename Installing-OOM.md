@@ -211,6 +211,10 @@ Compile OOM with the following command:
 
 <h2>Starting OOM from OOStudio</h2>
 
+**Note. There's a known issue that trying to run jack when alsa is busy might crash OOStudio. We're aware of this, and working on it. Make sure you can start Jack normally before starting OOStudio.**
+
+
+
 [[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new-1.png]]
 
 To start the default oomidi-template session, type:
