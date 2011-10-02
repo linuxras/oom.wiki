@@ -12,7 +12,7 @@ ________________________________________________
 
 **Help, i can't get sound!**
 
-Install our oomidi-templates, and the SSO sample lib, then run oostudio following the instructions here:
+Install the SSO sample lib, then run oostudio following the instructions here:
 
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
 
