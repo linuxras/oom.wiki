@@ -35,6 +35,7 @@ Download the OpenOctaveMidi-2011 source code from here:
 * **Template Set**
 * **Install Sonatina**
 * **Compiling from Source**
+* **Starting OOM from OOStudio**
 * **Starting OOM**
 
 
