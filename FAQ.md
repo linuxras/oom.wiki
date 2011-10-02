@@ -1,4 +1,4 @@
-<h2>FAQ</h2>
+
 
 *We'll update this FAQ as questions come up from users, but we ask if it's to do with the operation of OOM, please refer to the wiki Manual pages.*
 
