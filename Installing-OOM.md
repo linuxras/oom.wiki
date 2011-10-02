@@ -276,14 +276,6 @@ Let us know whether OOMidi works for you !!!
 
 Have a look at the webpage http://www.openoctave.org for details.
 
-Note: OOM does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM as indicated above.
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+
 
 *Work in progress.....*
