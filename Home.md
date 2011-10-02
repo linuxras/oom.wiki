@@ -138,7 +138,7 @@ alexstone@openoctave.org
 **-- checking for module 'jack>=1.95'
 --   package 'jack>=1.95' not found**
 
-This messages comes up in our Cmake file, as a check for jack. We're aware of this, but it won't affect your install. It's on our list.
+This messages comes up in our Cmake file, as a check for jack2. We're aware of this, but it won't affect your install. It's on our list.
 
 ____________________________________
 
@@ -146,7 +146,7 @@ ____________________________________
 **Help, i can't get sound!**
 
 
-Install our oomidi-templates, and the SSO sample lib, then run oostudio and follow the instructions here:
+Install our oomidi-templates, and the SSO sample lib, then run oostudio following the instructions here:
 
 
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
