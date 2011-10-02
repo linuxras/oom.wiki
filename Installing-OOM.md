@@ -11,9 +11,9 @@ Once you've successfully installed OOM, and you wish to start your OOM journey, 
 
 If you've previously installed OOM in /usr/local, then files will be found in:
 
-* /usr/local/bin
-* /usr/local/share
-* /usr/local/include
+* /usr/local/bin/*
+* /usr/local/share/*
+* /usr/local/lib/* (If a 64bit install, /usr/local/lib64/*)
 * ~/.config/OOMidi (Remove or move the OOMidi folder)
 * ~/.oom
 
