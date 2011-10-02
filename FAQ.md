@@ -1,5 +1,9 @@
 *We'll update this FAQ as questions come up from users, but we ask if it's to do with the operation of OOM, please refer to the wiki Manual pages.*
 
+For an index of pages, and the sections in each page, please go to:
+
+[ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
+
 _______________________________________________
 
 
