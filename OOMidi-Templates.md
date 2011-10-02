@@ -1,7 +1,7 @@
 As an easy start option for new users, we've built some templates for OOM and Linuxsampler, and done so with a CC Licensed Sample Library called the **Sonatina Symphone Orchestra** (SSO). This SFZ format sample lib set was built by Mattias Westlund, and is licensed under the Creative Commons Sampling Plus 1.0 license.
 
 
-*Note. There's a known issue that trying to run jack when alsa is busy might crash OOStudio. We're aware of this, and working on it. Make sure you can start Jack normally before starting OOStudio.*
+* **Note. There's a known issue that trying to run jack when alsa is busy might crash OOStudio. We're aware of this, and working on it. Make sure you can start Jack normally before starting OOStudio.** *
 
 
 *This page contains the following:*
