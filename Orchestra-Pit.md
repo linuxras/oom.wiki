@@ -1,6 +1,9 @@
 The Orchestra Pit is the docked panel on the left of the Composer window.
 There are multiple tabs, each one for a different function, set of functions, or OOM feature.
 
+*Note. If you close the Orchestra Pit, you can open it again by rightclicking on a blank area on OOM, and selecting Orchestra Pit.*
+
+
 *This page contains the following sections:*
 
 * **Views Tab**
