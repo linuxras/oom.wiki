@@ -7,6 +7,19 @@ Once you've successfully installed OOM, and you wish to start your OOM journey, 
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 
+**Please Note. Remove ALL older oomidi files, including old config files, before installing OOMidi-2011. We've made some structural changes that are NOT compatible with older versions. Thanks**
+
+If you've previously installed OOM in /usr/local, then files will be found in:
+
+* /usr/local/bin/*
+* /usr/local/share/*
+* /usr/local/lib/* (If a 64bit install, /usr/local/lib64/*)
+* ~/.config/OOMidi (Remove or move the OOMidi folder)
+* ~/.oom
+
+
+<br />
+
 Download the OpenOctaveMidi-2011 source code from here: 
 <br />
 <br />
@@ -19,8 +32,10 @@ Download the OpenOctaveMidi-2011 source code from here:
 * **OpenOctave Midi and Audio Sequencer**
 * **Installation**
 * **Requirements**
+* **Template Set**
+* **Install Sonatina**
 * **Compiling from Source**
-* **Running OOMidi**
+* **Starting OOM**
 
 
 
@@ -78,25 +93,85 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - libsamplerate >= 0.1.7  http://www.mega-nerd.com/SRC/
 - JACK >= 0.121.0 http://jackaudio.org/download
 - Liblscp >=0.5.6 http://www.linuxsampler.org/
-* For LV2. The latest **Lilv**, **sord**, and **serd** libraries. **http://www.drobilla.net/**
+* For LV2. LV2core, plus the latest **Lilv**, **sord**, and **serd** libraries. **http://www.drobilla.net/**
 
 
 *Note. LV2 has changed its libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
 
-
-**Optional:**
-
-* OSC (Open Sound Control) - DSSI (Disposable Soft Synth Interface) with support for DSSI. (Both recommended - DSSI alone will have no DSSI GUIs. OSC alone does nothing, for now.)
-* LASH Audio Session Handler
-* ConTeXt (for building documentation, by default the build script tries to build documentation, can be disabled by setting ENABLE_DOCUMENTATION to OFF)
+Gentoo users will find 9999 ebuilds for the LV2 libs in the **pro-audio** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 4 libs from **www.drobilla.net**.
 
 
+<h2>Template Set</h2>
 
-Gentoo users will find 9999 ebuilds for these libs in the **pro-audio** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 3 libs from **www.drobilla.net**.
+**Note. There's a known issue that trying to run jack when alsa is busy might crash OOStudio. We're aware of this, and working on it. Make sure you can start Jack normally before starting OOStudio.** 
+
+
+The oomidi-templates are installed globally when OOM is installed, and will appear as a default template in OOStudio.
+
+
+
+To function properly, the oomidi-template requires a correct installation of Linuxsampler  with the SFZ engine compiled in the app. 
+
+Ensure that you download and install the latest version of Liblscp, which can be downloaded with:
+
+**svn co https://svn.linuxsampler.org/svn/liblscp/trunk liblscp**
+
+Ensure that you download and install the latest version of Libgig, which can be downloaded with:
+
+**svn co https://svn.linuxsampler.org/svn/libgig/trunk libgig**
+
+*Note that libgig must be installed before linuxsampler.*
+
+The latest build of Linuxsampler can be found in their Subversion repository, and can be downloaded with:
+
+**svn co https://svn.linuxsampler.org/svn/linuxsampler/trunk linuxsampler**
+
+cd to each directory in turn, and build the apps from there.
+
+Follow the instructions in the included INSTALL files for each download. Note that the following command will need to be issued first, in each case, in order to create configuration files from svn downloads:
+
+**make -f Makefile.cvs**
+
+
+Once you've built Linuxsampler and the libs, and got everything correctly up and running with GIG and SFZ support, then you're ready for the next part of the process.
+
+*Note that if you install the 3 Linuxsampler builds from a repo, the builds MUST be the latest svn builds. In Gentoo, we can do this with the "9999" ebuild. If your distro based versions are too old, then you'll need to build from svn, as described above.*
+
+
+
+<h2>Install Sonatina</h2>
+
+
+We're still trying to find a more permanent home for the SSO, but for the time being, you can download it from:
+
+[ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/ :target="_blank" )
+
+(Right-click this link and select *open link in new tab*, to open as a new tab in your browser)
+
+
+The sequence to install Sonatina in the correct directory is as follows, and we assume you've downloaded the archive to a folder called Downloads in your home directory:
+
+**1** Open a terminal, and type:
+     
+     cd ~/Downloads
+
+**2** Install the SSO with the following command:
+
+     sudo tar xjf sonatina1.tar.bz2 -C /usr/share/sounds/
+
+
+**3** You should now have the Sonatina library installed on your system, in /usr/share/sounds, and you can check this with the command:
+
+     ls -lah /usr/share/sounds/
+
+
+
+
+
 
  
 
-<h3>Compiling from source</h3>
+<h2>Compiling OOMidi-2011 from source</h2>
 
 
 * Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/oom-2011.1.tar.gz)
@@ -129,40 +204,6 @@ Compile OOM with the following command:
       sudo make install 
 
 
-<h2>Running OOMidi</h2>
-
-Recommended:
- 
-Modern versions of ALSA use an HPET timer, and install a symlink for RTC based applications. 
-For newer kernels with the portable rtc interface
-            
-        chmod 660 /dev/rtc0
-            
-        chgrp audio /dev/rtc0
-
-_______________________________________________________
-	
- * create a udev rule for the permissions in this file: /etc/udev/rules.d/85-hwclock.rules, and add:
-
-      KERNEL=="rtc0", GROUP:="audio"
-
-________________________________________________________
-
-
-For modern kernels there is a portable rtc interface that is configured
-        via the /sys filesystem.
-            
-        echo 2048 >/sys/class/rtc/rtc0/max_user_freq
-            
-        echo 2048 >/proc/sys/dev/hpet/max-user-freq
-			
-check with:
-			
-        cat /sys/class/rtc/rtc0/max_user_freq
-			
-        cat /proc/sys/dev/hpet/max-user-freq
-
-
 <h2>Starting OOM</h2>
 
 
@@ -170,7 +211,10 @@ OOM can be started by typing
 
        oostudio
 
-at the command line. 
+to create an OpenOctave session, or start OOM directly by typing:
+
+       oomidi
+
 
 You can also start OOM with options and an existing project file, or midi file. Example: 
 
@@ -232,14 +276,6 @@ Let us know whether OOMidi works for you !!!
 
 Have a look at the webpage http://www.openoctave.org for details.
 
-Note: OOM does not currently import or open .RG files. (openoctavemidi version 1 files) We are working to develop a simple script that will perform this task, but note that a direct “translation” of formats may not be successful in every case. Users will have more success exporting their oom version 1 files, as standard MIDI files, then simply import these files into OOM as indicated above.
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+
 
 *Work in progress.....*

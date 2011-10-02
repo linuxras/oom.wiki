@@ -1,78 +1,22 @@
 As an easy start option for new users, we've built some templates for OOM and Linuxsampler, and done so with a CC Licensed Sample Library called the **Sonatina Symphone Orchestra** (SSO). This SFZ format sample lib set was built by Mattias Westlund, and is licensed under the Creative Commons Sampling Plus 1.0 license.
 
-*This page contains the following steps:*
 
-* **Template Set**
-* **Install Sonatina**
-* **Run Linuxsampler and open OOM**
+* **Note. There's a known issue that trying to run jack when alsa is busy might crash OOStudio. We're aware of this, and working on it. Make sure you can start Jack normally before starting OOStudio.** 
 
 
+*This page contains the following:*
 
-<h2>Template Set</h2>
+* **Functions**
+* **Starting a Session**
 
-
-
-The oomidi-templates are installed globally when OOM is installed, and will appear as a default template in OOStudio.
-
-
-
-To function properly, the oomidi-template requires a correct installation of Linuxsampler  with the SFZ engine compiled in the app. 
-
-Ensure that you download and install the latest version of Liblscp, which can be downloaded with:
-
-**svn co https://svn.linuxsampler.org/svn/liblscp/trunk liblscp**
-
-Ensure that you download and install the latest version of Libgig, which can be downloaded with:
-
-**svn co https://svn.linuxsampler.org/svn/libgig/trunk libgig**
-
-The latest build of Linuxsampler can be found in their Subversion repository, and can be downloaded with:
-
-**svn co https://svn.linuxsampler.org/svn/linuxsampler/trunk linuxsampler**
-
-cd to each directory in turn, and build the apps from there.
-
-Follow the instructions in the included INSTALL files for each download. Note that the following command will need to be issued first, in each case, in order to create configuration files from svn downloads:
-
-**make -f Makefile.cvs**
-
-
-Once you've built Linuxsampler and the libs, and got everything correctly up and running with GIG and SFZ support, then you're ready for the next part of the process.
-
-*Note that if you install the 3 Linuxsampler builds from a repo, the builds MUST be the latest svn builds. In Gentoo, we can do this with the "9999" ebuild. If your distro based versions are too old, then you'll need to build from svn, as described above.*
-
-
-
-<h2>Install Sonatina</h2>
-
-
-We're still trying to find a more permanent home for the SSO, but for the time being, you can download it from:
-
-[ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/ :target="_blank" )
-
-(Right-click this link and select *open link in new tab*, to open as a new tab in your browser)
-
-
-The sequence to install Sonatina in the correct directory is as follows, and we assume you've downloaded the archive to a folder called Downloads in your home directory:
-
-**1** Open a terminal, and type:
-     
-     cd ~/Downloads
-
-**2** Install the SSO with the following command:
-
-     sudo tar xjf sonatina1.tar.bz2 -C /usr/share/sounds/
-
-
-**3** You should now have the Sonatina library installed on your system, in /usr/share/sounds, and you can check this with the command:
-
-     ls -lah /usr/share/sounds/
-
+<h2>Functions</h2>
 
 
 <h2>Starting the session</h2>
 
-To start the default oomidi-template session, open OOStudio, select oomidi-template, name the session, and give it a location. Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session. Press OK.
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new-1.png]]
+
+To start the default oomidi-template session, open OOStudio, select **OOMidi_Orchestral_Template**, name the session, and give it a location. Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session. Press OK.
 
 OOM will open after Jack and Linuxsampler, and you'll see OOM open with the name of the project session you just created.
 
