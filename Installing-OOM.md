@@ -148,6 +148,8 @@ We're still trying to find a more permanent home for the SSO, but for the time b
 
 (Right-click this link and select *open link in new tab*, to open as a new tab in your browser)
 
+Sonatina (SSO) is a CC licensed Sample library of fairly modest size (just over 450MB) built as an Orchestral set, in SFZ format.
+
 
 The sequence to install Sonatina in the correct directory is as follows, and we assume you've downloaded the archive to a folder called Downloads in your home directory:
 
