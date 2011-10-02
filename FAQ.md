@@ -1,4 +1,3 @@
-
 *We'll update this FAQ as questions come up from users, but we ask if it's to do with the operation of OOM, please refer to the wiki Manual pages.*
 
 _______________________________________________
@@ -35,3 +34,12 @@ We use Linuxsampler as part of our project pipeline, and any additional synths, 
 We are considering adding support for LV2 based synths in the future, like the calf organ, but there's no time set when this may or may not happen.
 __________________________________________________
 
+**What's the deal with plugins?**
+
+We support LV2 effects plugins, and Ladpsa effects.
+
+For more information about using plugins in OOM, go to:
+
+https://github.com/ccherrett/oom/wiki/Plugins
+
+____________________________________________________
