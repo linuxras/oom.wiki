@@ -11,7 +11,6 @@ ________________________________
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 * [Menu](https://github.com/ccherrett/oom/wiki/Getting-Started)
-* [ **OOMidi Templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
 * [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
 
 
