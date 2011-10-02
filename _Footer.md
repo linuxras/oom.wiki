@@ -3,7 +3,7 @@ ________________________________
 
 [ **Home**](https://github.com/ccherrett/oom/wiki)
 
-[ **FAQ**](https://github.com/ccherrett/oom/FAQ)
+[ **FAQ**](https://github.com/ccherrett/oom/wiki/FAQ)
 
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
 
