@@ -213,7 +213,14 @@ Compile OOM with the following command:
 
 [[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new-1.png]]
 
-To start the default oomidi-template session, open OOStudio, select **OOMidi_Orchestral_Template**, name the session, and give it a location. Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session. Press OK.
+To start the default oomidi-template session, type:
+
+        oostudio
+
+
+Select **OOMidi_Orchestral_Template** from the dropdown Template menu, then name the session, and give it a location. 
+
+Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session now. Press OK.
 
 OOM will open after Jack and Linuxsampler, and you'll see OOM open with the name of the project session you just created.
 
