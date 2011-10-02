@@ -43,3 +43,12 @@ For more information about using plugins in OOM, go to:
 https://github.com/ccherrett/oom/wiki/Plugins
 
 ____________________________________________________
+
+**I've got everything opened fine as a brand new project, but the playback cursor doesn't seem to want to move!**
+
+By default, OOM is set with a 1 bar duration for any new project, with no as yet recorded midi or audio.
+
+To set an initial value for your project that is greater than one bar, rightclick in a blank area of OOM, and open the entry **The Composer Settings**. On the left of this toolbar, you'll see a value box for number of bars. Click in it, and type your new numerical preference.
+
+______________________________________________________
+
