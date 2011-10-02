@@ -9,6 +9,15 @@ Once you've successfully installed OOM, and you wish to start your OOM journey, 
 
 **Please Note. Remove ALL older oomidi files, including old config files, before installing OOMidi-2011. We've made some structural changes that are NOT compatible with older versions. Thanks**
 
+If you've previously installed OOM in /usr/local, then files will be found in:
+
+/usr/local/bin
+/usr/local/share
+/usr/local/include
+~/.config/OOMidi (Remove or move the OOMidi folder)
+~/.oom
+
+
 <br />
 
 Download the OpenOctaveMidi-2011 source code from here: 
