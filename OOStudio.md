@@ -47,9 +47,7 @@ The Create New tab is your session build tab, where you put together a complete 
 
 *A good example of the usefulness of this feature, is making session backups, then storing them somewhere else. As OOStudio has an import template or session feature, you can locate the backup and add it to the session directory should something go wrong in your system, and backups are required.*
 
-* **Edit Mode**
-
-You can create a new session or update an existing one using this menu. Select the option you want. 
+* **Edit Mode** You can create a new session or update an existing one using this menu. Select the option you want. 
 
 * **Name** This is the name of the session you are creating.
 
