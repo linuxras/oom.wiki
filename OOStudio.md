@@ -47,20 +47,20 @@ The Create New tab is your session build tab, where you put together a complete 
 
 *A good example of the usefulness of this feature, is making session backups, then storing them somewhere else. As OOStudio has an import template or session feature, you can locate the backup and add it to the session directory should something go wrong in your system, and backups are required.*
 
-**Edit Mode**
+* **Edit Mode**
 
 You can create a new session or update an existing one using this menu. Select the option you want. 
 
-**Name** This is the name of the session you are creating.
+* **Name** This is the name of the session you are creating.
 
 
-**Location** This is the location of the directory where you want to store the session file, and you browse for a directory using the Browse button on the right. 
+* **Location** This is the location of the directory where you want to store the session file, and you browse for a directory using the Browse button on the right. 
 
-**OOM** This is the location of the directory where you select the .oom file you wish to use in the session, and you browse for the file using the browse button on the right.
+* **OOM** This is the location of the directory where you select the .oom file you wish to use in the session, and you browse for the file using the browse button on the right.
 
-**LSCP File** This is the Linuxsampler lscp file location, and you can, using the browse button on the right, choose where you normally store your .lscp files.
+* **LSCP File** This is the Linuxsampler lscp file location, and you can, using the browse button on the right, choose where you normally store your .lscp files.
 
-**LSCP Mode** Linuxsampler users will know that loading program changes in midimaps, or when a gig or SFZ file is loaded directly into a channel, can be done so using 4 modes, **Default**, **Persistent**, **On Demand**, and **On Demand Hold**.
+* **LSCP Mode** Linuxsampler users will know that loading program changes in midimaps, or when a gig or SFZ file is loaded directly into a channel, can be done so using 4 modes, **Default**, **Persistent**, **On Demand**, and **On Demand Hold**.
 
 *For a more thorough explanation of the 4 loading modes, visit our Linuxsampler wiki page here: [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)*
 
