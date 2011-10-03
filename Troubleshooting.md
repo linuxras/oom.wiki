@@ -33,7 +33,7 @@ See here for build details, and SVN paths:
 *Anton* (Thanks Anton for persisting in finding a solution)
 
 
-Do NOT attempt to build with DSSI enabled. We've turned this off in OOM, as we're in the process of removing it. The problem app that triggered a segfault was Zynaddsubfx.
+Do NOT attempt to build with DSSI enabled. We've turned this off in OOM, as we're in the process of removing it. The problem DSSI app that triggered a segfault was Zynaddsubfx.
 
 
 <h2>-- checking for module 'jack>=1.9.5' -- package 'jack>=1.9.5' not found</h2>
