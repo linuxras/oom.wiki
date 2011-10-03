@@ -25,7 +25,7 @@ The OOStudio user interface comprises 3 tabs, **Open**, **Create New**, and **St
 
 <h2>Open Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/oostudio-open.png]]
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-session-template.gif]]
 
 
 The Open tab contains 2 panels, called **Sessions** , and **Templates** , and as common sense implies, one is for Sessions, and the other for session Templates. To start a session, go to the session panel, select an entry, and press **Open Session** .
