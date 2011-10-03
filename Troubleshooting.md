@@ -1,0 +1,47 @@
+This is our troubleshooting page, where we document some of the challenges users have had when building, compiling, and running OpenOctaveMidi-2011.
+
+In our Linux world we are fortunate to have a lot of user choice in distro, window manager, versions of system apps and libraries, and so on. Usually things go together well, but sometimes a combination of hardware and/or software can throw up the occasional problem.
+
+We hope that this page will go some way towards helping users get over some common issues other users have discovered, and help us make some tweaks to OpenOctaveMidi-2011 to aid you in your build/install, and running exeripence. This is by no means a complete list of issues and solutions, so if you discover a problem, and a solution, please let us know, so all of us in the OpenOctave community can help our fellow users.
+
+Thanks, from the OpenOctave team.
+
+
+
+
+
+<h2>I can't install linuxsampler, and keep getting a "no recognisable engine, no channel" error message</h2>
+
+*More than one user*
+
+This is more than likely becuase you're using versions of Liblscp, Libgig, and Linuxsampler, that are out of date. SFZ is recent addition to the Linuxsampler framework, and user should install Linuxsampler from svn to pick up the changes.
+
+When building Linuxsampler, libgig, and liblscp, make sure the system tool "libtool" is up to date.
+
+
+See here for build details, and SVN paths:
+
+
+[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+
+
+
+
+<h2>OOM segfaults on startup</h2>
+
+
+*Anton* (Thanks Anton for persisting in finding a solution)
+
+
+Do NOT attempt to build with DSSI enabled. We've turned this off in OOM, as we're in the process of removing it. The problem app that triggered a segfault was Zynaddsubfx.
+
+
+<h2>-- checking for module 'jack>=1.95' -- package 'jack>=1.95' not found</h2>
+
+*More than one user* and *Anton*
+
+This messages comes up in our Cmake file, as a check for jack2. We're aware of this, but it won't affect your install. It's on our list.
+
+
+Anton's working in Opensuse, and installed jack2 = 1.9.7 from a distro package. When he removed that, and installed jack2 = 1.9.7 from source, this message disappeared. Maybe a clue for other users using distro packages.
+
