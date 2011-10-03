@@ -45,3 +45,11 @@ This messages comes up in our Cmake file, as a check for jack2. We're aware of t
 
 Anton's working in Opensuse, and installed jack2 = 1.9.7 from a distro package. When he removed that, and installed jack2 = 1.9.7 from source, this message disappeared. Maybe a clue for other users using distro packages.
 
+
+<h2>Help, i can't get sound!</h2>
+
+Install the SSO sample lib following the instructions here:
+
+[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+
+We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
