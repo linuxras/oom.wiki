@@ -43,7 +43,7 @@ To open a Template, go to the Templates panel, and select an entry to open a Tem
 The Create New tab is your session build tab, where you put together a complete session comprised of all the apps, and their initial settings that you want. Here at the OpenOctaveProject we've build sessions based on extremely large, but fairly static session maps, as they don't change much from one session to another. Other users may have more dynamic requirements where sessions differ more markedly, and OOStudio is built to accommodate this as well. 
 
 
-**Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another. Ours goes one step further, and allows you to select an existing session, and copy that as a new session. 
+* **Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another. Ours goes one step further, and allows you to select an existing session, and copy that as a new session. 
 
 *A good example of the usefulness of this feature, is making session backups, then storing them somewhere else. As OOStudio has an import template or session feature, you can locate the backup and add it to the session directory should something go wrong in your system, and backups are required.*
 
