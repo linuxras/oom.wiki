@@ -108,6 +108,6 @@ To Delete an existing session, press the **Delete Session** button.
 
 [[https://github.com/ccherrett/oom/wiki/images/oostudio-status.png]]
 
-The Status Tab is a running log of the session startup process, and documents process and errors. The first column denotes the application, the second shows a message definition, whether it's INFO, or ERROR. The third gives details for the message, you have both a summary an an explanation to use if the session failed to load properly, or if it loaded correctly, and you want to check the details.
+The Status Tab is a running log of the session startup process, and documents process and errors. The first column denotes the application, the second shows a message definition, whether it's INFO, or ERROR. The third gives details for the message, so you have both a summary and an explanation to use if the session failed to load properly, or if it loaded correctly, and you want to check the details of the load.
 
 
