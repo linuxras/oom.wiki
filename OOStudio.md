@@ -100,9 +100,6 @@ To open a Template, select the Template panel, and choose the template you want.
 To Delete an existing session, press the **Delete Session** button. 
 
 
-(The Open Tab with 2 pics, for session and template)
-
-
 <h2>Status</h2>
 
 [[https://github.com/ccherrett/oom/wiki/images/oostudio-status.png]]
