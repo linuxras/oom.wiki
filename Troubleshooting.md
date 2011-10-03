@@ -14,12 +14,12 @@ Thanks, from the OpenOctave team.
 
 *More than one user*
 
-This is more than likely becuase you're using versions of Liblscp, Libgig, and Linuxsampler, that are out of date. SFZ is recent addition to the Linuxsampler framework, and user should install Linuxsampler from svn to pick up the changes.
+This is more than likely because you're using versions of Liblscp, Libgig, and Linuxsampler, that are out of date. SFZ is a recent addition to the Linuxsampler framework, and users should install Linuxsampler from svn to pick up the changes.
 
-When building Linuxsampler, libgig, and liblscp, make sure the system tool "libtool" is up to date.
+When building Linuxsampler, libgig, and liblscp, make sure the system tool **libtools** is up to date.
 
 
-See here for build details, and SVN paths:
+See here for build details, and Linuxsampler SVN paths:
 
 
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
@@ -33,10 +33,10 @@ See here for build details, and SVN paths:
 *Anton* (Thanks Anton for persisting in finding a solution)
 
 
-Do NOT attempt to build with DSSI enabled. We've turned this off in OOM, as we're in the process of removing it. The problem app that triggered a segfault was Zynaddsubfx.
+Do NOT attempt to build with DSSI enabled. We've turned this off in OOM, as we're in the process of removing it. The problem DSSI app that triggered a segfault was Zynaddsubfx.
 
 
-<h2>-- checking for module 'jack>=1.95' -- package 'jack>=1.95' not found</h2>
+<h2>-- checking for module 'jack>=1.9.5' -- package 'jack>=1.9.5' not found</h2>
 
 *More than one user* and *Anton*
 
@@ -45,3 +45,16 @@ This messages comes up in our Cmake file, as a check for jack2. We're aware of t
 
 Anton's working in Opensuse, and installed jack2 = 1.9.7 from a distro package. When he removed that, and installed jack2 = 1.9.7 from source, this message disappeared. Maybe a clue for other users using distro packages.
 
+
+<h2>Help, i can't get sound!</h2>
+
+Install the SSO sample lib following the instructions here:
+
+[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+
+We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
+
+
+<h2>OOStudio crashes when i try to start with Jack, because ALSA is already being used somewhere else</h2>
+
+When starting OOStudio, make sure ALSA is not busy somewhere else, and you can start JACK ok. We're aware of this problem, and working on it.
