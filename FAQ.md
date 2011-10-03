@@ -40,6 +40,11 @@ To set an initial value for your project that is greater than one bar, rightclic
 
 If you wish to use a greater than 1 bar default for OOM, then make the change, and save OOM as something like "template.oom". When you load OOM from OOStudio, select the path to that new template.oom file, and save the session as a template. Each saved session has it's own folder and is self-contained. When a session is created, it **copies** .lscp and .oom files into a new folder, so your template will be safe, and not overwritten.
 
+
+The playback cursor moves by grid designation, and the settings can be found in the dropdown box at the bottom left of OOM. You can change the grid value at any time by using the numbers 0-5 on your qwerty numpad, and the playbacxk cursor will obey the setting.
+
+Note that when you select an Audio track, the setting is changed to off by default. You can reset this, as described above.
+
 ______________________________________________________
 
 **Where's the .deb for Ubuntu, the .rpm, the.....**
