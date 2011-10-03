@@ -4,24 +4,6 @@ For an index of pages, and the sections in each page, please go to:
 
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
-_______________________________________________
-
-
-**-- checking for module 'jack>=1.95' -- package 'jack>=1.95' not found**
-
-This messages comes up in our Cmake file, as a check for jack2. We're aware of this, but it won't affect your install. It's on our list.
-
-________________________________________________
-
-
-**Help, i can't get sound!**
-
-Install the SSO sample lib following the instructions here:
-
-[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
-
-We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
-
 ________________________________________________
 
 **How can i reopen the Orchestra Pit and other docks, if i've closed them?**
