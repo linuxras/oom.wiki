@@ -45,3 +45,25 @@ ______________________________________________________
 **Where's the .deb for Ubuntu, the .rpm, the.....**
 
 We're supplying a tarball from source, and an ebuild for Gentoo users, as that's what we use and test with. Arch are already on the case with a package (They're very quick), we've had a response from an Opensuse packager who's on the case, and there may be more to follow. It's better for all concerned that the expertise of distro specific packagers doesn't go to waste, so please ask your favourite packager if he'd do one for OOMidi-2011. We support the tarball and ebuild, but encourage packagers to help out with a masterpiece of package craftsmanship for their own distro environment on behalf of enthusiastic users.
+
+_______________________________________________________
+
+**Why can't i add an empty part to an Audio track?**
+
+Why would you want to do that?
+
+Empty parts can be created in Midi tracks, using the Shortcut **CTRL + Enter**, and will appear at the current playback cursor position. Audio track will not accept empty parts, so for an Audio part to appear, it must be recorded, or imported.
+
+________________________________________________________
+
+**I'm not getting the Amber Midi light appearing in the track header, when i play my midi keyboard, and i'm sure i've got everything connected correctly.**
+
+Make sure the track is record-armed.
+
+**I can't record audio into my Audio track, and i'm definitely sure i've got all my ports and connections made correctly.**
+
+See above.
+
+**For any track to receive input, it must be record-armed.**
+
+_________________________________________________________
