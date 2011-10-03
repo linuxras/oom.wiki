@@ -62,6 +62,13 @@ In OOStudio, whatever the mode for program change midimaps may be set to in the 
 
 The **Default** setting will use the lscp mode already present in the .lscp file.
 
+Here's a gif showing the three dropdown menus content.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new.gif]]
+
+
+
 <h3>Recommended Commands</h3>
 
 Both Jackd and Linuxsampler are core apps in our OOM studio setups, and as such, we've given them dedicated text boxes, in which users can add their specific command line options for their own studio setup. Each has a checkbox, to run the command or not, as some users may want to, for example, keep Jackd running, outside of a session, all the time, and others not. 
