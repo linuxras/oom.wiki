@@ -38,6 +38,8 @@ By default, OOM is set with a 1 bar duration for any new project, with no as yet
 
 To set an initial value for your project that is greater than one bar, rightclick in a blank area of OOM, and open the entry **The Composer Settings**. On the left of this toolbar, you'll see a value box for number of bars. Click in it, and type your new numerical preference.
 
+If you wish to use a greater than 1 bar default for OOM, then make the change, and save OOM as something like "template.oom". When you load OOM from OOStudio, select the path to that new template.oom file, and save the session as a template. Each saved session has it's own folder and is self-contained. When a session is created, it **copies** .lscp and .oom files into a new folder, so your template will be safe, and not overwritten.
+
 ______________________________________________________
 
 **Where's the .deb for Ubuntu, the .rpm, the.....**
