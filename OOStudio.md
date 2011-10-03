@@ -97,7 +97,7 @@ Creating a Template is the same procedure as creating a session, but when you've
 
 <h2>Open a Session or Session Template</h2>
 
-To run a session, go to the Open tab, and select you session you want to run, then press the **Open Session** button.
+To run a session, go to the Open tab, and select you session you want to run, then press the **Open Session** button. You can also open a session by double-clicking on the session, and it will load automatically.
 To open a Template, select the Template panel, and choose the template you want.
 
 *Note. If you've spent time and effort building a template, it makes little sense to run a template session. A much better option from our experience, and it's the reason OOStudio is built this way, is to go to the Create New tab, and create a new session using a template as the base for the session. Spoiling a Template is frustrating enough, more so if contains hundreds of midi and audio port connections, and with OOStudio, there's no need to jeopardize your hard work.*
