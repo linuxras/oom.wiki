@@ -19,7 +19,7 @@ This is more than likely because you're using versions of Liblscp, Libgig, and L
 When building Linuxsampler, libgig, and liblscp, make sure the system tool **libtools** is up to date.
 
 
-See here for build details, and SVN paths:
+See here for build details, and Linuxsampler SVN paths:
 
 
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
