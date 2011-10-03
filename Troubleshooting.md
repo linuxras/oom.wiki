@@ -16,7 +16,7 @@ Thanks, from the OpenOctave team.
 
 This is more than likely becuase you're using versions of Liblscp, Libgig, and Linuxsampler, that are out of date. SFZ is recent addition to the Linuxsampler framework, and user should install Linuxsampler from svn to pick up the changes.
 
-When building Linuxsampler, libgig, and liblscp, make sure the system tool "libtool" is up to date.
+When building Linuxsampler, libgig, and liblscp, make sure the system tool **libtools** is up to date.
 
 
 See here for build details, and SVN paths:
