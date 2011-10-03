@@ -6,6 +6,8 @@ ________________________________
 
 [ **FAQ**](https://github.com/ccherrett/oom/wiki/FAQ)
 
+[ **Troubleshooting**](https://github.com/ccherrett/oom/wiki/Troubleshooting)
+
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
 
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)

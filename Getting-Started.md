@@ -27,6 +27,9 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 [ **FAQ**](https://github.com/ccherrett/oom/wiki/FAQ)
 
 
+[ **Troubleshooting**](https://github.com/ccherrett/oom/wiki/Troubleshooting)
+
+
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
 
 * OpenOctave Midi and Audio Sequencer
