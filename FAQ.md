@@ -75,7 +75,7 @@ See above.
 
 _________________________________________________________
 
-**My girlfriend's taken the 4 wheel drive, and my 18 foot dinghy, and gone fishing for the weekend**
+**My girlfriend's taken the 4 wheel drive, and my 18 foot dinghy, and gone fishing for the weekend.**
 
 Sounds like you've missed the boat.....
 
