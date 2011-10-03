@@ -17,10 +17,11 @@ In addition to the above, users can switch sessions whenever they wish by bringi
 
 When a new session is created, and run, OOM opens with a project of the same name. Each session is saved as a folder, and all the files associated with that project are stored in the same folder, so an OOStudio session is completely independent of other sessions.
 
+OOStudio also has an import a session or template feature that gives you the real security of back-up sessions. When you've created a session that you wish to backup, open it in the create new tab, then copy it, specifying a backup location. Easy.
 
-The functions and layout of OOStudio is as follows:
+If all goes wrong in your system for some reason, you can import the backups directly into the session lists, and you're good to go again.
 
-The OOStudio user interface comprises 3 tabs, **Open**, **Create New**, and **Status**.
+Safe.
 
 
 <h2>Open Tab</h2>
