@@ -77,8 +77,8 @@ _________________________________________________________
 
 **My girlfriend's taken the 4 wheel drive, and my 18 foot dinghy, and gone fishing for the weekend.**
 
-Sounds like you've missed the boat.....
+Sounds like you've missed the boat, or....
 
-Order pizza, stock up the studio fridge with fresh orange juice, open OOmidi-2011, and enjoy yourself!
+you can order pizza, stock up the studio fridge with fresh orange juice, open OOmidi-2011, and enjoy yourself!
 
 __________________________________________________________
