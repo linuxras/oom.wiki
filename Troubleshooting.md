@@ -58,3 +58,24 @@ We've tested this setup extensively, and know it works. You'll not only get a de
 <h2>OOStudio crashes when i try to start with Jack, because ALSA is already being used somewhere else</h2>
 
 When starting OOStudio, make sure ALSA is not busy somewhere else, and you can start JACK ok. We're aware of this problem, and working on it.
+
+
+<h2>Trying RTC timer...
+RtcTimer::setTimerFreq(): cannot set tick on /dev/rtc: Permission denied</h2>
+
+This error comes up when the RTC device on your system does not have permissions set correctly. To solve this, Type the following:
+
+        chmod 660 /dev/rtc
+        chgrp audio /dev/rtc
+
+NOTE: Alsa now uses the HPET timer, and adds a symlink for RTC based applications.
+
+make sure OOMidi can set the rtc clock:
+            
+             echo 8192 > /proc/sys/dev/rtc/max-user-freq
+           
+check the max-user-freq is correctly set by typing:
+            
+             cat /proc/sys/dev/rtc/max-user-freq
+
+
