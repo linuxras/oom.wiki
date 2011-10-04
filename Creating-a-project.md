@@ -35,6 +35,9 @@ Midi in OOM is, like any track based component, comprised of inputs and outputs.
 [ **Instrument Sets** ](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
 
 
+If you're happy with the default GM instrument set for now in your enthusiasm to get OOM open, then move on to the next section.
+
+
 <h2>Creating Midi Ports</h2>
 
 When you've created one or more instrument sets of your choice, if you don't wish to use the standard GM set, go to the menu Global Settings, and select the option **Connections Manager**. Shortcut is **F2**
