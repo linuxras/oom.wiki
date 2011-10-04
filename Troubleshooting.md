@@ -63,25 +63,32 @@ When starting OOStudio, make sure ALSA is not busy somewhere else, and you can s
 <h2>Trying RTC timer...
 RtcTimer::setTimerFreq(): cannot set tick on /dev/rtc: Permission denied</h2>
 
-This error comes up when the RTC device on your system does not have permissions set correctly. To solve this, Type the following:
+This error comes up when the RTC device on your system does not have permissions set correctly. To solve this, pick the command line options that suit your current setup:
+
+For much older alsa versions that don't have the HPET system included:
 
         chmod 660 /dev/rtc
         chgrp audio /dev/rtc
 
-NOTE: Alsa now uses the HPET timer, and adds a symlink for RTC based applications. 
-For newer kernels with the portable rtc interface
+
+Newer Alsa versions now use the HPET timer, and add a symlink for RTC based applications. 
+For newer kernels with the HPET portable rtc interface:
             
         chmod 660 /dev/rtc0
         chgrp audio /dev/rtc0
 
 
-make sure OOMidi can set the rtc clock:
+
+Make sure OOMidi can set the rtc clock in the old format:
             
              echo 8192 > /proc/sys/dev/rtc/max-user-freq
            
 check the max-user-freq is correctly set by typing:
             
              cat /proc/sys/dev/rtc/max-user-freq
+
+
+
 
 For the newer HPET symlinked RTC, or straight HPET:
 
