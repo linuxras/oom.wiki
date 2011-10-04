@@ -107,7 +107,7 @@ Check this with:
 
 or:
 			
-             cat /proc/sys/dev/hpet/max-user-freq**
+             cat /proc/sys/dev/hpet/max-user-freq
 
 
 
