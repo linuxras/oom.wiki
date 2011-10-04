@@ -169,11 +169,6 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
 
 
 
-
-
-
- 
-
 <h2>Compiling OOMidi-2011 from source</h2>
 
 
