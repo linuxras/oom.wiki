@@ -82,3 +82,11 @@ Sounds like you've missed the boat, or....
 you can order pizza, stock up the studio fridge with fresh orange juice, open OOmidi-2011, and enjoy yourself!
 
 __________________________________________________________
+
+**Can i import projects from other application formats into OOM?**
+
+No.
+
+For any project that has audio, you can use our import audiofile feature. At this time it's not our focus.
+
+For any project that contains midi, export the project as a midifile, and import into OOM.
