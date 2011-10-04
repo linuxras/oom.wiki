@@ -34,6 +34,6 @@ If the IR plugin is inserted in an Aux, and the presend flag in each track is ch
 
 At the OpenOctave Project, we use Samplicity IRs from the M7 series for much of our work. They were created by Peter Roos, a name familiar to many as a craftsman with IR creation, and can be downloaded from here:
 
-http://www.samplicity.com/bricasti-m7-impulse-responses/
+[ **Samplicity M7** ](http://www.samplicity.com/bricasti-m7-impulse-responses/)
 
-These IRs are free, but we ask users to respect Peter's wishes not to host the IR's anywhere else and when recommending the Samplicity set to others, as you surely will, you provide the link to his site, not the files themselves.
+*These IRs are free, but we ask users to respect Peter's wishes not to host the IR's anywhere else, and when recommending the Samplicity set to others, as you surely will, you provide the link to his site, not the files themselves.*
