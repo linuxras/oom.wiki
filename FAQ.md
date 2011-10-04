@@ -20,6 +20,16 @@ We use Linuxsampler as part of our project pipeline, and any additional synths, 
 We are considering adding support for LV2 based synths in the future, like the calf organ, but there's no time set when this may or may not happen.
 __________________________________________________
 
+**Can i import projects from other application formats into OOM?**
+
+No.
+
+For any project that has audio, you can use our import audiofile feature. At this time a converter is not our focus.
+
+For any project that contains midi, export the project as a midifile, and import into OOM.
+
+___________________________________________________
+
 **What's the deal with plugins?**
 
 We support LV2 effects plugins, and Ladpsa effects.
@@ -83,10 +93,3 @@ you can order pizza, stock up the studio fridge with fresh orange juice, open OO
 
 __________________________________________________________
 
-**Can i import projects from other application formats into OOM?**
-
-No.
-
-For any project that has audio, you can use our import audiofile feature. At this time it's not our focus.
-
-For any project that contains midi, export the project as a midifile, and import into OOM.
