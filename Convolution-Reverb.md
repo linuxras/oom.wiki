@@ -1,8 +1,10 @@
 *Note some images in this page have been automatically reduced to fit.*
 
-Convolution Reverb can be added to OOM using a plugin, and the one we use is IR LV2, built by Tom Szilagyi. (version 3) The IR plugin is added to an Aux Buss, and Impulse Reverbs are loaded into the plugin.
+Convolution Reverb can be added to OOM using a plugin, and the one we use is IR LV2, built by Tom Szilagyi. (version 3) 
 
 As an example use case, we describe the use of the plugin as follows:
+
+The IR plugin is added to an Aux Buss, and Impulse Reverbs are loaded into the plugin.
 
 In the Aux send select the FX tab, rightclick on an entry, and menu will appear in which you select **new** if you are inserting a plugin for the first time, or **change** if you are replacing an existing plugin.
 
