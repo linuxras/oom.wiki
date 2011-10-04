@@ -14,7 +14,7 @@ ________________________________
 
 * [Menu](https://github.com/ccherrett/oom/wiki/Getting-Started)
 * [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
-
+* [ **Convolution Reverb** ](https://github.com/ccherrett/oom/wiki/Convolution-Reverb)
 
 [ **Creating a project** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 
