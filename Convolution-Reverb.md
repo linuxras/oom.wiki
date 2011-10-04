@@ -32,6 +32,8 @@ The above is a very simple use case as one among many. The IR plugin can also be
 
 If the IR plugin is inserted in an Aux, and the presend flag in each track is checked off, then the Aux send is now  a **postsend**, and will directly affect the signal coming out of the buss. This opens other possible use cases for users.
 
+<h3>Impulse Responses</h3>
+
 At the OpenOctave Project, we use Samplicity IRs from the M7 series for much of our work. They were created by Peter Roos, a name familiar to many as a craftsman with IR creation, and can be downloaded from here:
 
 [ **Samplicity M7** ](http://www.samplicity.com/bricasti-m7-impulse-responses/)
