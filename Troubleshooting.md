@@ -83,7 +83,7 @@ check the max-user-freq is correctly set by typing:
             
              cat /proc/sys/dev/rtc/max-user-freq
 
-and for for HPET symlinked RTC, or straight HPET:
+For the newer HPET symlinked RTC, or straight HPET:
 
             
              echo 2048 >/sys/class/rtc/rtc0/max_user_freq
@@ -92,7 +92,9 @@ or:
             
              echo 2048 >/proc/sys/dev/hpet/max-user-freq
 			
-check this with:
+
+
+Check this with:
 			
              cat /sys/class/rtc/rtc0/max_user_freq
 
