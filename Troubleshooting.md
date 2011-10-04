@@ -68,7 +68,12 @@ This error comes up when the RTC device on your system does not have permissions
         chmod 660 /dev/rtc
         chgrp audio /dev/rtc
 
-NOTE: Alsa now uses the HPET timer, and adds a symlink for RTC based applications.
+NOTE: Alsa now uses the HPET timer, and adds a symlink for RTC based applications. 
+For newer kernels with the portable rtc interface
+            
+        chmod 660 /dev/rtc0
+        chgrp audio /dev/rtc0
+
 
 make sure OOMidi can set the rtc clock:
             
@@ -77,5 +82,23 @@ make sure OOMidi can set the rtc clock:
 check the max-user-freq is correctly set by typing:
             
              cat /proc/sys/dev/rtc/max-user-freq
+
+and for for HPET symlinked RTC, or straight HPET:
+
+            
+             echo 2048 >/sys/class/rtc/rtc0/max_user_freq
+
+or:
+            
+             echo 2048 >/proc/sys/dev/hpet/max-user-freq
+			
+check this with:
+			
+             cat /sys/class/rtc/rtc0/max_user_freq
+
+or:
+			
+             cat /proc/sys/dev/hpet/max-user-freq**
+
 
 
