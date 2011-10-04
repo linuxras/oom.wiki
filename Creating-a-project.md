@@ -37,7 +37,7 @@ Midi in OOM is, like any track based component, comprised of inputs and outputs.
 
 If you're happy with the default GM instrument set for now in your enthusiasm to get OOM open, then move on to the next section.
 
-*Note. We've created default files for working with the CC licensed Sonatina Symphony Orchestra (SSO), called oomidi-templates. If you want a fast and easy setup to see and hear how OOM works, then see the Installing OOM page for instructions on how to install the SSO, and starting OOM from OOStudio, our in-house built Session Manager.*
+*Note. We've created default files for working with the CC licensed Sonatina Symphony Orchestra (SSO), called oomidi-templates. If you want a fast and easy setup to see and hear how OOM works, then see the Installing OOM page for instructions on how to install the SSO, and starting OOM from OOStudio, our in-house built Session Manager, and pre-built Sonatina Instrument Sets, and an .lscp file to run in Linuxsampler. Please ensure, if you choose this path, to that you follow the instructions for installing the latest version of Linuxsampler, and associated libs on the same page.*
 
 
 <h2>Creating Midi Ports</h2>
