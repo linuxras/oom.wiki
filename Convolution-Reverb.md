@@ -26,3 +26,8 @@ The native interface for the plugin will appear:
 This picture shows an IR already loaded, selected from the browser menu below the visual representation of the wave.
 
 
+Because, in this example use case, the IR plugin is loaded in an Aux, an Aux knob will appear in every Audio track type capable of hosting Aux sends, and each track or buss can access the plugin, and apply some effect. By default Aux sends in OOM are **Presend**, which means the signal coming into a buss (for example) is routed out through the send, and through the buss gain slider, but as a Presend, any value that is applied to the send does NOT effect the signal going through the buss gain slider.
+
+The above is a very simple use case as one among many. The IR plugin can also be added to the MASTER as a direct plugin which will influence the MASTER output, or an IR plugin can also be added to individual busses. 
+
+If the IR plugin is inserted in an Aux, and the presend flag in each track is checked off, then the Aux send is now  a **postsend**, and will directly affect the signal coming out of the buss. This opens other possible use cases for users.
