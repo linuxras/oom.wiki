@@ -65,10 +65,10 @@ It's better for all concerned that the expertise of distro specific packagers do
 
 Packages currently available or soon to be available.
 
-* Gentoo (use our oomidi overlay. Thanks Goran)
-* Arch-AUR (naturally, and the updated tarball should follow shortly. Those fellas are sharp, which is great for users.)
-* AVlinux (Gmaq has told us he'll have something soon. Thanks Gmaq)
-* Opensuse (Dave Plater has told us he'll work on a package as soon as he can. Thanks Dave)
+* **Gentoo** (use our oomidi overlay. Thanks Goran)
+* **Arch-AUR** (naturally, and the updated tarball should follow shortly. Those fellas are sharp, which is great for users.)
+* **AVlinux** (Gmaq has told us he'll have something soon. Thanks Gmaq)
+* **Opensuse** (Dave Plater has told us he'll work on a package as soon as he can. Thanks Dave)
 
 _______________________________________________________
 
