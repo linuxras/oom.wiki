@@ -2,7 +2,7 @@
 
 Convolution Reverb can be added to OOM using a plugin, and the one we use is IR LV2, built by Tom Szilagyi. (version 3) His website is [ **here** ](http://factorial.hu/plugins/lv2/ir)
 
-As an example use case, we describe the use of the plugin as follows:
+As just one example use case, we describe the use of the plugin as follows:
 
 The IR plugin is added to an Aux Buss, and Impulse Reverbs are loaded into the plugin.
 
