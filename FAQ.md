@@ -36,7 +36,7 @@ We support LV2 effects plugins, and Ladpsa effects.
 
 For more information about using plugins in OOM, go to:
 
-https://github.com/ccherrett/oom/wiki/Plugins
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 Please note we're in the process of removing DSSI from OOM, so do NOT build with DSSI enabled. It won't work, and will crash OOM if you attempt load a DSSI plugin. 
 
