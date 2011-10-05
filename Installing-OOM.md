@@ -27,7 +27,12 @@ Download the OpenOctaveMidi-2011 source code from here:
 <br />
 <br />
 
-*See the News page for distro specific packages that have been built by distro packaging specialists. We supply the source code tarball, and they do the rest.* 
+*See the section below for distro specific packages that have been built by distro packaging specialists. We supply the source code tarball, and they do the rest. Note that we have no direct affiliation with distros, of a formal nature or endorsement, but an informal one in the spirit of working together as part of as Linux community* 
+
+Arch-AUR
+
+
+
 
 *This page contains the following sections:*
 
