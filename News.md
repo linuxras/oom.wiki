@@ -8,6 +8,8 @@ It's here that we'll add occasional updates for users as to where we are, and wh
 
 <h2>It's Alive!</h2>
 
+[[http://www.openoctave.org/sites/default/files/oom_all.png]]
+
 <h3>OOMidi-2011 is out!</h3>
 
 Yes, our latest release is out in the community, and available to users.
