@@ -1,6 +1,9 @@
 **Quick Start Manual Index**
 ________________________________
 
+
+[ **News**](https://github.com/ccherrett/oom/wiki/News)
+
 [ **Home**](https://github.com/ccherrett/oom/wiki)
 
 [ **FAQ**](https://github.com/ccherrett/oom/wiki/FAQ)
