@@ -34,6 +34,9 @@ __________________________________________________________________
 
 <h3>Libre Graphics world OOMidi-2011 article</h3>
 
+
+[[https://github.com/ccherrett/oom/wiki/images/TtkgR.png]]
+
 While our release was still warm, from being fresh out of the oven, Alexandre Prokoudine put together an article about OOMidi-2011 for his well-known and respected Libre Graphics World website. 
 
 [ **Check it out!** ](http://libregraphicsworld.org/blog/entry/openoctavemidi-2011-unveiled-developers-talk-about-the-project)
