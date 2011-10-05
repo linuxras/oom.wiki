@@ -8,7 +8,9 @@ It's here that we'll add occasional updates for users as to where we are, and wh
 
 <h2>It's Alive!</h2>
 
-OOMidi-2011 is out, and we've had positive feedback and a lot of interest from users old and new. It's fantastic to see and hear about others using OOM, and telling us about their experiences. We look forward to hearing masterpieces of music created in OOM, and we'll do our bit to refine the install and use of OOM as much as possible. 
+<h3>OOMidi-2011 is out!</h3>
+
+we've had positive feedback and a lot of interest from users old and new. It's fantastic to see and hear about others using OOM, and telling us about their experiences. We look forward to hearing masterpieces of music created in OOM, and we'll do our bit to refine the install and use of OOM as much as possible. 
 
 Many thanks to the early adopters, and the valuable feedback they continue to give us. It helps all of us, the OpenOctave development team and the OOMidi community!
 
