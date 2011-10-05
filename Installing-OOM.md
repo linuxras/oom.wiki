@@ -23,7 +23,7 @@ If you've previously installed OOM in /usr/local, then files will be found in:
 Download the OpenOctaveMidi-2011 source code from here: 
 <br />
 <br />
-[ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oom-2011.2.tar.gz)
+[ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oom-2011.3.tar.gz)
 <br />
 <br />
 
@@ -174,11 +174,11 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
 <h2>Compiling OOMidi-2011 from source</h2>
 
 
-* Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/oom-2011.2.tar.gz)
+* Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/oom-2011.3.tar.gz)
 * Command line to unpack source: 
 
        
-         tar zxvf oom-2011.2.tar.gz
+         tar zxvf oom-2011.3.tar.gz
 
 
 or just use a graphical de-compressor to unpack it somewhere.
