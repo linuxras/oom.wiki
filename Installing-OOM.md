@@ -35,7 +35,7 @@ Download the OpenOctaveMidi-2011 source code from here:
 If the logo or name of your distro is added here, it means there's a package. Please install from your normal package installer.
 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]] 
+[[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]] Arch-AUR
 <br />
 
 
