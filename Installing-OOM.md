@@ -31,11 +31,11 @@ Download the OpenOctaveMidi-2011 source code from here:
 
 *See below for distro specific OOMidi-2011 packages that have been built by distro packaging specialists. We supply the source code tarball, and they do the rest. Note that in accordance with trademark or licencing policy for the use of TM or other licensed logos on our wiki, we confirm we have no direct affiliation with the logo rightsholders of a formal nature, but an informal one in the spirit of working together as part of the greater Linux community* 
 
-Arch-AUR
+**Arch-AUR** oomidi 2011.2-1
 
 
 
-
+<br />
 *This page contains the following sections:*
 
 * **OpenOctave Midi and Audio Sequencer**
