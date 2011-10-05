@@ -10,16 +10,21 @@ It's here that we'll add occasional updates for users as to where we are, and wh
 
 <h3>OOMidi-2011 is out!</h3>
 
-we've had positive feedback and a lot of interest from users old and new. It's fantastic to see and hear about others using OOM, and telling us about their experiences. We look forward to hearing masterpieces of music created in OOM, and we'll do our bit to refine the install and use of OOM as much as possible. 
+Yes, our latest release is out in the community, and available to users.
 
-Many thanks to the early adopters, and the valuable feedback they continue to give us. It helps all of us, the OpenOctave development team and the OOMidi community!
+We've had positive feedback already and a LOT of interest from users old and new. It's fantastic to see and hear about others using OOM, and telling us about their experiences. We look forward to hearing masterpieces of music created in OOM, and we'll do our bit to refine the install and use of OOM as much as possible, so you can enjoy your musicmaking even more.
 
-We were most amused, but not surprised, to see the Arch team got the first packaged version of OOMidi out to their users. Well done fellas, you're just too sharp for the rest of us!
+Many many thanks to the early adopters, and the valuable feedback they continue to give us. It helps all of us, the OpenOctave development team and the OOMidi community!
 
+<br />
+We were most amused, but not at all surprised, to see the Arch team got the first packaged version of OOMidi out to their users. Well done fellas, you're just too sharp for the rest of us!
 
+<br />
 Thanks to all packagers who have been keen to see OOMidi built for their users, and we hope those users continue to appreciate the efforts packagers make on their behalf. We hope to see other distro versions of OOMidi appear in the very near future. Who's going to be next!?
 
 Stay tuned!
+
+<br /><br />
 
 
 __________________________________________________________________
