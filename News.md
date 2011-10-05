@@ -21,7 +21,7 @@ Many many thanks to the early adopters, and the valuable feedback they continue 
 Install OOmidi-2011, and you can become an "OOMer" too!
 
 <br />
-We were most amused, but not at all surprised, to see the Arch team got the first packaged version of OOMidi out to their users. Well done fellas, you're just too sharp for the rest of us!
+We were most amused, but not at all surprised, to see the **Arch** team got the first packaged version of OOMidi out to their users. Well done fellas, you're just too sharp for the rest of us!
 
 <br />
 Thanks to all packagers who have been keen to see OOMidi built for their users, and we hope those users continue to appreciate the efforts packagers make on their behalf. We hope to see other distro versions of OOMidi appear in the very near future. Who's going to be next!?
