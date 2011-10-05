@@ -43,6 +43,9 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
+* [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
+* [ **Convolution Reverb** ](https://github.com/ccherrett/oom/wiki/Convolution-Reverb)
+
 
 <h2>Creating a Project</h2>
 

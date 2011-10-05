@@ -1,4 +1,4 @@
-[[Home]]
+[ **Home** ](https://github.com/ccherrett/oom/wiki)
 
 Welcome to our News page.
 
@@ -6,7 +6,42 @@ It's here that we'll add occasional updates for users as to where we are, and wh
 
 
 
-__________________________________________________
+<h2>It's Alive!</h2>
+
+[[http://www.openoctave.org/sites/default/files/oom_all.png]]
+
+<h3>OOMidi-2011 is out!</h3>
+
+Yes, our latest release is out in the community, and available to users.
+
+We've had great positive feedback already and a LOT of interest from users old and new. It's fantastic to see and hear about others using OOM, and telling us about their experiences. We look forward to hearing masterpieces of music created in OOM, and we'll do our bit to refine the install and use of OOM as much as possible, so you can enjoy your musicmaking even more.
+
+Many many thanks to the early adopters, and the valuable feedback they continue to give us. It helps all of us, the OpenOctave development team and the OOMidi community!
+
+Install OOmidi-2011, and you can become an "OOMer" too!
+
+<br />
+We were most amused, but not at all surprised, to see the Arch team got the first packaged version of OOMidi out to their users. Well done fellas, you're just too sharp for the rest of us!
+
+<br />
+Thanks to all packagers who have been keen to see OOMidi built for their users, and we hope those users continue to appreciate the efforts packagers make on their behalf. We hope to see other distro versions of OOMidi appear in the very near future. Who's going to be next!?
+
+Stay tuned!
+
+<br /><br />
+
+__________________________________________________________________
+
+<h3>Libre Graphics world OOMidi-2011 article</h3>
+
+While our release was still warm, from being fresh out of the oven, Alexandre Prokoudine put together an article about OOMidi-2011 for his well-known and respected Libre Graphics World website. 
+
+[ **Check it out!** ](http://libregraphicsworld.org/blog/entry/openoctavemidi-2011-unveiled-developers-talk-about-the-project)
+
+
+__________________________________________________________________
+
+
 
 Had a test this week of Gabriel Benningfield's Composite LV2 plugin, and it went pretty well. For those users who struggle sometimes with the timing in Hydrogen, Gabriel has used the backend, added jackmidi and built the LV2. 
 

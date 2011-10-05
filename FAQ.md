@@ -36,7 +36,7 @@ We support LV2 effects plugins, and Ladpsa effects.
 
 For more information about using plugins in OOM, go to:
 
-https://github.com/ccherrett/oom/wiki/Plugins
+[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
 
 Please note we're in the process of removing DSSI from OOM, so do NOT build with DSSI enabled. It won't work, and will crash OOM if you attempt load a DSSI plugin. 
 
@@ -67,6 +67,11 @@ Packages currently available or soon to be available.
 
 * **Gentoo** (use our oomidi overlay. Thanks Goran)
 * **Arch-AUR** (naturally, and the updated tarball should follow shortly. Those fellas are sharp, which is great for users. Thanks fellas.)
+
+UPDATE: Arch-AUR have not waited around for the sun to come up, they have a package created for OOMidi-2011.2-1.
+
+Thanks fellas! http://aur.archlinux.org/packages.php?ID=46430
+
 * **AVlinux** (Gmaq has told us he'll have something soon. Thanks Gmaq)
 * **Opensuse** (Dave Plater has told us he'll work on a package as soon as he can. Thanks Dave)
 

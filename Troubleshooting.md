@@ -2,7 +2,7 @@ This is our troubleshooting page, where we document some of the challenges users
 
 In our Linux world we are fortunate to have a lot of user choice in distro, window manager, versions of system apps and libraries, and so on. Usually things go together well, but sometimes a combination of hardware and/or software can throw up the occasional problem.
 
-We hope that this page will go some way towards helping users get over some common issues other users have discovered, and help us make some tweaks to OpenOctaveMidi-2011 to aid you in your build/install, and running exeripence. This is by no means a complete list of issues and solutions, so if you discover a problem, and a solution, please let us know, so all of us in the OpenOctave community can help our fellow users.
+We hope that this page will go some way towards helping users get over some common issues other users have discovered, and help us make some tweaks to OpenOctaveMidi-2011 to aid you in your build/install, and running experience. This is by no means a complete list of issues and solutions, so if you discover a problem, and a solution, please let us know, so all of us in the OpenOctave community can help our fellow users.
 
 Thanks, from the OpenOctave team.
 
@@ -58,3 +58,56 @@ We've tested this setup extensively, and know it works. You'll not only get a de
 <h2>OOStudio crashes when i try to start with Jack, because ALSA is already being used somewhere else</h2>
 
 When starting OOStudio, make sure ALSA is not busy somewhere else, and you can start JACK ok. We're aware of this problem, and working on it.
+
+
+<h2>Trying RTC timer...
+RtcTimer::setTimerFreq(): cannot set tick on /dev/rtc: Permission denied</h2>
+
+This error comes up when the RTC device on your system does not have permissions set correctly. To solve this, pick the command line options that suit your current setup:
+
+For much older alsa versions that don't have the HPET system included:
+
+        chmod 660 /dev/rtc
+        chgrp audio /dev/rtc
+
+
+Newer Alsa versions now use the HPET timer, and add a symlink for RTC based applications. 
+For newer kernels with the HPET portable rtc interface:
+            
+        chmod 660 /dev/rtc0
+        chgrp audio /dev/rtc0
+
+
+
+Make sure OOMidi can set the rtc clock in the old format:
+            
+             echo 8192 > /proc/sys/dev/rtc/max-user-freq
+           
+check the max-user-freq is correctly set by typing:
+            
+             cat /proc/sys/dev/rtc/max-user-freq
+
+
+
+
+For the newer HPET symlinked RTC, or straight HPET:
+
+            
+             echo 2048 >/sys/class/rtc/rtc0/max_user_freq
+
+or:
+            
+             echo 2048 >/proc/sys/dev/hpet/max-user-freq
+			
+
+
+Check this with:
+			
+             cat /sys/class/rtc/rtc0/max_user_freq
+
+or:
+			
+             cat /proc/sys/dev/hpet/max-user-freq
+
+
+
