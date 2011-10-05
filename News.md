@@ -1,4 +1,4 @@
-[[Home]]
+[ **Home** ](https://github.com/ccherrett/oom/wiki)
 
 Welcome to our News page.
 
