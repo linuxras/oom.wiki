@@ -18,11 +18,11 @@ We hope you enjoy using OOMidi-2011!
 
 To subscribe to the announce mailing list, send an email to:
 
-announce-subscribe@openoctave.org
+**announce-subscribe@openoctave.org**
 
 and then send mail to:
 
-announce@openoctave.org
+**announce@openoctave.org**
 
 
 
