@@ -138,6 +138,8 @@ Alex Stone
 
 Goran Mekic
 
+with contributions from Vlada, and our team of users testing OOMidi and giving us great feedback.
+
 
 If you'd like to join the team, as a contributor, be it coding, or additional important contribution (all tasks are treated with equal importance at OOM, however big or small), then please contact us at:
 
