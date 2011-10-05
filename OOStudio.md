@@ -11,21 +11,22 @@ OOStudio is our in-house OOM session manager, and has been built to reduce the a
 
 <h2>Features</h2>
 
-OOStudio is a one action session manager, that automatically starts applications in a specified order, bringing up an entire OOM project session. From initializing Jackd to starting OOM with a designated project, OOStudio goes through your session profile step by step. Once up and running, OOStudio sits in your toolbar or dock, and you can access it at any time to check the status of your session.
+OOStudio is a one action session manager, that automatically starts applications in a specified order, bringing up an entire OOM project session. From initializing Jackd to starting OOM with a designated project, OOStudio goes through your session profile step by step. Once up and running, OOStudio sits in your toolbar as a tray icon, and you can access it at any time to check the status of your session. As well as the OpenOctave Project core applications we use, you can also add, in the custom commands section, other external apps that you wish to run in the session.
 
-In addition to the above, users can switch sessions whenever they wish by bringing up the OOStudio GUI from the icon in the dock, selecting a new session, and opening it. The previous sessions will be closed, and the new one will commence. Right click the icon and select **Restore**.
+In addition to the above, users can switch sessions whenever they wish by bringing up the OOStudio GUI from the icon in the dock, selecting a new session, and opening it. The previous sessions will be closed, and the new one will commence. Right click the icon and select **Restore**. If you're opening a new session while the previous one is still running, and you haven't saved, you'll get a prompt asking you to either save or not.
 
 When a new session is created, and run, OOM opens with a project of the same name. Each session is saved as a folder, and all the files associated with that project are stored in the same folder, so an OOStudio session is completely independent of other sessions.
 
+OOStudio also has an import a session or template feature that gives you the real security of back-up sessions. When you've created a session that you wish to backup, select it in the create new tab from the Template drop down menu, which will create a copy of the Template or Session, as you will see in the Name field, rename it with something like "My Masterpiece-backup-10-2011", then specify your backup location. Easy.
 
-The functions and layout of OOStudio is as follows:
+If all goes wrong in your system for some reason, you can import the backups directly into the session directory in the Open tab, and you're off and running again.
 
-The OOStudio user interface comprises 3 tabs, **Open**, **Create New**, and **Status**.
+Safe.
 
 
 <h2>Open Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/oostudio-open.png]]
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-session-template.gif]]
 
 
 The Open tab contains 2 panels, called **Sessions** , and **Templates** , and as common sense implies, one is for Sessions, and the other for session Templates. To start a session, go to the session panel, select an entry, and press **Open Session** .
@@ -43,24 +44,35 @@ To open a Template, go to the Templates panel, and select an entry to open a Tem
 The Create New tab is your session build tab, where you put together a complete session comprised of all the apps, and their initial settings that you want. Here at the OpenOctaveProject we've build sessions based on extremely large, but fairly static session maps, as they don't change much from one session to another. Other users may have more dynamic requirements where sessions differ more markedly, and OOStudio is built to accommodate this as well. 
 
 
-**Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another.
+* **Template** No session manager would be complete without a means to store sessions as Templates, and used as a basis for creating new sessions, particularly if your sessions, like ours, tend to use the same components from one session to another. Ours goes one step further, and allows you to select an existing session, and copy that as a new session. 
 
-**Name** This is the name of the session you are creating.
+*A good example of the usefulness of this feature, is making session backups, then storing them somewhere else. As OOStudio has an import template or session feature, you can locate the backup and add it to the session directory should something go wrong in your system, and backups are required.*
+
+* **Edit Mode** You can create a new session or update an existing one using this menu. Select the option you want. 
+
+* **Name** This is the name of the session you are creating.
 
 
-**Location** This is the location of the directory where you want to store the session file, and you browse for a directory using the Browse button on the right. 
+* **Location** This is the location of the directory where you want to store the session file, and you browse for a directory using the Browse button on the right. 
 
-**OOM** This is the location of the directory where you select the .oom file you wish to use in the session, and you browse for the file using the browse button on the right.
+* **OOM** This is the location of the directory where you select the .oom file you wish to use in the session, and you browse for the file using the browse button on the right.
 
-**LSCP File** This is the Linuxsampler lscp file location, and you can, using the browse button on the right, choose where you normally store your .lscp files.
+* **LSCP File** This is the Linuxsampler lscp file location, and you can, using the browse button on the right, choose where you normally store your .lscp files.
 
-**LSCP Mode** Linuxsampler users will know that loading program changes in midimaps, or when a gig or SFZ file is loaded directly into a channel, can be done so using 4 modes, **Default**, **Persistent**, **On Demand**, and **On Demand Hold**.
+* **LSCP Mode** Linuxsampler users will know that loading program changes in midimaps, or when a gig or SFZ file is loaded directly into a channel, can be done so using 4 modes, **Default**, **Persistent**, **On Demand**, and **On Demand Hold**.
 
 *For a more thorough explanation of the 4 loading modes, visit our Linuxsampler wiki page here: [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)*
 
 In OOStudio, whatever the mode for program change midimaps may be set to in the .lscp file, this can be overridden for the session, using the **LSCP Mode** dropdown mode menu. Select the mode you want, and each time the session is started, the mode specified for the session will be applied.
 
 The **Default** setting will use the lscp mode already present in the .lscp file.
+
+Here's a gif showing the three dropdown menus content.
+
+
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new.gif]]
+
+
 
 <h3>Recommended Commands</h3>
 
@@ -85,7 +97,7 @@ Creating a Template is the same procedure as creating a session, but when you've
 
 <h2>Open a Session or Session Template</h2>
 
-To run a session, go to the Open tab, and select you session you want to run, then press the **Open Session** button.
+To run a session, go to the Open tab, and select you session you want to run, then press the **Open Session** button. You can also open a session by double-clicking on the session, and it will load automatically.
 To open a Template, select the Template panel, and choose the template you want.
 
 *Note. If you've spent time and effort building a template, it makes little sense to run a template session. A much better option from our experience, and it's the reason OOStudio is built this way, is to go to the Create New tab, and create a new session using a template as the base for the session. Spoiling a Template is frustrating enough, more so if contains hundreds of midi and audio port connections, and with OOStudio, there's no need to jeopardize your hard work.*
@@ -93,13 +105,10 @@ To open a Template, select the Template panel, and choose the template you want.
 To Delete an existing session, press the **Delete Session** button. 
 
 
-(The Open Tab with 2 pics, for session and template)
-
-
 <h2>Status</h2>
 
 [[https://github.com/ccherrett/oom/wiki/images/oostudio-status.png]]
 
-The Status Tab is a running log of the session startup process, and documents process and errors. An entry that has a clear or white background in the command column is a process, and one that has a red background is an error, so you can see at a glance if there's a problem with your session.
+The Status Tab is a running log of the session startup process, and documents process and errors. The first column, **command** denotes the application, the second, **level** shows a message definition, whether it's INFO, or ERROR. The third, **log** gives details for the message, so you have both a summary and an explanation to use if the session failed to load properly, or if it loaded correctly, and you want to check the details of the load.
 
 

@@ -24,7 +24,10 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 [ **Home**](https://github.com/ccherrett/oom/wiki)
 
 
-[ **FAQ**](https://github.com/ccherrett/oom/FAQ)
+[ **FAQ**](https://github.com/ccherrett/oom/wiki/FAQ)
+
+
+[ **Troubleshooting**](https://github.com/ccherrett/oom/wiki/Troubleshooting)
 
 
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
@@ -40,11 +43,8 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
-[ **OOMidi-templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
-
-* Template Set
-* Install Sonatina
-* Starting a Session
+* [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
+* [ **Convolution Reverb** ](https://github.com/ccherrett/oom/wiki/Convolution-Reverb)
 
 
 <h2>Creating a Project</h2>

@@ -1,17 +1,22 @@
 **Quick Start Manual Index**
 ________________________________
 
+
+[ **News**](https://github.com/ccherrett/oom/wiki/News)
+
 [ **Home**](https://github.com/ccherrett/oom/wiki)
 
-[ **FAQ**](https://github.com/ccherrett/oom/FAQ)
+[ **FAQ**](https://github.com/ccherrett/oom/wiki/FAQ)
+
+[ **Troubleshooting**](https://github.com/ccherrett/oom/wiki/Troubleshooting)
 
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
 
 [ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 * [ **Menu** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
-* [ **OOMidi-templates** ](https://github.com/ccherrett/oom/wiki/OOMidi-Templates)
 * [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
+* [ **Convolution Reverb** ](https://github.com/ccherrett/oom/wiki/Convolution-Reverb)
 
 [ **Creating a project** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
 

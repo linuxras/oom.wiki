@@ -6,12 +6,26 @@ This is the new home for OpenOctaveMidi, as part of the OpenOctave Project, a co
 
 OpenOctaveMidi (OOM) is a linux-based classic midi/audio sequencer with a look and feel users will find in commercial equivalents. The midi tools are powerful, and available in a user friendly format favourable to a fast and efficient workflow. With alsa and jack midi, and JACK and ALSA audio capability, as well as comprehensive instrument sets the user can build templates to his or her specific needs, OOM gets the admin out of the way where possible, leaving the user more time to write music, and bring their creativity to life.
 
-We're continuing to improve OOM, including a better, more intelligent, qwerty based workflow, in addition to the usual mouse use, and refining the tools further to reduce the number of unnecessary actions the user needs to carry out. 
+We continue to improve OOM, and are refining the tools further, adding new features on a regular basis as part of our roadmap, so stay tuned!
 
-Stay tuned!
+We hope you enjoy using OOMidi-2011!
+
+<br />
+*See the FAQ and Troubleshooting pages for some responses to popular questions and challenges.*
+
+<br />
+**Note to packagers**. We've created an announce mailing list for news and developments for OOM, including announcements for tarball releases. You may miss the thrills and excitements of our regular mailing list, but the announce ml will keep you informed, so you can package from the latest builds. We hope you take advantage of this, and keep all of our users up to date with the latest features and developments from the OpenOctave team. Thanks.
+
+To subscribe to the announce mailing list, send an email to:
+
+**announce-subscribe@openoctave.org**
+
+and then send mail to:
+
+**announce@openoctave.org**
 
 
-**See the FAQ at the bottom of this page for some response to popular questions.**
+
 
 
 
@@ -56,7 +70,7 @@ To find out more, go to:
 
 We've also done a quick start guide to creating a Linuxsampler template:
 
-[ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+[ **Linuxsampler-wiki** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 <br />
 <br />
 
@@ -124,35 +138,14 @@ Alex Stone
 
 Goran Mekic
 
+with contributions from Vlada, and our team of users testing OOMidi and giving us great feedback.
+
 
 If you'd like to join the team, as a contributor, be it coding, or additional important contribution (all tasks are treated with equal importance at OOM, however big or small), then please contact us at:
 
 ccherrett@openoctave.org
 
 alexstone@openoctave.org
-
-
-<h2>FAQ</h2>
-
-
-**-- checking for module 'jack>=1.95'
---   package 'jack>=1.95' not found**
-
-This messages comes up in our Cmake file, as a check for jack2. We're aware of this, but it won't affect your install. It's on our list.
-
-____________________________________
-
-
-**Help, i can't get sound!**
-
-
-Install our oomidi-templates, and the SSO sample lib, then run oostudio following the instructions here:
-
-
-[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
-
-
-We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
 
 
 

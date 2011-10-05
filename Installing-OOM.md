@@ -7,7 +7,7 @@ Once you've successfully installed OOM, and you wish to start your OOM journey, 
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 
-**Please Note. Remove ALL older oomidi files, including old config files, before installing OOMidi-2011. We've made some structural changes that are NOT compatible with older versions. Thanks**
+**Please Note. Remove ALL older oomidi files, including old config files, before installing OOMidi-2011. We've made some structural changes that are NOT compatible with older versions. Thanks.**
 
 If you've previously installed OOM in /usr/local, then files will be found in:
 
@@ -26,7 +26,20 @@ Download the OpenOctaveMidi-2011 source code from here:
 [ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oom-2011.3.tar.gz)
 <br />
 <br />
+**OpenOctaveMidi is an opensource project, licensed as GPL v2**.
 
+
+*See below for confirmation that distro specific OOMidi-2011 packages have been built by distro packaging specialists. We supply the source code tarball, and they do the rest. Note that in accordance with trademark or licencing policy for the use of TM or other licensed logos on our wiki, we confirm we have no direct affiliation with the logo rightsholders of a formal nature, but an informal one in the spirit of working together as part of the greater Linux community.* 
+<br />
+
+The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
+
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]]    **Arch-AUR**
+<br />
+
+
+<br />
 *This page contains the following sections:*
 
 * **OpenOctave Midi and Audio Sequencer**
@@ -35,6 +48,7 @@ Download the OpenOctaveMidi-2011 source code from here:
 * **Template Set**
 * **Install Sonatina**
 * **Compiling from Source**
+* **Starting OOM from OOStudio**
 * **Starting OOM**
 
 
@@ -78,7 +92,7 @@ Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and 
 
 For those who want to build from source, ensure you have the following installed. 
 
-*Please note.  If some distros provide specifically built packages for OOM, those distros may split required libs and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.*
+*Please note.  If some distros provide specifically built packages for OOM, those distros may split required libs and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packaging specialists.*
 
 
 OOMidi is distributed under the GNU General Public License (GPL).
@@ -93,7 +107,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - libsamplerate >= 0.1.7  http://www.mega-nerd.com/SRC/
 - JACK >= 0.121.0 http://jackaudio.org/download
 - Liblscp >=0.5.6 http://www.linuxsampler.org/
-* For LV2. LV2core, plus the latest **Lilv**, **sord**, and **serd** libraries. **http://www.drobilla.net/**
+* For LV2. The latest LV2core version, plus the latest **Lilv**, **sord**, and **serd** libraries. **http://www.drobilla.net/**
 
 
 *Note. LV2 has changed its libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
@@ -148,6 +162,8 @@ We're still trying to find a more permanent home for the SSO, but for the time b
 
 (Right-click this link and select *open link in new tab*, to open as a new tab in your browser)
 
+Sonatina (SSO) is a CC licensed Sample library of fairly modest size (just over 450MB) built as an Orchestral set, in SFZ format.
+
 
 The sequence to install Sonatina in the correct directory is as follows, and we assume you've downloaded the archive to a folder called Downloads in your home directory:
 
@@ -165,11 +181,6 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
      ls -lah /usr/share/sounds/
 
 
-
-
-
-
- 
 
 <h2>Compiling OOMidi-2011 from source</h2>
 
@@ -204,16 +215,76 @@ Compile OOM with the following command:
       sudo make install 
 
 
+
+
+<h2>Starting OOM from OOStudio</h2>
+
+*The instructions described here, for using the default OOMidi-templates, rely on a correct installation of Sonatina SFZ sample lib, and the latest builds from svn of the Linuxsampler libs, details for which are further up this page.*
+
+
+
+[[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new-1.png]]
+
+To start the default oomidi-template session, type:
+
+        oostudio
+
+
+Select **OOMidi_Orchestral_Template** from the dropdown Template menu, then name the session, and give it a location. 
+
+Press the create new button at the bottom of the window, and a dialog will open asking you if you want to run the session now. Press OK.
+
+OOM will open after Jack and Linuxsampler, and you'll see OOM open with the name of the project session you just created.
+
+
+There are three more steps to take before you get sound, and they are:
+
+* Connect your midi keyboard into OOM
+* Connect your Audio Outputs from OOM
+* Define your midi input for midi tracks
+
+Open the Connections Manager from the Settings menu, or by using the shortcut **F2**
+
+Select the Midi Ports Tab. You'll see existing midi output ports to Linuxsampler, and you'll need to create a new port for your midi input.
+
+Go to the first undefined midi port in the list, which will be line 32.
+
+In the column **D-name**, press the little arrow, and a list will come up of your ALSA input devices, and any JACK midi devices if you're running -Xraw in Jack. Select the entry that is your midi keyboard, or midi input device. Go to the row of buttons on the left, and press the button in the column **I** (This denotes input) Make sure the **O** button is not green, but dark. (off)
+
+Select the Audio Connections tab, and in the middle panel at the top, select Master. There will be 2 entries as our MASTER output is stereo. In the right hand panel you'll see a list of jack ports you can connect to. Select 1, and press connect. Choose the other Master entry in the middle panel, go to the right panel, and choose another jack port, then press connect. In the bottom panel you should have 2 new entries showing Master connected out to your system playback ports, quite possibly **system:playback_1**, and **system:playback_2**.
+
+
+Final step.
+
+Select a midi track, and press the Conductor tab in the Orchestra Pit on the left. At the bottom is a checkbox called Advanced, and if the advanced window is not already visible, check the box.
+
+Just under the output port designation is a button called **In**.
+
+Press it, and a list of ports will come up in a menu. Choose the Midi Input port you just created, and follow into the sub-menu. You'll see a list of midi channels, and an entry near the bottom called **Set Global Channel 1** Select this entry. 
+
+*Global channel 1 sets the midi input channel 1 to all ports at once, or as the name implies, globally. We put this in so you only have to select the input once, instead of doing it for each and every track, manually.*
+
+Remember:
+
+**OOM tracks will only accept input if the track is Record Armed.**
+
+Go to the track header you selected and press the Record button. It will show red.
+
+Play your keyboard, and you should have sound.
+
+If there's a problem then go through the steps again, and make sure you built your midi input port,  and connected the audio output ports, correctly.
+
+
+The team and fellow users can be found on IRC, at #openoctave (freenode)
+
+
+
 <h2>Starting OOM</h2>
 
 
-OOM can be started by typing
+OOM can be started by typing:
 
-       oostudio
-
-to create an OpenOctave session, or start OOM directly by typing:
-
-       oomidi
+            oomidi
 
 
 You can also start OOM with options and an existing project file, or midi file. Example: 
