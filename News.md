@@ -8,6 +8,24 @@ It's here that we'll add occasional updates for users as to where we are, and wh
 
 __________________________________________________
 
+Woohoo!
+
+OOMidi-2011 is out, and we've had positive feedback and a lot of interest from users old and new. It's fantastic to see and hear about others using OOM, and telling us about their experiences. We look forward to hearing masterpieces of music created in OOM, and we'll do our bit to refine the install and use of OOM as much as possible. 
+
+Many thanks to the early adopters, and the valuable feedback they continue to give us. It helps all of us, the OpenOctave development team and the OOMidi community!
+
+We were most amused, but not surprised, to see the Arch team got the first packaged version of OOMidi out to their users. Well done fellas, you're just too sharp for the rest of us!
+
+
+Thanks to all packagers who have been keen to see OOMidi built for their users, and we hope those users continue to appreciate the efforts packagers make on their behalf. We hope to see other distro versions of OOMidi appear in the very near future. Who's going to be next!?
+
+Stay tuned!
+
+
+__________________________________________________________________
+
+
+
 Had a test this week of Gabriel Benningfield's Composite LV2 plugin, and it went pretty well. For those users who struggle sometimes with the timing in Hydrogen, Gabriel has used the backend, added jackmidi and built the LV2. 
 
 I tested using both Zynjacku, and lv2_jack_host, as hosts for the plugin, and both performed ok, with no dropouts or segfaults.
