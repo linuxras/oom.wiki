@@ -18,7 +18,7 @@ We've had great positive feedback already and a LOT of interest from users old a
 
 Many many thanks to the early adopters, and the valuable feedback they continue to give us. It helps all of us, the OpenOctave development team and the OOMidi community!
 
-Install OOmidi-2011, and you can become an OOMer too!
+Install OOmidi-2011, and you can become an "OOMer" too!
 
 <br />
 We were most amused, but not at all surprised, to see the Arch team got the first packaged version of OOMidi out to their users. Well done fellas, you're just too sharp for the rest of us!
