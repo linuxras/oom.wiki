@@ -70,7 +70,7 @@ To find out more, go to:
 
 We've also done a quick start guide to creating a Linuxsampler template:
 
-[ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+[ **Linuxsampler-wiki** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 <br />
 <br />
 
