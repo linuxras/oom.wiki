@@ -88,7 +88,7 @@ Our preferred Linux distro type is Gentoo. Using a Gentoo ebuild is simple, and 
 
 For those who want to build from source, ensure you have the following installed. 
 
-*Please note.  If some distros provide specifically built packages for OOM, those distros may split required libs and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packagers.*
+*Please note.  If some distros provide specifically built packages for OOM, those distros may split required libs and packages into something like “foo”, and “foo-dev”, so you may need to search for development packages if this is the case. We do not support or answer queries for distro specific problems or challenges. Please communicate with your distro packaging specialists.*
 
 
 OOMidi is distributed under the GNU General Public License (GPL).
