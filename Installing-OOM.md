@@ -29,11 +29,14 @@ Download the OpenOctaveMidi-2011 source code from here:
 **OpenOctaveMidi is an opensource project, licensed as GPL v2**.
 
 
-*See below for distro specific OOMidi-2011 packages that have been built by distro packaging specialists. We supply the source code tarball, and they do the rest. Note that in accordance with trademark or licencing policy for the use of TM or other licensed logos on our wiki, we confirm we have no direct affiliation with the logo rightsholders of a formal nature, but an informal one in the spirit of working together as part of the greater Linux community.* 
+*See below for confirmation that distro specific OOMidi-2011 packages have been built by distro packaging specialists. We supply the source code tarball, and they do the rest. Note that in accordance with trademark or licencing policy for the use of TM or other licensed logos on our wiki, we confirm we have no direct affiliation with the logo rightsholders of a formal nature, but an informal one in the spirit of working together as part of the greater Linux community.* 
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.svg]] oomidi 2011.2-1
+The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
 
+<br />
+[[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]] **Arch-AUR**
+<br />
 
 
 <br />
@@ -215,9 +218,6 @@ Compile OOM with the following command:
 
 
 <h2>Starting OOM from OOStudio</h2>
-
-**Note. There's a known issue that trying to run jack when alsa is busy might crash OOStudio. We're aware of this, and working on it. Make sure you can start Jack normally before starting OOStudio.**
-
 
 *The instructions described here, for using the default OOMidi-templates, rely on a correct installation of Sonatina SFZ sample lib, and the latest builds from svn of the Linuxsampler libs, details for which are further up this page.*
 
