@@ -26,6 +26,8 @@ Download the OpenOctaveMidi-2011 source code from here:
 [ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oom-2011.2.tar.gz)
 <br />
 <br />
+OpenOctaveMidi is an opensource project, licensed as GPL v2.
+
 
 *See the section below for distro specific OOMidi-2011 packages that have been built by distro packaging specialists. We supply the source code tarball, and they do the rest. Note that in accordance with trademark or licencing policy for the use of TM or other licensed logos on our wiki, we confirm we have no direct affiliation with distros of a formal nature, but an informal one in the spirit of working together as part of the greater Linux community* 
 
