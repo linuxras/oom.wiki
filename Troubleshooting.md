@@ -55,11 +55,6 @@ Install the SSO sample lib following the instructions here:
 We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
 
 
-<h2>OOStudio crashes when i try to start with Jack, because ALSA is already being used somewhere else</h2>
-
-When starting OOStudio, make sure ALSA is not busy somewhere else, and you can start JACK ok. We're aware of this problem, and working on it.
-
-
 <h2>Trying RTC timer...
 RtcTimer::setTimerFreq(): cannot set tick on /dev/rtc: Permission denied</h2>
 
