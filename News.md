@@ -12,7 +12,7 @@ It's here that we'll add occasional updates for users as to where we are, and wh
 
 Yes, our latest release is out in the community, and available to users.
 
-We've had positive feedback already and a LOT of interest from users old and new. It's fantastic to see and hear about others using OOM, and telling us about their experiences. We look forward to hearing masterpieces of music created in OOM, and we'll do our bit to refine the install and use of OOM as much as possible, so you can enjoy your musicmaking even more.
+We've had great positive feedback already and a LOT of interest from users old and new. It's fantastic to see and hear about others using OOM, and telling us about their experiences. We look forward to hearing masterpieces of music created in OOM, and we'll do our bit to refine the install and use of OOM as much as possible, so you can enjoy your musicmaking even more.
 
 Many many thanks to the early adopters, and the valuable feedback they continue to give us. It helps all of us, the OpenOctave development team and the OOMidi community!
 
