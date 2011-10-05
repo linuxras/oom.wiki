@@ -11,7 +11,21 @@ We're continuing to improve OOM, including a better, more intelligent, qwerty ba
 Stay tuned!
 
 
-**See the FAQ at the bottom of this page for some response to popular questions.**
+*See the FAQ and Troubleshooting pages for some responses to popular questions and challenges.*
+
+
+**Note to packagers**. We've created an announce mailing list for news and developments for OOM, including announcements for tarball releases. You may miss the thrills and excitements of our regular mailing list, but the announce ml will keep you informed, so you can package from the latest builds. We hope you take advantage of this, and keep all of our users up to date with the latest features and developments from the OpenOctave team. Thanks.
+
+To subscribe to the announce mailing list, send an email to:
+
+announce-subscribe@openoctave.org
+
+and then send mail to:
+
+announce@openoctave.org
+
+
+
 
 
 
