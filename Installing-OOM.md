@@ -27,6 +27,8 @@ Download the OpenOctaveMidi-2011 source code from here:
 <br />
 <br />
 
+*See the News page for distro specific packages that have been built by distro packaging specialists. We only supply the source code tarball, and they do the rest.* 
+
 *This page contains the following sections:*
 
 * **OpenOctave Midi and Audio Sequencer**
