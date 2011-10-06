@@ -80,7 +80,7 @@ We're supplying a tarball from source, and an ebuild for Gentoo users, as that's
 
 It's better for all concerned that the expertise of distro specific packagers doesn't go to waste, so please ask your favourite packager if he'd do one for OOMidi-2011. We support the tarball and ebuild, but encourage packagers to help out with a masterpiece of package craftsmanship for their own distro environment on behalf of their, and our, enthusiastic users.
 
-See the top of the Installing OOM page for distros that have binaries avaiable in their packaging systems.
+See the top of the Installing OOM page for distros that have binaries available in their packaging systems.
 
 _______________________________________________________
 
