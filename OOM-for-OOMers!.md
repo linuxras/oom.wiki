@@ -28,7 +28,7 @@ In the case of Xjadeo, we created a new session from a big scoring template, and
 xjadeo -K /mnt/sdd/moviestuff/oop-cast/OOMidi-movie.avi
 
 
-This was a session built to write music to a pre-existing avi file, and when the session opened, so do Xjadeo with the avi file loaded. As Xjadeo is a jack transport based app, OOMidi as transport master controlled playback, forward and rewind, as the jack transport master.
+This was a session built to write music to a pre-existing avi file, and when the session opened, so did Xjadeo with the avi file loaded. As Xjadeo is a jack transport based app, OOMidi as Transport Master controlled playback, forward and rewind, as the jack transport master, and Xjadeo obediently followed.
 
 Simple, and effective, and with the big clock open in OOmidi, we can write music to frame, so there's no need to add further options to the Xjadeo command line, just to see frame position in the Xjadeo window.
 
