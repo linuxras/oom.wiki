@@ -5,6 +5,23 @@ For an index of pages, and the sections in each page, please go to:
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 ________________________________________________
+<h3>Installation Checklist</h3>
+
+* If installing Sonatina, check that it's in the correct path:
+
+**/usr/share/sounds/sonatina/Sonatina Symphonic Orchestra**
+
+* Check that you have installed the latest builds of liblscp, libgig, and Linuxsampler from SVN. Earlier builds do NOT have the SFZ engine coded in, and Sonatina is an SFZ format sample lib.
+
+* Check that your LV2 libs, LV2core, LILV, suil, sord, and serd, are the latest builds and correctly installed. If you install these from a distro packaging system, check they are the latest builds. If not  please ask (nicely) your distro packaging specialist if he or she would update the packages.
+
+* Check your JACK install. We've had mixed responses from JACK2 users, and here at the OpenOctaveProject, we use JACK1 0.121.2 to test with, and use. (Our experience has been a more stable system with less xruns with a realtime kernel, than JACK2 with the same system setup. This may not be true for all, and we do not imply that users can't have a good setup with JACK2.)
+
+We understand that if you have a good setup with JACK2, you're reluctant to change that, so if a problem persists, check the JACK2 version for your distro, and/or drop a line to the jack-devel mailing list and briefly outline the challenge you're having. It's worth noting here that some users are using JACK2 with a non-realtime kernel, and although the latest kernel version 3.0 has adopted many of the former realtime patches as default, they're not all done. Consider your use case, and possibly think about building a realtime kernel from your distro packaging system if one is offered. Non-realtime kernel usage in general can increase the xrun count, at least until the kernel is built with full realtime capability by default. We're almost there, just a little bit to go.
+
+We hope this checklist will help OOmers to get up and running smoothly.
+
+________________________________________________
 
 **How can i reopen the Orchestra Pit and other docks, if i've closed them?**
 
@@ -63,17 +80,7 @@ We're supplying a tarball from source, and an ebuild for Gentoo users, as that's
 
 It's better for all concerned that the expertise of distro specific packagers doesn't go to waste, so please ask your favourite packager if he'd do one for OOMidi-2011. We support the tarball and ebuild, but encourage packagers to help out with a masterpiece of package craftsmanship for their own distro environment on behalf of their, and our, enthusiastic users.
 
-Packages currently available or soon to be available.
-
-* **Gentoo** (use our oomidi overlay. Thanks Goran)
-* **Arch-AUR** (naturally, and the updated tarball should follow shortly. Those fellas are sharp, which is great for users. Thanks fellas.)
-
-UPDATE: Arch-AUR have not waited around for the sun to come up, they have a package created for OOMidi-2011.2-1.
-
-Thanks fellas! http://aur.archlinux.org/packages.php?ID=46430
-
-* **AVlinux** (Gmaq has told us he'll have something soon. Thanks Gmaq)
-* **Opensuse** (Dave Plater has told us he'll work on a package as soon as he can. Thanks Dave)
+See the top of the Installing OOM page for distros that have binaries available in their packaging systems.
 
 _______________________________________________________
 
@@ -101,7 +108,7 @@ _________________________________________________________
 
 Sounds like you've missed the boat, or....
 
-you can order pizza, stock up the studio fridge with fresh orange juice, open OOmidi-2011, and enjoy yourself!
+you can order pizza, stock up the studio fridge with fresh orange juice, open OOMidi-2011, and enjoy yourself!
 
 __________________________________________________________
 

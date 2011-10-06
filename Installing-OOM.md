@@ -34,11 +34,19 @@ Download the OpenOctaveMidi-2011 source code from here:
 
 The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
 
+
+[[https://github.com/ccherrett/oom/wiki/images/kxstudio.png]]  **KXStudio** 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]]    **Arch-AUR**
+[[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]]    **Arch-AUR** 
+<br />
+
 <br />
 
 
+**Packagers** Latest tarball is OOMidi-2011.3 (5th October 2011)
+
+*We also have a twitter feed to notify everyone about upcoming releases and developments* @openoctave
+____________________________________________________________________________________
 <br />
 *This page contains the following sections:*
 
@@ -107,7 +115,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - libsamplerate >= 0.1.7  http://www.mega-nerd.com/SRC/
 - JACK >= 0.121.0 http://jackaudio.org/download
 - Liblscp >=0.5.6 http://www.linuxsampler.org/
-* For LV2. The latest LV2core version, plus the latest **Lilv**, **sord**, and **serd** libraries. **http://www.drobilla.net/**
+* For LV2. The latest LV2core version, plus the latest **Lilv**, **sord**, **suil**,  and **serd** libraries. **http://www.drobilla.net/**
 
 
 *Note. LV2 has changed its libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
@@ -116,9 +124,6 @@ Gentoo users will find 9999 ebuilds for the LV2 libs in the **pro-audio** overla
 
 
 <h2>Template Set</h2>
-
-**Note. There's a known issue that trying to run jack when alsa is busy might crash OOStudio. We're aware of this, and working on it. Make sure you can start Jack normally before starting OOStudio.** 
-
 
 The oomidi-templates are installed globally when OOM is installed, and will appear as a default template in OOStudio.
 
