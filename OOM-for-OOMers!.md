@@ -13,11 +13,13 @@ then post your setup details, and your general feedback about OOMidi to:
 midi@openoctave.org 
 
 We want to hear from you!
-_____________________________________________
 
-<h2>OOMidi, OOStudio, and Xjadeo</h2>
 
-One the challenges of writing for film in Linux is getting a DAW, and a Video playback program to work together, in one session. The unique modular nature of Linux is one of its greatest strengths, but handling multiple applications at once can be challenging. with OOStudio this ceases to become a problem, and gives OOMers, a select and session start process that is simple and reliable.
+<h2>OOMidi, OOStudio, and Xjadeo</h2> (The OpenOctave Team)
+
+One the challenges of writing for film in Linux is getting a DAW, and a Video playback program, to work together, in one session. The unique modular nature of Linux is one of its greatest strengths, but handling multiple applications at once can be challenging for users, and sometimes it seems we spend more time getting apps to start and finish together than getting work done. 
+
+With OOMidi and OOStudio this ceases to become a problem, and gives OOMers, a select and session start process that is simple and reliable.
 
 In OOStudio there is a section called Custom Commands, and it's here that multiple apps that are intended to be part of a session, can be added.
 
