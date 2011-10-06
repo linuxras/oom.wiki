@@ -35,6 +35,11 @@ We're still building our manual, but we have some quick start pages you can acce
 <br />
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 <br />
+
+________________________________________
+
+Follow us on Twitter! **@openoctave**
+
 ________________________________________
 
 
