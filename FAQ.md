@@ -5,6 +5,21 @@ For an index of pages, and the sections in each page, please go to:
 [ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
 
 ________________________________________________
+<h3>Installation Checklist</h3>
+
+1. If installing Sonatina, check that it's in the correct path:
+
+**/usr/share/sounds/sonatina/Sonatina Symphonic Orchestra**
+
+2. Check that you have installed the latest builds of liblscp, libgig, and Linuxsampler from SVN.
+
+3. Check that your LV2 libs, LV2core, LILV, suil, sord, and serd, are the latest builds and correctly installed. If you install these from a distro packaging system, check they are the latest builds. If not  please ask (nicely) your distro packaging specialist if we would update the packages.
+
+4. Check your JACK install. We've had mixed responses from JACK2 users, and here at the OpenOctaveProject, we use jack1 0.121.2 to test with , and use. We understand that if you have a good setup with JACK2, you're reluctant to change that, so if the problem persists, check the JACK2 version for your distro, and/or drop a line to the jack-devel mailing list and briefly outline the challenge you're having. It's worth noting here that some users are using JACK2 with a non-realtime kernel, and although the latest kernel version 3.0 has adopted many of the former realtime patches as default, they're not all done. Consider your use case, and possibly think about building a realtime kernel from your distro packaging system if one is offered.
+
+We hope this checklist will help OOmers to get up and running smoothly.
+
+________________________________________________
 
 **How can i reopen the Orchestra Pit and other docks, if i've closed them?**
 
