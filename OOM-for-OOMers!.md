@@ -8,10 +8,31 @@ If you want to get involved, subscribe to the OOMidi mailing list at:
 
 midi-subscribe@openoctave.org
 
-then post your setup details (including app version numbers if possible), and your general feedback about OOMidi to:
+then post your setup details, and your general feedback about OOMidi to:
 
 midi@openoctave.org 
 
 We want to hear from you!
 _____________________________________________
 
+<h2>OOMidi, OOStudio, and Xjadeo</h2>
+
+One the challenges of writing for film in Linux is getting a DAW, and a Video playback program to work together, in one session. The unique modular nature of Linux is one of its greatest strengths, but handling multiple applications at once can be challenging. with OOStudio this ceases to become a problem, and gives OOMers, a select and session start process that is simple and reliable.
+
+In OOStudio there is a section called Custom Commands, and it's here that multiple apps that are intended to be part of a session, can be added.
+
+In the case of Xjadeo, we created a new session from a big scoring template, and added the following in custom commands:
+
+xjadeo -K /mnt/sdd/moviestuff/oop-cast/OOMidi-movie.avi
+
+
+This was a session built to write music to a pre-existing avi file, and when the session opened, so do Xjadeo with the avi file loaded. As Xjadeo is a jack transport based app, OOMidi as transport master controlled playback, forward and rewind, as the jack transport master.
+
+Simple, and effective, and with the big clock open in OOmidi, we can write music to frame, so there's no need to add further options to the Xjadeo command line, just to see frame position in the Xjadeo window.
+
+Easy, efficient, and more time to write music, instead of tackling administration.
+
+________________________________________________________________________________
+
+
+ 
