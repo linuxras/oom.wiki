@@ -13,7 +13,7 @@ ________________________________________________
 
 * Check that you have installed the latest builds of liblscp, libgig, and Linuxsampler from SVN. Earlier builds do NOT have the SFZ engine coded in, and Sonatina is an SFZ format sample lib.
 
-* Check that your LV2 libs, LV2core, LILV, suil, sord, and serd, are the latest builds and correctly installed. If you install these from a distro packaging system, check they are the latest builds. If not  please ask (nicely) your distro packaging specialist if we would update the packages.
+* Check that your LV2 libs, LV2core, LILV, suil, sord, and serd, are the latest builds and correctly installed. If you install these from a distro packaging system, check they are the latest builds. If not  please ask (nicely) your distro packaging specialist if he or she would update the packages.
 
 * Check your JACK install. We've had mixed responses from JACK2 users, and here at the OpenOctaveProject, we use JACK1 0.121.2 to test with, and use. (Our experience has been a more stable system with less xruns with a realtime kernel, than JACK2 with the same system setup. This may not be true for all, and we do not imply that users can't have a good setup with JACK2.)
 
