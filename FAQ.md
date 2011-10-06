@@ -80,17 +80,7 @@ We're supplying a tarball from source, and an ebuild for Gentoo users, as that's
 
 It's better for all concerned that the expertise of distro specific packagers doesn't go to waste, so please ask your favourite packager if he'd do one for OOMidi-2011. We support the tarball and ebuild, but encourage packagers to help out with a masterpiece of package craftsmanship for their own distro environment on behalf of their, and our, enthusiastic users.
 
-Packages currently available or soon to be available.
-
-* **Gentoo** (use our oomidi overlay. Thanks Goran)
-* **Arch-AUR** (naturally, and the updated tarball should follow shortly. Those fellas are sharp, which is great for users. Thanks fellas.)
-
-UPDATE: Arch-AUR have not waited around for the sun to come up, they have a package created for OOMidi-2011.2-1.
-
-Thanks fellas! http://aur.archlinux.org/packages.php?ID=46430
-
-* **AVlinux** (Gmaq has told us he'll have something soon. Thanks Gmaq)
-* **Opensuse** (Dave Plater has told us he'll work on a package as soon as he can. Thanks Dave)
+See the top of the Installing OOM page for distros that have binaries avaiable in their packaging systems.
 
 _______________________________________________________
 
