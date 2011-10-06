@@ -25,7 +25,7 @@ In OOStudio there is a section called Custom Commands, and it's here that multip
 
 In the case of Xjadeo, we created a new session from a big scoring template, and added the following in custom commands:
 
-xjadeo -K /mnt/sdd/moviestuff/oop-cast/OOMidi-movie.avi
+**xjadeo -K /mnt/sdd/moviestuff/oop-cast/OOMidi-movie.avi**
 
 
 This was a session built to write music to a pre-existing avi file, and when the session opened, so did Xjadeo with the avi file loaded. As Xjadeo is a jack transport based app, OOMidi as Transport Master controlled playback, forward and rewind, as the jack transport master, and Xjadeo obediently followed.
