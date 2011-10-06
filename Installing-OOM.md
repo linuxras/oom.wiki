@@ -45,7 +45,7 @@ The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
 
 **Packagers** Latest tarball is OOMidi-2011.3 (5th October 2011)
 
-
+*We also have a twitter feed to notify everyone about upcoming releases and developments* @openoctave
 ____________________________________________________________________________________
 <br />
 *This page contains the following sections:*
