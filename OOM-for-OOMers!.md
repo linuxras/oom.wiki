@@ -1,4 +1,3 @@
-
 OOMidi is for all to enjoy, and we're pleased each time a user becomes an OOMer, in the OOMidi community.
 
 In that spirit, this page has been created as a window of comparison and collaboration for OOMers, where details of working setups, unique combinations of apps and OOM, imaginative scripting and more, can be shared with fellow OOMers as a community shared resource.

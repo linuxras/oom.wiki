@@ -57,6 +57,7 @@ ________________________________
 
 [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
+[ **OOM for OOMers!** ](https://github.com/ccherrett/oom/wiki/OOM-for-OOMers!)
 
 ________________________________
 
