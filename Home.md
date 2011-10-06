@@ -8,7 +8,7 @@ OpenOctaveMidi (OOM) is a linux-based classic midi/audio sequencer with a look a
 
 We continue to improve OOM, and are refining the tools further, adding new features on a regular basis as part of our roadmap, so stay tuned!
 
-We hope you enjoy using OOMidi-2011!
+Become an OOMer today, and we hope you enjoy using OOMidi-2011!
 
 <br />
 *See the FAQ and Troubleshooting pages for some responses to popular questions and challenges.*
