@@ -14,7 +14,7 @@ We continue to improve OOM, and are refining the tools further, adding new featu
 *See the FAQ and Troubleshooting pages for some responses to popular questions and challenges.*
 
 <br />
-**Note to distro packaging specialists**. We've created an announce mailing list for news and developments for OOM, including announcements for tarball releases. You may miss the thrills and excitements of our regular mailing list, but the announce ml will keep you informed, so you can package from the latest builds. We hope you take advantage of this, and keep all of our users up to date with the latest features and developments from the OpenOctave team. Thanks.
+**Note to distro packaging specialists**. We've created an announce mailing list for news and developments for OOM, including announcements for tarball releases. You may miss the thrills and overwhelming excitement of our regular mailing lists, but the announce ML will keep you informed, so you can package from the latest builds. We hope you take advantage of this, and keep all of our shared users up to date with the latest features and developments from the OpenOctave team. Thanks!
 
 To subscribe to the announce mailing list, send an email to:
 
