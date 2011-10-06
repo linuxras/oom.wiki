@@ -8,12 +8,10 @@ If you want to get involved, subscribe to the OOMidi mailing list at:
 
 midi-subscribe@openoctave.org
 
-then post your setup details, and your general feedback about OOMidi to:
+then post your setup details (including app version numbers if possible), and your general feedback about OOMidi to:
 
 midi@openoctave.org 
 
 We want to hear from you!
-
-here's the first:
 _____________________________________________
 
