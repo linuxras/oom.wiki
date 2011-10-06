@@ -34,6 +34,8 @@ Download the OpenOctaveMidi-2011 source code from here:
 
 The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
 
+
+[[https://github.com/ccherrett/oom/wiki/images/kxstudio.png]]  **KXStudio**
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]]    **Arch-AUR**
 <br />
