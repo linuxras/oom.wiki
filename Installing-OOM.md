@@ -119,9 +119,6 @@ Gentoo users will find 9999 ebuilds for the LV2 libs in the **pro-audio** overla
 
 <h2>Template Set</h2>
 
-**Note. There's a known issue that trying to run jack when alsa is busy might crash OOStudio. We're aware of this, and working on it. Make sure you can start Jack normally before starting OOStudio.** 
-
-
 The oomidi-templates are installed globally when OOM is installed, and will appear as a default template in OOStudio.
 
 
