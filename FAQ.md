@@ -108,7 +108,7 @@ _________________________________________________________
 
 Sounds like you've missed the boat, or....
 
-you can order pizza, stock up the studio fridge with fresh orange juice, open OOmidi-2011, and enjoy yourself!
+you can order pizza, stock up the studio fridge with fresh orange juice, open OOMidi-2011, and enjoy yourself!
 
 __________________________________________________________
 
