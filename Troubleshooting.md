@@ -34,6 +34,13 @@ Install the SSO sample lib following the instructions here:
 We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
 
 
+<h2>A couple of my CALF plugins seem to crash occasionally</h2>
+
+We've had a good run with the latest git repo version of the excellent CALF plugin suite, and in our testing of the effects plugins, all work fine. Please ask (nicely) your distro packaging specialist if they can check their current build of the CALF plugin suite, and if it's a bit dated, to consider upgrading. Thanks.
+
+
+
+
 <h2>Trying RTC timer...
 RtcTimer::setTimerFreq(): cannot set tick on /dev/rtc: Permission denied</h2>
 
