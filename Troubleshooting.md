@@ -25,27 +25,6 @@ See here for build details, and Linuxsampler SVN paths:
 [ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
 
 
-
-
-<h2>OOM segfaults on startup</h2>
-
-
-*Anton* (Thanks Anton for persisting in finding a solution)
-
-
-Do NOT attempt to build with DSSI enabled. We've turned this off in OOM, as we're in the process of removing it. The problem DSSI app that triggered a segfault was Zynaddsubfx.
-
-
-<h2>-- checking for module 'jack>=1.9.5' -- package 'jack>=1.9.5' not found</h2>
-
-*More than one user* and *Anton*
-
-This messages comes up in our Cmake file, as a check for jack2. We're aware of this, but it won't affect your install. It's on our list.
-
-
-Anton's working in Opensuse, and installed jack2 = 1.9.7 from a distro package. When he removed that, and installed jack2 = 1.9.7 from source, this message disappeared. Maybe a clue for other users using distro packages.
-
-
 <h2>Help, i can't get sound!</h2>
 
 Install the SSO sample lib following the instructions here:
