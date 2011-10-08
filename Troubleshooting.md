@@ -38,6 +38,13 @@ We've tested this setup extensively, and know it works. You'll not only get a de
 
 We've had a good run with the latest git repo version of the excellent CALF plugin suite, and in our testing of the effects plugins, all work fine. Please ask (nicely) your distro packaging specialist if they can check their current build of the CALF plugin suite, and if it's a bit dated, to consider upgrading. Thanks.
 
+If you're feeling brave, and want to install the CALF plugin suite from git, you can find them here:
+
+git clone http://repo.or.cz/r/calf.git
+
+Take note of the requirements, which can be found here:
+
+http://calf.sourceforge.net/?id=2
 
 
 
