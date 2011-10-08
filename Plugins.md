@@ -6,7 +6,7 @@ Note: The **LV2** plugin format is going forward at a rapid pace. SLV2 has been 
 
 **git clone http://repo.or.cz/r/calf.git**  
 
-*Note that this is their development version, and occasionally the build will fail. Your packaging specialist will know how to sort this out.*
+*This is their development repo, and occasionally the build will fail. Your packaging specialist will most likely know how to sort this out.*
 
 Please ask (nicely) your distro packaging specialist if they can update their CALF packages, if their current version is a bit dated. Thanks.
 
