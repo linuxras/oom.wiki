@@ -40,11 +40,11 @@ We've had a good run with the latest git repo version of the excellent CALF plug
 
 If you're feeling brave, and want to install the CALF plugin suite from git, you can find them here:
 
-git clone http://repo.or.cz/r/calf.git
+git clone **http://repo.or.cz/r/calf.git**
 
 Take note of the requirements, which can be found here:
 
-http://calf.sourceforge.net/?id=2
+**http://calf.sourceforge.net/?id=2**
 
 
 
