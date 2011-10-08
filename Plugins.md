@@ -2,7 +2,7 @@ OOM supports **LV2** (effects), **Ladspa**, and some **DSSI** effect plugins.
 
 Note: The **LV2** plugin format is going forward at a rapid pace. SLV2 has been replaced with Lilv. We run OOM with SLV2 NOT installed, and use the new Lilv lib instead with success. If you have SLV2 installed, OOM will use it, but your mileage may vary, and as SLV2 will no longer be developed, we won't support any SLV2 oddities that may occur. 
 
-*Please Note. The CALF plugin team have been providing Linux users with excellent LV2 plugins. We've a report that a couple of the older versions are a little problematic at the moment. The latest git builds are being used at OpenOctave, and they work fine. You can find the git repository at:*
+*Please Note. The CALF plugin team have been providing Linux users with excellent LV2 plugins. We've had a report that a couple of the older versions are a little problematic at the moment. The latest git builds are being used at OpenOctave, and they work fine. You can find the git repository at:*
 
 **git clone http://repo.or.cz/r/calf.git**  
 
