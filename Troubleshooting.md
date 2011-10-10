@@ -27,24 +27,24 @@ Open a terminal, and type:
 
 This will give you a list of devices available to you. Here's an example:
 
- 0 [M44            ]: ICE1712 - M Audio Delta 44
+                      0 [M44            ]: ICE1712 - M Audio Delta 44
                       
-                      M Audio Delta 44 at 0x9800, irq 17
+                                           M Audio Delta 44 at 0x9800, irq 17
 
- 1 [keyboard       ]: USB-Audio - MK-249 USB MIDI keyboard
+                      1 [keyboard       ]: USB-Audio - MK-249 USB MIDI keyboard
                       
-                     Evolution Electronics Ltd. MK-249 USB MIDI keyboard at usb-0000:00:0b.0-7, full
+                                           Evolution Electronics Ltd. MK-249 USB MIDI keyboard at usb-0000:00:0b.0-7, full
  
-2 [PCR            ]: USB-Audio - PCR
+                      2 [PCR            ]: USB-Audio - PCR
                       
-                      EDIROL PCR at usb-0000:00:0b.1-8.4, full speed
+                                           EDIROL PCR at usb-0000:00:0b.1-8.4, full speed
 
 
 At this moment, my primary soundcard is in slot 0, the M Audio Delta 44. The other 2 entries are midi keyboards, and using them for sound is obviously not an option.
 
 Take a look at this line:
 
-0 [M44            ]: ICE1712 - M Audio Delta 44
+                      0 [M44            ]: ICE1712 - M Audio Delta 44
 
 Next to the 0, which denotes the soundcard number (and is the bit that can change from one day to the next), is a short name for the card as well, in square brackets, which is **M44**.
 
