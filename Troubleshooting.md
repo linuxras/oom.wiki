@@ -9,7 +9,10 @@ Thanks, from the OpenOctave team.
 
 <h2> Jack won't Start!</h2>
 
-Sorry to hear that, and it's not the first time we've heard it. OOMidi doesn't have anything to do with JACK startup, as JACK is a separate audio server for your entire system. OOMidi relies on a good JACK install the same as you do.
+Sorry to hear that, and it's not the first time we've heard it. 
+
+
+OOMidi doesn't have anything to do with JACK startup, as JACK is a separate audio server for your entire system. OOMidi relies on a good JACK install the same as you do.
 
 However we're more than willing to share our own discoveries with fellow OOMers that we've gathered from our own experiences with JACK:
 
