@@ -120,7 +120,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 
 *Note. LV2 has changed its libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
 
-Gentoo users will find 9999 ebuilds for the LV2 libs in the **pro-audio** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 4 libs from **www.drobilla.net**.
+Gentoo users will find ebuilds for the LV2 libs in our **oomidi** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 4 libs from **www.drobilla.net**.
 
 
 <h2>Template Set</h2>
