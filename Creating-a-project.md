@@ -178,7 +178,7 @@ Highlight the midi track so it changes to a darker colour, and then go to the **
 
 
 
-*Setting your input port or ports*.
+<h3>Setting your midi input port or ports.</h3>
 
 
 Setting the midi input port for the track is as follows:
