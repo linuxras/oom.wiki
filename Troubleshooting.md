@@ -13,9 +13,12 @@ Sorry to hear that, and it's not the first time we've heard it. OOMidi doesn't h
 
 Some brief tips we've gathered from our own experiences with JACK:
 
-Ensure your soundcard works on its own first. With Jack turned off (not running), test your soundcard with an alsa based audio app playing a high quality audio recording, checking levels in the UI specific for your card (Envy24Control, HSDP, etc), or use the generic ALSA tool **Alsamixer** started from a terminal to adjust levels, and ensure that you have a **good clean sound** with no artifacts or distortion. It's essential that you do this first, before taking on JACK, or any JACK based challenge will be even harder to identify through a steady process of elimination, as you could be piling one problem on top of another and so on.
+Ensure your soundcard works on its own first. With Jack turned off (not running), test your soundcard with an alsa based audio app playing a high quality audio recording, checking levels in the UI specific for your card (Envy24Control, HSDP, etc), or use the generic ALSA tool **Alsamixer** started from a terminal to adjust levels, and ensure that you have a **good clean sound** with no artifacts or distortion. 
 
-When you're completely sure that your soundcard output is sweet, and those violins from that pristine recording are the best you've ever heard them, then you're ready to take on JACK.
+
+It's essential that you do this first, before taking on JACK, or any JACK based challenge will be even harder to identify through a steady process of elimination, as you could be piling one problem on top of another and so on.
+
+When you're **completely** sure that your soundcard output is sweet, and those violins from that pristine recording are the best you've ever heard them, then you're ready to take on JACK.
 
 One of the biggest challenges with using ALSA and JACK is naming. If you have multiple devices that can be recognized as ALSA drivers or modules, then the order of device is not always what you want it to be. JACK relies on device order or a specific name to start correctly, and with the right device. Sometimes this can change across reboots for example, and where you soundcard is device "0" on tuesday, it might be device "1" on Wednesday. (We don't know why it does this either.)
 
