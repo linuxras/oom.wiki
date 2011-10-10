@@ -174,7 +174,7 @@ Solo, which shows Green when selected, which means the track is soloed.
 Under that bar is the Gain slider for the track, and under that at the bottom of the header, is the VU meter, giving the user a track based view of levels.
 
 
-Highlight the midi track so it changes to a darker colour, and then go to the **Patch Sequencer** tab in the Orchestra Pit.
+Highlight the midi track so it changes to a darker colour, and then go to the **The Conductor** tab in the Orchestra Pit.
 
 
 
