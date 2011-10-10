@@ -94,17 +94,6 @@ Why would you want to do that?
 
 Empty parts can be created in Midi tracks, using the Shortcut **CTRL + Enter**, and will appear at the current playback cursor position. Audio track will not accept empty parts, so for an Audio part to appear, it must be recorded, or imported.
 
-________________________________________________________
-
-**I'm not getting the Amber Midi light appearing in the track header, when i play my midi keyboard, and i'm sure i've got everything connected correctly.**
-
-Make sure the track is record-armed.
-
-**I can't record audio into my Audio track, and i'm definitely sure i've got all my ports and connections made correctly.**
-
-See above.
-
-**For any track to receive input, it must be record-armed.**
 
 _________________________________________________________
 
