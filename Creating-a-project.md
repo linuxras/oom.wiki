@@ -174,56 +174,29 @@ Solo, which shows Green when selected, which means the track is soloed.
 Under that bar is the Gain slider for the track, and under that at the bottom of the header, is the VU meter, giving the user a track based view of levels.
 
 
-Highlight the midi track so it changes to a darker colour, and then go to the **Patch Sequencer** tab in the Orchestra Pit, and check the box marked **Advanced**.
-<br />
-Once you've opened the advanced section, you'll see a set of midi controls and parameters for your selected track.
-
-[[https://github.com/ccherrett/oom/wiki/images/advanced-new-1.png|float]]
-
-These controls are as follows:
-
-**ports** This is a drop down list of all the midi ports you created for your project. (The example shows 10:1st-violins)
-
-**CH** the value box below that is the **output** midi channel for the track. You can set this to the channel you wish to send midi data on.
-
-**in** This is your **input** for the track, and in here you select which input device or port you want to supply midi data to the track. Press the button, and a list will come up showing all the ports you created for your project.
-
-Next is the button called **Record** This button when pressed records all midi settings to the track, from the current parameter values in the Advanced section.
-
-**H-Bank** This is the high bank (MSB) value for the currently loaded bank and patch.
-
-**L-bank** This is the low bank (LSB) value for the currently loaded bank and patch.
-
-**Prog** this is the parameter for the Program Changes.
-
-**Vol** this is the parameter for the midi track volume.
-
-**Pan**  this is the parameter for the midi track pan.
-
-**transpos** this is the parameter for midi track transposition.
-
-**delay** this is the parameter for midi track delay.
-
-**length** this parameter sets the default length of an inputted midi note. Be aware that the note will still appear as full length in the Performer Canvas, if you have input the note by Step Input, for example. It will "sound" relative to the percentage you've set.
-
-**compr.** this parameter sets the default midi compr of the midi track.
-
-**Velocity** this parameter sets the default velocity for the midi track. 
-<br />
+Highlight the midi track so it changes to a darker colour, and then go to the **Patch Sequencer** tab in the Orchestra Pit.
 
 
 
 *Setting your input port or ports*.
+
+
+Setting the midi input port for the track is as follows:
+
+At the bottom of the Conductor tab is a set of controls, where the user sets midi ports for the track.
+
+The dropdown menu is a list of all ports you created in the midi ports manager. Select the port you want as output from the track, and next to that menu, set the Midi channel number, To the right if that is the Input Port icon, and when this pressed, it brings up a list of ports you can use for input into your track.
+ 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/advanced2.png]] 
 
 This picture has been condensed from a large menu for an orchestral template. But it shows the input port as an ALSA usb midi keyboard "MK-249 USB keyboard MIDI 1", and to the right of that the channel selected as input to the track in OOM, as channel 1.
 
-Note: OOM is a generic DAW with the capability of using both jack and alsa ports, in and out, and mixed if desired.
+Note: OOM is a generic DAW with the capability of using both jack and alsa ports, in and out, and mixed in a project if desired.
 
-Note that in the right hand list, there an entry called " Set Global Channel 1". This entry is based on the assumption that the user will likely input to OOM for all tracks from a single keyboard, on channel 1, so when this entry is checked, it will set all midi tracks as input Midi Channel 1.
+Note that in the right hand list, there an entry called " Set Global Channel 1". This entry is based on the assumption that the user will more than likely input to OOM for all tracks from a single keyboard, on channel 1, so when this entry is checked, it will set the midi keyboard to input for all midi tracks in the project, as input Midi Channel 1.
 
-In the event that users have 2 midi keyboards, for example, 1 for inputting notes and recording midi, and the other to control CC parameters, or keyswitches to select patches, then each input device should be set to Global channel 1. The same is true for any combination or number of midi hardware or software devices that the user wants to use for input. Set each device in turn to input, and use the Global Channel 1 entry to have them transmit into OOM, all on channel 1.
+In the event that users have 2 midi keyboards, for example, 1 for inputting notes and recording midi, and the other to control CC parameters, or keyswitches to select patches, and the user wants the second control input device to input to all midi tracks, then each input device should be set to Global channel 1. The same is true for any combination or number of midi hardware or software devices that the user wants to use for input. Set each device in turn to input, and use the Global Channel 1 entry to have them transmit into OOM, all on channel 1.
 
 Midi Track names in OOM cannot be the same for tracks or busses (OOM will not accept any attempt to do so), so ensure the track name for any track is unique. 
 
