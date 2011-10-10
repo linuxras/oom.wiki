@@ -23,15 +23,20 @@ There's a simple way to specify which soundcard JACK uses consistently.
 
 Open a terminal, and type:
 
-cat /proc/asound/cards
+**cat /proc/asound/cards**
 
-This will give you a list of devices available to you. Here's mine:
+This will give you a list of devices available to you. Here's an example:
 
- * 0 [M44            ]: ICE1712 - M Audio Delta 44
+ 0 [M44            ]: ICE1712 - M Audio Delta 44
+                      
                       M Audio Delta 44 at 0x9800, irq 17
- * 1 [keyboard       ]: USB-Audio - MK-249 USB MIDI keyboard
-                      Evolution Electronics Ltd. MK-249 USB MIDI keyboard at usb-0000:00:0b.0-7, full
- * 2 [PCR            ]: USB-Audio - PCR
+
+ 1 [keyboard       ]: USB-Audio - MK-249 USB MIDI keyboard
+                      
+                     Evolution Electronics Ltd. MK-249 USB MIDI keyboard at usb-0000:00:0b.0-7, full
+ 
+2 [PCR            ]: USB-Audio - PCR
+                      
                       EDIROL PCR at usb-0000:00:0b.1-8.4, full speed
 
 
