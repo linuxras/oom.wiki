@@ -48,6 +48,19 @@ Take note of the requirements, which can be found here:
 
 
 
+<h2>I'm not getting the Amber Midi light appearing in the track header, when i play my midi keyboard, and i'm sure i've got everything connected correctly.</h2>
+
+
+Make sure the track is record-armed.
+
+**I can't record audio into my Audio track, and i'm definitely sure i've got all my ports and connections made correctly.**
+
+See above.
+
+**For any track to receive input, it must be record-armed.**
+
+
+
 <h2>Trying RTC timer...
 RtcTimer::setTimerFreq(): cannot set tick on /dev/rtc: Permission denied</h2>
 
