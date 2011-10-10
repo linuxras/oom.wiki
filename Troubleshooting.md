@@ -50,7 +50,7 @@ Next to the 0, which denotes the soundcard number (and is the bit that can chang
 
 In the jack command line, you can use the name, not the number, to specify the device. So as an example:
 
-/usr/bin/jackd -P80 -d alsa -d **hw:M44** -r48000 -p512 -n3 
+               /usr/bin/jackd -P80 -d alsa -d **hw:M44** -r48000 -p512 -n3 
 
 
 This tells JACK to use the soundcard/device **M44** specified by name, and as such provides a consistent device for JACK to identify.
