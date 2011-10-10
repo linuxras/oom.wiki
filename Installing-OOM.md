@@ -252,7 +252,7 @@ Open the Connections Manager from the Settings menu, or by using the shortcut **
 
 Select the Midi Ports Tab. You'll see existing midi output ports to Linuxsampler, and you'll need to create a new port for your midi input.
 
-Go to the first undefined midi port in the list, which will be line 32.
+Go to the first undefined midi port in the list.
 
 In the column **D-name**, press the little arrow, and a list will come up of your ALSA input devices, and any JACK midi devices if you're running -Xraw in Jack. Select the entry that is your midi keyboard, or midi input device. Go to the row of buttons on the left, and press the button in the column **I** (This denotes input) Make sure the **O** button is not green, but dark. (off)
 
@@ -261,9 +261,7 @@ Select the Audio Connections tab, and in the middle panel at the top, select Mas
 
 Final step.
 
-Select a midi track, and press the Conductor tab in the Orchestra Pit on the left. At the bottom is a checkbox called Advanced, and if the advanced window is not already visible, check the box.
-
-Just under the output port designation is a button called **In**.
+Select a midi track, and press the Conductor tab in the Orchestra Pit on the left. At the bottom is a ports section, with a dropdown menu for assigning the output port to a track, a midi channel selector that you set to the channel you are sending midi data out from, and a midi input icon.
 
 Press it, and a list of ports will come up in a menu. Choose the Midi Input port you just created, and follow into the sub-menu. You'll see a list of midi channels, and an entry near the bottom called **Set Global Channel 1** Select this entry. 
 
