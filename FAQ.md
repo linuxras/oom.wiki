@@ -59,6 +59,17 @@ Please note we're in the process of removing DSSI from OOM, so do NOT build with
 
 ____________________________________________________
 
+**I'm having a great time with Sonatina, but i'd like to add a bit of convolution reverb to my project.**
+
+ We've set up the standard OOMidi Orchestral Template (Sonatina Only) so you can add the **IR LV2 plugin** to the Aux mixer strip, and adjust levels with each instrument section buss, using the Aux send.
+
+See the wiki page for Convolution Reverb, and a link to some very nice professional standard Impulse Responses, by Peter Roos.
+
+[ **Convolution Reverb** ](https://github.com/ccherrett/oom/wiki/Convolution-Reverb)
+
+
+____________________________________________________
+
 **I've got everything opened fine as a brand new project, but the playback cursor doesn't seem to want to move!**
 
 *Update. The default for OOMidi is now 264 bars instead of 1 bar, as of OOMidi-2011.3.2. This challenge has ceased to exist.*
