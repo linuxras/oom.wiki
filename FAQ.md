@@ -61,9 +61,9 @@ ____________________________________________________
 
 **I've got everything opened fine as a brand new project, but the playback cursor doesn't seem to want to move!**
 
-* **Update. The default for OOMidi is now 264 bars as of OOMidi-2011.3.2**
+* **Update. The default for OOMidi is now 264 bars as of OOMidi-2011.3.2. This challenge has ceased to exist**
 
-By default, OOM is set with a 1 bar duration for any new project, with no as yet recorded midi or audio.
+*By default, OOM is set with a 1 bar duration for any new project, with no as yet recorded midi or audio.
 
 To set an initial value for your project that is greater than one bar, rightclick in a blank area of OOM, and open the entry **The Composer Settings**. On the left of this toolbar, you'll see a value box for number of bars. Click in it, and type your new numerical preference.
 
@@ -72,7 +72,7 @@ If you wish to use a greater than 1 bar default for OOM, then make the change, a
 
 The playback cursor moves by grid designation, and the settings can be found in the dropdown box at the bottom left of OOM. You can change the grid value at any time by using the numbers 0-5 on your qwerty numpad, and the playback cursor will obey the setting.
 
-Note that midi and audio tracks are handled separately, and when you select an Audio track, the setting is changed to **off** by default. You can reset this if you wish, as described above.
+Note that midi and audio tracks are handled separately, and when you select an Audio track, the setting is changed to **off** by default. You can reset this if you wish, as described above.*
 
 ______________________________________________________
 
