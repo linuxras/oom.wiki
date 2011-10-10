@@ -61,7 +61,7 @@ In the jack command line, you can use the name, not the number, to specify the d
 
 This tells JACK to use the soundcard/device **M44** specified by name, and as such provides a consistent device for JACK to identify.
 
-Hopefully, this will ease some of the JACK challenges for users, and simplify what can be a challenging process for the new victim, erm sorry, user.
+Hopefully, this will ease some of the JACK challenges for users, and simplify what can be a challenging process for the new user.
 
 
 **PulseAudio**
