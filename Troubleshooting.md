@@ -13,11 +13,11 @@ Sorry to hear that, and it's not the first time we've heard it. OOMidi doesn't h
 
 Some brief tips we've gathered from our own experiences with JACK:
 
-Make sure your soundcard works on its own first. Make sure Jack is off (not running), and test your soundcard with an alsa based audio app playing a high quality audio recording, checking levels in the UI specific for your card (Envy24Control, HSDP, etc) and ensure that you have a good clean sound with no artifacts, or use the generic ALSA tool **Alsamixer** to adjust levels. It's essential that you do this first, before taking on JACK, or any JACK based challenge will be even harder to identify through a steady process of elimination, as you could be piling one problem on top of another and so on.
+Ensure your soundcard works on its own first. With Jack turned off (not running), test your soundcard with an alsa based audio app playing a high quality audio recording, checking levels in the UI specific for your card (Envy24Control, HSDP, etc), or use the generic ALSA tool **Alsamixer** started from a terminal to adjust levels, and ensure that you have a **good clean sound** with no artifacts or distortion. It's essential that you do this first, before taking on JACK, or any JACK based challenge will be even harder to identify through a steady process of elimination, as you could be piling one problem on top of another and so on.
 
 When you're completely sure that your soundcard output is sweet, and those violins from that pristine recording are the best you've ever heard them, then you're ready to take on JACK.
 
-One of the biggest challenges with using ALSA and JACK is naming. If you have multiple devices that can be recognised as ALSA drivers or modules, then the order of device is not always what you want it to be. JACK relies on device order to start correctly, and with the right device. Sometimes this can change across reboots for example, and where you soundcard is device "0" on tuesday, it might be device "1" on Wednesday.
+One of the biggest challenges with using ALSA and JACK is naming. If you have multiple devices that can be recognized as ALSA drivers or modules, then the order of device is not always what you want it to be. JACK relies on device order or a specific name to start correctly, and with the right device. Sometimes this can change across reboots for example, and where you soundcard is device "0" on tuesday, it might be device "1" on Wednesday. (We don't know why it does this either.)
 
 There's a simple way to specify which soundcard JACK uses consistently.
 
@@ -48,17 +48,17 @@ In the jack command line, you can use the name, not the number, to specify the d
 /usr/bin/jackd -P80 -d alsa -d **hw:M44** -r48000 -p512 -n3 
 
 
-This tells JACK to use the soundcard/device specified by name, and as such provides a consistent device for JACK to identify.
+This tells JACK to use the soundcard/device **M44** specified by name, and as such provides a consistent device for JACK to identify.
+
+Hopefully, this will ease some of the JACK challenges for users, and simplify what can be a challenging process for the new victim, erm sorry, user.
 
 
+**PulseAudio**
+If you try and run JACK with PulseAudio, that's beyond us, as we've never done it, and don't have Pulse Audio installed on any of our machines. PA is a domestic audio system that caters to apps for general entertainment, and has considerably more latencies, and more generic settings, than professional Audio recording requires.
 
+JACK is a higher level Audio server that will run at much lower latency levels than PA, and is specifically designed to cater to audio apps for creating music.
 
-
-If you try and run JACK with PulseAudio, that's beyond us, as we've never done it, and don't have Pulse Audio installed on any of our machines. PA is a domestic audio system that caters to apps for general entertainment. 
-
-JACK is a higher level Audio server that will run at much lower latency levels than PA, and is specifically designed to cater for audio apps for creating music.
-
-There are, as we understand from browsing the interlink, some libs, or plugins that make using PA and JACK together possible, but we suggest you contact your distro packagers, and fellow users of JACK and PA as to whether this is successful or otherwise.  
+There are, as we understand from browsing the interlink, some libs, or plugins, that make using PA and JACK together possible, but we suggest you contact your distro packagers, and fellow users of JACK and PA as to whether this is successful or otherwise.  
 
 
 <h2>I can't install linuxsampler, and keep getting a "no recognizable engine, no channel" error message</h2>
