@@ -11,7 +11,7 @@ Thanks, from the OpenOctave team.
 
 Sorry to hear that, and it's not the first time we've heard it. OOMidi doesn't have anything to do with JACK startup, as JACK is a separate audio server for your entire system. OOMidi relies on a good JACK install the same as you do.
 
-Some brief tips we've gathered from our own experiences with JACK:
+However we're more than willing to share our own discoveries with fellow OOMers that we've gathered from our own experiences with JACK:
 
 Ensure your soundcard works on its own first. With Jack turned off (not running), test your soundcard with an alsa based audio app playing a high quality audio recording, checking levels in the UI specific for your card (Envy24Control, HSDP, etc), or use the generic ALSA tool **Alsamixer** started from a terminal to adjust levels, and ensure that you have a **good clean sound** with no artifacts or distortion. 
 
