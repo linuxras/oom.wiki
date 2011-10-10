@@ -59,7 +59,8 @@ Hopefully, this will ease some of the JACK challenges for users, and simplify wh
 
 
 **PulseAudio**
-If you try and run JACK with PulseAudio, that's beyond us, as we've never done it, and don't have Pulse Audio installed on any of our machines. PA is a domestic audio system that caters to apps for general entertainment, and has considerably more latencies, and more generic settings, than professional Audio recording requires.
+
+If you try and run JACK with PulseAudio, that's beyond us, as we've never done it (we have fine setups without it), and don't have Pulse Audio installed on any of our machines. PA is a domestic audio system that caters to apps for general entertainment, and has considerably more latency, and more generic settings, than professional Audio recording requires.
 
 JACK is a higher level Audio server that will run at much lower latency levels than PA, and is specifically designed to cater to audio apps for creating music.
 
