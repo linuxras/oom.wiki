@@ -7,10 +7,61 @@ We hope that this page will go some way towards helping users get over some comm
 Thanks, from the OpenOctave team.
 
 
+<h2> Jack won't Start!</h2>
+
+Sorry to hear that, and it's not the first time we've heard it. OOMidi doesn't have anything to do with JACK startup, as JACK is a separate audio server for your entire system. OOMidi relies on a good JACK install the same as you do.
+
+Some brief tips we've gathered from our own experiences with JACK:
+
+Make sure your soundcard works on its own first. Make sure Jack is off (not running), and test your soundcard with an alsa based audio app playing a high quality audio recording, checking levels in the UI specific for your card (Envy24Control, HSDP, etc) and ensure that you have a good clean sound with no artifacts, or use the generic ALSA tool **Alsamixer** to adjust levels. It's essential that you do this first, before taking on JACK, or any JACK based challenge will be even harder to identify through a steady process of elimination, as you could be piling one problem on top of another and so on.
+
+When you're completely sure that your soundcard output is sweet, and those violins from that pristine recording are the best you've ever heard them, then you're ready to take on JACK.
+
+One of the biggest challenges with using ALSA and JACK is naming. If you have multiple devices that can be recognised as ALSA drivers or modules, then the order of device is not always what you want it to be. JACK relies on device order to start correctly, and with the right device. Sometimes this can change across reboots for example, and where you soundcard is device "0" on tuesday, it might be device "1" on Wednesday.
+
+There's a simple way to specify which soundcard JACK uses consistently.
+
+Open a terminal, and type:
+
+cat /proc/asound/cards
+
+This will give you a list of devices available to you. Here's mine:
+
+ 0 [M44            ]: ICE1712 - M Audio Delta 44
+                      M Audio Delta 44 at 0x9800, irq 17
+ 1 [keyboard       ]: USB-Audio - MK-249 USB MIDI keyboard
+                      Evolution Electronics Ltd. MK-249 USB MIDI keyboard at usb-0000:00:0b.0-7, full
+ 2 [PCR            ]: USB-Audio - PCR
+                      EDIROL PCR at usb-0000:00:0b.1-8.4, full speed
+
+
+At this moment, my primary soundcard is in slot 0, the M Audio Delta 44. The other 2 entries are midi keyboards, and using them for sound is obviously not an option.
+
+Take a look at this line:
+
+0 [M44            ]: ICE1712 - M Audio Delta 44
+
+Next to the 0, which denotes the soundcard number (and is the bit that can change from one day to the next), is a short name for the card as well, in square brackets, which is **M44**.
+
+In the jack command line, you can use the name, not the number, to specify the device. So as an example:
+
+/usr/bin/jackd -P80 -d alsa -d **hw:M44** -r48000 -p512 -n3 
+
+
+This tells JACK to use the soundcard/device specified by name, and as such provides a consistent device for JACK to identify.
 
 
 
-<h2>I can't install linuxsampler, and keep getting a "no recognisable engine, no channel" error message</h2>
+
+
+If you try and run JACK with PulseAudio, that's beyond us, as we've never done it, and don't have Pulse Audio installed on any of our machines. PA is a domestic audio system that caters to apps for general entertainment. 
+
+JACK is a higher level Audio server that will run at much lower latency levels than PA, and is specifically designed to cater for audio apps for creating music.
+
+There are, as we understand from browsing the interlink, some libs, or plugins that make using PA and JACK together possible, but we suggest you contact your distro packagers, and fellow users of JACK and PA as to whether this is successful or otherwise.  
+
+
+<h2>I can't install linuxsampler, and keep getting a "no recognizable engine, no channel" error message</h2>
 
 *More than one user*
 
