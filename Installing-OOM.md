@@ -278,7 +278,7 @@ Play your keyboard, and you should have sound.
 If there's a problem then go through the steps again, and make sure you built your midi input port,  and connected the audio output ports, correctly.
 
 
-The team and fellow users can be found on IRC, at #openoctave (freenode)
+The team and fellow users (known as OOMers, which includes us) can be found on IRC, at #openoctave (freenode)
 
 
 
