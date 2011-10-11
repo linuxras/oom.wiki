@@ -92,7 +92,7 @@ _______________________________________________________
 
 Why would you want to do that?
 
-Empty parts can be created in Midi tracks, using the Shortcut **CTRL + Enter**, and will appear at the current playback cursor position. Audio track will not accept empty parts, so for an Audio part to appear, it must be recorded, or imported.
+Empty parts can be created in Midi tracks, using the Shortcut **CTRL + Insert**, and will appear at the current playback cursor position. Audio tracks will not accept empty parts, so for an Audio part to appear, it must be recorded, or imported.
 
 
 _________________________________________________________
