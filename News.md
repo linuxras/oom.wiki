@@ -65,6 +65,8 @@ It all just worked, and from the track input, my midi keyboard, i was able to "p
 
 Had a great time with Composite, and it ran all day without complaint, or crash. This is definitely one to keep, and i'll be watching Gabriel's site for updates, and news. 
 
+This would make a great LV2 plugin, with a simple interface to swap kits with. (Preferably midi bank and patch format, so users can "write" program changes in a midi track).
+
 For more about Composite, and Gabriel's Tritium engine project, go to:
 
 [Composite](http://gabe.is-a-geek.org/composite/)
