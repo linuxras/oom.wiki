@@ -107,7 +107,7 @@ Ten days after our release, and still going strong. A big thank you to the many 
 
 01.10.2011
 
-OOMidi is out, and we've already had a massive positive response to the release. We're working hard to catch any little tweaks we need to add, and we'll update the tarball as soon as we done them.
+OOMidi is out, and we've already had a massive positive response to the release. We're working hard to catch any little tweaks we need to make, and we'll update the tarball as soon as we've done them.
 
 
 04.09.2011
