@@ -97,6 +97,16 @@ Thanks Goran!
 
 _____________________________________________________________________
 
+10.10.2011
+
+
+Ten days after our release, and still going strong. Many thanks to the many users who helped out with spotting tweaks and a couple of bugs. Your contribution is thoroughly appreciated, and we ask, keep it coming!
+
+
+01.10.2011
+
+OOMidi is out, and we've already had a massive positive response to the release. We're working hard to catch any little tweaks we need to add, and we'll update the tarball as soon as we done them.
+
 
 04.09.2011
 
