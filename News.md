@@ -76,7 +76,17 @@ _____________________________________________________________________
 
 For our Gentoo users, we now have our own overlay, which can be installed with layman, called oomidi.
 
-Our newest team member Goran Mekic organised this in a very short time indeed.
+To add oomidi to your list of overlays, type in a terminal:
+
+**layman -a oomidi**
+
+
+You can update at any time by typing:
+
+**layman -s oomidi**
+
+
+Our newest team member Goran Mekic organized this in a very short time indeed.
 
 Thanks Goran!
 
