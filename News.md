@@ -100,7 +100,7 @@ _____________________________________________________________________
 10.10.2011
 
 
-Ten days after our release, and still going strong. Many thanks to the many users who helped out with spotting tweaks and a couple of bugs. Your contribution is thoroughly appreciated, and we ask, keep it coming!
+Ten days after our release, and still going strong. A big thank you to the many users who helped out with spotting tweaks and a couple of bugs. We've update the tarball a couple of times already as a result of your excellent input. Your contribution is thoroughly appreciated, and we ask, keep it coming!
 
 
 01.10.2011
