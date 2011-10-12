@@ -86,6 +86,11 @@ You can update at any time by typing:
 **layman -s oomidi**
 
 
+Don't forget to update your eix search function with:
+
+**eix-update**
+
+
 Our newest team member Goran Mekic organized this in a very short time indeed.
 
 Thanks Goran!
