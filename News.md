@@ -76,17 +76,17 @@ _____________________________________________________________________
 
 For our Gentoo users, we now have our own overlay, which can be installed with layman, called oomidi.
 
-To add oomidi to your list of overlays, type in a terminal:
+To add oomidi to your list of overlays, type in a terminal, as root:
 
 **layman -a oomidi**
 
 
-You can update at any time by typing:
+You can update at any time by typing, still as root:
 
 **layman -s oomidi**
 
 
-Don't forget to update your eix search function with:
+Don't forget to update your eix search function by typing, as root:
 
 **eix-update**
 
