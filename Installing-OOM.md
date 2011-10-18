@@ -163,7 +163,7 @@ Once you've built Linuxsampler and the libs, and got everything correctly up and
 
 We're still trying to find a more permanent home for the SSO, but for the time being, you can download it from:
 
-[ **Sonatina-Linux** ](http://sourceforge.net/projects/openoctave/files/libraries/sonatina1.tar.bz2/download :target="_blank" )
+[ **Sonatina-Linux** ](http://sourceforge.net/projects/openoctave/files/libraries/sonatina1.tar.bz2/download)
 
 (Right-click this link and select *open link in new tab*, to open as a new tab in your browser)
 
