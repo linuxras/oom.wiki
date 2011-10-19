@@ -103,6 +103,8 @@ Although this is not directly connected with OOMidi, we feel it's worth adding a
 
 http://www.freesound.org/browse/
 
+*Community site*
+
 Freesound is a big effects based site that hosts thousands of sounds recorded by individuals and generously shared with all, for free.
 
 The sounds are released under various Creative Commons licenses, and we ask OOMidi users to respect the requirements for using these effects and sounds, and add any required information to their footnotes, when that oscar worthy film you're making goes public.
@@ -110,9 +112,13 @@ The sounds are released under various Creative Commons licenses, and we ask OOMi
 
 http://www.productiontrax.com/music.php
 
+*Commercial supplier*
+
 This is a commercial site, and requires payment for collections or individual effects. The prices are fairly modest, and we include this link for the amount of choice users have among the many thousands of sounds offered. We do not endorse this site, it's just a courtesy for our users should they be looking for a particular sound, and can't find it elsewhere, and the sounds are royalty free.
 
 http://www.prosoundeffects.com/m23/BBC-Sound-Effects-Library/index.html
+
+*Commercial supplier*
 
 At the top end, in terms of price, of the foley artist's working space, is the BBC sound effects libaries. Over 34,000 sounds recorded from all over the planet, as well as in the BBC own sound effects department (which is now gone), these sounds cover almost every conceivable event or effect one can think of. They're certainly not cheap, but as a collection, they stand as a base for serious production foley creation. We've included a link to a seller of this lib set, but we urge you to browse on the internet, across multiple sites that sell these libs, for a possibly better price. We do not endorse the libs, or the online seller, merely provide a link to get started with.
 
