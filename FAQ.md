@@ -97,6 +97,24 @@ Empty parts can be created in Midi tracks, using the Shortcut **CTRL + Insert**,
 
 _________________________________________________________
 
+**Where can i find sound effects for my soon to be release film masterpiece?**
+
+Although that's not directly connected with OOMidi, we feel it's worth adding a couple of links here to get you started. This in no way implies endorsement of the sites listed, we merely provide these links as a service to our users:
+
+http://www.freesound.org/browse/
+
+Freesound is a big effects based site that hosts thousands of sounds recorded by individuals and generously shared with all, for free
+
+The sounds are released under various Creative Commons licenses, and we ask OOMidi users to respect the requirements for using these effects and sounds, and add any required information to their footnotes, when that oscar worthy film you're making goes public.
+
+
+http://www.productiontrax.com/music.php
+
+This is a commercial site, and requires payment for collections or individual effects. The prices are fairly modest, and we include this link for the amount of choice users have among the many thousands of sounds offered. We do not endorse this site, it's just a courtesy for our users should they be looking for a particular sound, and can't find it elsewhere.
+
+
+_________________________________________________________
+
 **My girlfriend's taken the 4 wheel drive, and my 18 foot dinghy, and gone fishing for the weekend.**
 
 Sounds like you've missed the boat, or....
