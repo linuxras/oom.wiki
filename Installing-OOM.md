@@ -117,7 +117,7 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - Liblscp >=0.5.6 http://www.linuxsampler.org/
 * For LV2. The latest LV2core version, plus the latest **Lilv**, **sord**, **suil**,  and **serd** libraries. **http://www.drobilla.net/**
 
-**for gtk2 UI based LV2 plugins, you'll also require GTK2 to be installed.**
+**For gtk2 UI based LV2 plugins, you'll also require GTK2 to be installed.**
 
 *Note. LV2 has changed its libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
 
