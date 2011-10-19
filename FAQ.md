@@ -121,7 +121,7 @@ http://www.prosoundeffects.com/m23/BBC-Sound-Effects-Library/index.html
 *Commercial supplier*
 
 At the top end, in terms of price, of the foley artist's working space, is the BBC sound effects libaries. Over 34,000 sounds recorded from all over the planet, as well as in the BBC own sound effects department (which is now gone), these sounds cover almost every conceivable event or effect one can think of. They're certainly not cheap, but as a collection, they stand as a base for serious production foley creation. We've included a link to a seller of this lib set, but we urge you to browse on the internet, across multiple sites that sell these libs, for a possibly better price. We do not endorse the libs, or the online seller, merely provide a link to get started with.
-
+These are all recorded as 16bit/44.1K broadcast wav files.
 
 _________________________________________________________
 
