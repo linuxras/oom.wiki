@@ -64,7 +64,7 @@ This tells JACK to use the soundcard/device **M44** specified by name, and as su
 
 Hopefully, this will ease some of the JACK challenges for users, and simplify what can be a challenging process for the new user.
 
-**Jack2**
+<h3>Jack2</h3>
 
 
 Jack2 was originally intended as an evolution of Jack1, and in a way still is. A simple tip for users who want to use Jack2 with OOMidi is:
