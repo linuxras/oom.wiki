@@ -16,6 +16,7 @@ OOMidi doesn't have anything to do with JACK startup, as JACK is a separate audi
 
 However we're more than willing to share our own discoveries with fellow OOMers that we've gathered from our own experiences with JACK:
 
+
 Ensure your soundcard works on its own first. With Jack turned off (not running), test your soundcard with an alsa based audio app playing a high quality audio recording, checking levels in the UI specific for your card (Envy24Control, HSDP, etc), or use the generic ALSA tool **Alsamixer** started from a terminal to adjust levels, and ensure that you have a **good clean sound** with no artifacts or distortion. 
 
 
@@ -62,6 +63,15 @@ In the jack command line, you can use the name, not the number, to specify the d
 This tells JACK to use the soundcard/device **M44** specified by name, and as such provides a consistent device for JACK to identify.
 
 Hopefully, this will ease some of the JACK challenges for users, and simplify what can be a challenging process for the new user.
+
+**Jack2**
+
+
+Jack2 was originally intended as an evolution of Jack1, and in a way still is. A simple tip for users who want to use Jack2 with OOMidi is:
+
+**Compile Jack2 with more ports and clients than the default settings.** If you don't have enough, you'll have problems. In our experience, a good start point is 2048 ports, and 512 clients. Do this, and you'll know that any further challenges you may have are not related to insufficient ports and clients.
+
+We'd like OOMidi users to have an enjoyable journey with either Jack1 or Jack2, and without the hassle.
 
 
 **PulseAudio**
