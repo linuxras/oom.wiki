@@ -1,4 +1,4 @@
-OOM supports **LV2** (effects), **Ladspa**, and some **DSSI** effect plugins.
+OOM supports **LV2** (effects), and **Ladspa** effect plugins.
 
 Note: The **LV2** plugin format is going forward at a rapid pace. SLV2 has been replaced with Lilv. We run OOM with SLV2 NOT installed, and use the new Lilv lib instead with success. If you have SLV2 installed, OOM will use it, but your mileage may vary, and as SLV2 will no longer be developed, we won't support any SLV2 oddities that may occur. 
 
@@ -46,7 +46,7 @@ Select an Audio Track. Select the FX tab. Rightclick on an entry in the list, an
 * **Save Preset** Saves the preset for the plugin.
 
 
-When **New** or **Change** is selected, a new browser dialog opens listing the LV2, Ladspa, and DSSI plugins correctly installed on your system.
+When **New** or **Change** is selected, a new browser dialog opens listing the LV2, and Ladspa plugins correctly installed on your system.
 
 <h2>Plugin Manager</h2>
 
