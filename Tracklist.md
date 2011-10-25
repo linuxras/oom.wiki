@@ -52,7 +52,7 @@ Next to the Working View checkbox is another checkbox called **Snap to Part**. W
 <br />
 Those tracks with multiple parts will show the parts in a list under the track name. You can select any one of them using the checkbox in the left column next to the part entry, and that part will appear and take the focus in the main canvas.
 
-**Any part that is checked and selected has the focus.**
+**The last part that is checked and selected has the focus.**
 
 *Note: When you select a part, or perform an action in the tracklist, it takes the focus. To return the focus automatically to the Main Canvas so you can continue inputting and editing, either click in the canvas, or press the shortcut **CTRL + Enter**.*
 

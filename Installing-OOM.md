@@ -23,7 +23,7 @@ If you've previously installed OOM in /usr/local, then files will be found in:
 Download the OpenOctaveMidi-2011 source code from here: 
 <br />
 <br />
-[ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oom-2011.3.tar.gz)
+[ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oom-2011.3.1.tar.gz)
 <br />
 <br />
 **OpenOctaveMidi is an opensource project, licensed as GPL v2**.
@@ -43,7 +43,7 @@ The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
 <br />
 
 
-**Packagers** Latest tarball is OOMidi-2011.3 (5th October 2011)
+**Packagers** Latest tarball is OOMidi-2011.3.1 (7th October 2011)
 
 *We also have a twitter feed to notify everyone about upcoming releases and developments* @openoctave
 ____________________________________________________________________________________
@@ -117,10 +117,11 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - Liblscp >=0.5.6 http://www.linuxsampler.org/
 * For LV2. The latest LV2core version, plus the latest **Lilv**, **sord**, **suil**,  and **serd** libraries. **http://www.drobilla.net/**
 
+**For gtk2 UI based LV2 plugins, you'll also require GTK2 to be installed.**
 
 *Note. LV2 has changed its libs fairly recently, and we've built the host structure for LV2 in OOM based on LILV and its associates. The older SLV2 lib, if installed, will take precedence as a legacy fallback, however we're not supporting SLV2 going forward, and will continue to finetune LV2 effects support in OOM based on the LILV libs. If you wish to take advantage of the stable and more modern LILV libs for LV2, then turn off SLV2 in the cmake file, or uninstall SLV2, and install LILV instead, as a more general update for LV2 across your system.*
 
-Gentoo users will find 9999 ebuilds for the LV2 libs in the **pro-audio** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 4 libs from **www.drobilla.net**.
+Gentoo users will find ebuilds for the LV2 libs in our **oomidi** overlay. Other distros may, or may not, have the latest builds. If in doubt, install from source by downloading the 4 libs from **www.drobilla.net**.
 
 
 <h2>Template Set</h2>
@@ -163,7 +164,7 @@ Once you've built Linuxsampler and the libs, and got everything correctly up and
 
 We're still trying to find a more permanent home for the SSO, but for the time being, you can download it from:
 
-[ **Sonatina-Linux** ](http://www.zshare.net/download/928804050b47c140/ :target="_blank" )
+[ **Sonatina-Linux** ](http://sourceforge.net/projects/openoctave/files/libraries/sonatina1.tar.bz2/download)
 
 (Right-click this link and select *open link in new tab*, to open as a new tab in your browser)
 
@@ -190,11 +191,11 @@ The sequence to install Sonatina in the correct directory is as follows, and we 
 <h2>Compiling OOMidi-2011 from source</h2>
 
 
-* Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/oom-2011.3.tar.gz)
+* Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/oom-2011.3.1.tar.gz)
 * Command line to unpack source: 
 
        
-         tar zxvf oom-2011.3.tar.gz
+         tar zxvf oom-2011.3.1.tar.gz
 
 
 or just use a graphical de-compressor to unpack it somewhere.
@@ -252,7 +253,7 @@ Open the Connections Manager from the Settings menu, or by using the shortcut **
 
 Select the Midi Ports Tab. You'll see existing midi output ports to Linuxsampler, and you'll need to create a new port for your midi input.
 
-Go to the first undefined midi port in the list, which will be line 32.
+Go to the first undefined midi port in the list.
 
 In the column **D-name**, press the little arrow, and a list will come up of your ALSA input devices, and any JACK midi devices if you're running -Xraw in Jack. Select the entry that is your midi keyboard, or midi input device. Go to the row of buttons on the left, and press the button in the column **I** (This denotes input) Make sure the **O** button is not green, but dark. (off)
 
@@ -261,9 +262,7 @@ Select the Audio Connections tab, and in the middle panel at the top, select Mas
 
 Final step.
 
-Select a midi track, and press the Conductor tab in the Orchestra Pit on the left. At the bottom is a checkbox called Advanced, and if the advanced window is not already visible, check the box.
-
-Just under the output port designation is a button called **In**.
+Select a midi track, and press the Conductor tab in the Orchestra Pit on the left. At the bottom is a ports section, with a dropdown menu for assigning the output port to a track, a midi channel selector that you set to the channel you are sending midi data out from, and a midi input icon.
 
 Press it, and a list of ports will come up in a menu. Choose the Midi Input port you just created, and follow into the sub-menu. You'll see a list of midi channels, and an entry near the bottom called **Set Global Channel 1** Select this entry. 
 
@@ -280,7 +279,7 @@ Play your keyboard, and you should have sound.
 If there's a problem then go through the steps again, and make sure you built your midi input port,  and connected the audio output ports, correctly.
 
 
-The team and fellow users can be found on IRC, at #openoctave (freenode)
+The team and fellow users (known as OOMers, which includes us) can be found on IRC, at #openoctave (freenode)
 
 
 

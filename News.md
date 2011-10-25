@@ -65,6 +65,8 @@ It all just worked, and from the track input, my midi keyboard, i was able to "p
 
 Had a great time with Composite, and it ran all day without complaint, or crash. This is definitely one to keep, and i'll be watching Gabriel's site for updates, and news. 
 
+This would make a great LV2 plugin, with a simple interface to swap kits with. (Preferably midi bank and patch format, so users can "write" program changes in a midi track).
+
 For more about Composite, and Gabriel's Tritium engine project, go to:
 
 [Composite](http://gabe.is-a-geek.org/composite/)
@@ -76,11 +78,36 @@ _____________________________________________________________________
 
 For our Gentoo users, we now have our own overlay, which can be installed with layman, called oomidi.
 
-Our newest team member Goran Mekic organised this in a very short time indeed.
+To add oomidi to your list of overlays, type in a terminal, as root:
+
+**layman -a oomidi**
+
+
+You can update at any time by typing, still as root:
+
+**layman -s oomidi**
+
+
+Don't forget to update your eix search function by typing, as root:
+
+**eix-update**
+
+
+Our newest team member Goran Mekic organized this in a very short time indeed.
 
 Thanks Goran!
 
 _____________________________________________________________________
+
+10.10.2011
+
+
+Ten days after our release, and still going strong. A big thank you to the many users who helped out with spotting tweaks and a couple of bugs. We've update the tarball a couple of times already as a result of your excellent input. Your contribution is thoroughly appreciated, and we ask, keep it coming!
+
+
+01.10.2011
+
+OOMidi is out, and we've already had a massive positive response to the release. We're working hard to catch any little tweaks we need to make, and we'll update the tarball as soon as we've done them.
 
 
 04.09.2011

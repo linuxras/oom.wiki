@@ -89,7 +89,9 @@ You can't change the beginning of the part to a different length in either direc
 
 Audio parts can be Copy/Pasted as you want in any Audio track, whether it's the same track or not. Select the part, press and hold the  **SHIFT** key, then drag the part, which will be a copy of the original, to the new location.
 
-If you wish to Copy a part to a new track, instead of going through the process of creating a track, and then doing the paste, select the part, hold the **SHIFT** key, and drag the part down to below the last track, into the empty canvas. A new track will be created automatically for you.
+<h3>Copy/Paste and automatically create a new track</h3>
+
+If you wish to Copy a part to a new track, instead of going through the process of creating a track, and then doing the paste, just select the part, hold the **SHIFT** key, and drag the part down to below the last track, into the empty canvas. A new track will be created automatically for you.
 
 <h3>Cloning Parts</h3> 
 
