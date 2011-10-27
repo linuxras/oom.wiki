@@ -73,7 +73,7 @@ Jack2 was originally intended as an evolution of Jack1, and in a way still is. A
 
 We'd like OOMidi users to have an enjoyable journey with either Jack1 or Jack2, and without the hassle.
 
-**Update** We're testing with jack2 1.9.7, and jack2 1.9.8 at the moment, and after an initial problem with Celt, Jack2 is up and running. We'll let you know how we get on...
+**Update** We're testing with jack2 1.9.7, and jack2 1.9.8 at the moment, and after an initial problem with Celt, Jack2 is up and running. It seems that jack2 1.9.7, jack2 1.9.8, and jack2 svn have the best chance of build from source success using Celt 0.7. Note that we had to thoroughly cleanse our entire system of any Celt references, then install Celt 0.7 as a fresh install, before the 3 versions of Jack2 would build, but this is on Gentoo, and other distros may have already taken care of this for users. Anyway, we'll let you know how we get on going forward from here...
 
 
 **PulseAudio**
