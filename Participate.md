@@ -1,8 +1,8 @@
 OOMidi is for all to enjoy, and we're pleased each time a user becomes an OOMer, in the OOMidi community.
 
-In that spirit, this page has been created as a window of comparison and collaboration for OOMers, where details of working setups, unique combinations of apps and OOM, imaginative scripting and more, can be shared with fellow OOMers as a community shared resource.
+In that spirit, this page has been created as a window of comparison and collaboration for users, where details of working setups, unique combinations of apps and OOM, imaginative scripting and more, can be shared with fellow OOMers as a community shared resource.
 
-We hope OOmers will take this opportunity to contribute, and share their ideas, as part of the opensource spirit, and we're interested in seeing just how many unique setups OOmers have. If you'd like to add a pic or two, that's cool too, just zip it up with your mail. Pic sizes should be no more than about 900 x 750 approx.
+We hope users will take this opportunity to contribute, and share their ideas, as part of the opensource spirit, and we're interested in seeing just how many unique setups users have. If you'd like to add a pic or two, that's cool too, just zip it up with your mail. Pic sizes should be no more than about 900 x 750 approx.
 
 If you want to get involved, subscribe to the OOMidi mailing list at:
 
@@ -15,11 +15,11 @@ midi@openoctave.org
 We want to hear from you!
 
 
-<h2>OOMidi, OOStudio, and Xjadeo</h2> (The OpenOctave Team)
+<h2>OOMidi, OOStudio, and Xjadeo</h2> (The Open Octave Team)
 
 One the challenges of writing for film in Linux is getting a DAW, and a Video playback program, to work together, in one session. The unique modular nature of Linux is one of its greatest strengths, but handling multiple applications at once can be challenging for users, and sometimes it seems we spend more time getting apps to start and finish together than getting work done. 
 
-With OOMidi and OOStudio this ceases to become a problem, and gives OOMers, a select and session start process that is simple and reliable.
+With OOMidi and OOStudio this ceases to become a problem, and gives users, a select and session start process that is simple and reliable.
 
 In OOStudio there is a section called Custom Commands, and it's here that multiple apps that are intended to be part of a session, can be added.
 
