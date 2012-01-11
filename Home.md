@@ -131,17 +131,17 @@ _______________________________
 
 The OpenOctaveProject team is:
 
-Christopher Cherrett
+Christopher Cherrett (ccherrett)
 
-Andrew Williams
+Andrew Williams (mistik1)
 
 Remon Sijrier
 
 Wendy Cherrett
 
-Alex Stone
+Goran Mekic  (meka)
 
-Goran Mekic
+Filipe Coelho (falktx)
 
 with contributions from Vlada, and our team of users testing OOMidi and giving us great feedback.
 
@@ -150,7 +150,7 @@ If you'd like to join the team, as a contributor, be it coding, or additional im
 
 ccherrett@openoctave.org
 
-alexstone@openoctave.org
+awilliams@openoctave.org
 
 
 
