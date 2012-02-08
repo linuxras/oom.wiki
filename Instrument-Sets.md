@@ -135,7 +135,7 @@ By default, Instrument Sets are stored in ~/.config/OOMidi/Instruments. It's rec
 <br />
 <h2>LinuxSampler and OOM</h2>
 
-<h3>*** When importing instruments from LinuxSampler you must have a midi and audio port created in LinuxSampler before importing ***</h3>
+<h3>*** When importing instruments from LinuxSampler you must have a midi and audio device created in LinuxSampler before importing ***</h3>
 <br />
 One of the more thankless tasks in setting up a big template is creating midi instrument maps, across more than one application. This is not only time consuming, but prone to error, as users have to replicate maps across apps, and the debugging process can often take as long as the map building itself. In OOM, we've built a much more robust framework for using, and sending and receiving LSCP messages, using LinuxSampler's own .lscp format, to reduce the work involved.
 
@@ -147,7 +147,7 @@ We then open OOM, and in the Midi menu, select **Edit Instrument** . The followi
 [[https://github.com/ccherrett/oom/wiki/images/instrument-editor-main.png]]
 
 
-<h3>*** When importing instruments from LinuxSampler you must have a midi and audio port created in LinuxSampler before importing ***</h3>
+<h3>*** When importing instruments from LinuxSampler you must have a midi and audio device created in LinuxSampler before importing ***</h3>
 At the bottom the popup is a button marked **import instruments** . Press the button, and a further dialog opens.
 
 [[https://github.com/ccherrett/oom/wiki/images/instrument-editor-import.png]] 
