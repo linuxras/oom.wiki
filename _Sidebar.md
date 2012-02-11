@@ -58,6 +58,8 @@ ________________________________
 
 
 
+[ **Creating MIDI Maps** ](https://github.com/ccherrett/oom/wiki/Creating_Instrumet_Maps)
+
 [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
 [ **Participate** ](https://github.com/ccherrett/oom/wiki/Participate)
