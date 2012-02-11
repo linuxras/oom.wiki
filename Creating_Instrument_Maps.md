@@ -24,8 +24,6 @@ To create an MIDI instrument map for import into OOMidi requires the following s
 <br/>
 [[https://github.com/ccherrett/oom/wiki/images/instruments_buttons.png]]
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/new_map_created.png]]
-<br/>
 Complete the form in the two pages of the dialog as shown
 <br/>
 [[https://github.com/ccherrett/oom/wiki/images/new_instrument_page1.png]]
