@@ -17,16 +17,19 @@ To create an MIDI instrument map for import into OOMidi requires the following s
 5: Give your instrument Map and name
 <br/>
 [[https://github.com/ccherrett/oom/wiki/images/new_midimap.png]]
+<br/>
 [[https://github.com/ccherrett/oom/wiki/images/new_map_created.png]]
 
 6: Click Create New MIDI Instrument
 <br/>
 [[https://github.com/ccherrett/oom/wiki/images/instruments_buttons.png]]
+<br/>
 [[https://github.com/ccherrett/oom/wiki/images/new_map_created.png]]
 <br/>
 Complete the form in the two pages of the dialog as shown
 <br/>
 [[https://github.com/ccherrett/oom/wiki/images/new_instrument_page1.png]]
+<br/>
 [[https://github.com/ccherrett/oom/wiki/images/new_instrument_page2.png]]
 
 You will result in the instrument box looking as follows.
