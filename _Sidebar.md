@@ -58,7 +58,7 @@ ________________________________
 
 
 
-[ **Creating MIDI Maps** ](https://github.com/ccherrett/oom/wiki/Creating_Instrumet_Maps)
+[ **Creating MIDI Maps** ](https://github.com/ccherrett/oom/wiki/Creating_Instrument_Maps)
 
 [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
 
