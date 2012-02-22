@@ -8,6 +8,8 @@ The midi assign feature in OOM is unique, in that it is truly generic. Users can
 
 <h2>Midi Assign</h2>
 
+<h1>Create your midi port and map it in the midi port manager before trying to assign the controller to the track</h>
+
 
 The midi assign user interface is a tab in the connections manager. (F2)
 
