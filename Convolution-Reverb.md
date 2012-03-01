@@ -1,5 +1,7 @@
 *Note some images in this page have been automatically reduced to fit.*
 
+The IRLV2 Convolution reverb plugin depends on zita convolver version 2 and will not work with version 3
+
 Convolution Reverb can be added to OOM using a plugin, and the one we use is IR LV2, built by Tom Szilagyi. (version 3) His website is [ **here** ](http://factorial.hu/plugins/lv2/ir)
 
 As just one example use case, we describe the use of the plugin as follows:
