@@ -19,7 +19,12 @@ If you've previously installed OOM in /usr/local, then files will be found in:
 
 
 <br />
-
+GIT clone the Latest development source code from here: 
+<br />
+<br />
+git clone git://git.openoctave.org/oom.git
+<br />
+<br />
 Download the OpenOctaveMidi-2011 source code from here: 
 <br />
 <br />
