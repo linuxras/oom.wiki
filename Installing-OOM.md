@@ -22,7 +22,7 @@ If you've previously installed OOM in /usr/local, then files will be found in:
 GIT clone the Latest development source code from here: 
 <br />
 <br />
-git clone git://git.openoctave.org/oom.git
+<h3>git clone git://git.openoctave.org/oom.git</h3>
 <br />
 <br />
 Download the OpenOctaveMidi-2011 source code from here: 
