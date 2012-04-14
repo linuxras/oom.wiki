@@ -167,33 +167,6 @@ OOM can be started by typing:
 
             oomidi
 
-
-You can also start OOM with options and an existing project file, or midi file. Example: 
-
-       oomidi ~/audio-projects/myfile.oom
-
-The following is a list of options OOM will take:
-
--a start in midi-only mode
-
--d debug mode: no threads
-
--D debug mode: enable some debug messages
-
--m debug mode: trace midi Input
-
--M debug mode: trace midi Output
-
--s debug mode: trace sync
-
--P set real time priority to n (default: 50)
-
--p don't load LADSPA plugins
-
--v print version
-
- 
-
 For most users, the majority of these options will be unnecessary, but may prove useful to experienced linux users with some debugging skills who have encountered a local problem.
 
 * OOM Configuration File  /home/user/.config/OOMidi/OOMidi.cfg
