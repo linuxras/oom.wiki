@@ -30,20 +30,16 @@ The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
 [[https://github.com/ccherrett/oom/wiki/images/kxstudio.png]]  **KXStudio** 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]]    **Arch-AUR** 
-<br />
-
-<br />
 ____________________________________________________________________________________
 <br />
 
-*This page contains the following sections:*
-* **Installation**
-* **Requirements**
-* **Installing Linuxsampler**
-* **Install Sonatina**
-* **Compiling from Source**
-* **Starting OOM from OOStudio**
-* **Starting OOM**
+*This page contains the following sections:*<br/>
+* **Installation**<br/>
+* **Requirements**<br/>
+* **Installing Linuxsampler**<br/>
+* **Install Sample Libraries**<br/>
+* **Compiling from Source**<br/>
+* **Starting OOM**<br/>
 
 
 <h2>Installation</h2>
