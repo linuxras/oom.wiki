@@ -30,9 +30,7 @@ The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
 [[https://github.com/ccherrett/oom/wiki/images/kxstudio.png]]  **KXStudio** 
 <br />
 [[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]]    **Arch-AUR** 
-____________________________________________________________________________________
 <br />
-
 *This page contains the following sections:*<br/>
 * **Installation**<br/>
 * **Requirements**<br/>
@@ -62,11 +60,10 @@ OOMidi is distributed under the GNU General Public License (GPL).
 - libsamplerate >= 0.1.7  http://www.mega-nerd.com/SRC/
 - JACK >= 0.121.0 http://jackaudio.org/download
 - Liblscp >=0.5.6 http://www.linuxsampler.org/
-* For LV2. The latest LV2core version, plus the latest **Lilv**, **sord**, **suil**,  and **serd** libraries. **http://www.drobilla.net/**
 
 <h2>Installing Linuxsampler</h2>
 
-Open Opctave Studio relies heavily on Linuxsampler and needs current versions of liblscp, libgig and linuxsampler that have sfz support.
+Open Octave Studio relies heavily on Linuxsampler and needs current versions of liblscp, libgig and linuxsampler that have sfz support.
 
 Ensure that you download and install the latest version of Liblscp, which can be downloaded with:
 
