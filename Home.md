@@ -1,6 +1,6 @@
 <h3>Welcome to the OOM wiki!</h3>
 
-[[https://github.com/ccherrett/oom/wiki/images/ooflute_banner.jpg]]
+[[https://github.com/linuxras/oom/wiki/images/ooflute_banner.jpg]]
 
 This is the new home for OpenOctaveMidi, as part of the OpenOctave Project, a collaboration to build a professional workflow pipeline in Linux, for orchestral and film based projects.
 
@@ -33,7 +33,7 @@ and then send mail to:
 We're still building our manual, but we have some quick start pages you can access now. You can get started in OOM, with the wiki page:
 <br />
 <br />
-[ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
+[ **Getting Started** ](https://github.com/linuxras/oom/wiki/Getting-Started)
 <br />
 
 ________________________________________
@@ -48,7 +48,7 @@ For occasional updates of where we're at, visit our News page. Please note we do
 
 
 
-[ **News** ](https://github.com/ccherrett/oom/wiki/News)
+[ **News** ](https://github.com/linuxras/oom/wiki/News)
 
 _____________________________________________________
 
@@ -75,7 +75,7 @@ To find out more, go to:
 
 We've also done a quick start guide to creating a Linuxsampler template:
 
-[ **Linuxsampler-wiki** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+[ **Linuxsampler-wiki** ](https://github.com/linuxras/oom/wiki/Linuxsampler)
 <br />
 <br />
 

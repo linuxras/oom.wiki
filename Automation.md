@@ -17,7 +17,7 @@ We've opted for a simple approach in OOM that's clear and easy to use, and decid
 <br />
 OOM automation is entered and edited on the track itself, over the part. There are 2 built-in per track automation lines, or as we call them, lanes, which are Volume and Pan. Both are commonly used for automation writing. 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/automation-volume.png]]
+[[https://github.com/linuxras/oom/wiki/images/automation-volume.png]]
 <br />
 In the simple example picture, we can see the volume lane displayed over the track. The user can have one or more lanes visible by selecting and deselecting them in the track header, using the **A** button. This opens a menu in which the user selects which automation he wishes to see in the track.  This is consistent for all tracks and busses capable of automation writable lanes.
 
@@ -27,16 +27,16 @@ The **Volume** lane has some additional information displayed when it is active,
 
 The **Pan** lane is structured in the same way, but where the Volume lane displays dB when a node is being moved, the Pan nodes display a value between -1 (the lower half of the track ), and 1 (the upper half of the track), with 0 being the center line. When pan is displayed, a light center line is displayed as a guide for the user.
 
-To edit automation manually, the user presses the **line tool** icon [[https://github.com/ccherrett/oom/wiki/images/automation-line-tool.png]] at the bottom of the arranger window. (Shortcut is the **F** key)
+To edit automation manually, the user presses the **line tool** icon [[https://github.com/linuxras/oom/wiki/images/automation-line-tool.png]] at the bottom of the arranger window. (Shortcut is the **F** key)
 
 
 Once the user has pressed the line tool icon, and is in automation mode, the cursor changes to a cross-hair. To add a node to an active lane, the user hovers the cross-hair over the track where they wish the new node to appear, presses and holds the **CONTROL** key, and clicks on the lane. A new node will appear, with a blue circle defining that node as active, as well as displaying value text next to the active node.
 
-[[https://github.com/ccherrett/oom/wiki/images/auto-add-node.gif]]
+[[https://github.com/linuxras/oom/wiki/images/auto-add-node.gif]]
 
 With multiple automation lanes displayed in a track, things can get confusing fairly quickly as to which node is active, and which one will respond to the mouse. We've taken the guesswork out of this, and created a priority system for all automation lanes, being **active**, and **inactive**. When a lane is active, the user can add and remove nodes from that lanes, and any active lane renders any other lane inactive. The user simply selects a node in the desired lane to make it active, and the lane will brighten in color, with inactive lanes becoming semi-transparent, so the user has a clear visual cue as to which lane is active. We still recommend to users to have one lane at a time visible, as it's easier to keep control over any changes, and your working automation view is less cluttered.
 
-[[https://github.com/ccherrett/oom/wiki/images/auto-select-nodes.gif]]
+[[https://github.com/linuxras/oom/wiki/images/auto-select-nodes.gif]]
 
 The user can select multiple nodes by selecting a node, pressing **SHIFT**, then clicking on additional nodes to add to the selection. Once you have selected all the nodes you want, you hold the **SHIFT** key, then with the mouse cursor away from nodes, but anywhere in the window, you can move your selection up or down, and sideways. To select all nodes in a track, with the intent of either moving them or deleting them, press **CTRL + Shift + A** (in automation mode). All nodes will highlight, using the same SHIFT + mouse movement, you can move the entire automation lane up and down, or sideways. If you wish to restrict that movement to only up and down, then position the cursor in the blank space on the left of Bar 1, and move your selection. If you wish to delete your entire track's worth of automation, when in automation mode, simply use the **CTRL + Shift + A** command to highlight all nodes, and press delete. 
 <br />
@@ -82,7 +82,7 @@ Press the Automation icon, or the shortcut **F** , to enter automation mode.
 
 Highlight the automation lane you want, and select the range of automation with the punch in and out indicators that you want to copy/paste. Select the nodes inside that range, using SHIFT + click for each one in turn. Make sure your playback cursor is positioned where you want the first node of the copied node selection to paste.
 
-[[https://github.com/ccherrett/oom/wiki/images/auto-copy-paste.gif]]
+[[https://github.com/linuxras/oom/wiki/images/auto-copy-paste.gif]]
 
 Copy the selection with **CTRL + C** (in automation mode). 
 
@@ -91,7 +91,7 @@ Press **CTRL + V** , and the data will be copied, with the first node aligned wi
 
 *Note: To read in more detail about the Punch in and out indicators, Marker dialog, and their functions, go to the wiki page* 
 
-[ **Punch Loop Marker** ](https://github.oom/ccherrett/oom/wiki/Punch-Loop-Marker)
+[ **Punch Loop Marker** ](https://github.oom/linuxras/oom/wiki/Punch-Loop-Marker)
 
 
 <h2>Notes</h2>

@@ -2,7 +2,7 @@
 <br />
 
 
-[[https://github.com/ccherrett/oom/wiki/images/trackview1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/trackview1.png|float]]
 <br />
 <br />
 <br />
@@ -46,7 +46,7 @@ The TVM lives in the resource centre dock on the left of the window, and the tab
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/trackview2.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/trackview2.png|float]]
 
 
 The **Views** list is a non-configurable list of views for your project. 
@@ -67,7 +67,7 @@ You can mix or match any of these to appear in your track list, but you cannot e
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/trackview3.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/trackview3.png|float]]
 <br />
 <br />
 Custom Track Views.
@@ -111,7 +111,7 @@ In the example picture above, there are TVs for sections of the orchestra, as we
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/trackview4.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/trackview4.png|float]]
 
 
 
@@ -121,7 +121,7 @@ These are your edit buttons. The arrows move a selected TV up or down in the lis
 <br />
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/trackviewmanager.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/trackviewmanager.png|float]]
 
 
 
@@ -129,38 +129,38 @@ When you press the green button at the bottom of the TV window, a popup window o
 The arrows buttons below the righthand window enable you to change the order of tracks in your view.
 
 
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview5.png)
+![Trackviews](https://github.com/linuxras/oom/wiki/images/trackview5.png)
 
 Now we see the TV in action. In the example project above, there are no views selected, so all tracks appear in your project. This is the default behaviour.
 
 
 
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview6.png)
+![Trackviews](https://github.com/linuxras/oom/wiki/images/trackview6.png)
 
 
 **Working View**
 
 The Working View is a special kind of view, and particularly useful for those users with a lot of tracks in their project. In the modest example project above, there are 52 midi tracks. Not all will fit in the window, and not all of the tracks will be used, as this is a quick template for getting an idea written quickly. The project is half completed, and the user wants to do some editing before continuing further. In the previous example picture, we can clearly see that not all tracks have parts in them. When the Working View item is checked, any track without parts disappears from view, and leaves only those tracks containing parts. Now the example working view picture shows only those tracks, and the user has all the tracks he's recorded so far in 1 window, making the task of editing, and tweaking considerably easier. All the tracks containing parts in this project are under the user's fingertips, reducing the scrolling involved considerably, and in the example, no scrolling at all. In our tests at the OpenOctaveProject, the TVM is the biggest time saver of all.
 
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview7.png)
+![Trackviews](https://github.com/linuxras/oom/wiki/images/trackview7.png)
 
 As an example of the other non-configurable views, here is the Inputs view, showing all the Input busses for this project.
 
 
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview8.png)
+![Trackviews](https://github.com/linuxras/oom/wiki/images/trackview8.png)
 
 
 And here is the Master Output, and additional output, as well as an Aux buss. As you can see, checking multiple views enables an unlimited number of options for the user.
 
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview9.png)
+![Trackviews](https://github.com/linuxras/oom/wiki/images/trackview9.png)
 
 In this example, orchestral section views have been created, and 2 of them appear next to each other. In this example the user wants to align tweak the Tympani and Contrabass phrases, in conjunction with the rest of the Strings.
 
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview10.png)
+![Trackviews](https://github.com/linuxras/oom/wiki/images/trackview10.png)
 
 And the same views with the woodwinds added. The TVs follow the order in the Custom TV list, so the Woodwinds appear between the Strings and the Percussion.
 
-![Trackviews](https://github.com/ccherrett/oom/wiki/images/trackview11.png)
+![Trackviews](https://github.com/linuxras/oom/wiki/images/trackview11.png)
 
 In this final example, the user has created instrument views further refining the combinations possible by checking multiple views. With 1st and 2nd violins, and Flutes and Oboes, the user can work closely on matching phrases, timing, etc, without neccessarily following a strict timeline, and still match doubled parts closely, without having to constantly scroll up and down to match parts.
 <br />

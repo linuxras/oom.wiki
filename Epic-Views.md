@@ -12,7 +12,7 @@ Epic Views are a powerful engine in the OOM feature set, and form a significant 
 
 <h2>Epic View Manager</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/trackview-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/trackview-1.png|float]]
 <br />
 <br />
 <br />
@@ -57,7 +57,7 @@ Epic Views live in the Orchestra Pit on the left of the window, and the tab is m
 <h2>Views</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/trackview-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/trackview-2.png]]
 
 
 The **Views** list is non-configurable system views for your project. 
@@ -82,7 +82,7 @@ When adding new track types, the View will automatically change to the related V
 <h2>Custom Views</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/trackview-3.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/trackview-3.png|float]]
 
 It's here where the user can build a simple or complex sets of views to suit his project, or as a part of a template. Custom Views are, erm, customizable by the user, and you can create any combination of view you want. With possibly hundreds of midi tracks to manage in large projects, the Custom View feature reduces the musical downtime in project creation, and gives you a quick and efficient method of managing all those tracks, in small view sections of the overall project. We've had a great deal of success creating views to limit the number of midi tracks to a single window in nearly every case, so almost no scrolling needed, and one click changes to another view means you can switch back and forth between views at speed.
 
@@ -101,7 +101,7 @@ To create a Custom View, go to the bottom of the Custom View panel, and press th
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/custom-view-main.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/custom-view-main.png|float]]
 
 The Custom View dialog has the following functions:
 
@@ -128,7 +128,7 @@ The panel on the right is the Custom View panel, and lists all the tracks you ha
 * **Apply** Once you've built a new Custom View, or edited an existing one, and you're happy with the changes, press **Apply** to apply those changes.
 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/custom-view-2.gif]]
+[[https://github.com/linuxras/oom/wiki/images/custom-view-2.gif]]
 
 
 
@@ -145,7 +145,7 @@ The Working View is a special kind of view, and particularly useful for those us
 
 *Please note this gif is condensed to fit in the wiki. It shows the Orchestral Pit appearing and disappearing from view. In a reasonably sized monitor this would not be necessary.*
 
-[[https://github.com/ccherrett/oom/wiki/images/compose-working-view-4.gif]]
+[[https://github.com/linuxras/oom/wiki/images/compose-working-view-4.gif]]
 
 
 Not all tracks will fit in the window, and not all of the tracks will be used, as this is a quick template for getting an idea written quickly. The project is half completed, and the user wants to do some editing before continuing further. We can clearly see that not all tracks have parts in them. When the Working View item is checked, any track without parts disappears from view, and leaves only those tracks containing parts. 
@@ -164,7 +164,7 @@ Epic Views are similar to Custom Views to build, with some important additions.
 Go to the bottom of the Custom Views panel and press the cross icon to open the Custom Views engine management dialog.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/epic-view-2.gif]]
+[[https://github.com/linuxras/oom/wiki/images/epic-view-2.gif]]
 
 This gif walks through the sequence, and attempts to simplify what would be a lengthy explanation.
 

@@ -23,7 +23,7 @@ For more detailed information, where appropriate, links are provided to specific
 
 Instrument Sets have a wiki page of their own:
 
-[ **Instrument Sets** ](https://github.com/ccherrett/oom/wiki/Performer)
+[ **Instrument Sets** ](https://github.com/linuxras/oom/wiki/Performer)
 
 
 <h2>Tempo and Key Signature</h2>
@@ -31,7 +31,7 @@ Instrument Sets have a wiki page of their own:
 
 To set Tempo and Key Signature values for your project, see the wiki page 
 
-[ **Tempo and Key Signature** ](https://github.com/ccherrett/oom/wiki/Tempo-Key)
+[ **Tempo and Key Signature** ](https://github.com/linuxras/oom/wiki/Tempo-Key)
 
 
 
@@ -77,12 +77,12 @@ Don't worry if you think the part will be too short for your intended recording,
 **Step Inputting**
 For any serious midi user's toolbox, Step Inputting is an essential addition. When confronted with a phrase you wish to write that is beyond effective or physical input from a midi keyboard when live recording, Step Inputting takes over, and enables you the chance to bring any phrase or complex set of notes to life.  
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-step-toolbar-step.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-step-toolbar-step.png]]
 Press the Step Input toggle button (shortcut is **CTRL + F8** ) to enable it, and then set your grid size with the numerical keys, 1-7, either above the qwerty keys, or on the numpad. 
 
 Notes are entered at the playback cursor, and when you enter a note, the playback cursor will advance to the end of the newly entered note, ready for the next entry.
 
-[[https://github.com/ccherrett/oom/wiki/images/working-midi-1.gif]]
+[[https://github.com/linuxras/oom/wiki/images/working-midi-1.gif]]
 
 To insert a space or "rest", that will move the playback cursor one current grid size forward without inserting a note, use the **+** key on the numpad.
  
@@ -104,13 +104,13 @@ If you wish to select multiple notes at once using shortcuts, then press **SHIFT
 **Quantize**  Quantize has its own wiki page, which can be found here:
 
 
-[ **Quantize** ](https://github.com/ccherrett/oom/wiki/Quantize)
+[ **Quantize** ](https://github.com/linuxras/oom/wiki/Quantize)
 
 *Note that Quantize is applied to all notes in a part, whether they're selected or not.*
 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/working-midi-nav-1.gif]]
+[[https://github.com/linuxras/oom/wiki/images/working-midi-nav-1.gif]]
 
 
 **Moving notes**. You can move notes with the mouse by clicking and holding the note, (or marquee multiple notes), then moving it where you want, or by using the following shortcuts:
@@ -131,7 +131,7 @@ If you wish to re-size notes a "little" bit, then select a finer grid size, and 
 
 As well as inputting notes at speed, you can also input program changes quickly, using The Conductor. For a more detailed explanation, go to the wiki page:
 
-[ **The Conductor** ](https://github.com/ccherrett/oom/wiki/The-Conductor)
+[ **The Conductor** ](https://github.com/linuxras/oom/wiki/The-Conductor)
 
 
 *Note. The descriptions above relate to a single part with notes. In OOM, you can also edit notes in the same way across multiple parts that are visible in the canvas, using the Epic Pointer and Epic Pencil, from the Epic toolbar. For more about the Epic tools, go to the the section further down on this page, called **Epic Recording and Editing**.*
@@ -161,7 +161,7 @@ The Utilities window is in clear view on the left of the screen, and any values 
 
 <h2> Controller Lanes</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-controller-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-controller-1.png]]
 
 Any Controller (CC) can be displayed as a lane in the Performer. The OOM defaults are Volume, Velocity, and Modulation, and these will appear each time you open the Performer. In our experience, these are the lanes used frequently, and the process of adding them to each Performer instance is time consuming.
 You can add additional lanes, by going to the lane ctrl Icon, and pressing it. It will add a new lane, which is Velocity by default. 
@@ -171,11 +171,11 @@ Press the **+** icon, and a list of Controllers you configured in the instrument
 
 There are 2 tools you can use in the CC lanes to draw events, which are the pointer (shortcut **D** ), and the line tool. (shortcut **F** )
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-pencil.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-edit-toolbar-pencil.png]]
 
 The pencil tool will draw events at a frequency determined by the grid value for the canvas, so for example, if you've pressed 3 on your numpad, which is crotchets, or quarter notes, then there will be 4 events per bar drawn in the lane. You can change the grid to something finer, like 6, and draw smooth lines and curves in the lane. (7 is the finest setting)
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-line.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-edit-toolbar-line.png]]
 
 The Line tool does as the name implies, which is draw lines of events, or can be used to edit existing events.
 Select the point you wish to start the line, and left click your mouse. Then select the point you wish to finish the line and click again. A straight line of events will appear, and any existing events will be adjusted to the line position. 
@@ -195,7 +195,7 @@ Set the indicators to specify the timeline region you want to record in, then fo
 
 To learn more about punch in and out and its functions, see the wiki page 
 
-[ **Punch Loop Marker** ](https://github.oom/ccherrett/oom/wiki/Punch-Loop-Marker)
+[ **Punch Loop Marker** ](https://github.oom/linuxras/oom/wiki/Punch-Loop-Marker)
 
 
 <h2>Epic Recording and Editing</h2>
@@ -212,7 +212,7 @@ The definition of OOM's powerful Epic Recording feature could be considered as:
 
 For more detailed information about building an Epic view, see the wiki page:
 
-[ **Track Views** ](https://github.com/ccherrett/oom/wiki/TrackViews)
+[ **Track Views** ](https://github.com/linuxras/oom/wiki/TrackViews)
 
 
 When an Epic view is created, the user treats the view as one track, and commences recording into all the tracks in the view at once. Simply open the view, and all tracks in the view will appear, already record armed, and ready for input.
@@ -222,7 +222,7 @@ In addition to this, tracks within an Epic view can be transposed as required, s
 
 Once you've recorded something for an Epic View, in the Performer, and stopped recording, you can record arm enable all tracks again, using the Epic Global Record icon in the Global Toolbar, and create another epic recording using the same tracks. 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-record.png]] The Global Record function enables record-arm for all tracks currently visible in the Performer canvas.
+[[https://github.com/linuxras/oom/wiki/images/performer-epic-toolbar-record.png]] The Global Record function enables record-arm for all tracks currently visible in the Performer canvas.
 
 
 <h3>Epic Editing</h3> 
@@ -233,18 +233,18 @@ Once you've recorded something for an Epic View, in the Performer, and stopped r
 
 The Epic functions can also be put to good use editing across multiple parts in the Performer canvas. 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-multipart.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-epic-toolbar-multipart.png]]
 When the Epic multipart icon is pressed, multiple selected parts are visible in the canvas, with the selected part in full colour, and unselected parts in a shaded, or more transparent version of their own colour.  
 
 *Note.Epic Multiparts will show all track/parts for tracks selected (checked) in the tracklist. Please ensure you've only checked the tracks, and their parts, that you want to Epic edit.*
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-pointer.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-epic-toolbar-pointer.png]]
 Using the Epic Pointer, you can select, and move notes on all parts at once.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-pencil.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-epic-toolbar-pencil.png]]
 Using the Epic Pencil, you can draw in notes on all visible parts at once.
 
-[[https://github.com/ccherrett/oom/wiki/images/working-midi-epic-draw.gif]]
+[[https://github.com/linuxras/oom/wiki/images/working-midi-epic-draw.gif]]
 
 
 In the gif above we've used the epic pencil to draw a  note that is unison for violins and violas, which is done once, across all 3 parts. The gif shows the note being drawn, then the 3 parts, each with a new note.
@@ -270,7 +270,7 @@ Truly, erm.......Epic.
 
 Midi import and export opens a dialog to set the parameters for the import, or export. Midi Import/Export can be as a single file, with all tracks in the midifile as one track, or split the midifile's individual tracks into separate OOM parts.
 
-[[https://github.com/ccherrett/oom/wiki/images/window-midi-import-export-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-midi-import-export-1.png]]
 
 The export panel contains functions the user will use to export a midifile, as either individual midi files, 1 per track, or a combined midifile, with all tracks exported as one midifile.
 Extras parameters can be seen in the pic above, including a text box for Copyright, and drop down menus for midifile type, and division setting.
@@ -279,12 +279,12 @@ Extras parameters can be seen in the pic above, including a text box for Copyrig
 
 The List Editor is a text based view of all the midi events for a selected part, in time sequence. from the earliest time midi event down to the last.
 
-[[https://github.com/ccherrett/oom/wiki/images/window-list-editor-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-list-editor-1.png]]
 
 Events can be added, edited and removed in the List Editor as they can in the Performer. To edit Controller based events, double click on the entry, and a new dialog will open:
 
 
-[[https://github.com/ccherrett/oom/wiki/images/window-edit-controller-event-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-edit-controller-event-1.png]]
 
 
 You can edit any data for the event, and set new parameters, including a different start point in the timeline. Be sure to press OK before closing the dialog, if you wish to save any changes, or Cancel to ignore any changes.

@@ -12,7 +12,7 @@ OOM gives you 2 ways to record tempo changes that are read by the sequencer.
 
  (shortcut is **CTRL + T** )
 
-[[https://github.com/ccherrett/oom/wiki/images/tempo-editor-graphic.png]]
+[[https://github.com/linuxras/oom/wiki/images/tempo-editor-graphic.png]]
 
 
 The graphical tempo editor is a visual representation of the timeline in OOM. Much like using a controller lane in the Performer, the user can "draw" tempo curves and and shapes for his or her project, using the pencil tool, and if required. resetting tempo values with the eraser tool. 
@@ -26,7 +26,7 @@ The GTE grid can be set to  a snap size that suits you, from Bar to 1\16, and th
 (shortcut is **CTRL + SHIFT + T** )
 
 
-[[https://github.com/ccherrett/oom/wiki/images/tempo-editor-dialog.png]]
+[[https://github.com/linuxras/oom/wiki/images/tempo-editor-dialog.png]]
 
 
 If you're more likely to set a constant tempo in your project, and possible add a direct change to another tempo, then the LTE may be more suitable. The window opens into a list, to which you simply add entries as you want. Note that any entry you add will appear near the top of the list, and you'll then have to modify the timeline placement value to put the change where you want, in your project timeline.

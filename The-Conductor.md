@@ -23,7 +23,7 @@ The Conductor engine is a sequencer, so in keeping with the idea of a sequence o
 
 If at anytime you wish to add a single program change, which is not in the sequence, highlight it, add it to the ruler, and then highlight the program change in the sequence you wish to restart the sequence with.
 
-[[https://github.com/ccherrett/oom/wiki/images/patch-seq-1.gif]]
+[[https://github.com/linuxras/oom/wiki/images/patch-seq-1.gif]]
 
 In the gif, we've added 3 program changes, which are 2 legato , up and down bow, and a third, non-sequenced program change, Expressive. Follow the sequence as the 3 program changes are loaded into the sequencer, the program changes to be sequenced are checked, and the process commences. We've clipped some of the sequence to keep the gif short, but you can see the sequencer change in turn to insert correct program changes in the ruler. 
 

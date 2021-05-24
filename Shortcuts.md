@@ -264,9 +264,9 @@ The shortcuts manager displays by category, or all, the shortcut definitions in 
 **Shortcut define window**
 
 
-[[https://github.com/ccherrett/oom/wiki/images/window-shortcuts.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-shortcuts.png]]
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/window-shortcut-dialog.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-shortcut-dialog.png]]
 <br />
 Press the key or Modifier + Key you want, and click **OK**. If you change your mind, press **Cancel**.
 <br />

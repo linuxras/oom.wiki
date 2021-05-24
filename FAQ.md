@@ -2,7 +2,7 @@
 
 For an index of pages, and the sections in each page, please go to:
 
-[ **Getting Started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
+[ **Getting Started** ](https://github.com/linuxras/oom/wiki/Getting-Started)
 
 ________________________________________________
 <h3>Installation Checklist</h3>
@@ -53,7 +53,7 @@ We support LV2 effects plugins, and Ladpsa effects.
 
 For more information about using plugins in OOM, go to:
 
-[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+[ **Plugins** ](https://github.com/linuxras/oom/wiki/Plugins)
 
 Please note we're in the process of removing DSSI from OOM, so do NOT build with DSSI enabled. It won't work, and will crash OOM if you attempt load a DSSI plugin. 
 
@@ -65,7 +65,7 @@ ____________________________________________________
 
 See the wiki page for Convolution Reverb, and a link to some very nice professional standard Impulse Responses, by Peter Roos.
 
-[ **Convolution Reverb** ](https://github.com/ccherrett/oom/wiki/Convolution-Reverb)
+[ **Convolution Reverb** ](https://github.com/linuxras/oom/wiki/Convolution-Reverb)
 
 
 ____________________________________________________

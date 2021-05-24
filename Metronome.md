@@ -20,7 +20,7 @@ To save any settings you make, press Apply at the bottom of the panel, then Ok t
 
 The toggle on/off shortcut is **C**, and is global.
 
-[[https://github.com/ccherrett/oom/wiki/images/metronome.png]]
+[[https://github.com/linuxras/oom/wiki/images/metronome.png]]
 
 OOM's metronome can be used as an audio beep, or midi port/channel to a sound source, for example, a woodblock sound in a LinuxSampler channel.
 
@@ -36,7 +36,7 @@ There are individual bar (measure) and beat settings for midi, including velocit
 
 <h2>Precount</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/metronome.png]]
+[[https://github.com/linuxras/oom/wiki/images/metronome.png]]
 
 The Precount panel comprises additional settings to further refine the metronome playback.
 

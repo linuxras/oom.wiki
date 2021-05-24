@@ -15,13 +15,13 @@ There are multiple tabs, each one for a different function, set of functions, or
 
 <h2>Views Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-new-views.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/orch-pit-new-views.png|float]]
 
 The Views tab is the face of our powerful in-house built Views engine. Views are split into two sections, System Views, and Custom Views. System Views are fixed, but users can build and shape their own views using the Custom Views panel. 
 
 As the Views Tab deserves a more thorough explanation, it has its own wiki page:
 
-[ **TrackViews** ](https://github.com/ccherrett/oom/wiki/TrackView)
+[ **TrackViews** ](https://github.com/linuxras/oom/wiki/TrackView)
 <br/>
 <br/>
 <br/>
@@ -68,7 +68,7 @@ The mixer tab shows a mixer style strip for a highlighted track. You can edit mi
 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-mixer-tab-closed.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/orch-pit-mixer-tab-closed.png|float]]
 
 This is the standard or default state of the track mixer strip.
 <br/>
@@ -119,7 +119,7 @@ This is the standard or default state of the track mixer strip.
 <br/>
 <br/>
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-mixer-tab-open.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/orch-pit-mixer-tab-open.png|float]]
 
 Here's the track mixer strip in an open or wide view, showing the FX tab for the strip.
 <br/>
@@ -169,7 +169,7 @@ Here's the track mixer strip in an open or wide view, showing the FX tab for the
 <br/>
 <br/>
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-audio-tab-openaux.png|float]] 
+[[https://github.com/linuxras/oom/wiki/images/orch-pit-audio-tab-openaux.png|float]] 
 
 This is the track mixer strip in an open state, with the Aux tab in view
 <br/>
@@ -220,7 +220,7 @@ This is the track mixer strip in an open state, with the Aux tab in view
 <br/>
 <br/>
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-mixer-tab-midi.png|float]] 
+[[https://github.com/linuxras/oom/wiki/images/orch-pit-mixer-tab-midi.png|float]] 
 
 This is the track mixer strip for a midi track
 <br/>
@@ -276,7 +276,7 @@ This is the track mixer strip for a midi track
 <h2>Conductor Tab</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-conductor.png|float]] 
+[[https://github.com/linuxras/oom/wiki/images/orch-pit-conductor.png|float]] 
 The Conductor Tab is active when you've selected a midi track. This Tab shows the patch list and patch sequencer, giving you an instant view of which patches you've loaded for the selected track. 
 <br/>
 <br/>
@@ -327,13 +327,13 @@ The Conductor Tab is active when you've selected a midi track. This Tab shows th
 <br/>
 <br/>
 At the bottom of the tab is a checkbox, called Advanced. When the box is checked and the Advanced section opens into view, you'll see a set of controls, values, and setting options for the selected track.  
-[[https://github.com/ccherrett/oom/wiki/images/advanced1.png]]
+[[https://github.com/linuxras/oom/wiki/images/advanced1.png]]
 
  In the picture above, the output port is shown as port 5:combined-1VL, and below that is the output midi channel you select for this track. In OOM, each track equals a single midi channel, so you'll need to select a channel for each track. With this setup, you can build multiple tracks for the same midi port, each with a different channel, and manage them effectively with the Views feature, hiding and showing the tracks you want in the Composer according to your own requirements. 
 
 Below that is the In button. When you press this, it shows a list of ports you can choose from, to input into OOM (usually your midi keyboard input). Select one, and in our case it will be the midi keyboard.
 
-[[https://github.com/ccherrett/oom/wiki/images/advanced2.png]] 
+[[https://github.com/linuxras/oom/wiki/images/advanced2.png]] 
 
  This picture has been condensed from a large menu for an orchestral template. But it shows the input port as an ALSA usb midi keyboard "MK-249 USB keyboard MIDI 1", and to the right of that the channel selected as input to the track in OOM, as channel 1.
 
@@ -346,7 +346,7 @@ In the event that users have 2 midi keyboards, for example, 1 for inputting note
 
 <h2>Comments Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/Conductor-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/Conductor-1.png|float]]
 
 The Comments tab is for your project admin. It's split into 2 sections, Global at the top, and per track below that. You simply click in the panel you want and add text to your requirements. Global comments will show in every Comments Tab for every track. 
 
@@ -394,7 +394,7 @@ We've also built a Comments view for you in the System View panel, which you can
 <br/>
 <h2>Routes Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-routemaps-tab.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/orch-pit-routemaps-tab.png|float]]
 
 The Routes Tab could be considered as a backup feature, and it's one we built as a result of working with very large projects. Linux and JACK users will know that when something quits unexpectedly, in particular a project you've spent a lot of time setting up ports for, then if you have no recovery mechanism, you may have to do it again. The user can build a Route map for his project, and save it in the Routes Tab, as a snapshot of his current port connections, both Audio and Midi, giving it a name to suit. Assuming for a moment we have a project called Sonatina that we use as a template from which we create projects. When the Sonatina template is complete, and we've assigned all our ports and connections, we save Sonatina as a route map. We can then re-instigate all those connections using our saved Route map. As a further refinement of this feature, the user can also link a Route map to a project, so if you've created a new project from your oomidi-template using Sonatina, and something goes wrong with JACK, you can activate the linked map, and connections will be restored.
 <br/>

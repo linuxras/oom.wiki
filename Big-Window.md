@@ -6,11 +6,11 @@ There are 2 possible displays, and in the following images, we've added all the 
 
 When the check-box in the top left of the Window is checked:
 
-[[https://github.com/ccherrett/oom/wiki/images/bigtime-all-text-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/bigtime-all-text-1.png]]
 
 When the check-box is unchecked:
 
-[[https://github.com/ccherrett/oom/wiki/images/bigtime-all-text-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/bigtime-all-text-2.png]]
 
 
 *User Tip..*

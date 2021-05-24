@@ -12,7 +12,7 @@ Where possible, we've moved OOM functions where they're needed to maximize user 
 
 <h2>File Menu</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/file-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/file-menu.png]]
 
 These are common functions, plus the import and export options for midi and audio. 
 
@@ -30,7 +30,7 @@ These are common functions, plus the import and export options for midi and audi
 
 <h2>Edit Menu</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/edit-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/edit-menu.png]]
 
 
 The Edit menu list is as follows:
@@ -54,7 +54,7 @@ The Edit menu list is as follows:
 
 The Add Track sub-menu:
 
-[[https://github.com/ccherrett/oom/wiki/images/add-track-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/add-track-menu.png]]
 
 * **Add Midi Track** This action will add a Midi track to your project.
 * **Add Audio Track** This action will add an Audio track to your project. Audio tracks can be routed to Audio Busses, and Audio Output busses, including MASTER. Audio tracks, when created, are routed to MASTER by default.
@@ -65,7 +65,7 @@ The Add Track sub-menu:
 
 The Select sub-menu:
 
-[[https://github.com/ccherrett/oom/wiki/images/select-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/select-menu.png]]
 
 * **Select all tracks** This action will select all tracks in the current View setting.
 * **Select All** This is a standard select all command, and can be used, for two examples as select all parts in the Composer canvas, and select All events in a part displayed in the Performer.
@@ -79,7 +79,7 @@ The Select sub-menu:
 
 <h2>Views Menu</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/view-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/view-menu.png]]
 
 The Views menu is as follows:
 
@@ -92,7 +92,7 @@ The Views menu is as follows:
 
 The sub-menu for Tempo Editor:
 
-[[https://github.com/ccherrett/oom/wiki/images/tempo-editor-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/tempo-editor-menu.png]]
 
 * **Graphical Tempo Editor** This action opens the Graphical Tempo Editor, a visual controller lane design interface for the tempo and time signature mastertrack.
 * **Metronome** This action opens the Metronome window.
@@ -103,7 +103,7 @@ The sub-menu for Tempo Editor:
 
 The midi menu is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/midi-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/midi-menu.png]]
 
 * **Edit Instrument** This action open the Instrument Definition window, where user can create instrument sets for projects. An Instrument Set is required when creating a midi port. OOM has 3 default .idf set files, being GM, GS, and XG.
 * **Local Off** This action sends a Local Off command, which will be familiar to those users using external devices, like Synthesizers, keyboard with inbuilt sounds, etc..
@@ -114,7 +114,7 @@ The midi menu is as follows:
 
 The Audio menu is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/audio-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/audio-menu.png]]
 
 * **Bounce to Track** This action, when applied to a track, tracks, or parts, gives the user the option to bounce the audio to a track. This is useful for saving computer resources, when you've recorded, edited and finished with audio parts, and want to condense them into a "finished" track, playing back one track, instead of several.
 * **Bounce to File** This action, commonly used with the MASTER output for example, will open a dialog where the user can set values, then bounce audio to an external file.  
@@ -125,7 +125,7 @@ The Audio menu is as follows:
 
 The Settings menu is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/settings-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/settings-menu.png]]
 
 * **Global Settings** This action opens the global settings or preferences window, where the user can configure some OOM settings which will apply to OOM generically.
 * **Configure Shortcuts** This action opens the Shortcuts window, where the user can tweak or change shortcuts for actions in OOM.
@@ -135,7 +135,7 @@ The Settings menu is as follows:
 
 The Follow Song sub-menu:
 
-[[https://github.com/ccherrett/oom/wiki/images/follow-song-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/follow-song-menu.png]]
 
 * **Don't follow Song** This action enables the playback cursor to run across the window and out of sight, without any movement from the canvas. This is the most efficient settings of the three in this menu, as there's no redrawing of canvasses involved in the playback process.
 * **Follow Page** This action enables the playback cursor to travel across the current canvas page in view, then changes the canvas to the next "page' so the playback cursor, and underlying canvas timeline position is in view all the time, per page.

@@ -19,7 +19,7 @@ This quantize type will not only move a note to a grid for the note on position,
 Iterative Quantize allows the user to move a note by increments, the value of which is set in the dialog **Config Quantize** . Here the user can define a percentage value for Iterative Quantize, which each time it is applied, will move to the note for that percentage value towards a snap grid. A quick example is, the user sets the quantize value to 50%. When he applies Iterative Quantize, the note will move halfway towards the nearest snap grid. In OOM there are 2 additional values that can be used. The Don't Quantize above a defined tick value spinbox, and a checkbox with which the user can decide whether to adjust the length of a note as well.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/quantize-configure-dialog.png]]
+[[https://github.com/linuxras/oom/wiki/images/quantize-configure-dialog.png]]
 
 *User Tips.*
 

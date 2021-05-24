@@ -11,7 +11,7 @@ This page describes static functions, toolsets, and functions in the Performer.
 
 For information about how to live and step input record and edit in the Performer, see the wiki page:
 
-[ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
+[ **Working with Midi** ](https://github.com/linuxras/oom/wiki/Working-with-Midi)
 <br />
 <br />
 <br />
@@ -37,14 +37,14 @@ The Performer Menus are modest in size, as we've moved many of the important fun
 
 Detailed explanation of the actions remaining in the Performer Menus can be found here:
 
-[ **Performer Menus** ](https://github.com/ccherrett/oom/wiki/Performer-Menus)
+[ **Performer Menus** ](https://github.com/linuxras/oom/wiki/Performer-Menus)
 
 
 <h2>The Performer Canvas</h2>
 <br />
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-part-1.gif]]
+[[https://github.com/linuxras/oom/wiki/images/performer-part-1.gif]]
 <br />
 
 The Performer is your artistic canvas, ready for your creative input. It's here that notes are entered,edited, and removed. Program changes can added and removed in the ruler, and you can add and edit any CC information in the controller lanes.
@@ -55,14 +55,14 @@ The Performer is your artistic canvas, ready for your creative input. It's here 
 The Performer Orchestra Pit has 3 Tabs, The Conductor, Tracklist, and Note Info.
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-001.png|float]] The Performer Conductor Tab contains the Patchlist, Patch Sequencer, Utilities, and the Advanced section. The components are as follows:
+[[https://github.com/linuxras/oom/wiki/images/performer-orch-pit-001.png|float]] The Performer Conductor Tab contains the Patchlist, Patch Sequencer, Utilities, and the Advanced section. The components are as follows:
 
 * **Name and part selection** At the top of the Conductor Tab is the name of the track. Either side of the name are two arrows, and these can be use to go to the Previous or Next part.
 * **Patchlist And Patch Sequencer** The Patchlist and Patch Sequencer comprise our unique and specially built engine to automate the process of loading patches, and adding patches to the timeline ruler in OOM.
 
 A more detailed explanation of the Patch Engine, and its functions, can be found at the wiki page:
 
-[ **Patch Sequencer** ](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+[ **Patch Sequencer** ](https://github.com/linuxras/oom/wiki/Patch-Sequencer)
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 **Utilities** The Utilities panel contains **Quantize** and **Snap** settings for the canvas, and each one can set independent of the other, using the dropdown menus.
@@ -86,7 +86,7 @@ Below these special functions is the **Advanced** checkbox, which when checked s
 Once you've opened the advanced section, you'll see a set of midi controls and parameters for your selected track.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/advanced-new-1.png|float]] 
+[[https://github.com/linuxras/oom/wiki/images/advanced-new-1.png|float]] 
 
 These controls are as follows:
 
@@ -109,11 +109,11 @@ These controls are as follows:
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-002.png|float]] 
+[[https://github.com/linuxras/oom/wiki/images/performer-orch-pit-002.png|float]] 
 The Tracklist tab is a Performer specific tab that contains our powerful in house built Tracklist engine.
 For a more detailed explanation of Tracklist and the functions, go to the wiki page:
 
-[ **Tracklist** ](https://github.com/ccherrett/oom/wiki/Tracklist)
+[ **Tracklist** ](https://github.com/linuxras/oom/wiki/Tracklist)
 <br />
 <br />
 <br />
@@ -141,7 +141,7 @@ For a more detailed explanation of Tracklist and the functions, go to the wiki p
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/performer-orch-pit-003.png|float]] 
+[[https://github.com/linuxras/oom/wiki/images/performer-orch-pit-003.png|float]] 
 The Note Info tab is a Performer specific tab that contains data for a currently selected note in the Performer canvas. 
 
 The parameters are as follows:
@@ -170,15 +170,15 @@ The ruler in the Performer mirrors that in the Composer. It's a constant view of
 * Patches are green flags at the top of the ruler bar
 * Markers are Oranges flags in the middle of the ruler bar. Note that you can add Markers from the Composer, but you can't add Markers in the Performer.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-ruler-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-ruler-1.png]]
 
 for more information on how to add patches to the ruler, see the wiki page:
 
-[ **Patch Sequencer** ](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+[ **Patch Sequencer** ](https://github.com/linuxras/oom/wiki/Patch-Sequencer)
 
 There is a separate wiki page for Punch in and out, Loop, and Markers which can be found here:
 
-[ **Punch Loop Marker** ](https://github.com/ccherrett/oom/wiki/Punch-Loop-Marker)
+[ **Punch Loop Marker** ](https://github.com/linuxras/oom/wiki/Punch-Loop-Marker)
 
 
 <h2>Vertical Piano Keyboard</h2>
@@ -207,7 +207,7 @@ For any Instrument Set patch that represents an external sample format in which 
 **The controller lanes**
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-controller-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-controller-1.png]]
 
 
 The controller lanes are your window to midi expression, and it's in the lanes where a mechanical representation written in midi can come to life.
@@ -216,7 +216,7 @@ In the controller lanes, with the pencil tool (shortcut is **D** ) you can draw 
 
 You can also edit lines of events, and draw in new ones with the line tool, for which the shortcut  is **F**. Position the mouse cursor at the point you want to start the line, and click, then position the cursor where you want the line to end, and click again. This works in all lanes.
 
-By default, the Performer opens with Volume, Velocity, and Modulation lanes open, but with the [[https://github.com/ccherrett/oom/wiki/images/performer-control-lane-icon.png]]   **CTRL** icon at the bottom of the controller lane section, you can popup a menu to add more lanes. Note that at the moment, additional lanes are not saved in view when the Performer instance is closed.
+By default, the Performer opens with Volume, Velocity, and Modulation lanes open, but with the [[https://github.com/linuxras/oom/wiki/images/performer-control-lane-icon.png]]   **CTRL** icon at the bottom of the controller lane section, you can popup a menu to add more lanes. Note that at the moment, additional lanes are not saved in view when the Performer instance is closed.
 
 Each lane has an + and a X in its header. + opens the menu to change the CC type, and X closes the lane.
 
@@ -234,7 +234,7 @@ In the Performer piano keyboard, on the left of the main canvas, pick a key that
 Right click on a key, and a dialog will open, showing the same instrument set you have for the track.
 Choose a patch, and in the textbox at the top of the dialog, confirm it's the one you want.
 
-[[https://github.com/ccherrett/oom/wiki/images/keyswitch-dialog-1.png|float]] The pic shows the following:
+[[https://github.com/linuxras/oom/wiki/images/keyswitch-dialog-1.png|float]] The pic shows the following:
 
 * At the top of the dialog is **Default patch** and the key the patch is assigned to, in this case **Note:G7**.
 * Under this is a textbox with the name of the patch you've selected assigned to the key. If you wish to change this, remove the patch with the trash icon on the right, then select another patch.
@@ -252,7 +252,7 @@ Our keyswitch system was designed for speed, and flexibility. It's an ideal way 
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/keyswitch-dialog-2.png|float]] 
+[[https://github.com/linuxras/oom/wiki/images/keyswitch-dialog-2.png|float]] 
 <br />
 <br />
 <br />
@@ -282,7 +282,7 @@ This pic shows a large selection of patches assigned to keys. note for the key G
 <br />
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-comments-icon.png|float]] The keyswitch canvas text can be shown or hidden by toggling the comments icon in the Utilities panel in the Performer Conductor tab. 
+[[https://github.com/linuxras/oom/wiki/images/performer-comments-icon.png|float]] The keyswitch canvas text can be shown or hidden by toggling the comments icon in the Utilities panel in the Performer Conductor tab. 
 <br />
 <br />
 <br />
@@ -296,49 +296,49 @@ This pic shows a large selection of patches assigned to keys. note for the key G
 
 <h3>Cursor</h3>
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-tooolbar-cursor-position.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-tooolbar-cursor-position.png]]
 
 This indicator displays the current cursor position
 
 <h3>Performer Transport Toolbar</h3>
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-home.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-home.png]]
 
 **Start** (Shortcut **Home** ) This function is to return the playback cursor to the start of your project. 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-return.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-return.png]]
 
 **Return** This icon turns on the return function, at the current playback cursor position. When active, the playback cursor will return to the same place in the timeline each time playback is stopped.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-rewind.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-rewind.png]]
 
 **Rewind** When pressed, this action rewinds the playback cursor along the timeline.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-forward.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-forward.png]]
 
 **Forward** When pressed, this action moves the playback further along the timeline.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-toggles.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-toggles.png]]
 
 **Stop** This is the stop icon, and when pressed, stops playback.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-play.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-play.png]]
 
 **Play** This is the playback icon, and when pressed, initiates playback.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-metronome.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-metronome.png]]
 
 **Metronome** This toggle icon turns the metronome on and off.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-record.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-record.png]]
 
 **Record** This is the global record icon, and when active, records during playback. It turns off again, when playback is stopped.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-mute.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-mute.png]]
 
 **Mute** The Mute icon, when pressed, mutes the current active part.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-solo.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-solo.png]]
 
 **Solo** The Solo icon, when pressed, solos the current active part.
 
@@ -346,19 +346,19 @@ This indicator displays the current cursor position
 <h3>Performer Edit Toolbar</h3>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-pointer.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-edit-toolbar-pointer.png]]
 
 **Pointer** The pointer is your default to navigate and select with.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-pencil.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-edit-toolbar-pencil.png]]
 
 **Pencil** The pencil can be used to draw notes in the main canvas and draw events in the controller lanes. Hold the SHIFT key with the pencil, and draw any curve or shape you want.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-eraser.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-edit-toolbar-eraser.png]]
 
 **Eraser** The Eraser tool removes events you click on.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-edit-toolbar-line.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-edit-toolbar-line.png]]
 
 **Line** The line tool, used in the controller lanes, is used as a click once, click again tool to create smooth sets of events. After selecting the line tool, you click where you want the line to start, and then move the mouse to where you want the line to end, and click again. This draws a line across events, and modifies them accordingly.
 
@@ -368,22 +368,22 @@ This indicator displays the current cursor position
 The Epic Toolbar contains 4 icons for Epic Pointer, Epic Pencil, Epic Record, and Multipart.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-pointer.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-epic-toolbar-pointer.png]]
 
 **Epic Pointer** The Epic pointer when active enables selecting, drawing, and editing events in the canvas across all visible parts with one action.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-pencil.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-epic-toolbar-pencil.png]]
 
 **Epic Pencil** The Epic pencil when active when active enables drawing events in all parts selected in the tracklist, and visible in the canvas.. Draw once, and all parts are affected.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-record.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-epic-toolbar-record.png]]
 
 **Epic Record** The Epic Record function enables Record Arm on all tracks currently selected in the tracklist.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-epic-toolbar-multipart.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-epic-toolbar-multipart.png]]
 
 **Epic Multipart** The Epic Multipart icon is a toggle that makes all parts checked in the tracklist visible, or shows only the last selected part.
 
@@ -393,17 +393,17 @@ The Epic Toolbar contains 4 icons for Epic Pointer, Epic Pencil, Epic Record, an
 This tool bar contains 3 icons for Step Input, Sound, and Panic.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-step-toolbar-step.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-step-toolbar-step.png]]
 
 **Step Input** This toggle on/off icon enables Step Input into the canvas from the input device set as input in the track. 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-step-toolbar-sound.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-step-toolbar-sound.png]]
 
 **Sound** This toggle on/off icon turns the sound on and off for step input. When turned on, you can hear the notes you're entering.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-step-toolbar-panic.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-step-toolbar-panic.png]]
 
 **PANIC** This valuable icon when pressed sends a All-notes-off message globally, to all midi output ports. Useful when a synth or sampler misses a note off message, and keeps sounding after playback has stopped.
 
@@ -413,22 +413,22 @@ This tool bar contains 3 icons for Step Input, Sound, and Panic.
 
 This tool bar contains 3 icons, for Loop, Punch In, and Punch Out.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-punch-toolbar-loop.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-punch-toolbar-loop.png]]
 
 **Loop** This is the loop function tool.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-punch-toolbar-left.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-punch-toolbar-left.png]]
 
 **Punch In** This is the Punch In icon, used for positioning the punch in indicator in the ruler, and usually associated as one of a pair with the punch out indicator. Both indicators form a section within your project, that can define adding new parts, performing functions within a specified section, and importantly, are your indicators for punch in/out recording and loop boundaries.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-punch-toolbar-right.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-punch-toolbar-right.png]]
 
 **Punch Out** This is the natural partner of the Punch In Indicator.
 
 
 For more information about Loop, Punch In, and Punch Out, and their functions, go to the wiki page:
 
-[ **Punch Loop Marker** ](https://github.com/ccherrett/oom/wiki/Punch-Loop-Marker)
+[ **Punch Loop Marker** ](https://github.com/linuxras/oom/wiki/Punch-Loop-Marker)
 
 
 <h2>Useful Commands and Shortcuts</h2>
@@ -437,7 +437,7 @@ For more information about Loop, Punch In, and Punch Out, and their functions, g
 <br />
 There are some shortcuts in the PR that will help speed up your workflow, and enhance your midi editing experience. Here's a few:
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-transport-toolbar-return.png]] 
+[[https://github.com/linuxras/oom/wiki/images/performer-transport-toolbar-return.png]] 
 
 **Universal return** (Shortcut is **U** )This shortcut gives you the opportunity to start the playback cursor from the same spot in the timeline, when turned on. It's particularly useful when you want to play over the same section, tweaking as you go, and hearing the result. Simply position the PB cursor where you want play to start, then press **U**. Each time you press stop, the PB cursor will return to the same point. When you're ready to move on and select a new universal position, simply press **CTRL +U** again, and move the PB to a new location, repeating the process again, if desired. You can reset the position at any time, even during playback.
 
@@ -463,11 +463,11 @@ In the Performer Functions menu, there are 2 plugins you can use in the canvas t
 
 **Gate** The gate value for selected events can be applied at a specified value in the Gate dialog, which opens when the Gate menu entry is clicked. Note that OOM midi does not directly gate any internal audio track, but sends midi data externally through the designated output midi port for the current track to the external device the port is connected to. A quick example of this is the midi port going out to a synth or sound device, where the device responds to note on and off messages, which is the format for the OOM midigate plugin.
 
-[[https://github.com/ccherrett/oom/wiki/images/window-modify-gate-time-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-modify-gate-time-1.png]]
 
 **Velocity** The velocity value for a note, or selection of notes, can be applied when the Velocity menu entry is clicked, and the Velocity dialog appears. Note that the Rate value is applied as a percentage of the current velocity value for the note, or notes, not as a percentage of the entire Velocity range between 0-127.
 
-[[https://github.com/ccherrett/oom/wiki/images/window-modify-velocity-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-modify-velocity-1.png]]
 
 
 

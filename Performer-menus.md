@@ -65,7 +65,7 @@ The Functions menu is as follows:
 <h2>Plugins Menu</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/midi-plugins-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/midi-plugins-menu.png]]
 
 The Plugins menu is as follows:
 

@@ -20,16 +20,16 @@ GIT clone the Latest development source code from here:
 Download the OpenOctaveMidi-2011 source code from here: 
 <br />
 <br />
-[ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/ccherrett/oom/wiki/oom-2011.3.1.tar.gz)
+[ <h3>OpenOctaveMidi-2011</h3> ](https://github.com/linuxras/oom/wiki/oom-2011.3.1.tar.gz)
 <br />
 <br />
 **OpenOctaveMidi is an opensource project, licensed as GPL v2**.
 
 The following Linux Distributions have pre-packaged binaries of OOMidi-2011.
 
-[[https://github.com/ccherrett/oom/wiki/images/kxstudio.png]]  **KXStudio** 
+[[https://github.com/linuxras/oom/wiki/images/kxstudio.png]]  **KXStudio** 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/archlinux-icon-crystal-64.png]]    **Arch-AUR** 
+[[https://github.com/linuxras/oom/wiki/images/archlinux-icon-crystal-64.png]]    **Arch-AUR** 
 <br />
 <br/>
 <br/>
@@ -116,7 +116,7 @@ run: oostudio, go to the Downloads tab and download the samples you would like t
 <h2>Compiling OOMidi-2011 from source</h2>
 
 
-* Download source from [ **OpenOctaveMidi-2011** ](https://github.com/ccherrett/oom/wiki/oom-2011.3.1.tar.gz)
+* Download source from [ **OpenOctaveMidi-2011** ](https://github.com/linuxras/oom/wiki/oom-2011.3.1.tar.gz)
 * Command line to unpack source: 
 
        

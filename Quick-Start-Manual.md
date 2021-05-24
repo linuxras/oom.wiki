@@ -6,7 +6,7 @@ We've also tried to keep the scrolling to a minimum, so this manual is laid out 
 
 Once you've installed OOM, go to the **Creating a Project** wiki page as a starting point:
 
-[ **Creating a Project** ](https://github.com/ccherrett/oom/wiki/Creating-a-Project)
+[ **Creating a Project** ](https://github.com/linuxras/oom/wiki/Creating-a-Project)
 
 The quick start pages are, and will continue to be, a work in progress for some time to come.....
 

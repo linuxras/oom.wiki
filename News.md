@@ -1,4 +1,4 @@
-[ **Home** ](https://github.com/ccherrett/oom/wiki)
+[ **Home** ](https://github.com/linuxras/oom/wiki)
 
 Welcome to our News page.
 
@@ -33,7 +33,7 @@ __________________________________________________________________
 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/TtkgR.png]]
+[[https://github.com/linuxras/oom/wiki/images/TtkgR.png]]
 
 
 

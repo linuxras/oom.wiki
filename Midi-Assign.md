@@ -13,11 +13,11 @@ The midi assign feature in OOM is unique, in that it is truly generic. Users can
 
 The midi assign user interface is a tab in the connections manager. (F2)
 
-[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign.png]]
+[[https://github.com/linuxras/oom/wiki/images/connect-manager-midi-assign.png]]
 <br/>
 Broken down into sections, the Midi Assign tab dialog functions are as follows:
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-menu.png]]
+[[https://github.com/linuxras/oom/wiki/images/connect-manager-midi-assign-menu.png]]
 
 This is the menu bar at the top of the midi assign tab, and the elements are:
 
@@ -32,7 +32,7 @@ This is the menu bar at the top of the midi assign tab, and the elements are:
 <br/>
 <br/>
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-tracks.png]]
+[[https://github.com/linuxras/oom/wiki/images/connect-manager-midi-assign-tracks.png]]
 
 The tracks panel shows all tracks unless the user specifies a track type. The columns shown are, from left to right:
 
@@ -49,7 +49,7 @@ The tracks panel shows all tracks unless the user specifies a track type. The co
 <br/>
 <br/>
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-CC.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/connect-manager-midi-assign-CC.png|float]]
 The right hand panel of the Midi Assign tab contains all midi assignments for a track that is enabled in the track panel, and selected (click on the track to highlight it). At the top of the panel is a dropdown menu, a green "add" button, and a delete button. The user can open the menu, select the CC controller they want, and press the add button to add it to the CC assignments for the track. (If you select an assignment that already exists, nothing will happen.)
 <br/>
 <br/>
@@ -63,7 +63,7 @@ The right hand panel of the Midi Assign tab contains all midi assignments for a 
 <br/>
 Each CC assignment has a set of controls that can be viewed by clicking on the assignment.
 <br/>
-[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-CC-strip.png]]
+[[https://github.com/linuxras/oom/wiki/images/connect-manager-midi-assign-CC-strip.png]]
 
 At the top of the strip is displayed the assignment name (type). To the right of the name are 2 checkboxes, **Toggle** and **Record** .
 
@@ -80,7 +80,7 @@ The choice is yours, and the uniquely generic nature of the OOM midi assign feat
 <br/>
 From the left of the assignment strip, the rest of the controls are as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midi-assign-CC-strip.png]]
+[[https://github.com/linuxras/oom/wiki/images/connect-manager-midi-assign-CC-strip.png]]
 
 
 
@@ -98,7 +98,7 @@ This is one way of "learning" midi assignments. The user can also set assignment
 
 OOM Presets for midi assign are set in the MidiSync/Presets tab in the Connections Manager. (F2)
 
-[[https://github.com/ccherrett/oom/wiki/images/connect-manager-midisync.png]]
+[[https://github.com/linuxras/oom/wiki/images/connect-manager-midisync.png]]
 
 The synchronization of a defined set of controllers in a DAW, and the presets in a control surface is, in many apps, non-existent, or basic at best. That means the user has to remember, or record in some way, which track or port in the DAW, coincides with a specific preset in the control surface. This becomes ever more difficult to keep track of in larger projects, where a track count might be in the tens or hundreds, and the full preset range is configured in the control surface. This manual method also means every time a user changes tracks, he or she then has to source which control surface preset they want to use for that track.
 

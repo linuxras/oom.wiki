@@ -18,12 +18,12 @@ We hope you've had a bit of a browse through our quick start pages, and familiar
 
 When you first open a new project, the Metronome window will appear by default, in which you can set the type (Audio or Midi), and volume of the sound you want to hear. For a more detailed explanation of the Metronome, and its functions, go to the wiki page:
 
-[ **Metronome** ](https://github.com/ccherrett/oom/Metronome)
+[ **Metronome** ](https://github.com/linuxras/oom/Metronome)
 
 
 <h2>Midi</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png ]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-new.png ]]
 
 Midi in OOM is, like any track based component, comprised of inputs and outputs. In a midi track, the input is usually provided by a hardware device, like a midi keyboard, or controller surface of some kind. The output from a midi track goes to any software or hardware device that is capable of receiving midi data, like a software or hardware sampler. In the examples to follow, our midi input device is a midi keyboard, and the output is the excellent OpenSource sampler, [LinuxSampler](http://www.linuxsampler.org/about.html)
 
@@ -32,7 +32,7 @@ Midi in OOM is, like any track based component, comprised of inputs and outputs.
 
 *There is a separate section on creating a midi instrument set, and we recommend you read that first, then come back here.* 
 
-[ **Instrument Sets** ](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+[ **Instrument Sets** ](https://github.com/linuxras/oom/wiki/Instrument-Sets)
 
 
 If you're happy with the default GM instrument set for now in your enthusiasm to get OOM open, then move on to the next section.
@@ -50,7 +50,7 @@ Select the tab, **Midi Port Manager**
 
 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/midiport3.png]]
+[[https://github.com/linuxras/oom/wiki/images/midiport3.png]]
 <br />
 Starting from the top left of the **Midi connections** window, the functions are:
 
@@ -101,7 +101,7 @@ As previously explained we use OOM for orchestral and fim scoring. Like most Daw
 
 The first step is creating input buss/tracks to accept audio into OOM.
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-input-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-input-active.png]]
 
 The Input buss accepts JACK or ALSA audio ports, and can be routed inside of OOM to Audio Tracks, Audio Busses, or Output Busses. 
 
@@ -115,7 +115,7 @@ Add as many Inputs as you want, and ensure that no two inputs have the same name
 
 Once you've created your Inputs, save the project, then open the Connections Manager again (F2), and click on the Audio Connections tab. 
 
-[[https://github.com/ccherrett/oom/wiki/images/audioport1.png]]
+[[https://github.com/linuxras/oom/wiki/images/audioport1.png]]
 <br />
 <br />
 Your inputs will be listed in the centre panel. Any audio output channels from currently running external apps, like LinuxSampler, will appear in the left hand panel as potential inputs into OOM. Select your Input Buss in the middle panel, then select the port you wish to capture coming into OOM, in the left hand panel. If the connection is valid, then you'll see the button marked connect, highlight Green. Click on it, and a new port connection will appear in the bottom panel, showing you have made a successful connection. (The ESC key closes the connections manager). If you've built Mono Input Busses, then only one entry will appear for the Input Buss. If you've built your Input Busses as Stereo, which is the default, then you'll see two entries for the Input Buss. 
@@ -124,7 +124,7 @@ An input connection into OOM is now created, and can be routed to Audio Tracks, 
 
 *For the purpose of example at this point, we assume that Input Busses will be routed to Audio Busses, then to the MASTER output buss, to monitor audio generated from midi data being sent.*
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-buss-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-buss-active.png]]
 
 To create an Audio Buss, you have the following options:
 
@@ -144,7 +144,7 @@ You now have an audio signal chain going from Linuxsampler to the Input Buss, th
 
 <h2>Create a Midi Track</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png ]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-new.png ]]
 
 Once you've created your ports, it's time to create a midi track, and set the in and out ports for it. To create a midi track, you have more than one option.
  
@@ -152,7 +152,7 @@ Once you've created your ports, it's time to create a midi track, and set the in
 * You can also hover your mouse in the track header column, and right click. This will bring up a list of track types, and you select Midi.
 * Finally, you can simply add a Midi track to the project by using the shortcut **Shift + M**.
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-active.png]]
 
 A brief explanation of the functions in a midi track header:
 
@@ -188,7 +188,7 @@ At the bottom of the Conductor tab is a set of controls, where the user sets mid
 The dropdown menu is a list of all ports you created in the midi ports manager. Select the port you want as output from the track, and next to that menu, set the Midi channel number, To the right if that is the Input Port icon, and when this pressed, it brings up a list of ports you can use for input into your track.
  
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/advanced2.png]] 
+[[https://github.com/linuxras/oom/wiki/images/advanced2.png]] 
 
 This picture has been condensed from a large menu for an orchestral template. But it shows the input port as an ALSA usb midi keyboard "MK-249 USB keyboard MIDI 1", and to the right of that the channel selected as input to the track in OOM, as channel 1.
 
@@ -209,7 +209,7 @@ Remember:
 
 <h2>Create an Audio Track</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-new.png ]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-new.png ]]
 
 Creating an Audio Track is a similar process to creating a midi track. Once the track is created we route input and outputs. An audio track input comes from Input Busses, and can be routed out to Audio Busses, and the MASTER Output Buss. By default, when an Audio Track is created, it's already routed to MASTER.
 
@@ -219,7 +219,7 @@ To create an Audio Track, you have the following options:
 * You can also hover your mouse in the track header column, and right click. This will bring up a list of track types, and you select Audio.
 * Finally, you can simply add an Audio track to the project by using the shortcut **Shift + W**.
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-active.png]]
 
 At the top of the header is the name of the track. Hover the mouse over the header and rightclick. Select the menu item **Rename Track**, to assign a name of your choice.
 
@@ -258,12 +258,12 @@ Recording Midi in OOM can be carried out in both the Composer and Performer. In 
 
 *We've also developed a special engine for recording OOM Midi (and Audio) Called Epic Recording. This enables multiple track recording from one input record, with additional settings for designated program changes, and transpose for specified tracks. To find out more about Epic Recording, go to the wiki page:*
 
-[ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
+[ **Working with Midi** ](https://github.com/linuxras/oom/wiki/Working-with-Midi)
 
 
 For Recording in the Performer, please see the wiki page:
 
-[ **The Performer** ](https://github.com/ccherrett/oom/wiki/Performer.md)
+[ **The Performer** ](https://github.com/linuxras/oom/wiki/Performer.md)
 
 
 <h2>Recording Audio</h2>
@@ -278,13 +278,13 @@ Recording in an Audio Track is the same as recording in Midi. The Audio track is
 
 In the Settings Menu there is an entry called **Global Settings**. you can set overall parameters for running OOM in these pages, and they apply universally, outside of Project specific settings.
 
-[[https://github.com/ccherrett/oom/wiki/images/window-global-settings-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-global-settings-1.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/window-global-settings-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-global-settings-2.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/window-global-settings-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-global-settings-3.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/window-global-settings-4.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-global-settings-4.png]]
 
 
 

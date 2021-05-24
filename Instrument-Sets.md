@@ -35,14 +35,14 @@ To start the process, we go to the Midi menu, and select the **Edit Instrument**
 
 <br /><br />
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-main.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-main.png|float]]
 <br />
 The sections of the Instrument Set manager are as follows:
 <br />
 
 <h3> Instrument List</h3>
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-list.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-list.png|float]]
 <br />
 The Instrument list is a complete view of all the instrument sets (.idf) you have in the your nominated instrument set directory. The OOM default is:
 
@@ -73,17 +73,17 @@ The right hand panel of the Instrument set window has 3 tabs, Patch, Controller 
 <br />
 **The Patches Panel**
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-patches.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-patches.png]]
 <br />
 <br />
 **The Controller Panel**
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-controller-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-controller-1.png]]
 <br />
 <br />
 **The Sysex Panel**
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-sysex-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-sysex-1.png]]
 <br />
 <br />
 
@@ -92,29 +92,29 @@ The right hand panel of the Instrument set window has 3 tabs, Patch, Controller 
 
 To create an instrument set, select New, then add a name of your choice. We've called our instrument **test1**. It's now added to our instrument set list.
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-create-name.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-create-name.png]]
 
 We then move to the **Patch** tab panel on the right for our new instrument set, and create a group.
 
 Click on the **New Group** button.
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-create-group-group1.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-create-group-group1.png]]
 
 We select the new group then in the properties text box to the right, we name the group. We've called this one Violins.
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-create-group-violins.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-create-group-violins.png]]
 
 Now we can add patches to the group.
 
 Click on the **New Patch** button.
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-create-patch-patch1.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-create-patch-patch1.png]]
 
 The patch is created, as a subset of the group directory.
 
 We want to name our patch, but importantly we also want to assign MSB bank, LSB bank, and a patch number that is specific to this patch.
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-create-patch-violins.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-create-patch-violins.png]]
 
 Our new patch is created and named. If you're building a bank of multiple patches, then as you add a new patch and name it, OOM will automatically give the new patch the next number in sequence. The MSB and LSB banks will remain the same. This will save you time, as it has done for us, when building large patch sets.
 
@@ -143,12 +143,12 @@ The user creates a .lscp file, consisting of midi instrument maps for all their 
 
 We then open OOM, and in the Midi menu, select **Edit Instrument** . The following dialog pops up.
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-main.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-main.png]]
 
 
 At the bottom the popup is a button marked **import instruments** . Press the button, and a further dialog opens.
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-import.png]] 
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-import.png]] 
 
 
 This is your window into the automated engine we've built to directly import your .lscp midi instrument maps into OOM, and automatically create Linuxsampler .idf instrument files for OOM.
@@ -157,11 +157,11 @@ This is your window into the automated engine we've built to directly import you
 The elements in the window, and their functions, are:
 
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-import-1.png]] 
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-import-1.png]] 
 
 These controls are the netcat and list functions to directly communicate with the LS server. As for any client that communicates with LS, the host name and port number are required, and we've used the LS defaults in this example, as this will be the case for most users. On the right is the **list instruments button**, which will display the entire list of instruments OOM has found, from reading the midi instrument maps loaded in the LS server. (Your loaded .lscp file)
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-import-2.png]] 
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-import-2.png]] 
 
 These 2 value boxes are to regulate the import process, and can be set by the user to control how quickly, and how many times, the import function will search for, and attempt to extract the necessary information from the gig file related to the instrument map. 
 
@@ -172,12 +172,12 @@ The second box, **Retries**, determines the number of attempts made.
 *We put these in for users, as no two of us will have exactly the same hardware, and speed of drive read, and CPU speed, will vary. If you're on a slower machine, then higher numbers will give the import function more chance of success the first time around, but if your import doesn't work the first time, simply select the instrument from the list, and import again. For those with faster machines, an example being 4 core, SSD sample lib drives, more RAM, etc, you can lower these numbers. Either way, you have the means to regulate the import process to your specific needs, and the chance to re-import the same file information, if the import doesn't work the first time. (Which is possible with very large gig files, or those whose information is a little tougher to read, and translate)*
 
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-import-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-import-3.png]]
 
 This is your entire list of instruments read from your LS server lscp file instance. You can pick and choose in this list, by checking and unchecking boxes, which instruments you wish to import. The list works for multiple selections too, so if you're confident that your hardware is up to the task, you can check more than one. 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-import-4.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-import-4.png]]
 
  These are the controls to manage your import process. 
 
@@ -197,7 +197,7 @@ These are updated in real-time as you switch program changes during playback, so
 
 When your instrument is being created, or you wish to edit it further, you can select it and make your changes.
 
-[[https://github.com/ccherrett/oom/wiki/images/instrument-editor-controller-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/instrument-editor-controller-1.png]]
 
 In the controller panel, you'll see a complete list of all midi CC controllers, and a window you can add selected CC's in. Any CC's you add will appear in a list when you add a new CC lane to the Performer Canvas, so it's a good idea to add the CC's you think you'll use per Instrument Set. Our 1st Violins, for example, have Modulation controllable patches, so the 1st violins Instrument Set should include this CC. The Triangle Instrument Set has no need of a Modulation CC, so we don't include it there, to ensure our Instrument Sets only display in the menu those CC's we're using for a given track, and importantly, the user is not scrolling up and down the entire list, each time they want to add a lane to the Performer.
 

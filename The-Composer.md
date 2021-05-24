@@ -33,19 +33,19 @@ In this picture, which has been compressed for this wiki, we've opened everythin
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/composer-main-canvas.png]]
+[[https://github.com/linuxras/oom/wiki/images/composer-main-canvas.png]]
 
 
 <h2>Composer Menus</h2>
 
 We've endeavored, where possible, to reduce the number of entries in menus. Some actions and functions remain, and more information about the Composer Menus can be found in the wiki page: 
 
-[ **Composer Menus** ](https://github.com/ccherrett/oom/wiki/Composer-Menus)
+[ **Composer Menus** ](https://github.com/linuxras/oom/wiki/Composer-Menus)
 
 
 <h2>The Orchestra Pit</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/orch-pit-gif-1.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/orch-pit-gif-1.gif|float]]
 
 
 OOM is a little different to other DAWs, with many functions normally found in often long menus and sub-menus transferred to the Orchestra Pit. 
@@ -56,15 +56,15 @@ On the left of the Composer window is the Orchestra Pit, and this tabbed dock is
 <br/>
 The Orchestra Pit is more thoroughly explained in this wiki page:
 
-[ **The Orchestra Pit** ](https://github.com/ccherrett/oom/wiki/Orchestra-Pit)
+[ **The Orchestra Pit** ](https://github.com/linuxras/oom/wiki/Orchestra-Pit)
 
 TrackViews, a Tab in the Orchestral Pit, and an integral part of the OOM workflow, deserves its own wiki page:
 
-[ **Track Views** ](https://github.com/ccherrett/oom/TrackView)
+[ **Track Views** ](https://github.com/linuxras/oom/TrackView)
 
 The Conductor Tab contains the Patch Sequencer, and more detail for this powerful OOM feature can be found here:
 
-[ **Patch Sequencer** ](https://github.com/ccherrett/oom/wiki/Patch-Sequencer)
+[ **Patch Sequencer** ](https://github.com/linuxras/oom/wiki/Patch-Sequencer)
 
 <br/>
 <br/>
@@ -127,7 +127,7 @@ We start this section with the right click menus for parts:
 
 The first entry in the midi part right click menu leads into a sub-menu where the user can set the colour scheme for the part. A detailed list of colour options available to you can be found at the bottom of this page.
 
-[[https://github.com/ccherrett/oom/wiki/images/part-midi-menu-1.png|float]] 
+[[https://github.com/linuxras/oom/wiki/images/part-midi-menu-1.png|float]] 
 
 * **Parts Layer** This is an entry leading to a sub-menu where the user can set the selected part order in layers with other parts.
 * **Cut** The standard cut command to remove a selected event, in this case a part.
@@ -145,7 +145,7 @@ The first entry in the midi part right click menu leads into a sub-menu where th
 The **Part Layers** sub-menu
 
  
-[[https://github.com/ccherrett/oom/wiki/images/part-midi-menu-2.png|float]] This submenu is used to set the layer for the part, if you have overlapping parts.
+[[https://github.com/linuxras/oom/wiki/images/part-midi-menu-2.png|float]] This submenu is used to set the layer for the part, if you have overlapping parts.
 <br/>
 <br/>
 <br/>
@@ -160,7 +160,7 @@ Empty Midi parts can be created in the Composer, at the playback cursor, using t
 
 The first entry in the midi part right click menu leads into a sub-menu where the user can set the colour scheme for the part. A detailed list of colour options available to you can be found at the bottom of this page.
 
-[[https://github.com/ccherrett/oom/wiki/images/part-audio-menu-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/part-audio-menu-1.png|float]]
 
 * **Parts Layer** This is an entry leading to a sub-menu where the user can set the selected part order in layers with other parts.
 * **Cut** The standard cut command to remove a selected event, in this case a part.
@@ -176,7 +176,7 @@ The first entry in the midi part right click menu leads into a sub-menu where th
 
 The **Part Layers** sub-menu
 
-[[https://github.com/ccherrett/oom/wiki/images/part-midi-menu-2.png|float]] This submenu is used to set the layer for the part, if you have overlapping parts.
+[[https://github.com/linuxras/oom/wiki/images/part-midi-menu-2.png|float]] This submenu is used to set the layer for the part, if you have overlapping parts.
 <br/>
 <br/>
 <br/>
@@ -254,7 +254,7 @@ When you select a Midi part, the Snap/Grid settings remain the same. When you se
 
 <h2>The Ruler</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/ruler-punch-marker.png]]
+[[https://github.com/linuxras/oom/wiki/images/ruler-punch-marker.png]]
 
 Above the main canvas is the ruler window. This is your timeline, and an "always on" visual reference of where you are in your project. The ruler contains not only time measured in bars and beats, but a marker strip where you can make note of reference points in your music. The ruler also has 2 indicators, left and right, which function as recording points, as well as left and right range indicators for things like copy pasting Automation. 
 
@@ -262,7 +262,7 @@ These are Punch In Punch Out indicators, so you can set a range using left and r
 
 To read in more detail about the Punch in and out indicators, Marker dialog, and their functions, go to the wiki page
 
- [ **Punch Loop Marker** ](https://github.oom/ccherrett/oom/wiki/Punch-Loop-Marker) 
+ [ **Punch Loop Marker** ](https://github.oom/linuxras/oom/wiki/Punch-Loop-Marker) 
 
 
 <h2>Playback</h2>
@@ -281,14 +281,14 @@ The playback cursor is manually moved across the canvas using either a mouseclic
 
 The MixerDock is a powerful OOM feature designed to give you instance access to mixer strips for the current Composer View. It has its own wiki page here:
 
-[ **MixerDock** ](https://github.com/ccherrett/oom/wiki/Mixerdock)
+[ **MixerDock** ](https://github.com/linuxras/oom/wiki/Mixerdock)
 
 
 <h2>Transport and Toolbars</h2>
 
 OOM's Composer has an extensive range of Transport and Toolbar options for the user, designed to improve your speed of workflow. for a more detailed explanation of each of the icons and their functions, go to this wiki page:
 
-[ **Transport and Toolbars** ](https://github.com/ccherrett/oom/wiki/Transport-Toolbars)
+[ **Transport and Toolbars** ](https://github.com/linuxras/oom/wiki/Transport-Toolbars)
 
 
 <h2>Track and Part Colours</h2>
@@ -303,51 +303,51 @@ Here's the right click menu selections for colours in OOM, and their names. We'v
 
 **Splash**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-splash.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-splash.png]]
 
 **Frostings**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-frostings.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-frostings.png]]
 
 **Day Off**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-dayoff.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-dayoff.png]]
 
 **Drinks**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-drinks.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-drinks.png]]
 
 **Designer**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-designer.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-designer.png]]
 
 **Glow Sticks**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-glowsticks.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-glowsticks.png]]
 
 **Spring**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-spring.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-spring.png]]
 
 **Summer**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-summer.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-summer.png]]
 
 **Autumn**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-autumn.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-autumn.png]]
 
 **Winter**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-winter.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-winter.png]]
 
 **Naturals**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-naturals.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-naturals.png]]
 
 **OOM Colours**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-oom.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-oom.png]]
 
 <br />
 *Work in progress.....*

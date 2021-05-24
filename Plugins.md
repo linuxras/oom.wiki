@@ -23,7 +23,7 @@ Please ask (nicely) your distro packaging specialist if they can update their CA
 
 <h2>Add a Plugin</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-audio-short-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-audio-short-3.png]]
 
 
 The options for adding plugins to your project, using an Audio track as an example, is as follows:
@@ -34,7 +34,7 @@ Select an Audio Track. Select the FX tab. Rightclick on an entry in the list, an
 
 <h2>Plugin Menu</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/plugins-menu-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/plugins-menu-1.png]]
 
 * **New or Change** add a new plugin, or replace an existing plugin in the slot you've chosen.
 * **Move Up** This action moves the plugin up the list order
@@ -50,14 +50,14 @@ When **New** or **Change** is selected, a new browser dialog opens listing the L
 
 <h2>Plugin Manager</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/plugins-menu-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/plugins-menu-2.png]]
 
 Next to each listed plugin is the definition **True** or **False**. If the Audio track type you're adding the plugin to is Stereo, then all stereo capable plugins will show as **True**, and mono or multichannel plugins will show as **False**. If the Audio track type is mono, then all those plugins built to be used as Mono, will appear as **True**.
 
 You can narrow your search further with the 4 radio buttons on the left of the dialog, and the text editable search box above them. You can also refined your search using the plugin format type dropdown menu at the top left of the dialog.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/plugins-menu-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/plugins-menu-3.png]]
 
 
 When you've chosen your plugin, and added it to your track, you can choose the GUI type you want from the FX rightclick menu.

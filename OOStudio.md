@@ -26,7 +26,7 @@ Safe.
 
 <h2>Open Tab</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/oostudio-session-template.gif]]
+[[https://github.com/linuxras/oom/wiki/images/oostudio-session-template.gif]]
 
 
 The Open tab contains 2 panels, called **Sessions** , and **Templates** , and as common sense implies, one is for Sessions, and the other for session Templates. To start a session, go to the session panel, select an entry, and press **Open Session** .
@@ -39,7 +39,7 @@ To open a Template, go to the Templates panel, and select an entry to open a Tem
 <h2>Create a new Session</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new.png]]
+[[https://github.com/linuxras/oom/wiki/images/oostudio-create-new.png]]
 
 The Create New tab is your session build tab, where you put together a complete session comprised of all the apps, and their initial settings that you want. Here at the OpenOctaveProject we've build sessions based on extremely large, but fairly static session maps, as they don't change much from one session to another. Other users may have more dynamic requirements where sessions differ more markedly, and OOStudio is built to accommodate this as well. 
 
@@ -61,7 +61,7 @@ The Create New tab is your session build tab, where you put together a complete 
 
 * **LSCP Mode** Linuxsampler users will know that loading program changes in midimaps, or when a gig or SFZ file is loaded directly into a channel, can be done so using 4 modes, **Default**, **Persistent**, **On Demand**, and **On Demand Hold**.
 
-*For a more thorough explanation of the 4 loading modes, visit our Linuxsampler wiki page here: [ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)*
+*For a more thorough explanation of the 4 loading modes, visit our Linuxsampler wiki page here: [ **Linuxsampler** ](https://github.com/linuxras/oom/wiki/Linuxsampler)*
 
 In OOStudio, whatever the mode for program change midimaps may be set to in the .lscp file, this can be overridden for the session, using the **LSCP Mode** dropdown mode menu. Select the mode you want, and each time the session is started, the mode specified for the session will be applied.
 
@@ -70,7 +70,7 @@ The **Default** setting will use the lscp mode already present in the .lscp file
 Here's a gif showing the three dropdown menus content.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/oostudio-create-new.gif]]
+[[https://github.com/linuxras/oom/wiki/images/oostudio-create-new.gif]]
 
 
 
@@ -107,7 +107,7 @@ To Delete an existing session, press the **Delete Session** button.
 
 <h2>Status</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/oostudio-status.png]]
+[[https://github.com/linuxras/oom/wiki/images/oostudio-status.png]]
 
 The Status Tab is a running log of the session startup process, and documents process and errors. The first column, **command** denotes the application, the second, **level** shows a message definition, whether it's INFO, or ERROR. The third, **log** gives details for the message, so you have both a summary and an explanation to use if the session failed to load properly, or if it loaded correctly, and you want to check the details of the load.
 

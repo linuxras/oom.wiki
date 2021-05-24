@@ -24,7 +24,7 @@ and browse to documentation.
 <h2>Overview</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/LSmain.png]]
+[[https://github.com/linuxras/oom/wiki/images/LSmain.png]]
 <br />
 <br />
 
@@ -33,12 +33,12 @@ For an example of a user interface, and there are more than 1, we're using Fanta
 
 The base UI components of Fantasia are:
 
-[[https://github.com/ccherrett/oom/wiki/images/LStoolbar.png]]
+[[https://github.com/linuxras/oom/wiki/images/LStoolbar.png]]
 
 This is the LS toolbar, containing menus and icons with which you can manage your LS configuration, load .lscp files, save midi-instrument maps, and many other functions.
 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSmidimaps.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSmidimaps.png|float]]
 <br />
 <br />
 <br />
@@ -79,7 +79,7 @@ This section is where you build your midi maps, or create an orchestra of your r
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannels.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSchannels.png|float]]
 <br />
 <br />
 <br />
@@ -121,7 +121,7 @@ Here in the centre of LS are your channel strip lanes. You have 8 to choose from
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSdevices.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSdevices.png|float]]
 <br />
 <br />
 <br />
@@ -164,7 +164,7 @@ This is the LS devices section, where you create devices, in which you add the n
 <br />
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/LSkeyboard.png]]
+[[https://github.com/linuxras/oom/wiki/images/LSkeyboard.png]]
 <br />
 
 This is the keyboard, which can be shown or hidden from view. It's a useful tool for those who may not use a hardware midi keyboard, or simply wish to test gig files in channels, to give just 2 examples. Click on the keys with the mouse, or use your midi keyboard as an input device.
@@ -181,13 +181,13 @@ Starting with a blank canvas, a configuration file, which is an *.lscp file in L
 <h2>New Midi Device</h2>
 
 <br />
-To create a midi device, press the "power" button icon [[https://github.com/ccherrett/oom/wiki/images/LSmididevice1powericon.png]] in the top left of the midi section.
+To create a midi device, press the "power" button icon [[https://github.com/linuxras/oom/wiki/images/LSmididevice1powericon.png]] in the top left of the midi section.
 <br />
 
 The window will open into a dialog, in which you can set your parameters for the new midi device.
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/LSmididevice1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSmididevice1.png|float]]
 From the top, we can see the **DRIVER** dropdown list, and in this example, we've chosen Jack as the midi format. Depending on how you compiled LS in Linux, you can also choose from Alsa and Arts.
 
 Next is the checkbox to make the device **ACTIVE**. We obviously want to tick this to use the device.
@@ -199,7 +199,7 @@ Under the name, is the **PORTS** configuration. In keeping with LS's design of n
 And finally, two buttons, labelled **Create** and **Cancel**. Select create to create the device you've built, or Cancel to quit the device configuration.
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/LSmididevice2.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSmididevice2.png|float]]
 
 Here's our newly created device, showing the configuration of the new device, entitled "Linuxsampler". Should you required more ports, simply increase the number in the value box. The port we've created can be renamed to anything you like, by double clicking on the port name itself in the **NAME** line.
 <br />
@@ -211,7 +211,7 @@ Note that a new line has appeared, which is **JACK_BINDINGS**. For those who hav
 
 
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSaudiodevice1.png|float]]
 
 The same procedure follows for creating an audio device. Press the power button, and a dialog will appear enabling the configuration of your audio device, and once again, you can create as many devices as your hardware will handle.
 
@@ -229,7 +229,7 @@ Now you're ready to create your audio device, or cancel it. Click on **create** 
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSaudiodevice2.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSaudiodevice2.png|float]]
 
 Your device is created, and you can see what you've chosen as the configuration.
 
@@ -259,11 +259,11 @@ At this point we diverge into two directions. The first is using LS as a simple 
 LS serves a strong role as a simple sampler, where GIG, SFZ, and SF2 files are loaded directly into channels. If the user has the hardware capability, with sufficient RAM, fast hard drives, and multiple core CPU's, a simple sampler structure can be significant in size, and with multiple ports, and channel strips covering a wide range of usage. A typical setup, with a dual core AMD, 4GB of RAM, and 2 x 7,200 rpm HD dedicated to sample libs, with 64mb of cache each, can run a large template effortlessly. (As tested here at the OpenOctaveProject) More powerful, and faster hardware, will yield even better results in a decently tuned system, where the "bloat" of multiple GUI heavy apps and Window Managers, are reduced where possible, leaving the hardware resource to more efficiently run LS, and other audio related apps.
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip1.png]]
+[[https://github.com/linuxras/oom/wiki/images/LSchannelstrip1.png]]
 To create a new channel, press the power button, in the centre vertical column in Fantasia. A new channel strip will appear.
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSchannelstrip2.png|float]]
 <br />
 The channel strip has been created, and the component parts are as follows:
 <br />
@@ -271,17 +271,17 @@ The channel strip has been created, and the component parts are as follows:
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2powericon.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSchannelstrip2powericon.png|float]]
 This button when lit means the channel is active. When you click on a lit button, you will delete the channel strip, after being prompted by a popup dialog box, asking you if this is really what you intend.
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2load.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSchannelstrip2load.png|float]]
 This is where you load your instrument into the channel. click on the strip and a dialog will open up asking you how you want to load the instrument, from your prebuilt orchestra, the database, or from a file directory. 
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2parameters.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSchannelstrip2parameters.png|float]]
 In this section of the channel strip are 4 settings. 
 <br />
 <br />
@@ -296,12 +296,12 @@ In this section of the channel strip are 4 settings.
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2values.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSchannelstrip2values.png|float]]
 In this section you have **mute** and **solo** , which locally affect the state of the channel strip, the **volume** knob, with which you can set the volume for the channel strip, and the **options** button, which shows or hides additional midi and audio options.
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSchannelstrip2options.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSchannelstrip2options.png|float]]
 This is the options section of the channel strip where you define midi and audio settings.
 <br />
 <br />
@@ -339,7 +339,7 @@ As well as the simple configuration described in Case 1, LS is more than capable
 When creating a midi map, and laying out the instruments, their load state, and how they behave, can be one of 4 definitions.
 The user creates a new midi map with a name in the top left section of Fantasia, using the **MIDI Instruments** tab. Below that is the working area for creating the maps themselves, and using the new addition button, the user opens the **Midi Instrument Wizard** dialog.
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSnewmidimapdialog.png|float]]
 <br />
 <br />
 <br />
@@ -371,7 +371,7 @@ ON_DEMAND is ideal for those users who record from a sampler directly into an OO
 Now load mode has been explained, we'll continue with creating a new bank and patch for the midi map.
 <br />
 
-[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog2.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSnewmidimapdialog2.png|float]]
 <br />
 In the picture, we can see a flute gig file has been selected from our sample directory, and that gig file contains multiple indexes. We choose the one we want, check we have the right engine (gig in this case), check the load mode, and then go to the next window to define a bank and patch number for this instrument.
 <br />
@@ -381,7 +381,7 @@ In the picture, we can see a flute gig file has been selected from our sample di
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog3.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSnewmidimapdialog3.png|float]]
 <br />
 In the final dialog for creating a new bank and patch, we can see the name of our selected instrument, the volume slider for that instrument, should we wish to adjust it, the name of the map we're assigning the patch to, the bank value box, and the program value box. when we're sure we have it right, we press the fnish button, and our new bank and patch is created. For subsequent patches which we want to add to the same bank, in the same running session of Fantasia, the patch numbers will increase incrementally for each new patch we add. Be aware that if you mess one up, and delete it, the incremental function will not automatically step back one patch number, so check this carefully when you continue on.
 <br />
@@ -390,7 +390,7 @@ It's usually tough enough building large bank and patch maps, without having to 
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSmidimaps.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSmidimaps.png|float]]
 <br />
 <br />
 <br />
@@ -429,7 +429,7 @@ You can now go on with creating the rest of your map, and as you can see in this
 <br />
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/LSnewmidimapdialog4.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/LSnewmidimapdialog4.png|float]]
 <br />
 <br />
 <br />

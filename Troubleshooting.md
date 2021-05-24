@@ -97,14 +97,14 @@ When building Linuxsampler, libgig, and liblscp, make sure the system tool **lib
 See here for build details, and Linuxsampler SVN paths:
 
 
-[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+[ **Installing OOM** ](https://github.com/linuxras/oom/wiki/Installing-OOM)
 
 
 <h2>Help, i can't get sound!</h2>
 
 Install the SSO sample lib following the instructions here:
 
-[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+[ **Installing OOM** ](https://github.com/linuxras/oom/wiki/Installing-OOM)
 
 We've tested this setup extensively, and know it works. You'll not only get a default modestly sized Orchestral Set to get you going, but follow the instructions, and you'll have a working template to begin with.
 

@@ -11,7 +11,7 @@
 
 <h2>Recording Audio</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-active.png]]
 
 
 
@@ -53,7 +53,7 @@ Audio parts in OOM are editable in the Composer, and the functions are as follow
 
 When an Audio part is created, fade in and out nodes are visible at the top of the part, on the extreme left and right. These are what we call lazy select, so you don't need to be a astronaut to position the cursor exactly on the center of the node, close enough is ok. Click and hold on the node and mve it left or right. You can't move the nodes outside the part, but you can move them the length of a part if you wish. When a Fade is move the area from the end of the part to the Fade line changes shade, so you can clearly see, as an additional visual cue, how much fade you've applied, and no matter how many parts with varying degrees of fade you have in the Composer canvas, each one can be quickly identified.
 
- [[https://github.com/ccherrett/oom/wiki/images/working-audio-fades-1.png]]
+ [[https://github.com/linuxras/oom/wiki/images/working-audio-fades-1.png]]
 
 <h3>Auto Crossfade</h3>
 
@@ -61,7 +61,7 @@ Autocrossfading in OOM is entirely automatic, giving the user more time to get o
 
 **Overwrite**
 
-[[https://github.com/ccherrett/oom/wiki/images/crossfades-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/crossfades-2.png]]
 
 Overwrite is a special crossfade that works when adding a part directly over another. This is useful for adding a small part directly on the top of an existing part, as a replacement for a small section in what would otherwise be a decent take. 
 
@@ -69,7 +69,7 @@ As an example, a part is recorded for a duration of 4 bars. At the beginning of 
 
 **Crossfade**
 
-[[https://github.com/ccherrett/oom/wiki/images/crossfades-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/crossfades-1.png]]
 
 OOM crossfade is the second automatic type, and works for partially overlapping parts, where the end of one is crossfaded with the next. When the second of the parts is slid backwards over the first, the overlapping zone is automatically crossfaded, and the fade out and in for both parts automatically change to the end of one part and the beginning of the other, with visual fades applied across the duration of the overlap. Again, this a sample accurate process, with no clicks.
 
@@ -129,7 +129,7 @@ To change the priority of a part, right click on the part and select the layer p
 Automation in OOM is track based, but we've added the ability to copy/paste sections of automation elsewhere in your project. In order to more completely cover the function and use of Automation, it's a separate wiki page which can be found here:
 
 
- [ **Automation** ](https://github.com/ccherrett/oom/wiki/Automation)
+ [ **Automation** ](https://github.com/linuxras/oom/wiki/Automation)
 
 
 <h2>Bounce</h2>
@@ -146,15 +146,15 @@ For a Master bounce to file, simply press the record button in the MASTER, and a
 Once you've done this, a new dialog will appear when you press the Master record button, with options to record the wave to your desired location, and the format of the wav file you want, being Stereo, Mono, or 5.1, and Wav 16bit, 24bit, or 32bit float. 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/bounce-audio-file-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/bounce-audio-file-3.png]]
 
 For channel type:
 
-[[https://github.com/ccherrett/oom/wiki/images/bounce-audio-file-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/bounce-audio-file-1.png]]
 
 For bounce recording type:
 
-[[https://github.com/ccherrett/oom/wiki/images/bounce-audio-file-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/bounce-audio-file-2.png]]
 
 Note that in the example images, there is a text box at the top, called **File Path**. This is where you specify the destination directory for your bounce recording to file.
 
@@ -188,6 +188,6 @@ Individual Audio parts can be exported from OOM, as parts, in the .mpt format. R
 
 <h2>Clip Editor</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/window-clip-list-editor-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/window-clip-list-editor-1.png]]
 
 The OOM Clip List Editor displays the clips currently present in your project. Each entry shows a clip name, and the start and end points for the clip. At the moment, you can only view the clips you have, and not change the start or end position of a clip or do any further adjustment, but we've got this one on the list for the future, for further development.

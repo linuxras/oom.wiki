@@ -31,9 +31,9 @@ See the section at the bottom of this page for the OOM track and part colour sch
 
 <h2>Midi Track</h2>
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-new.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-new.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-active.png]]
 
 An OOM Midi track header has the following elements:
 
@@ -47,18 +47,18 @@ In the center of the header is the functions bar, the functions for which are as
 
  An OOM midi track is single midi channel, and inputs and outputs are set in the Advanced section of the Conductor tab in the Orchestra Pit. See this wiki page for setting up the input and output for a midi track:
 
-[ **Creating a project/Creating Midi Ports** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[ **Creating a project/Creating Midi Ports** ](https://github.com/linuxras/oom/wiki/Creating-a-project)
 
 A midi track has a rightclick menu which is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-1.png]]
 
 The first entry leads to a directory list with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
 **Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
 The sub-menu for Add Track is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-audio-menu-3.png]]
 
 **Rename Track** This action enables the track name to be changed.
 
@@ -69,7 +69,7 @@ The sub-menu for Add Track is:
 **Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
 The sub-menu for track height is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-menu-height.png]]
 
 **Show GUI** This entry does nothing at this moment in time.
 
@@ -84,24 +84,24 @@ A midi track is single midi channel, can have multiple inputs, and routes out th
 <h2>Audio Track</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-new.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-new.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-active.png]]
 
 An OOM Audio Track when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
 
 **Stereo**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-mixer-1.png]]
 
 **Mono**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-mixer-2.png]]
 
 
 An Audio track has a rightclick menu which is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-audio-menu-1.png]]
 
 The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
@@ -110,7 +110,7 @@ The first entry leads to a directory tree with sub-menus for Track Colour select
 **Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
 The sub-menu for Add Track is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-audio-menu-3.png]]
 
 **Rename Track** This action enables the track name to be changed.
 
@@ -121,7 +121,7 @@ The sub-menu for Add Track is:
 **Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
 The sub-menu for track height is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-menu-height.png]]
 
 
 
@@ -133,39 +133,39 @@ An Audio track will accept inputs from Input Busses, and can output to Audio Bus
 
  For more on OOM Audio routing, see the wiki page:
 
-[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[ **Creating a project/Setting up Audio** ](https://github.com/linuxras/oom/wiki/Creating-a-project)
 
 
 
 <h2>Input Buss</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-input-new.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-input-new.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-input-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-input-active.png]]
 
 
 An OOM Input Buss when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
 
 **Stereo**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-mixer-buss-1.png]]
 
 **Mono**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-mixer-buss-2.png]]
 
 
 An Input Buss has a rightclick menu which is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-buss.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-menu-buss.png]]
 
 The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
 **Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
 The sub-menu for Add Track is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-audio-menu-3.png]]
 
 **Rename Track** This action enables the track name to be changed.
 
@@ -176,7 +176,7 @@ The sub-menu for Add Track is:
 **Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
 The sub-menu for track height is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-menu-height.png]]
 
 
 <h3>Input Buss Routing</h3>
@@ -185,7 +185,7 @@ An Input Buss can accept external JACK ports as inputs if JACK is running, or ex
 
  For more on OOM Audio routing, see the wiki page:
 
-[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[ **Creating a project/Setting up Audio** ](https://github.com/linuxras/oom/wiki/Creating-a-project)
 
 
 
@@ -194,25 +194,25 @@ An Input Buss can accept external JACK ports as inputs if JACK is running, or ex
 <h2>Audio Buss</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-buss-new.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-buss-new.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-buss-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-buss-active.png]]
 
 
 An OOM Audio Buss when created is Stereo (default), or Mono. When you first create the track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
 
 **Stereo**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-mixer-buss-1.png]]
 
 **Mono**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-mixer-buss-2.png]]
 
 
 An Audio Buss has a rightclick menu which is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-buss.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-menu-buss.png]]
 
 The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
@@ -220,7 +220,7 @@ The first entry leads to a directory tree with sub-menus for Track Colour select
 **Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
 The sub-menu for Add Track is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-audio-menu-3.png]]
 
 **Rename Track** This action enables the track name to be changed.
 
@@ -231,7 +231,7 @@ The sub-menu for Add Track is:
 **Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
 The sub-menu for track height is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-menu-height.png]]
 
 
 <h3>Audio Buss Routing</h3>
@@ -241,7 +241,7 @@ An Audio Buss will accept input from Input Busses and Audio Tracks, and can outp
 
  For more on OOM Audio routing, see the wiki page:
 
-[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[ **Creating a project/Setting up Audio** ](https://github.com/linuxras/oom/wiki/Creating-a-project)
 
 
 
@@ -250,23 +250,23 @@ An Audio Buss will accept input from Input Busses and Audio Tracks, and can outp
 
 **Stereo**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-mixer-1.png]]
 
 **Mono**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-mixer-2.png]]
 
 
 An Output Buss has a rightclick menu which is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-buss.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-menu-buss.png]]
 
 The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
 **Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
 The sub-menu for Add Track is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-audio-menu-3.png]]
 
 **Rename Track** This action enables the track name to be changed.
 
@@ -277,7 +277,7 @@ The sub-menu for Add Track is:
 **Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
 The sub-menu for track height is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-menu-height.png]]
 
 
 <h3>Output Buss Routing</h3>
@@ -286,7 +286,7 @@ An Output Buss can accept input from Input Busses, Audio Tracks, and Audio Busse
 
  For more on OOM Audio routing, see the wiki page:
 
-[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[ **Creating a project/Setting up Audio** ](https://github.com/linuxras/oom/wiki/Creating-a-project)
 
 
 
@@ -295,11 +295,11 @@ An Output Buss can accept input from Input Busses, Audio Tracks, and Audio Busse
 
 **Stereo**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-mixer-1.png]]
 
 **Mono**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-audio-mixer-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-audio-mixer-2.png]]
 
 
 Although the MASTER Buss is actually an Output Buss, we've treated it a little differently, and given it some conditions. 
@@ -310,21 +310,21 @@ Although the MASTER Buss is actually an Output Buss, we've treated it a little d
 
 The MASTER Buss has a rightclick menu which is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-output.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-menu-output.png]]
 
 The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
 **Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
 The sub-menu for Add Track is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-audio-menu-3.png]]
 
 **Select All Tracks** This action selects all tracks in the current view. The shortcut is **Meta + A** (We assume the Meta key is the windows key on your qwerty by default)
 
 **Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
 The sub-menu for track height is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-menu-height.png]]
 
 
 <h3>MASTER Buss Routing</h3>
@@ -334,16 +334,16 @@ The MASTER Buss can accept input from Input Busses, Audio Tracks, and Audio Buss
 
  For more on OOM Audio routing, see the wiki page:
 
-[ **Creating a project/Setting up Audio** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[ **Creating a project/Setting up Audio** ](https://github.com/linuxras/oom/wiki/Creating-a-project)
 
 
 
 <h2>Aux Buss</h2>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-aux-new.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-aux-new.png]]
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-aux-active.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-aux-active.png]]
 
 
 An OOM Aux Buss when created is Stereo (default), or Mono. When you first create the AUX track, open the mixer strip for the track in the Orchestra Pit, and click on the channel selector icon, to switch between the two.
@@ -351,23 +351,23 @@ An OOM Aux Buss when created is Stereo (default), or Mono. When you first create
 
 **Stereo**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-mixer-buss-1.png]]
 
 **Mono**
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-mixer-buss-2.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-mixer-buss-2.png]]
 
 
 An Aux Buss has a rightclick menu which is as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-menu-buss.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-menu-buss.png]]
 
 The first entry leads to a directory tree with sub-menus for Track Colour selection. See the section **Track and Part Colours** at the bottom of this page for our extensive range of OOM scheme colours.
 
 **Add Track** This entry leads to a sub-menu of track types, where you can add a track to your project.
 The sub-menu for Add Track is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-audio-menu-3.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-audio-menu-3.png]]
 
 **Rename Track** This action enables the track name to be changed.
 
@@ -378,7 +378,7 @@ The sub-menu for Add Track is:
 **Track Height** This entry leads to a sub-menu that lists possible track heights. When the track header is selected, use  the 1- 7 numerical keys to adjust the height.
 The sub-menu for track height is:
 
-[[https://github.com/ccherrett/oom/wiki/images/track-header-midi-menu-height.png]]
+[[https://github.com/linuxras/oom/wiki/images/track-header-midi-menu-height.png]]
 
 <h3>Aux Buss Routing</h3>
 
@@ -394,7 +394,7 @@ You can create as many Aux Busses as you want, and a corresponding send will be 
 
 The Midi Track Mixer Strip controls are as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-midi-short-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-midi-short-1.png|float]]
 
 **Name** At the top of the strip is the name.
 
@@ -416,7 +416,7 @@ Below the functions toolbar is the Pan knob, and to the left of that is the pan 
 <br /><br /><br /><br />
 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-midi-short-2.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-midi-short-2.png|float]]
 
 The midi Aux tab contains simple controls for:
 
@@ -432,7 +432,7 @@ The midi Aux tab contains simple controls for:
 The Audio Track Mixer Strip controls are as follows:
 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-audio-short-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-audio-short-1.png|float]]
 
 **Name** At the top of the strip is the name.
 
@@ -453,7 +453,7 @@ Next to the VU is the vertical Strip functions toolbar. From the top down, the i
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-open-audio.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-open-audio.gif|float]]
 
 This gif shows the audio mixer strip in an open state. There are 2 tabs **Aux**, and **FX**. 
 
@@ -461,10 +461,10 @@ This gif shows the audio mixer strip in an open state. There are 2 tabs **Aux**,
  * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
-[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+[ **Plugins** ](https://github.com/linuxras/oom/wiki/Plugins)
 <br /><br />
 
-[[https://github.com/ccherrett/oom/wiki/images/audio-buss-style.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/audio-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
@@ -483,7 +483,7 @@ Note that style changes for mixer strips are global.
 
 The Input Buss Mixer Strip controls are as follows:
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-input-short-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-input-short-1.png|float]]
 
 **Name** At the top of the strip is the name.
 
@@ -503,17 +503,17 @@ Next to the VU is the vertical Strip functions toolbar. From the top down, the i
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-open-input.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-open-input.gif|float]]
 
  * **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
  * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
-[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+[ **Plugins** ](https://github.com/linuxras/oom/wiki/Plugins)
 
 <br /><br /><br /><br /><br /><br /><br />
 
-[[https://github.com/ccherrett/oom/wiki/images/input-buss-style.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/input-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
@@ -532,7 +532,7 @@ Note that style changes for mixer strips are global.
 The Audio Buss Mixer Strip controls are as follows:
 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-buss-short-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-buss-short-1.png|float]]
 
 **Name** At the top of the strip is the name.
 
@@ -552,19 +552,19 @@ Next to the VU is the vertical Strip functions toolbar. From the top down, the i
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-open-buss.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-open-buss.gif|float]]
 
  * **AUX** You can add as many Auxes as you want in OOM,  and each one will show up in all Audio track types. Next to each Aux knob is a presend checkbox. When the box is checked then the Aux send behaves as a pre-send. When the box is checked off, then your main audio signal for the strip will go through the Aux, and any gain changes you make in the strip will affect the Aux send as well.
  * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
-[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+[ **Plugins** ](https://github.com/linuxras/oom/wiki/Plugins)
 
 
 <br /><br /><br /><br /><br /><br />
 
 
-[[https://github.com/ccherrett/oom/wiki/images/buss-buss-style.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/buss-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
@@ -585,7 +585,7 @@ Note that style changes for mixer strips are global.
 The Output Buss Mixer Strip controls are as follows:
 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-output-short-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-output-short-1.png|float]]
 
 
 **Name** At the top of the strip is the name.
@@ -607,19 +607,19 @@ Next to the VU is the vertical Strip functions toolbar. From the top down, the i
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-output-short-fx.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-output-short-fx.png|float]]
 
  * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
-[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+[ **Plugins** ](https://github.com/linuxras/oom/wiki/Plugins)
 
 
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/output-buss-style.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/output-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
@@ -640,7 +640,7 @@ The MASTER Buss Mixer Strip is effectively an Output Buss. In OOM, the MASTER is
 The MASTER Buss Mixer Strip controls are as follows:
 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-master-short-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-master-short-1.png|float]]
 
 
 **Name** At the top of the strip is the name.
@@ -662,18 +662,18 @@ Next to the VU is the vertical Strip functions toolbar. From the top down, the i
 Below the functions toolbar is the Pan knob, and to the left of that is the pan textbox, which is editable.
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-master-short-fx.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-master-short-fx.png|float]]
 
  * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
-[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+[ **Plugins** ](https://github.com/linuxras/oom/wiki/Plugins)
 
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/master-buss-style.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/master-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
@@ -692,7 +692,7 @@ Note that style changes for mixer strips are global.
 The Aux Buss Mixer Strip controls are as follows:
 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-aux-short-1.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-aux-short-1.png|float]]
 
 
 **Name** At the top of the strip is the name.
@@ -714,18 +714,18 @@ Below the functions toolbar is the Pan knob, and to the left of that is the pan 
 At the bottom of the strip is the word **Off**. This is your Automation state menu, and clicking on it will open the menu, from which you can choose **Off**, **Read**, **Touch**, and **Write**.
 
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-strip-aux-short-fx.png|float]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-strip-aux-short-fx.png|float]]
 
  * **FX** The FX tab is where you add plugins to the strip. There are 1024 plugin slots, so you should have enough for all but the most adventurous of projects. LV2 Effects, Ladspa, and DSSI are the plugin formats supported, and when you rightclick an entry in the FX list, a new menu will popup, giving you options to choose from. For a more detailed explanation of OOM and plugins, please visit the wiki page:
 
 
-[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+[ **Plugins** ](https://github.com/linuxras/oom/wiki/Plugins)
 
 
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 
-[[https://github.com/ccherrett/oom/wiki/images/aux-buss-style.gif|float]]
+[[https://github.com/linuxras/oom/wiki/images/aux-buss-style.gif|float]]
 
 The 4 colour styles you can choose from for the mixer strip are:
 
@@ -753,49 +753,49 @@ Here's the right click menu selections for colours in OOM, and their names. We'v
 
 **Splash**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-splash.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-splash.png]]
 
 **Frostings**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-frostings.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-frostings.png]]
 
 **Day Off**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-dayoff.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-dayoff.png]]
 
 **Drinks**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-drinks.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-drinks.png]]
 
 **Designer**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-designer.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-designer.png]]
 
 **Glow Sticks**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-glowsticks.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-glowsticks.png]]
 
 **Spring**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-spring.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-spring.png]]
 
 **Summer**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-summer.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-summer.png]]
 
 **Autumn**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-autumn.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-autumn.png]]
 
 **Winter**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-winter.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-winter.png]]
 
 **Naturals**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-naturals.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-naturals.png]]
 
 **OOM Colours**
 
-[[https://github.com/ccherrett/oom/wiki/images/colour-menu-oom.png]]
+[[https://github.com/linuxras/oom/wiki/images/colour-menu-oom.png]]
 

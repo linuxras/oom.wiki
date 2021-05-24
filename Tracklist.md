@@ -23,13 +23,13 @@ Multiple parts can be viewed in the Performer by clicking on the multipart icon 
 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-globaledit-toolbar.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-globaledit-toolbar.png]]
 <br />
 <br />
 <h3>Tracklist Window</h3>
 
 
-[[https://github.com/ccherrett/oom/wiki/images/tracklist-workingview-1.gif|float]] 
+[[https://github.com/linuxras/oom/wiki/images/tracklist-workingview-1.gif|float]] 
 <br />
 
 <br />
@@ -62,13 +62,13 @@ It's a clear and visually instant recognition of where you are, and what you're 
 
 *Note that the 1st violin Volume controller lane has not been drawn in yet, but as the lane data for other parts remain shaded but visible in the background, you already have a guide to more quickly and accurately put in a comparative volume curve or curves, if that's your intent.*
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-part-1.gif]]
+[[https://github.com/linuxras/oom/wiki/images/performer-part-1.gif]]
 
 In the vertical piano keyboard you may notice grey areas appearing and disappearing. These are "out of instrument range areas" for the selected instrument patch currently used in the part. This information is read from gig and SFZ files when instrument midimaps are imported into OOM from Linuxsampler, using the Import Engine in the Edit Instrument window, which can be opened from the Composer Midi menu. These settings are included in your Instrument Set .idf files. 
 
 For more information about using the Import Engine, go to the wiki page:
 
-[ **Instrument Sets** ](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+[ **Instrument Sets** ](https://github.com/linuxras/oom/wiki/Instrument-Sets)
 
 <h2>Adding and removing Parts</h2>
 
@@ -76,7 +76,7 @@ Parts can be added to, or removed from your project, right in the Tracklist.
 
 Select a trackname, or part in the track you want add a part to, or remove a part , and rightclick. A menu will popup given you following options:
 
-[[https://github.com/ccherrett/oom/wiki/images/tracklist-rightmenu-1.png]]
+[[https://github.com/linuxras/oom/wiki/images/tracklist-rightmenu-1.png]]
 
 The first entry is a lead into the colour scheme directories, where you can set a colour scheme for a part. The default is the colour scheme set for the track.
 
@@ -91,7 +91,7 @@ The first entry is a lead into the colour scheme directories, where you can set 
 
 In the explanation described in the Tracklist section, we stated that only a focused part is editable, and all other non-focused parts cannot be edited. There is a deliberate exception to this, using our Epic toolbar at the bottom of the Performer window.
 
-[[https://github.com/ccherrett/oom/wiki/images/performer-globaledit-toolbar.png]]
+[[https://github.com/linuxras/oom/wiki/images/performer-globaledit-toolbar.png]]
 
 The 4 icon actions from left to right are:
 

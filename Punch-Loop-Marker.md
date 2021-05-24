@@ -11,7 +11,7 @@ Punch in and out can be adjusted in the Composer, and the Performer.
 
 
 
-[[https://github.com/ccherrett/oom/wiki/images/ruler-punch-marker.png]]
+[[https://github.com/linuxras/oom/wiki/images/ruler-punch-marker.png]]
 
 
 
@@ -48,7 +48,7 @@ With indicators set, you can toggle the loop function on and off with the / key.
 
 The marker dialog is a window where markers can be added to your project, and text can be added to the marker for your specific purpose.
 
-[[https://github.com/ccherrett/oom/wiki/images/marker-dialog.png]]
+[[https://github.com/linuxras/oom/wiki/images/marker-dialog.png]]
 
 The process of adding and removing markers is simple. Open the Markers dialog from the Views menu, or use the shortcut **F9** .
 

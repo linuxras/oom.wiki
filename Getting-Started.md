@@ -5,7 +5,7 @@
 
 This quick start manual is an ongoing process, and we take no responsibility or liability if the information isn't right up to date. OOM is going forward at pace, and changes are often swift, and with little notice.
 
-The wiki page [ **Creating a Project** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)  is your start point, where you can learn how to create midi and audio ports, add tracks, and make your initial recording. 
+The wiki page [ **Creating a Project** ](https://github.com/linuxras/oom/wiki/Creating-a-project)  is your start point, where you can learn how to create midi and audio ports, add tracks, and make your initial recording. 
 Our manual is laid out in a fairly simple fashion, and where possible we've tried to keep the scrolling to a minimum, so the Sidebar menu is your friend!
 
 Suggestions to grow and improve this document are welcome, and will be even more appreciated if users willing to help turn up with paragraphs to add. There's no substitute for another pair of eyes looking at the same function or functions, and writing about it.
@@ -21,16 +21,16 @@ It's definitely a work in progress.......
 
 This is a menu of sorts that lists the pages in the Wiki, and the sections in each page. The page entries are links, and the section text describes the page contents.
 
-[ **Home**](https://github.com/ccherrett/oom/wiki)
+[ **Home**](https://github.com/linuxras/oom/wiki)
 
 
-[ **FAQ**](https://github.com/ccherrett/oom/wiki/FAQ)
+[ **FAQ**](https://github.com/linuxras/oom/wiki/FAQ)
 
 
-[ **Troubleshooting**](https://github.com/ccherrett/oom/wiki/Troubleshooting)
+[ **Troubleshooting**](https://github.com/linuxras/oom/wiki/Troubleshooting)
 
 
-[ **Installing OOM** ](https://github.com/ccherrett/oom/wiki/Installing-OOM)
+[ **Installing OOM** ](https://github.com/linuxras/oom/wiki/Installing-OOM)
 
 * OpenOctave Midi and Audio Sequencer
 * Installation
@@ -41,16 +41,16 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Starting OOM
 
 
-[ **Getting started** ](https://github.com/ccherrett/oom/wiki/Getting-Started)
+[ **Getting started** ](https://github.com/linuxras/oom/wiki/Getting-Started)
 
-* [ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
-* [ **Convolution Reverb** ](https://github.com/ccherrett/oom/wiki/Convolution-Reverb)
+* [ **OOStudio** ](https://github.com/linuxras/oom/wiki/OOStudio)
+* [ **Convolution Reverb** ](https://github.com/linuxras/oom/wiki/Convolution-Reverb)
 
 
 <h2>Creating a Project</h2>
 
 
-[ **Creating a project** ](https://github.com/ccherrett/oom/wiki/Creating-a-project)
+[ **Creating a project** ](https://github.com/linuxras/oom/wiki/Creating-a-project)
 
 * Midi
 * Creating Midi Ports
@@ -62,7 +62,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 <h2>The Composer</h2>
 
-[ **The Composer** ](https://github.com/ccherrett/oom/wiki/The-Composer)
+[ **The Composer** ](https://github.com/linuxras/oom/wiki/The-Composer)
 
 * Main Canvas
 * Composer Menus
@@ -77,7 +77,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 *Other pages referenced from the Composer page:*
 
-[Composer Menus](https://github.com/ccherrett/oom/wiki/Composer-menus)
+[Composer Menus](https://github.com/linuxras/oom/wiki/Composer-menus)
 
 * File Menu
 * Edit Menu
@@ -86,14 +86,14 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Audio Menu
 * Settings Menu 
 
-[Transport and Toolbars](https://github.com/ccherrett/oom/wiki/Transport-Toolbars)
+[Transport and Toolbars](https://github.com/linuxras/oom/wiki/Transport-Toolbars)
 
 * Transport Bar
 * Editor Toolbar
 * Transport Toolbar
 * Extra Functions 
 
-[The Orchestra Pit](https://github.com/ccherrett/oom/wiki/Orchestra-Pit)
+[The Orchestra Pit](https://github.com/linuxras/oom/wiki/Orchestra-Pit)
 
 * Views Tab
 * Mixer Tab
@@ -101,7 +101,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Comments Tab
 * Routes Tab 
 
-[Tracks](https://github.com/ccherrett/oom/wiki/Tracks)
+[Tracks](https://github.com/linuxras/oom/wiki/Tracks)
 
 * Midi Track
 * Audio Track
@@ -119,7 +119,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Aux Buss Mixer Strip
 * Track and Part Colours 
 
-[Epic Views](https://github.com/ccherrett/oom/wiki/Epic-Views)
+[Epic Views](https://github.com/linuxras/oom/wiki/Epic-Views)
 
 * Epic Views Manager
 * Views
@@ -127,38 +127,38 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Working View
 * Epic View 
 
-[Mixerdock](https://github.com/ccherrett/oom/wiki/Mixerdock)
+[Mixerdock](https://github.com/linuxras/oom/wiki/Mixerdock)
 
 * MixerDock
 * MixerDock Strips
 * MixerDock Sizing
 * MixerDock Colour Schemes
 
-[Midi Assign](https://github.com/ccherrett/oom/wiki/Midi-Assign)
+[Midi Assign](https://github.com/linuxras/oom/wiki/Midi-Assign)
 
 * Midi Assign
 * Presets 
 
-[Punch Loop Marker](https://github.com/ccherrett/oom/wiki/Punch-Loop-Marker)
+[Punch Loop Marker](https://github.com/linuxras/oom/wiki/Punch-Loop-Marker)
 
 * Punch In and Out
 * Loop
 * Markers 
 
-[Metronome](https://github.com/ccherrett/oom/wiki/Metronome)
+[Metronome](https://github.com/linuxras/oom/wiki/Metronome)
 
 * Metronome
 * Precount 
 
-[Tempo and Keysignature](https://github.com/ccherrett/oom/wiki/Tempo-Key)
+[Tempo and Keysignature](https://github.com/linuxras/oom/wiki/Tempo-Key)
 
 * Graphical Mastertrack Editor
 * List Mastertrack Editor
 * Key Signatures 
 
-[Big Window](https://github.com/ccherrett/oom/wiki/Big-Window)
+[Big Window](https://github.com/linuxras/oom/wiki/Big-Window)
 
-[Plugins](kttps://github.com/ccherrett/oom/wiki/Plugins)
+[Plugins](kttps://github.com/linuxras/oom/wiki/Plugins)
 
 * Add a plugin
 * Plugin Menu
@@ -168,7 +168,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 <h2>The Performer</h2>
 
-[ **The Performer** ](https://github.com/ccherrett/oom/wiki/Performer)
+[ **The Performer** ](https://github.com/linuxras/oom/wiki/Performer)
 
 * Performer Menus
 * The Performer Canvas
@@ -184,25 +184,25 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 *Other pages referenced from the Performer page:*
 
 
-[Performer Menus](https://github.com/ccherrett/oom/wiki/Performer-menus)
+[Performer Menus](https://github.com/linuxras/oom/wiki/Performer-menus)
 
 * Edit Menu
 * Config Menu
 * Function Menu
 * Plugins Menu 
 
-[The Conductor](https://github.com/ccherrett/oom/wiki/The-Conductor)
+[The Conductor](https://github.com/linuxras/oom/wiki/The-Conductor)
 
 * So how does it work?
 * Shortcuts
 
-[Tracklist](https://github.com/ccherrett/oom/wiki/Tracklist)
+[Tracklist](https://github.com/linuxras/oom/wiki/Tracklist)
 
 * Tracklist
 * Adding and Removing Parts
 * Special Mention Epic Toolbar 
 
-[Quantize](https://github.com/ccherrett/oom/wiki/Quantize)
+[Quantize](https://github.com/linuxras/oom/wiki/Quantize)
 
 * Quantize
 * Over Quantize
@@ -215,7 +215,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 <h2>Working with Midi</h2>
 
 
-[ **Working with Midi** ](https://github.com/ccherrett/oom/wiki/Working-with-Midi)
+[ **Working with Midi** ](https://github.com/linuxras/oom/wiki/Working-with-Midi)
 
 * Instrument Sets
 * Tempo and Key Signature
@@ -228,7 +228,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Midi Import and Export 
 * List Editor
 
-[Instrument Sets](https://github.com/ccherrett/oom/wiki/Instrument-Sets)
+[Instrument Sets](https://github.com/linuxras/oom/wiki/Instrument-Sets)
 
 * Instrument Set Manager
 * Create an Instrument
@@ -239,7 +239,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 <h2>Working with Audio</h2>
 
 
-[ **Working-with-Audio** ](https://github.com/ccherrett/oom/wiki/Working-with-Audio)
+[ **Working-with-Audio** ](https://github.com/linuxras/oom/wiki/Working-with-Audio)
 
 * Recording Audio
 * Epic Recording
@@ -248,7 +248,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 * Bounce 
 * Audio Import and Export
 
-[Automation](https://github.com/ccherrett/oom/wiki/Automation)
+[Automation](https://github.com/linuxras/oom/wiki/Automation)
 
 * Writing Automation into a track manually
 * Recording Automation during playback
@@ -257,7 +257,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 <h2>Mixer</h2>
 
-[ **Mixer** ](https://github.com/ccherrett/oom/wiki/Mixer-Window)
+[ **Mixer** ](https://github.com/linuxras/oom/wiki/Mixer-Window)
 
 * Mixer Strips
 * The Mixer
@@ -267,7 +267,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 <h2>Shortcuts</h2>
 
-[ **Shortcuts** ](https://github.com/ccherrett/oom/wiki/Shortcuts)
+[ **Shortcuts** ](https://github.com/linuxras/oom/wiki/Shortcuts)
 
 * Composer
 * Performer
@@ -277,7 +277,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 <h2>OOStudio</h2>
 
-[ **OOStudio** ](https://github.com/ccherrett/oom/wiki/OOStudio)
+[ **OOStudio** ](https://github.com/linuxras/oom/wiki/OOStudio)
 
 * Features
 * Open Tab
@@ -289,7 +289,7 @@ This is a menu of sorts that lists the pages in the Wiki, and the sections in ea
 
 <h2>LinuxSampler</h2>
 
-[ **Linuxsampler** ](https://github.com/ccherrett/oom/wiki/Linuxsampler)
+[ **Linuxsampler** ](https://github.com/linuxras/oom/wiki/Linuxsampler)
 
 * Overview
 * New Midi Device

@@ -17,13 +17,13 @@ As well as Views, our Mixer can show your Custom Views as well, and you can use 
 
 There are multiple Mixer strip types in OOM, so we've added a specific page for track and mixer strip types, which can be found here:
 
-[ **Tracks** ](https://github.com/ccherrett/oom/wiki/Tracks)
+[ **Tracks** ](https://github.com/linuxras/oom/wiki/Tracks)
 
 
 <h2>The Mixer</h2>
 <br />
 <br />
-[[https://github.com/ccherrett/oom/wiki/images/mixer-window-types.gif]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-window-types.gif]]
 
 
 
@@ -33,7 +33,7 @@ The OOM mixer is a tool of use not only mixing, but one of observation as a work
 
 In the example gif below, we show a brief walkthrough 1-3 rows, and even with the width of image restriction in this wiki, a lot of strips can be viewed at once, maintaining a more than usable "throw" on the gain sliders in each strip.
 
-[[https://github.com/ccherrett/oom/wiki/images/mixer-window-rows.gif]]
+[[https://github.com/linuxras/oom/wiki/images/mixer-window-rows.gif]]
 <br />
 <br />
 
@@ -65,7 +65,7 @@ All Audio type Mixer strips will accept **effects** plugins, LV2, Ladspa, and DS
 
 For a more detailed explanation about Plugins, go to the wiki page:
 
-[ **Plugins** ](https://github.com/ccherrett/oom/wiki/Plugins)
+[ **Plugins** ](https://github.com/linuxras/oom/wiki/Plugins)
 
 
 
